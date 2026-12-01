@@ -1,0 +1,19 @@
+[2026/12/01 15:11:10]
+ 
+============================================================
+TEST [GPIO-01] GPIOA7 HIGH then LOW, ITERATION 1
+============================================================
+
+[2026/12/01 15:11:10]
+ Step 01: NOTE - Drive GPIOA7 HIGH for observation
+
+[2026/12/01 15:11:10]
+ SERIAL_TO_SPI: D2XX load or MPSSE connection failed
+[2026/12/01 15:11:13]
+ Step 02 Result: FAIL
+
+[2026/12/01 15:11:13]
+ Step 03: NOTE - Return GPIOA7 LOW
+
+[2026/12/01 15:11:13]
+ SERIAL_TO_SPI: D2XX load or MPSSE connect

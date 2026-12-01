@@ -13,11 +13,11 @@ VXIplug&play Framework 64-bit Dir = "/C/Program Files/IVI Foundation/VISA/win64"
 Number of Projects = 1
 Active Project = 1
 Project 0001 = "EQUIPMENT_ATP_MANAGER.prj"
-Drag Bar Left = 244
-Window Top = 196
-Window Left = 231
-Window Bottom = 659
-Window Right = 1005
+Drag Bar Left = 219
+Window Top = 242
+Window Left = 672
+Window Bottom = 711
+Window Right = 1446
 Maximized = True
 Maximized Children = True
 Max32 Number Of Errors = 20
@@ -31,9 +31,9 @@ Save Changes Before Compiling = "Always"
 Hide Windows = False
 Break At First Statement = False
 Sort Type = "File Name"
-Number of Opened Files = 8
+Number of Opened Files = 5
 Window Confinement Region Enabled = True
-MainColumnWidth = 227
+MainColumnWidth = 202
 FileDateColumnWidth = 70
 FileSizeColumnWidth = 70
 
@@ -59,10 +59,10 @@ Path Line0002 = "R_SOURCE/src/manager/IfManager_MS1553.c"
 File Type = "CSource"
 Disk Date = 3876803381
 In Projects = "1,"
-Source Window State = "1,977,977,977,38,38,38,0,0,0,0,0,0,0,0,0,958,0,977,38,401,777,1,0,"
+Source Window State = "1,977,977,977,38,38,38,0,0,0,0,0,0,0,0,0,943,0,977,38,401,777,1,0,"
 Window Top = 95
 Window Left = 42
-Window Z-Order = 1
+Window Z-Order = 4
 
 [File 0003]
 Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
@@ -70,10 +70,10 @@ Path Line0002 = "R_SOURCE/src/driver/drv_SharedMemory.c"
 File Type = "CSource"
 Disk Date = 3876803553
 In Projects = "1,"
-Source Window State = "1,113,113,113,52,52,52,0,0,0,0,0,0,0,0,0,104,0,113,52,281,777,1,0,"
+Source Window State = "1,103,103,103,4,4,4,0,0,0,0,0,0,0,0,0,98,0,103,4,281,777,1,0,"
 Window Top = 33
 Window Left = 10
-Window Z-Order = 2
+Window Z-Order = 1
 
 [File 0004]
 Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
@@ -84,7 +84,6 @@ In Projects = "1,"
 Source Window State = "1,385,385,385,63,63,63,0,0,0,0,0,0,0,0,0,385,0,385,63,281,777,1,0,"
 Window Top = 64
 Window Left = 26
-Window Z-Order = 4
 
 [File 0005]
 Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
@@ -95,7 +94,7 @@ In Projects = "1,"
 Source Window State = "1,43,43,43,4,23,4,0,3,0,0,0,0,0,0,0,34,0,43,23,296,777,1,0,"
 Window Top = 126
 Window Left = 58
-Window Z-Order = 8
+Window Z-Order = 5
 
 [File 0006]
 Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
@@ -106,7 +105,6 @@ In Projects = "1,"
 Source Window State = "1,121,121,121,8,8,8,0,0,0,0,0,0,0,0,0,112,0,121,8,281,777,1,0,"
 Window Top = 95
 Window Left = 42
-Window Z-Order = 3
 
 [File 0007]
 Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
@@ -117,7 +115,6 @@ In Projects = "1,"
 Source Window State = "1,266,266,266,32,48,32,0,3,0,0,0,0,0,0,0,257,0,266,48,281,777,1,0,"
 Window Top = 95
 Window Left = 42
-Window Z-Order = 5
 
 [File 0008]
 Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
@@ -135,12 +132,12 @@ Window Left = 74
 Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
 Path Line0002 = "R_SOURCE/src/manager/mng_TestProc.c"
 File Type = "CSource"
-Disk Date = 3868765924
+Disk Date = 3878978770
 In Projects = "1,"
-Source Window State = "1,1095,1095,1095,35,35,35,0,0,0,0,0,0,0,0,0,1086,0,1095,35,401,777,1,0,"
+Source Window State = "1,1234,1234,1234,40,40,40,0,0,0,0,0,0,0,0,0,1219,0,1234,40,401,777,1,0,"
 Window Top = 64
 Window Left = 26
-Window Z-Order = 7
+Window Z-Order = 3
 
 [File 0010]
 Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
@@ -151,7 +148,6 @@ In Projects = "1,"
 Source Window State = "1,10,10,10,35,35,35,0,0,0,0,0,0,0,0,0,8,0,10,35,236,602,1,0,"
 Window Top = 64
 Window Left = 26
-Window Z-Order = 6
 
 [File 0011]
 Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
@@ -243,9 +239,9 @@ Source Window State = "0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"
 Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
 Path Line0002 = "R_SOURCE/src/manager/mng_TestProc.h"
 File Type = "Include"
-Disk Date = 3867552513
+Disk Date = 3878978234
 In Projects = "1,"
-Source Window State = "1,60,60,60,4,23,4,0,3,0,0,0,0,0,0,0,50,0,60,23,400,600,1,0,"
+Source Window State = "1,2,2,2,4,4,4,0,0,0,0,0,0,0,0,0,0,0,2,4,400,600,1,0,"
 Window Top = 31
 
 [File 0021]
@@ -262,7 +258,9 @@ Path Line0002 = "R_SOURCE/src/manager/mng_TestProc_OSC.c"
 File Type = "CSource"
 Disk Date = 3837132792
 In Projects = "1,"
-Source Window State = "0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"
+Source Window State = "1,35,35,35,21,21,21,0,0,0,0,0,0,0,0,0,29,0,35,21,326,602,1,0,"
+Window Top = 33
+Window Left = 10
 
 [File 0023]
 Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
@@ -677,6 +675,34 @@ File Type = "Unknown"
 Disk Date = 3876803442
 In Projects = "1,"
 
+[File 0070]
+Path Line0001 = "/c/Users/user/Downloads/CDM-v2.12.36.20-WHQL-Certified (1)/Static/i386/ftd2xx.li"
+Path Line0002 = "b"
+File Type = "Library"
+Disk Date = 0
+In Projects = "1,"
+
+[File 0071]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/src/manager/drv_SerialToSpi.h"
+File Type = "Include"
+Disk Date = 3878978070
+In Projects = "1,"
+Source Window State = "1,6,6,6,6,6,6,0,0,0,0,0,0,0,0,0,0,0,6,6,221,462,1,0,"
+Window Top = 33
+Window Left = 10
+
+[File 0072]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/src/manager/drv_SerialToSpi.c"
+File Type = "CSource"
+Disk Date = 3878980294
+In Projects = "1,"
+Source Window State = "1,408,408,408,1,1,1,0,0,0,0,0,0,0,0,0,379,0,408,1,221,462,1,0,"
+Window Top = 33
+Window Left = 10
+Window Z-Order = 2
+
 [Tab Order]
 Tab 0001 Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
 Tab 0001 Line0002 = "R_SOURCE/src/manager/IfManager_MS1553.c"
@@ -685,15 +711,9 @@ Tab 0002 Line0002 = "R_SOURCE/src/main.c"
 Tab 0003 Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
 Tab 0003 Line0002 = "R_SOURCE/src/manager/mng_TestProc.c"
 Tab 0004 Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
-Tab 0004 Line0002 = "R_SOURCE/src/manager/mng_SharedMemory.h"
+Tab 0004 Line0002 = "R_SOURCE/src/manager/drv_SerialToSpi.c"
 Tab 0005 Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
-Tab 0005 Line0002 = "R_SOURCE/src/manager/mng_Xml.c"
-Tab 0006 Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
-Tab 0006 Line0002 = "R_SOURCE/src/manager/mng_SharedMemory.c"
-Tab 0007 Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
-Tab 0007 Line0002 = "R_SOURCE/src/driver/drv_SharedMemory.c"
-Tab 0008 Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
-Tab 0008 Line0002 = "R_SOURCE/src/PNL_MAIN.c"
+Tab 0005 Line0002 = "R_SOURCE/src/driver/drv_SharedMemory.c"
 
 [Default Build Config 0001 Debug]
 Generate Browse Info = True

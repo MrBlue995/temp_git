@@ -106,6 +106,8 @@ typedef enum
 	CC_MAT_SWITCH_OFF						,
 	CC_REL_SWITCH_ON						,
 	CC_REL_SWITCH_OFF						,
+	// SERIAL TO SPI
+	CC_SERIAL_TO_SPI_SET_GPIO,
 	//----------------------------------
 	CC_MAX_NUM_COMMANDS
 } tCmdCodes;

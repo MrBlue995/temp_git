@@ -1,0 +1,72 @@
+(Date Time: 12-01-2026 15:08:21) 
+****************************************************************
+LoadTestScript: ..\ESEMPI_XML - VSM\AIM_1553\Test_Sequence_DVI_Crosspoint.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 12-01-2026 15:08:29) 
+============================================================
+TEST [GPIO-01] GPIOA7 HIGH then LOW, ITERATION 1
+============================================================
+
+(Date Time: 12-01-2026 15:08:29) 
+
+DESCRIPTION: Drive GPIOA7 HIGH for observation
+==============================================================================
+(Date Time: 12-01-2026 15:08:32) 
+
+DESCRIPTION: Return GPIOA7 LOW
+==============================================================================
+(Date Time: 12-01-2026 15:08:32) OVERALL TEST ITERATION RESULT: FAIL
+
+(Date Time: 12-01-2026 15:08:32) Test execution completed!
+
+
+
+(Date Time: 12-01-2026 15:09:44) 
+============================================================
+TEST [GPIO-01] GPIOA7 HIGH then LOW, ITERATION 1
+============================================================
+
+(Date Time: 12-01-2026 15:09:44) 
+
+DESCRIPTION: Drive GPIOA7 HIGH for observation
+==============================================================================
+(Date Time: 12-01-2026 15:09:47) 
+
+DESCRIPTION: Return GPIOA7 LOW
+==============================================================================
+(Date Time: 12-01-2026 15:09:47) OVERALL TEST ITERATION RESULT: FAIL
+
+(Date Time: 12-01-2026 15:09:47) Test execution completed!
+
+
+
+(Date Time: 12-01-2026 15:10:44) 
+============================================================
+TEST [GPIO-01] GPIOA7 HIGH then LOW, ITERATION 1
+============================================================
+
+(Date Time: 12-01-2026 15:10:44) 
+
+DESCRIPTION: Drive GPIOA7 HIGH for observation
+==============================================================================
+(Date Time: 12-01-2026 15:11:04) 
+
+DESCRIPTION: Return GPIOA7 LOW
+==============================================================================
+(Date Time: 12-01-2026 15:11:08) OVERALL TEST ITERATION RESULT: FAIL
+
+(Date Time: 12-01-2026 15:11:08) Test execution completed!
+
+
+
+(Date Time: 12-01-2026 15:11:10) 
+============================================================
+TEST [GPIO-01] GPIOA7 HIGH then LOW, ITERATION 1
+============================================================
+
+(Date Time: 12-01-2026 15:11:10) 
+
+DESCRIPTION: Drive GPIOA7 HIGH for observation
+===================================================

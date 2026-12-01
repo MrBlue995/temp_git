@@ -8,6 +8,7 @@
 #include <time.h>
 #include <stdio.h>
 #include "IfDrv_Excalibur1553.h"
+#include "drv_SerialToSpi.h"
 
 // port tags
 #define	  TAG_PORT_EXCALIBUR                "EXCALIBUR"
@@ -226,6 +227,9 @@ const tTagCode TagCode[CC_MAX_NUM_COMMANDS] = {		// defines all possible port/co
 	, { TAG_PORT_MATRIX	  , TAG_CMD_SWITCH_OFF						, CC_MAT_SWITCH_OFF						}
 	, { TAG_PORT_RELAY	  , TAG_CMD_SWITCH_ON						, CC_REL_SWITCH_ON						}
 	, { TAG_PORT_RELAY	  , TAG_CMD_SWITCH_OFF						, CC_REL_SWITCH_OFF						}
+// SERIAL TO SPI
+	, { "SERIAL_TO_SPI", "SET_GPIO", CC_SERIAL_TO_SPI_SET_GPIO }
+
 };
 
 char ResultString[15] = "----";
@@ -951,15 +955,17 @@ int TestScript_ExecuteSingleTest ( int test_idx )
 	rampStruct	ramp, sqWave;
 	clock_t		dataStart = 0, dataEnd = 0;
 	double		elapsed_time = 0;
-     
-
 	
 	//----------------------
 	// test steps execution
 	//----------------------
 	for ( step_i=0 ; step_i<test->NumSteps ; step_i++ )
 	{		
-		if (test->STEP[step_i].ramp != 0){
+    
+	tTestStep *step = &test->STEP[step_i];
+    int serial_to_spi = strcmp(step->port, "SERIAL_TO_SPI") == 0;
+
+		if (!serial_to_spi && step->ramp != 0) {
 			ramp.test = test;
 			ramp.step_i = step_i;
 			rampThread++;
@@ -975,7 +981,7 @@ int TestScript_ExecuteSingleTest ( int test_idx )
 			continue ;
 		}
 		
-		else if (test->STEP[step_i].period > 0){
+		 else if (!serial_to_spi && step->period > 0) {
 			sqWave.test = test;
 			sqWave.step_i = step_i;
 			sqWaveThread++;
@@ -1219,6 +1225,18 @@ int TestScript_ExecuteSingleTest ( int test_idx )
 			case CC_REL_SWITCH_OFF: 	CmdRel_SET_OFF ( test , step_i );	break;
 			
 			//----------------------------
+			
+			//SERIAL TO SPI
+			case CC_SERIAL_TO_SPI_SET_GPIO:
+		        if (step->ramp != 0 || step->period != 0) {
+		            LogWrite("ERROR SERIAL_TO_SPI SET_GPIO requires a one-shot step\n");
+		            step->Result = EXECUTED_FAULT;
+		        } else {
+		            step->Result = SerialToSpi_SetGpio(CFG_FILE_NAME, step->sig_name,
+		                                               step->data)
+		                           ? EXECUTED_SUCCESS : EXECUTED_FAULT;
+		        }
+		        break;
 
 			default:
 				// unexpected step: unexpected port and/or cmd tags
@@ -1461,6 +1479,7 @@ void ExecuteSelectedTests ( void )
 	}	
 		
 	// notify test execution termination
+	SerialToSpi_Close();
 	SetCtrlVal ( mainHandle , PNL_MAIN_STRINGSTATUS , "Test execution completed!" );
 #ifdef ENABLE_REPORT							
 	ReportWrite ( "Test execution completed!\n\n\n" );

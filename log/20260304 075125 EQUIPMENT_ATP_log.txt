@@ -1,0 +1,39 @@
+[2026/03/04 07:51:25]
+ 
+============================================================
+TEST [T05] Rename an existent file, ITERATION 1
+============================================================
+
+[2026/03/04 07:51:25]
+ Step 01: set signal [RENAME_FILE_NAME] to [50 52 4F 56 41]
+
+[2026/03/04 07:51:26]
+ Step 02: set signal [RENAME_FILE_EXT] to [44 41 54]
+
+[2026/03/04 07:51:26]
+ Step 03: set signal [RENAME_RO] to [00]
+
+[2026/03/04 07:51:26]
+ Step 04: set signal [RENAME_DE] to [00]
+
+[2026/03/04 07:51:26]
+ Step 05: set signal [RENAME_FILE_NAME_NEW] to [54 45 53 54]
+
+[2026/03/04 07:51:26]
+ Step 06: set signal [RENAME_FILE_EXT_NEW] to [54 58 54]
+
+[2026/03/04 07:51:26]
+ Step 07: set signal [FILE_RENAME_TRN_FLAG] to [1]
+
+[2026/03/04 07:51:26]
+ Step 08: set signal [ACYCF_FILE_RENAME_FLAG] to [1]
+
+[2026/03/04 07:51:27]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+

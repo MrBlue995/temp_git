@@ -1,0 +1,24 @@
+(Date Time: 02-24-2026 15:45:44) 
+****************************************************************
+LoadTestScript: ..\ESEMPI_XML\1553\Test\Test_Sequence_Lisa.xml 
+P/N [204579V01]     S/N [123]     Operator [GC]
+****************************************************************
+
+(Date Time: 02-24-2026 15:45:50) 
+============================================================
+TEST [T01] Create a New File and Write Data, ITERATION 1
+============================================================
+
+(Date Time: 02-24-2026 15:45:50) CHECK - SignalName DOOR_OPEN  Expected: [0]  Acquired: [0] Result:  PASS
+(Date Time: 02-24-2026 15:45:51) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+(Date Time: 02-24-2026 15:45:51) Test execution completed!
+
+
+

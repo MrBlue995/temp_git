@@ -1,0 +1,102 @@
+[2026/02/27 07:39:13]
+ 
+****************************************************************
+[2026/02/27 07:39:13]
+ LoadTestScript: ..\ESEMPI_XML\1553\Test\Test_Sequence.xml 
+[2026/02/27 07:39:13]
+ ****************************************************************
+
+[2026/02/27 07:39:13]
+    ATP TESTS     P/N [204579V01]     S/N [123]     Operator [GC]
+
+[2026/02/27 07:39:14]
+ 
+Loading XML file [..\ESEMPI_XML\1553\Test\IF_1553.xml]...
+
+[2026/02/27 07:39:14]
+ 
+------------------------------------
+[2026/02/27 07:39:14]
+ Reading IF_ETHERNET configuration...
+[2026/02/27 07:39:14]
+ - Number of sockets: 0
+[2026/02/27 07:39:14]
+ Done!
+[2026/02/27 07:39:14]
+ 
+------------------------------------
+[2026/02/27 07:39:14]
+ Reading IF_ARINC_429 configuration...
+[2026/02/27 07:39:14]
+ - Number of TX channels: 0
+[2026/02/27 07:39:14]
+ WARNING Xml_LoadIfArinc429: missing IF_ARINC_429 TX channels
+[2026/02/27 07:39:14]
+ - Number of RX channels: 0
+[2026/02/27 07:39:14]
+ WARNING Xml_LoadIfArinc429: missing IF_ARINC_429 RX channels
+[2026/02/27 07:39:14]
+ Done!
+[2026/02/27 07:39:14]
+ 
+------------------------------------
+[2026/02/27 07:39:14]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/02/27 07:39:14]
+ - Number of 1553 channels: 1
+[2026/02/27 07:39:15]
+ Done!/n
+[2026/02/27 07:39:15]
+ 
+--------------------
+WARNING: INTERFACEIDADDRESS not found, application won't be able to toggles interfaces with signals
+--------------------
+
+[2026/02/27 07:39:15]
+ 
+--------------------
+WARNING: OUTRANGEADDRSTART not found, application won't be able to send out of range signals
+--------------------
+
+[2026/02/27 07:39:15]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/02/27 07:39:16]
+ Board status is:
+- Self Test Ok
+- Ram Ok
+- Timers Ok
+- Board READY
+[2026/02/27 07:39:16]
+ Board Id = E
+[2026/02/27 07:39:16]
+ Board correctly configured as Bus Controller concurrent RT(s)
+[2026/02/27 07:39:16]
+ Board revision level: 9.5
+[2026/02/27 07:39:16]
+ 1553 card started
+[2026/02/27 07:39:17]
+ IF_MIL_STD_1553 BC manager thread terminated
+[2026/02/27 07:39:22]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/02/27 07:39:23]
+ Board status is:
+- Self Test Ok
+- Ram Ok
+- Timers Ok
+- Board READY
+[2026/02/27 07:39:23]
+ Board Id = E
+[2026/02/27 07:39:23]
+ Board correctly configured as Bus Controller concurrent RT(s)
+[2026/02/27 07:39:23]
+ Board revision level: 9.5
+[2026/02/27 07:39:23]
+ 1553 card started
+RX [Status] in_wa: CC00 0000 0000 0000 F852 0004 0004 0000 DF00 01E7 6000 01E7 DF00 01E7 8000 01E7 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 2C78 007D 0132 0000
+RX [Status] in_wa: CC00 0000 0000 0000 F852 0004 0004 0000 DF00 01E7 6000 01E7 DF00 01E7 8000 01E7 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 2C7C 007D 0136 0000
+RX [Status] in_wa: CC00 0000 0000 0000 F852 0004 0004 0000 DF00 01E7 6000 01E7 DF00 01E7 8000 01E7 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 2C7D 007D 0137 0000
+RX [Status] in_wa: CC00 0000 0000 0000 F852 0004 0004 0000 DF00 01E7 6000 01E7 DF00 01E7 8000 01E7 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 2C7E 007D 0138 0000
+RX [Status] in_wa: CC00 0000 0000 0000 F852 0004 0004 0000 DF00 01E7 6000 01E7 DF00 01E7 8000 01E7 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 2C7F 007D 0139 0000
+RX [Status] in_wa: CC00 0000 0000 0000 F852 0004 0004 0000 DF00 01E7 6000 01E7 DF00 01E7 8000 01E7 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 2C80 007D 013A 0000

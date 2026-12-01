@@ -1,0 +1,14 @@
+[2026/08/05 11:17:02]
+ 
+============================================================
+TEST [T01] Abort EMS Data Download, ITERATION 1
+============================================================
+
+[2026/08/05 11:17:02]
+ Step 01: set signal [EMS_COMMAND] to [02]
+[2026/08/05 11:17:02]
+ Step 02: set signal [BC_TO_RT_SUBADDRESS_3_FLAG] to [1]
+TX [MC-NIU SubAddress 3] : 0002 0007 0000
+[2026/08/05 11:17:03]
+ OVERALL TEST ITERATION RESULT: PASS
+

@@ -1,0 +1,174 @@
+[2026/04/13 14:00:56]
+ 
+============================================================
+TEST [T01] Send SA2 5 Words, ITERATION 1
+============================================================
+
+[2026/04/13 14:00:56]
+ ShMem_SignalSet: ATTENTION !!! The name of signal STATUS_SA2_TX_WORD_0 not found
+
+RX [Status_VSM] : 00FF 467C 0012 0023 0000
+[2026/04/13 14:00:56]
+ Step 01: set signal [STATUS_SA2_TX_WORD_0] to [11 11]
+
+[2026/04/13 14:00:57]
+ Step 01 Result: NOT EXECUTED
+
+[2026/04/13 14:00:57]
+ ShMem_SignalSet: ATTENTION !!! The name of signal STATUS_SA2_TX_WORD_1 not found
+
+[2026/04/13 14:00:57]
+ Step 02: set signal [STATUS_SA2_TX_WORD_1] to [17 17]
+
+[2026/04/13 14:00:57]
+ Step 02 Result: NOT EXECUTED
+
+[2026/04/13 14:00:57]
+ ShMem_SignalSet: ATTENTION !!! The name of signal STATUS_SA2_TX_WORD_2 not found
+
+[2026/04/13 14:00:57]
+ Step 03: set signal [STATUS_SA2_TX_WORD_2] to [33 33]
+
+[2026/04/13 14:00:57]
+ Step 03 Result: NOT EXECUTED
+
+[2026/04/13 14:00:57]
+ ShMem_SignalSet: ATTENTION !!! The name of signal STATUS_SA2_TX_WORD_3 not found
+
+[2026/04/13 14:00:57]
+ Step 04: set signal [STATUS_SA2_TX_WORD_3] to [00 00]
+
+[2026/04/13 14:00:57]
+ Step 04 Result: NOT EXECUTED
+
+[2026/04/13 14:00:57]
+ ShMem_SignalSet: ATTENTION !!! The name of signal STATUS_SA2_TX_WORD_4 not found
+
+[2026/04/13 14:00:57]
+ Step 05: set signal [STATUS_SA2_TX_WORD_4] to [22 22]
+
+[2026/04/13 14:00:57]
+ Step 05 Result: NOT EXECUTED
+
+[2026/04/13 14:00:57]
+ ShMem_SignalSet: ATTENTION !!! The name of signal STATUS_SA2_TX_TRN_FLAG not found
+
+[2026/04/13 14:00:57]
+ Step 06: set signal [STATUS_SA2_TX_TRN_FLAG] to [1]
+
+[2026/04/13 14:00:57]
+ Step 06 Result: NOT EXECUTED
+
+[2026/04/13 14:00:57]
+ ShMem_SignalSet: ATTENTION !!! The name of signal ACYCF_STATUS_SA2_TX_FLAG not found
+
+[2026/04/13 14:00:57]
+ Step 07: set signal [ACYCF_STATUS_SA2_TX_FLAG] to [1]
+
+RX [Status_VSM] : 00FF 4681 0012 0028 0000
+[2026/04/13 14:00:58]
+ Step 07 Result: NOT EXECUTED
+
+[2026/04/13 14:00:58]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+[2026/04/13 14:00:58]
+ 
+============================================================
+TEST [T02] Send Wrap 1234, ITERATION 1
+============================================================
+
+[2026/04/13 14:00:58]
+ Step 01: set signal [WRAP_BUF] to [12 34]
+
+[2026/04/13 14:00:58]
+ Step 02: set signal [WRAP_TRN_FLAG] to [1]
+
+[2026/04/13 14:00:59]
+ Step 03: set signal [ACYCF_WRAP_FLAG] to [1]
+
+TX [Wrap] : 1234 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000
+[2026/04/13 14:00:59]
+ If1553Manager_Thread - ACYCLIC FRAME 3 TRANSMITTED
+
+RX [Status_VSM] : 00FF 4686 0012 002D 0000
+[2026/04/13 14:01:00]
+ Step 04: set signal [ACYCF_WRAP_DATA_FLAG] to [1]
+
+[2026/04/13 14:01:00]
+ If1553Manager_Thread - ACYCLIC FRAME 4 TRANSMITTED
+
+RX [Status_VSM] : 00FF 468A 0012 0031 0000
+RX [Wrap Data] : 3412 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000
+[2026/04/13 14:01:01]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+[2026/04/13 14:01:01]
+ 
+============================================================
+TEST [T03] Test Status, ITERATION 1
+============================================================
+
+[2026/04/13 14:01:01]
+ Step 01: set signal [TEST_STATUS_TRN_FLAG] to [1]
+
+[2026/04/13 14:01:01]
+ Step 02: set signal [ACYCF_TEST_STATUS_FLAG] to [1]
+
+[2026/04/13 14:01:01]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+[2026/04/13 14:01:01]
+ If1553Manager_Thread - ACYCLIC FRAME 0 TRANSMITTED
+
+RX [Status_VSM] : 00FF 468F 0012 0036 0000
+RX [Status_VSM] : 00FF 4693 0012 003A 0000
+RX [Status_VSM] : 00FF 4698 0012 003F 0000
+RX [Status_VSM] : 00FF 469D 0012 0044 0000
+RX [Status_VSM] : 00FF 46A1 0012 0048 0000
+RX [Status_VSM] : 00FF 46A6 0012 004D 0000
+RX [Status_VSM] : 00FF 46AB 0012 0052 0000
+RX [Status_VSM] : 00FF 46AF 0012 0056 0000
+RX [Status_VSM] : 00FF 46B4 0012 005B 0000
+RX [Status_VSM] : 00FF 46B9 0012 0060 0000
+RX [Status_VSM] : 00FF 46BD 0012 0064 0000
+RX [Status_VSM] : 00FF 46C2 0012 0069 0000
+RX [Status_VSM] : 00FF 46C6 0012 006D 0000
+RX [Status_VSM] : 00FF 46CA 0012 0071 0000
+RX [Status_VSM] : 00FF 46CF 0012 0076 0000
+RX [Status_VSM] : 00FF 46D3 0012 007A 0000
+RX [Status_VSM] : 00FF 46D8 0012 007F 0000
+RX [Status_VSM] : 00FF 46DC 0012 0083 0000
+RX [Status_VSM] : 00FF 46E1 0012 0088 0000
+RX [Status_VSM] : 00FF 46E6 0012 008D 0000
+RX [Status_VSM] : 00FF 46EA 0012 0091 0000
+RX [Status_VSM] : 00FF 46EF 0012 0096 0000
+RX [Status_VSM] : 00FF 46F4 0012 009B 0000
+RX [Status_VSM] : 00FF 46F8 0012 009F 0000
+RX [Status_VSM] : 00FF 46FD 0012 00A4 0000
+RX [Status_VSM] : 00FF 4701 0012 00A8 0000
+RX [Status_VSM] : 00FF 4706 0012 00AD 0000
+RX [Status_VSM] : 00FF 470A 0012 00B1 0000
+RX [Status_VSM] : 00FF 470E 0012 00B5 0000
+RX [Status_VSM] : 00FF 4713 0012 00BA 0000
+RX [Status_VSM] : 00FF 4718 0012 00BF 0000
+RX [Status_VSM] : 00FF 471C 0012 00C3 0000
+RX [Status_VSM] : 00FF 4720 0012 00C7 0000

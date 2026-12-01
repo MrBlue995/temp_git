@@ -1,0 +1,56 @@
+[2026/02/25 14:30:08]
+ The information request is mandatory. Please insert information request.
+[2026/02/25 14:30:10]
+ The information request is mandatory. Please insert information request.
+[2026/02/25 14:30:11]
+ 
+****************************************************************
+[2026/02/25 14:30:11]
+ LoadTestScript: ..\ESEMPI_XML\1553\Test\Test_Sequence.xml 
+[2026/02/25 14:30:11]
+ ****************************************************************
+
+[2026/02/25 14:30:11]
+    ATP TESTS     P/N [204579V01]     S/N [123]     Operator [GC]
+
+[2026/02/25 14:30:11]
+ 
+Loading XML file [..\ESEMPI_XML\1553\Test\IF_1553.xml]...
+
+[2026/02/25 14:30:11]
+ 
+------------------------------------
+[2026/02/25 14:30:11]
+ Reading IF_ETHERNET configuration...
+[2026/02/25 14:30:11]
+ - Number of sockets: 0
+[2026/02/25 14:30:11]
+ Done!
+[2026/02/25 14:30:11]
+ 
+------------------------------------
+[2026/02/25 14:30:11]
+ Reading IF_ARINC_429 configuration...
+[2026/02/25 14:30:11]
+ - Number of TX channels: 0
+[2026/02/25 14:30:11]
+ WARNING Xml_LoadIfArinc429: missing IF_ARINC_429 TX channels
+[2026/02/25 14:30:11]
+ - Number of RX channels: 0
+[2026/02/25 14:30:11]
+ WARNING Xml_LoadIfArinc429: missing IF_ARINC_429 RX channels
+[2026/02/25 14:30:11]
+ Done!
+[2026/02/25 14:30:11]
+ 
+------------------------------------
+[2026/02/25 14:30:11]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/02/25 14:30:11]
+ - Number of 1553 channels: 1
+[2026/02/25 14:30:12]
+ Done!/n
+[2026/02/25 14:30:12]
+ 
+--------------------
+WARNING: INTERFACEIDADDRESS not found, appli

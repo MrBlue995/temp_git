@@ -1,0 +1,17 @@
+[2026/09/10 14:45:28]
+ 
+============================================================
+TEST [T01] NIU Fault Reset, ITERATION 1
+============================================================
+
+[2026/09/10 14:45:28]
+ Step 01: set signal [NIU_FAULT_RESET] to [1]
+[2026/09/10 14:45:28]
+ Step 02: set signal [SUBADDRESS_17_FLAG] to [1]
+[2026/09/10 14:45:29]
+ OVERALL TEST ITERATION RESULT: PASS
+
+[2026/09/10 14:45:32]
+ IF_ETHERNET manager thread started
+[2026/09/10 14:45:32]
+ IF_ETHERNET manager thread terminated

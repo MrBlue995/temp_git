@@ -1,0 +1,39 @@
+RX [Status_VSM] : 00FF 90AD 001B 0085 0000
+[2026/04/29 11:55:34]
+ 
+============================================================
+TEST [T03] Test Status, ITERATION 1
+============================================================
+
+[2026/04/29 11:55:34]
+ Step 01: set signal [TEST_STATUS_TRN_FLAG] to [1]
+
+[2026/04/29 11:55:34]
+ Step 02: set signal [ACYCF_TEST_STATUS_FLAG] to [1]
+
+[2026/04/29 11:55:34]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+[2026/04/29 11:55:34]
+ If1553Manager_Thread - ACYCLIC FRAME 0 TRANSMITTED
+
+RX [Test Status] : 0000 0000 8040 0079 0000 0000 8040 0079 0000 221E 2200 0000 0080
+RX [Status_VSM] : 00FF 90B1 001B 0089 0000
+RX [Status_VSM] : 00FF 90B5 001B 008D 0000
+RX [Status_VSM] : 00FF 90B9 001B 0091 0000
+RX [Status_VSM] : 00FF 90BD 001B 0095 0000
+RX [Status_VSM] : 00FF 90C1 001B 0099 0000
+RX [Status_VSM] : 00FF 90C5 001B 009D 0000
+RX [Status_VSM] : 00FF 90C9 001B 00A1 0000
+RX [Status_VSM] : 00FF 90CD 001B 00A5 0000
+RX [Status_VSM] : 00FF 90D1 001B 00A9 0000
+RX [Status_VSM] : 00FF 90D5 001B 00AD 0000
+RX [Status_VSM] : 00FF 90D9 001B 00B1 0000
+RX [Status_VSM] : 00FF 90DD 001B 00B5 0000
+RX [Status_VSM] : 00FF 90E1 001B 00B9 0000

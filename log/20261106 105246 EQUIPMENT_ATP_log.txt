@@ -1,0 +1,52 @@
+[2026/11/06 10:52:46]
+ 
+****************************************************************
+[2026/11/06 10:52:46]
+ LoadTestScript: ..\ESEMPI_XML - VSM\AIM_1553\Test_Sequence_DVI_Crosspoint.xml 
+[2026/11/06 10:52:46]
+ ****************************************************************
+
+[2026/11/06 10:52:46]
+    DVI CROSSPOINT COMMAND     P/N [1234]     S/N [5678]     Operator [LP]
+
+[2026/11/06 10:52:47]
+ 
+Loading XML file [..\ESEMPI_XML - VSM\AIM_1553\IF_1553.xml]...
+
+[2026/11/06 10:52:47]
+ 
+------------------------------------
+[2026/11/06 10:52:47]
+ Reading IF_RSCOM configuration...
+[2026/11/06 10:52:47]
+ - Number of COM ports: 0
+[2026/11/06 10:52:47]
+ Done!
+[2026/11/06 10:52:47]
+ 
+------------------------------------
+[2026/11/06 10:52:47]
+ Reading IF_ETHERNET configuration...
+[2026/11/06 10:52:47]
+ - Number of sockets: 0
+[2026/11/06 10:52:47]
+ Done!
+[2026/11/06 10:52:47]
+ 
+------------------------------------
+[2026/11/06 10:52:47]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/11/06 10:52:47]
+ - Number of 1553 channels: 1
+[2026/11/06 10:52:47]
+ Done!/n
+[2026/11/06 10:52:47]
+ 
+IF_MIL_STD_1553 BC manager thread started
+RX [Status_VSM] : 00CF 0000 A532 0094 0AC1 0000
+RX [Test Status] : 7EC4 003F 0010 00C2 7E38 003F 0012 00C0 0000 1815 1800 0000 0080
+RX [Status_VSM] : 00CF 0000 A539 0094 0AC8 0000
+RX [Status_VSM] : 00CF 0000 A53D 0094 0ACC 0000
+RX [Status_VSM] : 00CF 0000 A541 0094 0AD0 0000
+RX [Status_VSM] : 00CF 0000 A544 0094 0AD3 0000
+RX [Status_VSM] : 00CF 0000 A548 0094 0AD7 0000

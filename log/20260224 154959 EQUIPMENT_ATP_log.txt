@@ -1,0 +1,88 @@
+[2026/02/24 15:49:59]
+ 
+****************************************************************
+[2026/02/24 15:49:59]
+ LoadTestScript: ..\ESEMPI_XML\1553\Test\Test_Sequence_Lisa.xml 
+[2026/02/24 15:49:59]
+ ****************************************************************
+
+[2026/02/24 15:49:59]
+    ATP TESTS     P/N [204579V01]     S/N [123]     Operator [GC]
+
+[2026/02/24 15:49:59]
+ 
+Loading XML file [..\ESEMPI_XML\1553\Test\IF_1553_TEST.xml]...
+
+[2026/02/24 15:49:59]
+ 
+------------------------------------
+[2026/02/24 15:50:00]
+ Reading IF_ETHERNET configuration...
+[2026/02/24 15:50:00]
+ - Number of sockets: 0
+[2026/02/24 15:50:00]
+ Done!
+[2026/02/24 15:50:00]
+ 
+------------------------------------
+[2026/02/24 15:50:00]
+ Reading IF_ARINC_429 configuration...
+[2026/02/24 15:50:00]
+ - Number of TX channels: 0
+[2026/02/24 15:50:00]
+ WARNING Xml_LoadIfArinc429: missing IF_ARINC_429 TX channels
+[2026/02/24 15:50:00]
+ - Number of RX channels: 0
+[2026/02/24 15:50:00]
+ WARNING Xml_LoadIfArinc429: missing IF_ARINC_429 RX channels
+[2026/02/24 15:50:00]
+ Done!
+[2026/02/24 15:50:00]
+ 
+------------------------------------
+[2026/02/24 15:50:00]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/02/24 15:50:00]
+ - Number of 1553 channels: 1
+[2026/02/24 15:50:01]
+ Done!/n
+[2026/02/24 15:50:01]
+ 
+--------------------
+WARNING: INTERFACEIDADDRESS not found, application won't be able to toggles interfaces with signals
+--------------------
+
+[2026/02/24 15:50:01]
+ 
+--------------------
+WARNING: OUTRANGEADDRSTART not found, application won't be able to send out of range signals
+--------------------
+
+[2026/02/24 15:50:01]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/02/24 15:50:02]
+ Board status is:
+- Self Test Ok
+- Ram Ok
+- Timers Ok
+- Board READY
+[2026/02/24 15:50:02]
+ Board Id = E
+[2026/02/24 15:50:02]
+ Board correctly configured as Bus Controller concurrent RT(s)
+[2026/02/24 15:50:02]
+ Board revision level: 9.5
+[2026/02/24 15:50:02]
+ 1553 card started
+[2026/02/24 15:50:19]
+ 
+****************************************************************
+[2026/02/24 15:50:19]
+ LoadTestScript: c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML\1553\Test_Sequence_Lisa.xml 
+[2026/02/24 15:50:19]
+ ****************************************************************
+
+[2026/02/24 15:50:20]
+    ATP TESTS     P/N [204579V01]     S/N [123]     Operator [GC]
+

@@ -1,0 +1,70 @@
+[2026/03/09 10:02:41]
+ 
+============================================================
+TEST [T10] System Reset - Step 1, ITERATION 1
+============================================================
+
+[2026/03/09 10:02:41]
+ Step 01: set signal [READ_OPEN_8_FILE_NAME] to [54 45 53 54]
+
+[2026/03/09 10:02:42]
+ Step 02: set signal [READ_OPEN_8_FILE_EXT] to [54 58 54]
+
+[2026/03/09 10:02:42]
+ Step 03: set signal [READ_OPEN_8_DE] to [00]
+
+[2026/03/09 10:02:42]
+ Step 04: set signal [READ_OPEN_8_RO] to [00]
+
+[2026/03/09 10:02:42]
+ Step 05: set signal [READ_OPEN_8_FILE_POINTER] to [00 00 00 00]
+
+[2026/03/09 10:02:42]
+ Step 06: set signal [FILE_READ_OPEN_8_TRN_FLAG] to [1]
+
+[2026/03/09 10:02:42]
+ Step 07: set signal [ACYCF_FILE_READ_OPEN_8_WORDS_FLAG] to [1]
+
+TX [File Read Open (8 Words)] : 5445 5354 0000 0000 5458 5400 0000 0000
+[2026/03/09 10:02:42]
+ If1553Manager_Thread - ACYCLIC FRAME 1 TRANSMITTED
+
+[2026/03/09 10:02:43]
+ Step 08: set signal [ACYCF_DEVICE_STATUS_FLAG] to [1]
+
+[2026/03/09 10:02:43]
+ If1553Manager_Thread - ACYCLIC FRAME 8 TRANSMITTED
+
+RX [Device Status] : 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 4554 5453 2020 2020 5854 2054 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000
+[2026/03/09 10:02:44]
+ Step 09: check signal [READ_FILE_NAME] data
+  Expected: [54 45 53 54 20 20 20 20]
+  Acquired: [54 45 53 54 20 20 20 20]
+  Tolerance [0]
+
+[2026/03/09 10:02:44]
+ Step 10: check signal [READ_FILE_EXTENSION] data
+  Expected: [54 58 54]
+  Acquired: [54 58 54]
+  Tolerance [0]
+
+[2026/03/09 10:02:44]
+ Step 11: check signal [READ_FILE_AC] data
+  Expected: [01]
+  Acquired: [00]
+  Tolerance [0]
+
+[2026/03/09 10:02:44]
+ Step 11 Result: FAIL
+
+[2026/03/09 10:02:45]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+[2026/03/09 10:04:48]
+ IF_MIL_STD_1553 BC manager thread terminated

@@ -1,0 +1,83 @@
+[2026/07/28 11:23:45]
+ 
+****************************************************************
+[2026/07/28 11:23:45]
+ LoadTestScript: ..\ESEMPI_XML - NIU\Test_Sequence.xml 
+[2026/07/28 11:23:45]
+ ****************************************************************
+
+[2026/07/28 11:23:45]
+    ATP TESTS     P/N [1234]     S/N [5678]     Operator [GC]
+
+[2026/07/28 11:23:45]
+ 
+Loading XML file [..\ESEMPI_XML - NIU\IF_1553.xml]...
+
+[2026/07/28 11:23:45]
+ 
+------------------------------------
+[2026/07/28 11:23:45]
+ Reading IF_RSCOM configuration...
+[2026/07/28 11:23:45]
+ - Number of COM ports: 0
+[2026/07/28 11:23:45]
+ Done!
+[2026/07/28 11:23:45]
+ 
+------------------------------------
+[2026/07/28 11:23:45]
+ Reading IF_ETHERNET configuration...
+[2026/07/28 11:23:45]
+ - Number of sockets: 0
+[2026/07/28 11:23:45]
+ Done!
+[2026/07/28 11:23:45]
+ 
+------------------------------------
+[2026/07/28 11:23:45]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/07/28 11:23:45]
+ - Number of 1553 channels: 1
+[2026/07/28 11:23:46]
+ Done!/n
+[2026/07/28 11:23:46]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/07/28 11:24:08]
+ IF_MIL_STD_1553 BC manager thread terminated
+[2026/07/28 11:24:09]
+ 
+Loading XML file [c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML - VSM\AIM_1553\IF_1553.xml]...
+
+[2026/07/28 11:24:09]
+ 
+------------------------------------
+[2026/07/28 11:24:09]
+ Reading IF_RSCOM configuration...
+[2026/07/28 11:24:09]
+ - Number of COM ports: 0
+[2026/07/28 11:24:09]
+ Done!
+[2026/07/28 11:24:09]
+ 
+------------------------------------
+[2026/07/28 11:24:09]
+ Reading IF_ETHERNET configuration...
+[2026/07/28 11:24:09]
+ - Number of sockets: 0
+[2026/07/28 11:24:09]
+ Done!
+[2026/07/28 11:24:09]
+ 
+------------------------------------
+[2026/07/28 11:24:09]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/07/28 11:24:09]
+ - Number of 1553 channels: 1
+[2026/07/28 11:24:10]
+ Done!/n
+[2026/07/28 11:24:43]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/07/28 11:24:47]
+ IF_ETHERNET manager thread started

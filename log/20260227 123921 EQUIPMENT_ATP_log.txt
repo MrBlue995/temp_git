@@ -1,0 +1,41 @@
+[2026/02/27 12:39:21]
+ 
+****************************************************************
+[2026/02/27 12:39:22]
+ LoadTestScript: ..\ESEMPI_XML\1553\Test\Test_Sequence.xml 
+[2026/02/27 12:39:22]
+ ****************************************************************
+
+[2026/02/27 12:39:22]
+    ATP TESTS     P/N [1234]     S/N [5678]     Operator [LP]
+
+[2026/02/27 12:39:22]
+ 
+Loading XML file [..\ESEMPI_XML\1553\Test\IF_1553.xml]...
+
+[2026/02/27 12:39:22]
+ 
+------------------------------------
+[2026/02/27 12:39:22]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/02/27 12:39:22]
+ - Number of 1553 channels: 1
+[2026/02/27 12:39:23]
+ Done!/n
+[2026/02/27 12:39:23]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/02/27 12:39:24]
+ Board status is:
+- Self Test Ok
+- Ram Ok
+- Timers Ok
+- Board READY
+[2026/02/27 12:39:24]
+ Board Id = E
+[2026/02/27 12:39:24]
+ Board correctly configured as Bus Controller concurrent RT(s)
+[2026/02/27 12:39:24]
+ Board revision level: 9.5
+[2026/02/27 12:39:24]
+ 1553 card started

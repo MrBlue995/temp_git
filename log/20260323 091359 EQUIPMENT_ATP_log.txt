@@ -1,0 +1,61 @@
+[2026/03/23 09:13:59]
+ 
+****************************************************************
+[2026/03/23 09:13:59]
+ LoadTestScript: ..\ESEMPI_XML\1553\AIM_Driver_Testing\Test_Sequence.xml 
+[2026/03/23 09:13:59]
+ ****************************************************************
+
+[2026/03/23 09:13:59]
+    ATP TESTS     P/N [1234]     S/N [5678]     Operator [LP]
+
+[2026/03/23 09:13:59]
+ 
+Loading XML file [..\ESEMPI_XML\1553\AIM_Driver_Testing\IF_1553_ALL.xml]...
+
+[2026/03/23 09:13:59]
+ 
+------------------------------------
+[2026/03/23 09:13:59]
+ Reading IF_ETHERNET configuration...
+[2026/03/23 09:13:59]
+ - Number of sockets: 0
+[2026/03/23 09:13:59]
+ Done!
+[2026/03/23 09:13:59]
+ 
+------------------------------------
+[2026/03/23 09:13:59]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/03/23 09:13:59]
+ - Number of 1553 channels: 1
+[2026/03/23 09:14:00]
+ Done!/n
+[2026/03/23 09:14:00]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/03/23 09:14:00]
+ Board status is:
+- Self Test Ok
+- Ram Ok
+- Timers Ok
+- Board READY
+[2026/03/23 09:14:01]
+ Board Id = E
+[2026/03/23 09:14:01]
+ Board correctly configured as Bus Controller concurrent RT(s)
+[2026/03/23 09:14:01]
+ Board revision level: 9.5
+[2026/03/23 09:14:01]
+ 1553 card started
+[2026/03/23 09:14:42]
+ 
+****************************************************************
+[2026/03/23 09:14:42]
+ LoadTestScript: c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML\1553\Test\Test_Sequence.xml 
+[2026/03/23 09:14:42]
+ ****************************************************************
+
+[2026/03/23 09:14:42]
+    ATP TESTS     P/N [1234]     S/N [5678]     Operator [LP]
+

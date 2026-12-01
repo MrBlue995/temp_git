@@ -1,0 +1,84 @@
+(Date Time: 03-16-2026 14:30:45) 
+****************************************************************
+LoadTestScript: ..\ESEMPI_XML\1553\Test\Test_Sequence.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 03-16-2026 14:32:15) 
+============================================================
+TEST [T10] System Reset, ITERATION 1
+============================================================
+
+(Date Time: 03-16-2026 14:32:18) CHECK - SignalName READ_FILE_NAME  Expected: [54 45 53 54 20 20 20 20]  Acquired: [00 00 00 00 00 00 00 00] Result:  FAIL
+(Date Time: 03-16-2026 14:32:18) CHECK - SignalName READ_FILE_EXTENSION  Expected: [54 58 54]  Acquired: [00 00 00] Result:  FAIL
+(Date Time: 03-16-2026 14:32:18) CHECK - SignalName READ_FILE_AC  Expected: [01]  Acquired: [00] Result:  FAIL
+(Date Time: 03-16-2026 14:32:19) CHECK - SignalName OPERATION_SUCCESS  Expected: [1]  Acquired: [0] Result:  FAIL
+(Date Time: 03-16-2026 14:32:20) CHECK - SignalName OPERATION_FAILURE  Expected: [0]  Acquired: [0] Result:  PASS
+(Date Time: 03-16-2026 14:32:20) CHECK - SignalName OPERATION_EXECUTE  Expected: [1]  Acquired: [0] Result:  FAIL
+(Date Time: 03-16-2026 14:32:24) CHECK - SignalName READ_FILE_NAME  Expected: [54 45 53 54 20 20 20 20]  Acquired: [00 00 00 00 00 00 00 00] Result:  FAIL
+(Date Time: 03-16-2026 14:32:24) CHECK - SignalName READ_FILE_EXTENSION  Expected: [54 58 54]  Acquired: [00 00 00] Result:  FAIL
+(Date Time: 03-16-2026 14:32:24) CHECK - SignalName READ_FILE_AC  Expected: [00]  Acquired: [00] Result:  PASS
+(Date Time: 03-16-2026 14:32:24) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+(Date Time: 03-16-2026 14:32:24) Test execution completed!
+
+
+
+(Date Time: 03-16-2026 14:32:30) 
+============================================================
+TEST [T10] System Reset, ITERATION 1
+============================================================
+
+(Date Time: 03-16-2026 14:32:33) CHECK - SignalName READ_FILE_NAME  Expected: [54 45 53 54 20 20 20 20]  Acquired: [00 00 00 00 00 00 00 00] Result:  FAIL
+(Date Time: 03-16-2026 14:32:33) CHECK - SignalName READ_FILE_EXTENSION  Expected: [54 58 54]  Acquired: [00 00 00] Result:  FAIL
+(Date Time: 03-16-2026 14:32:33) CHECK - SignalName READ_FILE_AC  Expected: [01]  Acquired: [00] Result:  FAIL
+(Date Time: 03-16-2026 14:32:34) CHECK - SignalName OPERATION_SUCCESS  Expected: [1]  Acquired: [0] Result:  FAIL
+(Date Time: 03-16-2026 14:32:34) CHECK - SignalName OPERATION_FAILURE  Expected: [0]  Acquired: [0] Result:  PASS
+(Date Time: 03-16-2026 14:32:35) CHECK - SignalName OPERATION_EXECUTE  Expected: [1]  Acquired: [0] Result:  FAIL
+(Date Time: 03-16-2026 14:32:39) CHECK - SignalName READ_FILE_NAME  Expected: [54 45 53 54 20 20 20 20]  Acquired: [00 00 00 00 00 00 00 00] Result:  FAIL
+(Date Time: 03-16-2026 14:32:39) CHECK - SignalName READ_FILE_EXTENSION  Expected: [54 58 54]  Acquired: [00 00 00] Result:  FAIL
+(Date Time: 03-16-2026 14:32:39) CHECK - SignalName READ_FILE_AC  Expected: [00]  Acquired: [00] Result:  PASS
+(Date Time: 03-16-2026 14:32:39) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+(Date Time: 03-16-2026 14:32:39) Test execution completed!
+
+
+
+(Date Time: 03-16-2026 14:40:22) 
+============================================================
+TEST [T10] System Reset, ITERATION 1
+============================================================
+
+(Date Time: 03-16-2026 14:40:24) CHECK - SignalName READ_FILE_NAME  Expected: [54 45 53 54 20 20 20 20]  Acquired: [00 00 00 00 00 00 00 00] Result:  FAIL
+(Date Time: 03-16-2026 14:40:24) CHECK - SignalName READ_FILE_EXTENSION  Expected: [54 58 54]  Acquired: [00 00 00] Result:  FAIL
+(Date Time: 03-16-2026 14:40:24) CHECK - SignalName READ_FILE_AC  Expected: [01]  Acquired: [00] Result:  FAIL
+(Date Time: 03-16-2026 14:40:26) CHECK - SignalName OPERATION_SUCCESS  Expected: [1]  Acquired: [0] Result:  FAIL
+(Date Time: 03-16-2026 14:40:26) CHECK - SignalName OPERATION_FAILURE  Expected: [0]  Acquired: [0] Result:  PASS
+(Date Time: 03-16-2026 14:40:26) CHECK - SignalName OPERATION_EXECUTE  Expected: [1]  Acquired: [0] Result:  FAIL
+(Date Time: 03-16-2026 14:40:30) CHECK - SignalName READ_FILE_NAME  Expected: [54 45 53 54 20 20 20 20]  Acquired: [00 00 00 00 00 00 00 00] Result:  FAIL
+(Date Time: 03-16-2026 14:40:30) CHECK - SignalName READ_FILE_EXTENSION  Expected: [54 58 54]  Acquired: [00 00 00] Result:  FAIL
+(Date Time: 03-16-2026 14:40:30) CHECK - SignalName READ_FILE_AC  Expected: [00]  Acquired: [00] Result:  PASS
+(Date Time: 03-16-2026 14:40:30) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+(Date Time: 03-16-2026 14:40:30) Test execution completed!
+
+
+

@@ -1,0 +1,77 @@
+[2026/02/24 15:45:44]
+ 
+****************************************************************
+[2026/02/24 15:45:44]
+ LoadTestScript: ..\ESEMPI_XML\1553\Test\Test_Sequence_Lisa.xml 
+[2026/02/24 15:45:44]
+ ****************************************************************
+
+[2026/02/24 15:45:44]
+    ATP TESTS     P/N [204579V01]     S/N [123]     Operator [GC]
+
+[2026/02/24 15:45:44]
+ 
+Loading XML file [..\ESEMPI_XML\1553\Test\IF_1553_TEST.xml]...
+
+[2026/02/24 15:45:44]
+ 
+------------------------------------
+[2026/02/24 15:45:44]
+ Reading IF_ETHERNET configuration...
+[2026/02/24 15:45:44]
+ - Number of sockets: 0
+[2026/02/24 15:45:44]
+ Done!
+[2026/02/24 15:45:44]
+ 
+------------------------------------
+[2026/02/24 15:45:44]
+ Reading IF_ARINC_429 configuration...
+[2026/02/24 15:45:44]
+ - Number of TX channels: 0
+[2026/02/24 15:45:44]
+ WARNING Xml_LoadIfArinc429: missing IF_ARINC_429 TX channels
+[2026/02/24 15:45:44]
+ - Number of RX channels: 0
+[2026/02/24 15:45:44]
+ WARNING Xml_LoadIfArinc429: missing IF_ARINC_429 RX channels
+[2026/02/24 15:45:44]
+ Done!
+[2026/02/24 15:45:44]
+ 
+------------------------------------
+[2026/02/24 15:45:44]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/02/24 15:45:44]
+ - Number of 1553 channels: 1
+[2026/02/24 15:45:45]
+ Done!/n
+[2026/02/24 15:45:45]
+ 
+--------------------
+WARNING: INTERFACEIDADDRESS not found, application won't be able to toggles interfaces with signals
+--------------------
+
+[2026/02/24 15:45:45]
+ 
+--------------------
+WARNING: OUTRANGEADDRSTART not found, application won't be able to send out of range signals
+--------------------
+
+[2026/02/24 15:45:48]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/02/24 15:45:49]
+ Board status is:
+- Self Test Ok
+- Ram Ok
+- Timers Ok
+- Board READY
+[2026/02/24 15:45:49]
+ Board Id = E
+[2026/02/24 15:45:49]
+ Board correctly configured as Bus Controller concurrent RT(s)
+[2026/02/24 15:45:49]
+ Board revision level: 9.5
+[2026/02/24 15:45:49]
+ 1553 card started

@@ -1,0 +1,31 @@
+(Date Time: 03-12-2026 13:35:51) 
+****************************************************************
+LoadTestScript: ..\ESEMPI_XML\1553\Test\Test_Sequence.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 03-12-2026 13:36:07) 
+****************************************************************
+LoadTestScript: c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML\Ethernet\TestSequence_Ethernet.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 03-12-2026 13:36:22) 
+============================================================
+TEST [TCXXXX] Ethernet Pattern, ITERATION 1
+============================================================
+
+[202e Time: 03-12-2026 13:36:24) CHECK - SignalName Udp_FlagRx  Expected: [1]  Acquired: [0] Result:  FAIL
+(Date Time: 03-12-2026 13:36:24) CHECK - SignalName Udp_RX_Data  Expected: [-3.05]  Acquired: [0.000000] Result:  FAIL
+(Date Time: 03-12-2026 13:36:26) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+(Date Time: 03-12-2026 13:36:26) Test execution completed!
+
+
+

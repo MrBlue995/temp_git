@@ -1,0 +1,30 @@
+[2026/03/31 13:33:07]
+ 
+============================================================
+TEST [T03] Test Status, ITERATION 1
+============================================================
+
+[2026/03/31 13:33:07]
+ Step 01: set signal [ACYCF_TEST_STATUS_FLAG] to [1]
+
+[2026/03/31 13:33:07]
+ If1553Manager_Thread - ACYCLIC FRAME 0 TRANSMITTED
+
+RX [Test Status] : 0000 0000 8040 0079 0000 0000 8240 0079 FFFF 241D 2300 0000 0000
+RX [Status_VSM] : 00FF 3AA1 000C 0255 0000
+[2026/03/31 13:33:08]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+[2026/03/31 13:33:08]
+ IF_MIL_STD_1553 BC manager thread terminated
+[2026/03/31 13:33:36]
+ 
+IF_MIL_STD_1553 BC manager thread started
+RX [Status_VSM] : 00FF 3AAA 000C 025E 0000
+RX [Status_VSM] : 00FF 3B1B 000C 02CF 0000

@@ -1,0 +1,82 @@
+[2026/03/23 15:29:13]
+ 
+============================================================
+TEST [T09] Delete a file, ITERATION 1
+============================================================
+
+[2026/03/23 15:29:13]
+ Step 01: set signal [DELETE_FILE_NAME] to [54 45 53 54]
+
+[2026/03/23 15:29:14]
+ Step 02: set signal [DELETE_FILE_EXT] to [54 58 54]
+
+[2026/03/23 15:29:14]
+ Step 03: set signal [DELETE_RO] to [01]
+
+[2026/03/23 15:29:14]
+ Step 04: set signal [DELETE_DE] to [00]
+
+[2026/03/23 15:29:14]
+ Step 05: set signal [FILE_DELETE_TRN_FLAG] to [1]
+
+TX [File Delete] : 5445 5354 0000 0000 5458 5401
+[2026/03/23 15:29:14]
+ Step 06: set signal [ACYCF_FILE_DELETE_FLAG] to [1]
+
+[2026/03/23 15:29:14]
+ If1553Manager_Thread - ACYCLIC FRAME 15 TRANSMITTED
+
+[2026/03/23 15:29:15]
+ Step 07: set signal [READ_FILE_DIRECTORY_FILE_NAME] to [2A 2A 2A 2A 2A 2A 2A 2A]
+
+[2026/03/23 15:29:15]
+ Step 08: set signal [READ_FILE_DIRECTORY_FILE_EXTENSION] to [2A 2A 2A]
+
+[2026/03/23 15:29:15]
+ Step 09: set signal [READ_FILE_DIRECTORY_RO] to [00]
+
+[2026/03/23 15:29:15]
+ Step 10: set signal [READ_FILE_DIRECTORY_DEVICE] to [00]
+
+[2026/03/23 15:29:15]
+ Step 11: set signal [READ_FILE_DIRECTORY_TRN_FLAG] to [1]
+
+TX [Read File Directory] : 2A2A 2A2A 2A2A 2A2A 2A2A 2A00
+[2026/03/23 15:29:15]
+ Step 12: set signal [ACYCF_READ_FILE_DIR_FLAG] to [1]
+
+[2026/03/23 15:29:16]
+ If1553Manager_Thread - ACYCLIC FRAME 5 TRANSMITTED
+
+[2026/03/23 15:29:16]
+ Step 13: set signal [ACYCF_READ_FILE_DIR_DATA_16_WORDS_FLAG] to [1]
+
+[2026/03/23 15:29:16]
+ If1553Manager_Thread - ACYCLIC FRAME 7 TRANSMITTED
+
+RX [Read File Directory Data (16 Words)] : 0020 000A DF00 01E7 8000 01E7 0000 0000 0000 0000 2A2A 2A2A 2A2A 2A2A 2A2A 002A
+[2026/03/23 15:29:17]
+ Step 14: set signal [ACYCF_READ_FILE_DIR_DATA_16_WORDS_FLAG] to [1]
+
+[2026/03/23 15:29:17]
+ If1553Manager_Thread - ACYCLIC FRAME 7 TRANSMITTED
+
+RX [Read File Directory Data (16 Words)] : 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 2A2A 2A2A 2A2A 2A2A 2A2A 002A
+[2026/03/23 15:29:18]
+ Step 15: check signal [READ_FILE_DIRECTORY_DATA_16_BUF] data
+  Expected: [42 20 00 49 00 6E 00 66 00 6F 00 0F 72 00 6D 00 37 00 00 00 2A 2A 2A 2A 2A 2A 2A 2A 2A 2A 2A 00]
+  Acquired: [00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 2A 2A 2A 2A 2A 2A 2A 2A 2A 2A 2A 00]
+  Tolerance [0]
+
+[2026/03/23 15:29:19]
+ Step 15 Result: FAIL
+
+[2026/03/23 15:29:19]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+

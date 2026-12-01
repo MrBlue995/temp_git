@@ -1,0 +1,75 @@
+[2026/09/11 08:15:04]
+ 
+============================================================
+TEST [T01] NIU Fault Reset, ITERATION 1
+============================================================
+
+[2026/09/11 08:15:04]
+ Step 01: set signal [NIU_FAULT_RESET] to [1]
+[2026/09/11 08:15:04]
+ Step 02: set signal [SUBADDRESS_17_FLAG] to [1]
+TX [MC-NIU SubAddress 17] : 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000
+[2026/09/11 08:18:27]
+ OVERALL TEST ITERATION RESULT: PASS
+
+[2026/09/11 08:18:30]
+ IF_MIL_STD_1553 BC manager thread terminated
+[2026/09/11 08:18:37]
+ ERROR Xml_ConvertStringToUint: invalid value [][15][BIT]
+[2026/09/11 08:18:37]
+ ERROR Xml_ConvertStringToUint: invalid value [][15][BIT]
+[2026/09/11 08:18:37]
+ ERROR Xml_ConvertStringToUint: invalid value [][15][BIT]
+[2026/09/11 08:18:37]
+ ERROR Xml_ConvertStringToUint: invalid value [][15][BIT]
+[2026/09/11 08:18:37]
+ ERROR Xml_ConvertStringToUint: invalid value [][15][BIT]
+[2026/09/11 08:18:37]
+ ERROR Xml_ConvertStringToUint: invalid value [][15][BIT]
+[2026/09/11 08:18:37]
+ ERROR Xml_ConvertStringToUint: invalid value [][15][BIT]
+[2026/09/11 08:18:37]
+ ERROR Xml_ConvertStringToUint: invalid value [][15][BIT]
+[2026/09/11 08:18:37]
+ ERROR Xml_ConvertStringToUint: invalid value [][15][BIT]
+[2026/09/11 08:18:41]
+ 
+IF_MIL_STD_1553 BC manager thread started
+RX [NIU SubAddress 2] : 0000 0000 0000 0000 0000 0000 0010 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000
+[2026/09/11 08:19:02]
+ IF_MIL_STD_1553 BC manager thread terminated
+[2026/09/11 08:19:03]
+ 
+Loading XML file [c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML - NIU\IF_1553.xml]...
+
+[2026/09/11 08:19:03]
+ 
+------------------------------------
+[2026/09/11 08:19:03]
+ Reading IF_RSCOM configuration...
+[2026/09/11 08:19:03]
+ - Number of COM ports: 0
+[2026/09/11 08:19:03]
+ Done!
+[2026/09/11 08:19:03]
+ 
+------------------------------------
+[2026/09/11 08:19:03]
+ Reading IF_ETHERNET configuration...
+[2026/09/11 08:19:03]
+ - Number of sockets: 0
+[2026/09/11 08:19:03]
+ Done!
+[2026/09/11 08:19:03]
+ 
+------------------------------------
+[2026/09/11 08:19:03]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/09/11 08:19:03]
+ - Number of 1553 channels: 1
+[2026/09/11 08:19:04]
+ Done!/n
+[2026/09/11 08:19:05]
+ 
+IF_MIL_STD_1553 BC manager thread started
+RX [NIU SubAddress 2] : 0000 0000 0000 0000 0000 0000 0010 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000

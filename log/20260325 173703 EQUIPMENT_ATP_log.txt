@@ -1,0 +1,422 @@
+[2026/03/25 17:37:03]
+ 
+============================================================
+TEST [T03] Device Status, ITERATION 1
+============================================================
+
+[2026/03/25 17:37:03]
+ Step 01: set signal [DEVICE_STATUS_TRN_FLAG] to [1]
+
+[2026/03/25 17:37:03]
+ Step 02: set signal [ACYCF_DEVICE_STATUS_FLAG] to [1]
+
+[2026/03/25 17:37:04]
+ Step 03: set signal [DEVICE_STATUS_TRN_FLAG] to [1]
+
+[2026/03/25 17:37:04]
+ Step 04: check signal [READ_FILE_NAME] data
+  Expected: [54 45 53 54 20 20 20 20]
+  Acquired: [00 00 00 00 00 00 00 00]
+  Tolerance [0]
+
+[2026/03/25 17:37:04]
+ Step 04 Result: FAIL
+
+[2026/03/25 17:37:04]
+ Step 05: check signal [READ_FILE_EXTENSION] data
+  Expected: [54 58 54]
+  Acquired: [00 00 00]
+  Tolerance [0]
+
+[2026/03/25 17:37:04]
+ Step 05 Result: FAIL
+
+[2026/03/25 17:37:04]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+[2026/03/25 17:37:04]
+ 
+============================================================
+TEST [T03] Device Status, ITERATION 2
+============================================================
+
+[2026/03/25 17:37:04]
+ Step 01: set signal [DEVICE_STATUS_TRN_FLAG] to [1]
+
+[2026/03/25 17:37:04]
+ Step 02: set signal [ACYCF_DEVICE_STATUS_FLAG] to [1]
+
+[2026/03/25 17:37:05]
+ Step 03: set signal [DEVICE_STATUS_TRN_FLAG] to [1]
+
+[2026/03/25 17:37:06]
+ Step 04: check signal [READ_FILE_NAME] data
+  Expected: [54 45 53 54 20 20 20 20]
+  Acquired: [00 00 00 00 00 00 00 00]
+  Tolerance [0]
+
+[2026/03/25 17:37:06]
+ Step 04 Result: FAIL
+
+[2026/03/25 17:37:06]
+ Step 05: check signal [READ_FILE_EXTENSION] data
+  Expected: [54 58 54]
+  Acquired: [00 00 00]
+  Tolerance [0]
+
+[2026/03/25 17:37:06]
+ Step 05 Result: FAIL
+
+[2026/03/25 17:37:06]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+[2026/03/25 17:37:06]
+ 
+============================================================
+TEST [T03] Device Status, ITERATION 3
+============================================================
+
+[2026/03/25 17:37:06]
+ Step 01: set signal [DEVICE_STATUS_TRN_FLAG] to [1]
+
+[2026/03/25 17:37:06]
+ Step 02: set signal [ACYCF_DEVICE_STATUS_FLAG] to [1]
+
+[2026/03/25 17:37:07]
+ Step 03: set signal [DEVICE_STATUS_TRN_FLAG] to [1]
+
+[2026/03/25 17:37:07]
+ Step 04: check signal [READ_FILE_NAME] data
+  Expected: [54 45 53 54 20 20 20 20]
+  Acquired: [00 00 00 00 00 00 00 00]
+  Tolerance [0]
+
+[2026/03/25 17:37:07]
+ Step 04 Result: FAIL
+
+[2026/03/25 17:37:07]
+ Step 05: check signal [READ_FILE_EXTENSION] data
+  Expected: [54 58 54]
+  Acquired: [00 00 00]
+  Tolerance [0]
+
+[2026/03/25 17:37:07]
+ Step 05 Result: FAIL
+
+[2026/03/25 17:37:08]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+[2026/03/25 17:37:08]
+ 
+============================================================
+TEST [T03] Device Status, ITERATION 4
+============================================================
+
+[2026/03/25 17:37:08]
+ Step 01: set signal [DEVICE_STATUS_TRN_FLAG] to [1]
+
+[2026/03/25 17:37:08]
+ Step 02: set signal [ACYCF_DEVICE_STATUS_FLAG] to [1]
+
+[2026/03/25 17:37:09]
+ Step 03: set signal [DEVICE_STATUS_TRN_FLAG] to [1]
+
+[2026/03/25 17:37:09]
+ Step 04: check signal [READ_FILE_NAME] data
+  Expected: [54 45 53 54 20 20 20 20]
+  Acquired: [00 00 00 00 00 00 00 00]
+  Tolerance [0]
+
+[2026/03/25 17:37:09]
+ Step 04 Result: FAIL
+
+[2026/03/25 17:37:09]
+ Step 05: check signal [READ_FILE_EXTENSION] data
+  Expected: [54 58 54]
+  Acquired: [00 00 00]
+  Tolerance [0]
+
+[2026/03/25 17:37:09]
+ Step 05 Result: FAIL
+
+[2026/03/25 17:37:09]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+[2026/03/25 17:37:09]
+ 
+============================================================
+TEST [T03] Device Status, ITERATION 5
+============================================================
+
+[2026/03/25 17:37:09]
+ Step 01: set signal [DEVICE_STATUS_TRN_FLAG] to [1]
+
+[2026/03/25 17:37:09]
+ Step 02: set signal [ACYCF_DEVICE_STATUS_FLAG] to [1]
+
+[2026/03/25 17:37:10]
+ Step 03: set signal [DEVICE_STATUS_TRN_FLAG] to [1]
+
+[2026/03/25 17:37:10]
+ Step 04: check signal [READ_FILE_NAME] data
+  Expected: [54 45 53 54 20 20 20 20]
+  Acquired: [00 00 00 00 00 00 00 00]
+  Tolerance [0]
+
+[2026/03/25 17:37:11]
+ Step 04 Result: FAIL
+
+[2026/03/25 17:37:11]
+ Step 05: check signal [READ_FILE_EXTENSION] data
+  Expected: [54 58 54]
+  Acquired: [00 00 00]
+  Tolerance [0]
+
+[2026/03/25 17:37:11]
+ Step 05 Result: FAIL
+
+[2026/03/25 17:37:11]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+[2026/03/25 17:37:11]
+ 
+============================================================
+TEST [T03] Device Status, ITERATION 6
+============================================================
+
+[2026/03/25 17:37:11]
+ Step 01: set signal [DEVICE_STATUS_TRN_FLAG] to [1]
+
+[2026/03/25 17:37:11]
+ Step 02: set signal [ACYCF_DEVICE_STATUS_FLAG] to [1]
+
+[2026/03/25 17:37:12]
+ Step 03: set signal [DEVICE_STATUS_TRN_FLAG] to [1]
+
+[2026/03/25 17:37:12]
+ Step 04: check signal [READ_FILE_NAME] data
+  Expected: [54 45 53 54 20 20 20 20]
+  Acquired: [00 00 00 00 00 00 00 00]
+  Tolerance [0]
+
+[2026/03/25 17:37:12]
+ Step 04 Result: FAIL
+
+[2026/03/25 17:37:12]
+ Step 05: check signal [READ_FILE_EXTENSION] data
+  Expected: [54 58 54]
+  Acquired: [00 00 00]
+  Tolerance [0]
+
+[2026/03/25 17:37:12]
+ Step 05 Result: FAIL
+
+[2026/03/25 17:37:12]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+[2026/03/25 17:37:13]
+ 
+============================================================
+TEST [T03] Device Status, ITERATION 7
+============================================================
+
+[2026/03/25 17:37:13]
+ Step 01: set signal [DEVICE_STATUS_TRN_FLAG] to [1]
+
+[2026/03/25 17:37:13]
+ Step 02: set signal [ACYCF_DEVICE_STATUS_FLAG] to [1]
+
+[2026/03/25 17:37:14]
+ Step 03: set signal [DEVICE_STATUS_TRN_FLAG] to [1]
+
+[2026/03/25 17:37:14]
+ Step 04: check signal [READ_FILE_NAME] data
+  Expected: [54 45 53 54 20 20 20 20]
+  Acquired: [00 00 00 00 00 00 00 00]
+  Tolerance [0]
+
+[2026/03/25 17:37:14]
+ Step 04 Result: FAIL
+
+[2026/03/25 17:37:14]
+ Step 05: check signal [READ_FILE_EXTENSION] data
+  Expected: [54 58 54]
+  Acquired: [00 00 00]
+  Tolerance [0]
+
+[2026/03/25 17:37:14]
+ Step 05 Result: FAIL
+
+[2026/03/25 17:37:14]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+[2026/03/25 17:37:14]
+ 
+============================================================
+TEST [T03] Device Status, ITERATION 8
+============================================================
+
+[2026/03/25 17:37:14]
+ Step 01: set signal [DEVICE_STATUS_TRN_FLAG] to [1]
+
+[2026/03/25 17:37:14]
+ Step 02: set signal [ACYCF_DEVICE_STATUS_FLAG] to [1]
+
+[2026/03/25 17:37:15]
+ Step 03: set signal [DEVICE_STATUS_TRN_FLAG] to [1]
+
+[2026/03/25 17:37:15]
+ Step 04: check signal [READ_FILE_NAME] data
+  Expected: [54 45 53 54 20 20 20 20]
+  Acquired: [00 00 00 00 00 00 00 00]
+  Tolerance [0]
+
+[2026/03/25 17:37:16]
+ Step 04 Result: FAIL
+
+[2026/03/25 17:37:16]
+ Step 05: check signal [READ_FILE_EXTENSION] data
+  Expected: [54 58 54]
+  Acquired: [00 00 00]
+  Tolerance [0]
+
+[2026/03/25 17:37:16]
+ Step 05 Result: FAIL
+
+[2026/03/25 17:37:16]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+[2026/03/25 17:37:16]
+ 
+============================================================
+TEST [T03] Device Status, ITERATION 9
+============================================================
+
+[2026/03/25 17:37:16]
+ Step 01: set signal [DEVICE_STATUS_TRN_FLAG] to [1]
+
+[2026/03/25 17:37:16]
+ Step 02: set signal [ACYCF_DEVICE_STATUS_FLAG] to [1]
+
+[2026/03/25 17:37:17]
+ Step 03: set signal [DEVICE_STATUS_TRN_FLAG] to [1]
+
+[2026/03/25 17:37:17]
+ Step 04: check signal [READ_FILE_NAME] data
+  Expected: [54 45 53 54 20 20 20 20]
+  Acquired: [00 00 00 00 00 00 00 00]
+  Tolerance [0]
+
+[2026/03/25 17:37:17]
+ Step 04 Result: FAIL
+
+[2026/03/25 17:37:17]
+ Step 05: check signal [READ_FILE_EXTENSION] data
+  Expected: [54 58 54]
+  Acquired: [00 00 00]
+  Tolerance [0]
+
+[2026/03/25 17:37:17]
+ Step 05 Result: FAIL
+
+[2026/03/25 17:37:17]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+[2026/03/25 17:37:18]
+ 
+============================================================
+TEST [T03] Device Status, ITERATION 10
+============================================================
+
+[2026/03/25 17:37:18]
+ Step 01: set signal [DEVICE_STATUS_TRN_FLAG] to [1]
+
+[2026/03/25 17:37:18]
+ Step 02: set signal [ACYCF_DEVICE_STATUS_FLAG] to [1]
+
+[2026/03/25 17:37:19]
+ Step 03: set signal [DEVICE_STATUS_TRN_FLAG] to [1]
+
+[2026/03/25 17:37:19]
+ Step 04: check signal [READ_FILE_NAME] data
+  Expected: [54 45 53 54 20 20 20 20]
+  Acquired: [00 00 00 00 00 00 00 00]
+  Tolerance [0]
+
+[2026/03/25 17:37:19]
+ Step 04 Result: FAIL
+
+[2026/03/25 17:37:19]
+ Step 05: check signal [READ_FILE_EXTENSION] data
+  Expected: [54 58 54]
+  Acquired: [00 00 00]
+  Tolerance [0]
+
+[2026/03/25 17:37:19]
+ Step 05 Result: FAIL
+
+[2026/03/25 17:37:19]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+[2026/03/25 18:21:29]
+ IF_MIL_STD_1553 BC manager thread terminated

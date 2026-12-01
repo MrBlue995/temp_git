@@ -1,0 +1,37 @@
+[2026/03/23 09:21:04]
+ 
+============================================================
+TEST [T11] Delete a file, ITERATION 1
+============================================================
+
+[2026/03/23 09:21:04]
+ Step 01: set signal [DELETE_FILE_NAME] to [54 45 53 54]
+
+[2026/03/23 09:21:04]
+ Step 02: set signal [DELETE_FILE_EXT] to [54 58 54]
+
+[2026/03/23 09:21:04]
+ Step 03: set signal [DELETE_RO] to [00]
+
+[2026/03/23 09:21:04]
+ Step 04: set signal [DELETE_DE] to [00]
+
+[2026/03/23 09:21:04]
+ Step 05: set signal [FILE_DELETE_TRN_FLAG] to [1]
+
+TX [File Delete] : 5445 5354 0000 0000 5458 5400
+[2026/03/23 09:21:04]
+ Step 06: set signal [ACYCF_FILE_DELETE_FLAG] to [1]
+
+[2026/03/23 09:21:04]
+ If1553Manager_Thread - ACYCLIC FRAME 15 TRANSMITTED
+
+[2026/03/23 09:21:05]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+

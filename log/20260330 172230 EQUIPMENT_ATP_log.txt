@@ -1,0 +1,42 @@
+[2026/03/30 17:22:30]
+ 
+============================================================
+TEST [T20] Send SA2 5 Words, ITERATION 1
+============================================================
+
+[2026/03/30 17:22:30]
+ Step 01: set signal [STATUS_SA2_TX_WORD_0] to [11 11]
+
+[2026/03/30 17:22:31]
+ Step 02: set signal [STATUS_SA2_TX_WORD_1] to [17 17]
+
+[2026/03/30 17:22:31]
+ Step 03: set signal [STATUS_SA2_TX_WORD_2] to [33 33]
+
+[2026/03/30 17:22:31]
+ Step 04: set signal [STATUS_SA2_TX_WORD_3] to [00 00]
+
+[2026/03/30 17:22:31]
+ Step 05: set signal [STATUS_SA2_TX_WORD_4] to [22 22]
+
+[2026/03/30 17:22:31]
+ Step 06: set signal [STATUS_SA2_TX_TRN_FLAG] to [1]
+
+[2026/03/30 17:22:31]
+ Step 07: set signal [ACYCF_STATUS_SA2_TX_FLAG] to [1]
+
+TX [Status_Tx] : 1111 1717 3333 0000 2222
+[2026/03/30 17:22:31]
+ If1553Manager_Thread - ACYCLIC FRAME 1 TRANSMITTED
+
+[2026/03/30 17:22:32]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+[2026/03/30 17:32:26]
+ IF_MIL_STD_1553 BC manager thread terminated

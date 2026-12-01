@@ -1,0 +1,144 @@
+[2026/03/02 13:22:14]
+ 
+============================================================
+TEST [T03] Open a file for reading, ITERATION 1
+============================================================
+
+[2026/03/02 13:22:14]
+ Step 01: set signal [READ_OPEN_8_FILE_NAME] to [50 52 4F 56 41]
+
+[2026/03/02 13:22:15]
+ Step 02: set signal [READ_OPEN_8_FILE_EXT] to [44 41 54]
+
+[2026/03/02 13:22:15]
+ Step 03: set signal [READ_OPEN_8_DE] to [00]
+
+[2026/03/02 13:22:15]
+ Step 04: set signal [READ_OPEN_8_RO] to [00]
+
+[2026/03/02 13:22:15]
+ Step 05: set signal [READ_OPEN_8_FILE_POINTER] to [00]
+
+[2026/03/02 13:22:15]
+ Step 06: set signal [FILE_READ_OPEN_8_TRN_FLAG] to [1]
+
+[2026/03/02 13:22:15]
+ Step 07: set signal [ACYCF_FILE_READ_OPEN_8_WORDS_FLAG] to [1]
+
+[2026/03/02 13:22:16]
+ Step 08: set signal [ACYCF_FILE_READ_DATA_FLAG] to [1]
+
+[2026/03/02 13:22:17]
+ Step 09: check signal [READ_DATA_BUF] data
+  Expected: [AA BB CC DD 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00]
+  Acquired: [EE FF 00 11 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00]
+  Tolerance [0]
+
+[2026/03/02 13:22:17]
+ Step 09 Result: FAIL
+
+[2026/03/02 13:22:17]
+ Step 10: set signal [ACYCF_FILE_READ_DATA_FLAG] to [1]
+
+[2026/03/02 13:22:18]
+ Step 11: check signal [READ_DATA_BUF] data
+  Expected: [EE FF 00 11 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00]
+  Acquired: [EE FF 00 11 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00]
+  Tolerance [0]
+
+[2026/03/02 13:22:18]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+[2026/03/02 13:22:18]
+ 
+============================================================
+TEST [T04] Read File Directory, ITERATION 1
+============================================================
+
+[2026/03/02 13:22:18]
+ Step 01: set signal [READ_FILE_DIRECTORY_FILE_NAME] to [50 52 4F 56 41]
+
+[2026/03/02 13:22:19]
+ Step 02: set signal [READ_FILE_DIRECTORY_FILE_EXTENSION] to [44 41 54]
+
+[2026/03/02 13:22:19]
+ Step 03: set signal [READ_FILE_DIRECTORY_RO] to [00]
+
+[2026/03/02 13:22:19]
+ Step 04: set signal [READ_FILE_DIRECTORY_DEVICE] to [00]
+
+[2026/03/02 13:22:19]
+ Step 05: set signal [READ_FILE_DIRECTORY_TRN_FLAG] to [1]
+
+[2026/03/02 13:22:19]
+ Step 06: set signal [ACYCF_READ_FILE_DIR_FLAG] to [1]
+
+[2026/03/02 13:22:20]
+ Step 07: set signal [ACYCF_READ_FILE_DIR_DATA_10_WORDS_FLAG] to [1]
+
+[2026/03/02 13:22:21]
+ Step 08: check signal [RFD_10_DEVICE] data
+  Expected: [00]
+  Acquired: [00]
+  Tolerance [0]
+
+[2026/03/02 13:22:21]
+ Step 09: check signal [RFD_10_FILE_ENTRIES] data
+  Expected: [50 52 4F 56 41 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 44 41 54 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00]
+  Acquired: [01 00]
+  Tolerance [0]
+
+[2026/03/02 13:22:21]
+ Step 09 Result: FAIL
+
+[2026/03/02 13:22:21]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+[2026/03/02 13:22:23]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/03/02 13:22:23]
+ Board status is:
+- Self Test Ok
+- Ram Ok
+- Timers Ok
+- Board READY
+[2026/03/02 13:22:23]
+ Board Id = E
+[2026/03/02 13:22:23]
+ Board correctly configured as Bus Controller concurrent RT(s)
+[2026/03/02 13:22:23]
+ Board revision level: 9.5
+[2026/03/02 13:22:24]
+ 1553 card started
+[2026/03/02 13:22:34]
+ IF_MIL_STD_1553 BC manager thread terminated
+[2026/03/02 13:22:34]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/03/02 13:22:35]
+ Board status is:
+- Self Test Ok
+- Ram Ok
+- Timers Ok
+- Board READY
+[2026/03/02 13:22:35]
+ Board Id = E
+[2026/03/02 13:22:35]
+ Board correctly configured as Bus Controller concurrent RT(s)
+[2026/03/02 13:22:35]
+ Board revision level: 9.5
+[2026/03/02 13:22:35]
+ 1553 card started

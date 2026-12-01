@@ -1,0 +1,51 @@
+[2026/03/31 13:06:55]
+ 
+****************************************************************
+[2026/03/31 13:06:55]
+ LoadTestScript: ..\ESEMPI_XML - VSM\AIM_1553\Test_Sequence.xml 
+[2026/03/31 13:06:55]
+ ****************************************************************
+
+[2026/03/31 13:06:55]
+    ATP TESTS     P/N [1234]     S/N [5678]     Operator [LP]
+
+[2026/03/31 13:06:55]
+ 
+Loading XML file [..\ESEMPI_XML - VSM\AIM_1553\IF_1553.xml]...
+
+[2026/03/31 13:06:55]
+ 
+------------------------------------
+[2026/03/31 13:06:55]
+ Reading IF_ETHERNET configuration...
+[2026/03/31 13:06:55]
+ - Number of sockets: 0
+[2026/03/31 13:06:55]
+ Done!
+[2026/03/31 13:06:55]
+ 
+------------------------------------
+[2026/03/31 13:06:55]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/03/31 13:06:55]
+ - Number of 1553 channels: 1
+[2026/03/31 13:06:56]
+ Done!/n
+[2026/03/31 13:06:56]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/03/31 13:06:56]
+ ERROR Setup1553BusController: MAJOR FRAME minor_frame name MINORF_02 not found
+RX [Status_VSM] : 00FF 20B6 000C 016B 0000
+RX [Wrap Data] : 1111 1717 3333 0000 2222 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000
+RX [Status_VSM] : 00FF 2201 000C 02B6 0000
+RX [Status_VSM] : 00FF 2204 000C 02B9 0000
+RX [Status_VSM] : 00FF 2208 000C 02BD 0000
+RX [Status_VSM] : 00FF 220D 000C 02C2 0000
+RX [Status_VSM] : 00FF 2211 000C 02C6 0000
+RX [Status_VSM] : 00FF 2214 000C 02C9 0000
+RX [Status_VSM] : 00FF 2218 000C 02CD 0000
+RX [Status_VSM] : 00FF 221D 000C 02D2 0000
+RX [Status_VSM] : 00FF 2221 000C 02D6 0000
+RX [Status_VSM] : 00FF 2224 000C 02D9 0000
+RX [Status_VSM] : 00FF 2229 000C 02DE 0000

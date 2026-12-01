@@ -1,0 +1,16 @@
+[2026/11/04 12:03:02]
+ 
+============================================================
+TEST [T03] Test Status, ITERATION 1
+============================================================
+
+[2026/11/04 12:03:02]
+ Step 01: set signal [TEST_STATUS_TRN_FLAG] to [1]
+[2026/11/04 12:03:02]
+ Step 02: set signal [ACYCF_TEST_STATUS_FLAG] to [1]
+[2026/11/04 12:03:03]
+ OVERALL TEST ITERATION RESULT: PASS
+
+[2026/11/04 12:03:03]
+ If1553Manager_Thread - ACYCLIC FRAME 0 TRANSMITTED
+

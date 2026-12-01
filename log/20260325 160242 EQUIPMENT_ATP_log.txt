@@ -1,0 +1,65 @@
+[2026/03/25 16:02:42]
+ 
+****************************************************************
+[2026/03/25 16:02:42]
+ LoadTestScript: ..\ESEMPI_XML - VSM\1553\AIM\Test_Sequence.xml 
+[2026/03/25 16:02:42]
+ ****************************************************************
+
+[2026/03/25 16:02:42]
+    ATP TESTS     P/N [1234]     S/N [5678]     Operator [LP]
+
+[2026/03/25 16:02:42]
+ 
+Loading XML file [..\ESEMPI_XML - VSM\1553\AIM\IF_1553.xml]...
+
+[2026/03/25 16:02:43]
+ 
+------------------------------------
+[2026/03/25 16:02:43]
+ Reading IF_ETHERNET configuration...
+[2026/03/25 16:02:43]
+ - Number of sockets: 0
+[2026/03/25 16:02:43]
+ Done!
+[2026/03/25 16:02:43]
+ 
+------------------------------------
+[2026/03/25 16:02:43]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/03/25 16:02:43]
+ - Number of 1553 channels: 1
+[2026/03/25 16:02:43]
+ Done!/n
+[2026/03/25 16:02:43]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/03/25 16:02:55]
+ IF_MIL_STD_1553 BC manager thread terminated
+[2026/03/25 16:03:00]
+ 
+Loading XML file [c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML - VSM\1553\AIM\IF_1553.xml]...
+
+[2026/03/25 16:03:00]
+ 
+------------------------------------
+[2026/03/25 16:03:00]
+ Reading IF_ETHERNET configuration...
+[2026/03/25 16:03:00]
+ - Number of sockets: 0
+[2026/03/25 16:03:00]
+ Done!
+[2026/03/25 16:03:00]
+ 
+------------------------------------
+[2026/03/25 16:03:00]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/03/25 16:03:00]
+ - Number of 1553 channels: 1
+[2026/03/25 16:03:00]
+ Done!/n
+[2026/03/25 16:03:00]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/03/25 16:32:09]
+ IF_MIL_STD_1553 BC manager thread terminated

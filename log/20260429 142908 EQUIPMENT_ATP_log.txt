@@ -1,0 +1,198 @@
+[2026/04/29 14:29:08]
+ 
+============================================================
+TEST [T01] Send SA2 5 Words, ITERATION 1
+============================================================
+
+[2026/04/29 14:29:08]
+ ShMem_SignalSet: ATTENTION !!! The name of signal STATUS_SA2_TX_WORD_0 not found
+
+[2026/04/29 14:29:08]
+ Step 01: set signal [STATUS_SA2_TX_WORD_0] to [11 11]
+
+[2026/04/29 14:29:08]
+ Step 01 Result: NOT EXECUTED
+
+[2026/04/29 14:29:08]
+ ShMem_SignalSet: ATTENTION !!! The name of signal STATUS_SA2_TX_WORD_1 not found
+
+[2026/04/29 14:29:08]
+ Step 02: set signal [STATUS_SA2_TX_WORD_1] to [17 17]
+
+[2026/04/29 14:29:08]
+ Step 02 Result: NOT EXECUTED
+
+[2026/04/29 14:29:08]
+ ShMem_SignalSet: ATTENTION !!! The name of signal STATUS_SA2_TX_WORD_2 not found
+
+[2026/04/29 14:29:08]
+ Step 03: set signal [STATUS_SA2_TX_WORD_2] to [33 33]
+
+[2026/04/29 14:29:08]
+ Step 03 Result: NOT EXECUTED
+
+[2026/04/29 14:29:08]
+ ShMem_SignalSet: ATTENTION !!! The name of signal STATUS_SA2_TX_WORD_3 not found
+
+[2026/04/29 14:29:08]
+ Step 04: set signal [STATUS_SA2_TX_WORD_3] to [00 00]
+
+[2026/04/29 14:29:08]
+ Step 04 Result: NOT EXECUTED
+
+[2026/04/29 14:29:08]
+ ShMem_SignalSet: ATTENTION !!! The name of signal STATUS_SA2_TX_WORD_4 not found
+
+[2026/04/29 14:29:08]
+ Step 05: set signal [STATUS_SA2_TX_WORD_4] to [22 22]
+
+[2026/04/29 14:29:09]
+ Step 05 Result: NOT EXECUTED
+
+[2026/04/29 14:29:09]
+ ShMem_SignalSet: ATTENTION !!! The name of signal STATUS_SA2_TX_TRN_FLAG not found
+
+[2026/04/29 14:29:09]
+ Step 06: set signal [STATUS_SA2_TX_TRN_FLAG] to [1]
+
+[2026/04/29 14:29:09]
+ Step 06 Result: NOT EXECUTED
+
+[2026/04/29 14:29:09]
+ ShMem_SignalSet: ATTENTION !!! The name of signal ACYCF_STATUS_SA2_TX_FLAG not found
+
+[2026/04/29 14:29:09]
+ Step 07: set signal [ACYCF_STATUS_SA2_TX_FLAG] to [1]
+
+[2026/04/29 14:29:10]
+ Step 07 Result: NOT EXECUTED
+
+[2026/04/29 14:29:10]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+[2026/04/29 14:29:10]
+ 
+============================================================
+TEST [T02] Send Wrap 1234, ITERATION 1
+============================================================
+
+[2026/04/29 14:29:10]
+ Step 01: set signal [WRAP_BUF] to [12 34]
+
+[2026/04/29 14:29:10]
+ Step 02: set signal [WRAP_TRN_FLAG] to [1]
+
+TX [Wrap] : 1234 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000
+[2026/04/29 14:29:10]
+ Step 03: set signal [ACYCF_WRAP_FLAG] to [1]
+
+[2026/04/29 14:29:10]
+ If1553Manager_Thread - ACYCLIC FRAME 3 TRANSMITTED
+
+[2026/04/29 14:29:11]
+ Step 04: set signal [ACYCF_WRAP_DATA_FLAG] to [1]
+
+[2026/04/29 14:29:11]
+ If1553Manager_Thread - ACYCLIC FRAME 4 TRANSMITTED
+
+[2026/04/29 14:29:12]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+[2026/04/29 14:29:12]
+ 
+============================================================
+TEST [T03] Test Status, ITERATION 1
+============================================================
+
+[2026/04/29 14:29:12]
+ Step 01: set signal [TEST_STATUS_TRN_FLAG] to [1]
+
+[2026/04/29 14:29:12]
+ Step 02: set signal [ACYCF_TEST_STATUS_FLAG] to [1]
+
+[2026/04/29 14:29:12]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+[2026/04/29 14:29:12]
+ If1553Manager_Thread - ACYCLIC FRAME 0 TRANSMITTED
+
+RX [Status_VSM] : 0000 0000 0000 0000 0000
+[2026/04/29 14:30:23]
+ IF_MIL_STD_1553 BC manager thread terminated
+[2026/04/29 14:30:24]
+ 
+Loading XML file [c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML - VSM\AIM_1553\IF_1553.xml]...
+
+[2026/04/29 14:30:24]
+ 
+------------------------------------
+[2026/04/29 14:30:24]
+ Reading IF_ETHERNET configuration...
+[2026/04/29 14:30:24]
+ - Number of sockets: 0
+[2026/04/29 14:30:24]
+ Done!
+[2026/04/29 14:30:24]
+ 
+------------------------------------
+[2026/04/29 14:30:24]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/04/29 14:30:24]
+ - Number of 1553 channels: 1
+[2026/04/29 14:30:24]
+ Done!/n
+[2026/04/29 14:30:26]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/04/29 14:30:26]
+ Error on 3910 card: API_ERR_FRAME_INSTR_NOT_IN_RANGE
+
+RX [Status_VSM] : 0000 0000 8040 0058 0000
+[2026/04/29 14:30:43]
+ IF_MIL_STD_1553 BC manager thread terminated
+[2026/04/29 14:30:44]
+ 
+Loading XML file [c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML - VSM\AIM_1553\IF_1553.xml]...
+
+[2026/04/29 14:30:44]
+ 
+------------------------------------
+[2026/04/29 14:30:44]
+ Reading IF_ETHERNET configuration...
+[2026/04/29 14:30:44]
+ - Number of sockets: 0
+[2026/04/29 14:30:44]
+ Done!
+[2026/04/29 14:30:44]
+ 
+------------------------------------
+[2026/04/29 14:30:44]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/04/29 14:30:44]
+ - Number of 1553 channels: 1
+[2026/04/29 14:30:44]
+ Done!/n
+[2026/04/29 14:30:45]
+ 
+IF_MIL_STD_1553 BC manager thread started
+RX [Status_VSM] : 0000 0000 8040 0058 0000
+[2026/04/29 14:31:19]
+ IF_MIL_STD_1553 BC manager thread terminated

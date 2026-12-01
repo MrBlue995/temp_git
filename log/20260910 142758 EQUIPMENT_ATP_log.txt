@@ -1,0 +1,13 @@
+[2026/09/10 14:27:58]
+ 
+============================================================
+TEST [T01] Delete All EMS DATA, ITERATION 1
+============================================================
+
+[2026/09/10 14:27:58]
+ Step 01: set signal [EMS_STORAGE_ERASE] to [1]
+[2026/09/10 14:27:58]
+ Step 02: set signal [SUBADDRESS_17_FLAG] to [1]
+[2026/09/10 14:27:59]
+ OVERALL TEST ITERATION RESULT: PASS
+

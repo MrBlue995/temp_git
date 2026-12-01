@@ -1,0 +1,53 @@
+[2026/03/27 12:35:34]
+ 
+****************************************************************
+[2026/03/27 12:35:34]
+ LoadTestScript: ..\ESEMPI_XML\1553\AIM_Driver_Testing\Test_Sequence.xml 
+[2026/03/27 12:35:34]
+ ****************************************************************
+
+[2026/03/27 12:35:34]
+    ATP TESTS     P/N [1234]     S/N [5678]     Operator [LP]
+
+[2026/03/27 12:35:34]
+ 
+Loading XML file [..\ESEMPI_XML\1553\AIM_Driver_Testing\IF_1553_ALL.xml]...
+
+[2026/03/27 12:35:34]
+ 
+------------------------------------
+[2026/03/27 12:35:34]
+ Reading IF_ETHERNET configuration...
+[2026/03/27 12:35:34]
+ - Number of sockets: 0
+[2026/03/27 12:35:34]
+ Done!
+[2026/03/27 12:35:34]
+ 
+------------------------------------
+[2026/03/27 12:35:34]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/03/27 12:35:34]
+ - Number of 1553 channels: 1
+[2026/03/27 12:35:37]
+ Done!/n
+[2026/03/27 12:35:37]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/03/27 12:35:54]
+ IF_MIL_STD_1553 BC manager thread terminated
+[2026/03/27 12:35:54]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/03/27 12:36:23]
+ IF_MIL_STD_1553 BC manager thread terminated
+[2026/03/27 12:36:24]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/03/27 12:36:27]
+ IF_MIL_STD_1553 BC manager thread terminated
+[2026/03/27 12:36:29]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/03/27 12:36:34]
+ IF_MIL_STD_1553 BC manager thread terminated

@@ -1,0 +1,122 @@
+(Date Time: 11-04-2026 10:59:58) 
+****************************************************************
+LoadTestScript: ..\ESEMPI_XML - NIU\Test_Sequence.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 11-04-2026 11:00:30) 
+****************************************************************
+LoadTestScript: c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML - VSM\AIM_1553\Test_Sequence.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 11-04-2026 11:02:07) 
+============================================================
+TEST [T03] Test Status, ITERATION 1
+============================================================
+
+(Date Time: 11-04-2026 11:02:07) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 11-04-2026 11:02:07) Test execution completed!
+
+
+
+(Date Time: 11-04-2026 11:03:57) 
+============================================================
+TEST [T03] Test Status, ITERATION 1
+============================================================
+
+(Date Time: 11-04-2026 11:03:57) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 11-04-2026 11:03:57) Test execution completed!
+
+
+
+(Date Time: 11-04-2026 11:04:48) 
+============================================================
+TEST [T03] Test Status, ITERATION 1
+============================================================
+
+(Date Time: 11-04-2026 11:04:48) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 11-04-2026 11:04:48) Test execution completed!
+
+
+
+(Date Time: 11-04-2026 11:04:53) 
+============================================================
+TEST [T03] Test Status, ITERATION 1
+============================================================
+
+(Date Time: 11-04-2026 11:04:53) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 11-04-2026 11:04:53) Test execution completed!
+
+
+
+(Date Time: 11-04-2026 11:05:08) 
+============================================================
+TEST [T02] Send Wrap 1234, ITERATION 1
+============================================================
+
+(Date Time: 11-04-2026 11:05:10) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 11-04-2026 11:05:10) 
+============================================================
+TEST [T03] Test Status, ITERATION 1
+============================================================
+
+(Date Time: 11-04-2026 11:05:10) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 11-04-2026 11:05:11) Test execution completed!
+
+
+
+(Date Time: 11-04-2026 11:05:47) 
+============================================================
+TEST [T01] Send SA2 5 Words, ITERATION 1
+============================================================
+
+(Date Time: 11-04-2026 11:05:49) OVERALL TEST ITERATION RESULT: FAIL
+
+(Date Time: 11-04-2026 11:05:49) 
+============================================================
+TEST [T02] Send Wrap 1234, ITERATION 1
+============================================================
+
+(Date Time: 11-04-2026 11:05:51) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 11-04-2026 11:05:51) 
+============================================================
+TEST [T03] Test Status, ITERATION 1
+============================================================
+
+(Date Time: 11-04-2026 11:05:51) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 11-04-2026 11:05:51) Test execution completed!
+
+
+
+(Date Time: 11-04-2026 11:18:44) 
+============================================================
+TEST [T01] Send SA2 5 Words, ITERATION 1
+============================================================
+
+(Date Time: 11-04-2026 11:18:46) OVERALL TEST ITERATION RESULT: FAIL
+
+(Date Time: 11-04-2026 11:18:46) 
+============================================================
+TEST [T02] Send Wrap 1234, ITERATION 1
+============================================================
+
+(Date Time: 11-04-2026 11:18:48) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 11-04-2026 11:18:48) 
+============================================================
+TEST [T03] Test Status, ITERATION 1
+============================================================
+
+(Date Time: 11-04-2026 If1553Manager_Thread - ACYCLIC FRAME 0 TRANSMIT(Date Time: 11-04-2026 11:18:49) Test execution completed!
+
+
+

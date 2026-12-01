@@ -1,0 +1,1260 @@
+[2026/05/05 14:36:11]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:11]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:11]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:11]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:11]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:11]
+ 
+============================================================
+TEST [T01] Send SA2 5 Words, ITERATION 1
+============================================================
+
+[2026/05/05 14:36:11]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:11]
+ ShMem_SignalSet: ATTENTION !!! The name of signal STATUS_SA2_TX_WORD_0 not found
+
+[2026/05/05 14:36:11]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:11]
+ Step 01: set signal [STATUS_SA2_TX_WORD_0] to [11 11]
+
+[2026/05/05 14:36:11]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:11]
+ Step 01 Result: NOT EXECUTED
+
+[2026/05/05 14:36:11]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:11]
+ ShMem_SignalSet: ATTENTION !!! The name of signal STATUS_SA2_TX_WORD_1 not found
+
+[2026/05/05 14:36:11]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:12]
+ Step 02: set signal [STATUS_SA2_TX_WORD_1] to [17 17]
+
+[2026/05/05 14:36:12]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:12]
+ Step 02 Result: NOT EXECUTED
+
+[2026/05/05 14:36:12]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:12]
+ ShMem_SignalSet: ATTENTION !!! The name of signal STATUS_SA2_TX_WORD_2 not found
+
+[2026/05/05 14:36:12]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:12]
+ Step 03: set signal [STATUS_SA2_TX_WORD_2] to [33 33]
+
+[2026/05/05 14:36:12]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:12]
+ Step 03 Result: NOT EXECUTED
+
+[2026/05/05 14:36:12]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:12]
+ ShMem_SignalSet: ATTENTION !!! The name of signal STATUS_SA2_TX_WORD_3 not found
+
+[2026/05/05 14:36:12]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:12]
+ Step 04: set signal [STATUS_SA2_TX_WORD_3] to [00 00]
+
+[2026/05/05 14:36:12]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:12]
+ Step 04 Result: NOT EXECUTED
+
+[2026/05/05 14:36:12]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:12]
+ ShMem_SignalSet: ATTENTION !!! The name of signal STATUS_SA2_TX_WORD_4 not found
+
+[2026/05/05 14:36:12]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:12]
+ Step 05: set signal [STATUS_SA2_TX_WORD_4] to [22 22]
+
+[2026/05/05 14:36:12]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:12]
+ Step 05 Result: NOT EXECUTED
+
+[2026/05/05 14:36:12]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:12]
+ ShMem_SignalSet: ATTENTION !!! The name of signal STATUS_SA2_TX_TRN_FLAG not found
+
+[2026/05/05 14:36:12]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:12]
+ Step 06: set signal [STATUS_SA2_TX_TRN_FLAG] to [1]
+
+[2026/05/05 14:36:12]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:12]
+ Step 06 Result: NOT EXECUTED
+
+[2026/05/05 14:36:12]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:12]
+ ShMem_SignalSet: ATTENTION !!! The name of signal ACYCF_STATUS_SA2_TX_FLAG not found
+
+[2026/05/05 14:36:12]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:12]
+ Step 07: set signal [ACYCF_STATUS_SA2_TX_FLAG] to [1]
+
+[2026/05/05 14:36:13]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:13]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:13]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:13]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:13]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:13]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:13]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:13]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:13]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:13]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:13]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:13]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:13]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:13]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:13]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:13]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:13]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:13]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:13]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:13]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:13]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:13]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:13]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:13]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:13]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:13]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:13]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:13]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:13]
+ Step 07 Result: NOT EXECUTED
+
+[2026/05/05 14:36:13]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:13]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:13]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:14]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:14]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:14]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+[2026/05/05 14:36:14]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:14]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:14]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:14]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:14]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:14]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:14]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:14]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:14]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:14]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:14]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:14]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:14]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:14]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:14]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:14]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:14]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:14]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:14]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:14]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:14]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:14]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:14]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:14]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:14]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:14]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:14]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:14]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:14]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:15]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:15]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:15]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:15]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:15]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:15]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:15]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:15]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:15]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:15]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:15]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:15]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:15]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:15]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:15]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:15]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:15]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:15]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:15]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:15]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:15]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:15]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:15]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:15]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:15]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:15]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:15]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:15]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:15]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:15]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:15]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:15]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:16]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:16]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:16]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:16]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:16]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:16]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:16]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:16]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:16]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:16]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:16]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:16]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:16]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:16]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:16]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:16]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:16]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:16]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:16]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:16]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:16]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:16]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:16]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:16]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:16]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:16]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:16]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:16]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:16]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:16]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:16]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:16]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:17]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:17]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:17]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:17]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:17]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:17]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:17]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:17]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:17]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:17]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:17]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:17]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:17]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:17]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:17]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:17]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:17]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:17]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:17]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:17]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:17]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:17]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:17]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:17]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:17]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:17]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:17]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:17]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:17]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:17]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:17]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:17]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:18]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:18]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:18]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:18]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:18]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:18]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:18]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:18]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:18]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:18]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:18]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:18]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:18]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:18]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:18]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:18]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:18]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:18]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:18]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:18]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:18]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:18]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:18]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:18]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:18]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:18]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:18]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:18]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:18]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:18]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:18]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:18]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:18]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:19]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:19]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:19]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:19]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:19]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:19]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:19]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:19]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:19]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:19]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:19]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:19]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:19]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:19]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:19]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:19]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:19]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:19]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:19]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:19]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:19]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:19]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:19]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:19]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:19]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:19]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:19]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:19]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:19]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:19]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:19]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:19]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:19]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:20]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:20]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:20]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:20]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:20]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:20]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:20]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:20]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:20]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:20]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:20]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:20]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:20]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:20]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:20]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:20]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:20]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:20]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:20]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:20]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:20]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:20]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:20]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:20]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:20]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:20]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:20]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:20]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:20]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:20]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:20]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:20]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:21]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:21]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:21]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:21]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:21]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:21]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:21]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:21]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:21]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:21]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:21]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:21]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:21]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:21]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:21]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:21]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:21]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:21]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:21]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:21]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:21]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:21]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:21]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:21]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:21]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:21]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:21]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:21]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:21]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:21]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:21]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:21]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:22]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:22]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:22]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:22]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:22]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:22]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:22]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:22]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:22]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:22]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:22]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:22]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:22]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:22]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:22]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:22]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:22]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:22]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:22]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:22]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:22]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:22]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:22]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:22]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:22]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:22]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:22]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:22]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:22]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:22]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:22]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:22]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:23]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:23]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:23]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:23]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:23]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:23]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:23]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:23]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:23]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:23]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:23]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:23]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:23]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:23]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:23]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:23]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:23]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:23]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:23]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:23]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:23]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:23]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:23]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:23]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:23]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:23]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:23]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:23]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:23]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:23]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:23]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:23]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:24]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:24]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:24]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:24]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:24]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:24]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:24]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:24]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:24]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:24]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:24]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:24]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:24]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:24]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:24]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:24]
+ Error on 3910 card: Error in server communication
+
+[2026/05/05 14:36:24]
+ Error on 3910 card: Error in server communication
+

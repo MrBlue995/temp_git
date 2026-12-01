@@ -1,0 +1,432 @@
+[2026/03/25 08:33:41]
+ 
+============================================================
+TEST [T10] Read Open (8 Words) - Step 1, ITERATION 1
+============================================================
+
+[2026/03/25 08:33:41]
+ Step 01: set signal [READ_OPEN_8_FILE_NAME] to [54 45 53 54]
+
+[2026/03/25 08:33:41]
+ Step 02: set signal [READ_OPEN_8_FILE_EXT] to [54 58 54]
+
+[2026/03/25 08:33:41]
+ Step 03: set signal [READ_OPEN_8_DE] to [00]
+
+[2026/03/25 08:33:41]
+ Step 04: set signal [READ_OPEN_8_RO] to [00]
+
+[2026/03/25 08:33:41]
+ Step 05: set signal [READ_OPEN_8_FILE_POINTER] to [00 00 00 00]
+
+[2026/03/25 08:33:41]
+ Step 06: set signal [FILE_READ_OPEN_8_TRN_FLAG] to [1]
+
+TX [File Read Open (8 Words)] : 5445 5354 0000 0000 5458 5400 0000 0000
+[2026/03/25 08:33:41]
+ Step 07: set signal [ACYCF_FILE_READ_OPEN_8_WORDS_FLAG] to [1]
+
+Error on 3910 card: API_ERR_FRAME_INSTR_NOT_IN_RANGE
+
+[2026/03/25 08:39:47]
+ If1553Manager_Thread - ACYCLIC FRAME 1 TRANSMITTED
+
+[2026/03/25 08:39:47]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+[2026/03/25 08:39:47]
+ 
+============================================================
+TEST [T10] Read Open (8 Words) - Step 1, ITERATION 2
+============================================================
+
+[2026/03/25 08:39:47]
+ Step 01: set signal [READ_OPEN_8_FILE_NAME] to [54 45 53 54]
+
+[2026/03/25 08:39:48]
+ Step 02: set signal [READ_OPEN_8_FILE_EXT] to [54 58 54]
+
+[2026/03/25 08:39:48]
+ Step 03: set signal [READ_OPEN_8_DE] to [00]
+
+[2026/03/25 08:39:48]
+ Step 04: set signal [READ_OPEN_8_RO] to [00]
+
+[2026/03/25 08:39:48]
+ Step 05: set signal [READ_OPEN_8_FILE_POINTER] to [00 00 00 00]
+
+[2026/03/25 08:39:48]
+ Step 06: set signal [FILE_READ_OPEN_8_TRN_FLAG] to [1]
+
+TX [File Read Open (8 Words)] : 5445 5354 0000 0000 5458 5400 0000 0000
+[2026/03/25 08:39:48]
+ Step 07: set signal [ACYCF_FILE_READ_OPEN_8_WORDS_FLAG] to [1]
+
+Error on 3910 card: API_ERR_FRAME_INSTR_NOT_IN_RANGE
+
+[2026/03/25 08:39:51]
+ If1553Manager_Thread - ACYCLIC FRAME 1 TRANSMITTED
+
+[2026/03/25 08:39:51]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+[2026/03/25 08:39:51]
+ 
+============================================================
+TEST [T10] Read Open (8 Words) - Step 1, ITERATION 3
+============================================================
+
+[2026/03/25 08:39:51]
+ Step 01: set signal [READ_OPEN_8_FILE_NAME] to [54 45 53 54]
+
+[2026/03/25 08:39:51]
+ Step 02: set signal [READ_OPEN_8_FILE_EXT] to [54 58 54]
+
+[2026/03/25 08:39:51]
+ Step 03: set signal [READ_OPEN_8_DE] to [00]
+
+[2026/03/25 08:39:51]
+ Step 04: set signal [READ_OPEN_8_RO] to [00]
+
+[2026/03/25 08:39:52]
+ Step 05: set signal [READ_OPEN_8_FILE_POINTER] to [00 00 00 00]
+
+[2026/03/25 08:39:52]
+ Step 06: set signal [FILE_READ_OPEN_8_TRN_FLAG] to [1]
+
+[2026/03/25 08:39:52]
+ Step 07: set signal [ACYCF_FILE_READ_OPEN_8_WORDS_FLAG] to [1]
+
+TX [File Read Open (8 Words)] : 5445 5354 0000 0000 5458 5400 0000 0000
+Error on 3910 card: API_ERR_FRAME_INSTR_NOT_IN_RANGE
+
+[2026/03/25 08:39:52]
+ If1553Manager_Thread - ACYCLIC FRAME 1 TRANSMITTED
+
+[2026/03/25 08:39:53]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+[2026/03/25 08:39:53]
+ 
+============================================================
+TEST [T10] Read Open (8 Words) - Step 1, ITERATION 4
+============================================================
+
+[2026/03/25 08:39:53]
+ Step 01: set signal [READ_OPEN_8_FILE_NAME] to [54 45 53 54]
+
+[2026/03/25 08:39:53]
+ Step 02: set signal [READ_OPEN_8_FILE_EXT] to [54 58 54]
+
+[2026/03/25 08:39:53]
+ Step 03: set signal [READ_OPEN_8_DE] to [00]
+
+[2026/03/25 08:39:53]
+ Step 04: set signal [READ_OPEN_8_RO] to [00]
+
+[2026/03/25 08:39:53]
+ Step 05: set signal [READ_OPEN_8_FILE_POINTER] to [00 00 00 00]
+
+[2026/03/25 08:39:53]
+ Step 06: set signal [FILE_READ_OPEN_8_TRN_FLAG] to [1]
+
+TX [File Read Open (8 Words)] : 5445 5354 0000 0000 5458 5400 0000 0000
+[2026/03/25 08:39:54]
+ Step 07: set signal [ACYCF_FILE_READ_OPEN_8_WORDS_FLAG] to [1]
+
+Error on 3910 card: API_ERR_FRAME_INSTR_NOT_IN_RANGE
+
+[2026/03/25 08:39:54]
+ If1553Manager_Thread - ACYCLIC FRAME 1 TRANSMITTED
+
+[2026/03/25 08:39:55]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+[2026/03/25 08:39:55]
+ 
+============================================================
+TEST [T10] Read Open (8 Words) - Step 1, ITERATION 5
+============================================================
+
+[2026/03/25 08:39:55]
+ Step 01: set signal [READ_OPEN_8_FILE_NAME] to [54 45 53 54]
+
+[2026/03/25 08:39:55]
+ Step 02: set signal [READ_OPEN_8_FILE_EXT] to [54 58 54]
+
+[2026/03/25 08:39:55]
+ Step 03: set signal [READ_OPEN_8_DE] to [00]
+
+[2026/03/25 08:39:55]
+ Step 04: set signal [READ_OPEN_8_RO] to [00]
+
+[2026/03/25 08:39:55]
+ Step 05: set signal [READ_OPEN_8_FILE_POINTER] to [00 00 00 00]
+
+[2026/03/25 08:39:55]
+ Step 06: set signal [FILE_READ_OPEN_8_TRN_FLAG] to [1]
+
+TX [File Read Open (8 Words)] : 5445 5354 0000 0000 5458 5400 0000 0000
+[2026/03/25 08:39:55]
+ Step 07: set signal [ACYCF_FILE_READ_OPEN_8_WORDS_FLAG] to [1]
+
+Error on 3910 card: API_ERR_FRAME_INSTR_NOT_IN_RANGE
+
+[2026/03/25 08:39:56]
+ If1553Manager_Thread - ACYCLIC FRAME 1 TRANSMITTED
+
+[2026/03/25 08:39:56]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+[2026/03/25 08:39:57]
+ 
+============================================================
+TEST [T10] Read Open (8 Words) - Step 1, ITERATION 6
+============================================================
+
+[2026/03/25 08:39:57]
+ Step 01: set signal [READ_OPEN_8_FILE_NAME] to [54 45 53 54]
+
+[2026/03/25 08:39:57]
+ Step 02: set signal [READ_OPEN_8_FILE_EXT] to [54 58 54]
+
+[2026/03/25 08:39:57]
+ Step 03: set signal [READ_OPEN_8_DE] to [00]
+
+[2026/03/25 08:39:57]
+ Step 04: set signal [READ_OPEN_8_RO] to [00]
+
+[2026/03/25 08:39:57]
+ Step 05: set signal [READ_OPEN_8_FILE_POINTER] to [00 00 00 00]
+
+[2026/03/25 08:39:57]
+ Step 06: set signal [FILE_READ_OPEN_8_TRN_FLAG] to [1]
+
+[2026/03/25 08:39:57]
+ Step 07: set signal [ACYCF_FILE_READ_OPEN_8_WORDS_FLAG] to [1]
+
+TX [File Read Open (8 Words)] : 5445 5354 0000 0000 5458 5400 0000 0000
+Error on 3910 card: API_ERR_FRAME_INSTR_NOT_IN_RANGE
+
+[2026/03/25 08:39:57]
+ If1553Manager_Thread - ACYCLIC FRAME 1 TRANSMITTED
+
+[2026/03/25 08:39:58]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+[2026/03/25 08:39:58]
+ 
+============================================================
+TEST [T10] Read Open (8 Words) - Step 1, ITERATION 7
+============================================================
+
+[2026/03/25 08:39:58]
+ Step 01: set signal [READ_OPEN_8_FILE_NAME] to [54 45 53 54]
+
+[2026/03/25 08:39:58]
+ Step 02: set signal [READ_OPEN_8_FILE_EXT] to [54 58 54]
+
+[2026/03/25 08:39:59]
+ Step 03: set signal [READ_OPEN_8_DE] to [00]
+
+[2026/03/25 08:39:59]
+ Step 04: set signal [READ_OPEN_8_RO] to [00]
+
+[2026/03/25 08:39:59]
+ Step 05: set signal [READ_OPEN_8_FILE_POINTER] to [00 00 00 00]
+
+[2026/03/25 08:39:59]
+ Step 06: set signal [FILE_READ_OPEN_8_TRN_FLAG] to [1]
+
+TX [File Read Open (8 Words)] : 5445 5354 0000 0000 5458 5400 0000 0000
+[2026/03/25 08:39:59]
+ Step 07: set signal [ACYCF_FILE_READ_OPEN_8_WORDS_FLAG] to [1]
+
+Error on 3910 card: API_ERR_FRAME_INSTR_NOT_IN_RANGE
+
+[2026/03/25 08:39:59]
+ If1553Manager_Thread - ACYCLIC FRAME 1 TRANSMITTED
+
+[2026/03/25 08:40:00]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+[2026/03/25 08:40:00]
+ 
+============================================================
+TEST [T10] Read Open (8 Words) - Step 1, ITERATION 8
+============================================================
+
+[2026/03/25 08:40:00]
+ Step 01: set signal [READ_OPEN_8_FILE_NAME] to [54 45 53 54]
+
+[2026/03/25 08:40:00]
+ Step 02: set signal [READ_OPEN_8_FILE_EXT] to [54 58 54]
+
+[2026/03/25 08:40:00]
+ Step 03: set signal [READ_OPEN_8_DE] to [00]
+
+[2026/03/25 08:40:00]
+ Step 04: set signal [READ_OPEN_8_RO] to [00]
+
+[2026/03/25 08:40:01]
+ Step 05: set signal [READ_OPEN_8_FILE_POINTER] to [00 00 00 00]
+
+[2026/03/25 08:40:01]
+ Step 06: set signal [FILE_READ_OPEN_8_TRN_FLAG] to [1]
+
+[2026/03/25 08:40:01]
+ Step 07: set signal [ACYCF_FILE_READ_OPEN_8_WORDS_FLAG] to [1]
+
+TX [File Read Open (8 Words)] : 5445 5354 0000 0000 5458 5400 0000 0000
+Error on 3910 card: API_ERR_FRAME_INSTR_NOT_IN_RANGE
+
+[2026/03/25 08:40:01]
+ If1553Manager_Thread - ACYCLIC FRAME 1 TRANSMITTED
+
+[2026/03/25 08:40:02]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+[2026/03/25 08:40:02]
+ 
+============================================================
+TEST [T10] Read Open (8 Words) - Step 1, ITERATION 9
+============================================================
+
+[2026/03/25 08:40:02]
+ Step 01: set signal [READ_OPEN_8_FILE_NAME] to [54 45 53 54]
+
+[2026/03/25 08:40:02]
+ Step 02: set signal [READ_OPEN_8_FILE_EXT] to [54 58 54]
+
+[2026/03/25 08:40:02]
+ Step 03: set signal [READ_OPEN_8_DE] to [00]
+
+[2026/03/25 08:40:02]
+ Step 04: set signal [READ_OPEN_8_RO] to [00]
+
+[2026/03/25 08:40:02]
+ Step 05: set signal [READ_OPEN_8_FILE_POINTER] to [00 00 00 00]
+
+[2026/03/25 08:40:02]
+ Step 06: set signal [FILE_READ_OPEN_8_TRN_FLAG] to [1]
+
+TX [File Read Open (8 Words)] : 5445 5354 0000 0000 5458 5400 0000 0000
+[2026/03/25 08:40:03]
+ Step 07: set signal [ACYCF_FILE_READ_OPEN_8_WORDS_FLAG] to [1]
+
+Error on 3910 card: API_ERR_FRAME_INSTR_NOT_IN_RANGE
+
+[2026/03/25 08:40:03]
+ If1553Manager_Thread - ACYCLIC FRAME 1 TRANSMITTED
+
+[2026/03/25 08:40:04]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+[2026/03/25 08:40:04]
+ 
+============================================================
+TEST [T10] Read Open (8 Words) - Step 1, ITERATION 10
+============================================================
+
+[2026/03/25 08:40:04]
+ Step 01: set signal [READ_OPEN_8_FILE_NAME] to [54 45 53 54]
+
+[2026/03/25 08:40:04]
+ Step 02: set signal [READ_OPEN_8_FILE_EXT] to [54 58 54]
+
+[2026/03/25 08:40:04]
+ Step 03: set signal [READ_OPEN_8_DE] to [00]
+
+[2026/03/25 08:40:04]
+ Step 04: set signal [READ_OPEN_8_RO] to [00]
+
+[2026/03/25 08:40:04]
+ Step 05: set signal [READ_OPEN_8_FILE_POINTER] to [00 00 00 00]
+
+[2026/03/25 08:40:04]
+ Step 06: set signal [FILE_READ_OPEN_8_TRN_FLAG] to [1]
+
+TX [File Read Open (8 Words)] : 5445 5354 0000 0000 5458 5400 0000 0000
+[2026/03/25 08:40:04]
+ Step 07: set signal [ACYCF_FILE_READ_OPEN_8_WORDS_FLAG] to [1]
+
+Error on 3910 card: API_ERR_FRAME_INSTR_NOT_IN_RANGE
+
+[2026/03/25 08:40:05]
+ If1553Manager_Thread - ACYCLIC FRAME 1 TRANSMITTED
+
+[2026/03/25 08:40:05]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+[2026/03/25 08:40:08]
+ IF_MIL_STD_1553 BC manager thread terminated
+[2026/03/25 08:40:08]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/03/25 08:43:16]
+ IF_MIL_STD_1553 BC manager thread terminated
+[2026/03/25 08:43:17]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/03/25 08:47:13]
+ IF_MIL_STD_1553 BC manager thread 

@@ -1,0 +1,17 @@
+[2026/02/27 09:07:20]
+ WARNING: no outOfRangeAddress found, out of range values check will be disabled for this execution
+
+[2026/02/27 09:07:20]
+ 
+============================================================
+TEST [T00] Reset SD, ITERATION 1
+============================================================
+
+[2026/02/27 09:07:20]
+ Step 01: set signal [RESET_WORD_BUF] to [00 01]
+
+[2026/02/27 09:07:20]
+ Step 02: set signal [RESET_TRN_FLAG] to [1]
+
+[2026/02/27 09:07:20]
+ Step 03: set signal [ACYCF_RESET_FLAG] to [1]

@@ -1,0 +1,77 @@
+[2026/03/12 09:20:58]
+ 
+****************************************************************
+[2026/03/12 09:20:58]
+ LoadTestScript: ..\ESEMPI_XML\1553\Test\Test_Sequence.xml 
+[2026/03/12 09:20:58]
+ ****************************************************************
+
+[2026/03/12 09:20:58]
+    ATP TESTS     P/N [1234]     S/N [5678]     Operator [LP]
+
+[2026/03/12 09:20:58]
+ 
+Loading XML file [..\ESEMPI_XML\1553\Test\IF_1553.xml]...
+
+[2026/03/12 09:20:58]
+ 
+------------------------------------
+[2026/03/12 09:20:58]
+ Reading IF_ETHERNET configuration...
+[2026/03/12 09:20:58]
+ - Number of sockets: 0
+[2026/03/12 09:20:58]
+ Done!
+[2026/03/12 09:20:58]
+ 
+------------------------------------
+[2026/03/12 09:20:58]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/03/12 09:20:58]
+ - Number of 1553 channels: 1
+[2026/03/12 09:21:02]
+ Done!/n
+[2026/03/12 09:21:02]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/03/12 09:21:02]
+ IF_ETHERNET manager thread started
+[2026/03/12 09:21:02]
+ ERROR MS1553_SetupDiscrete: Init_Module_DISCR failure [No such error -3288
+]
+[2026/03/12 09:21:02]
+ ERROR MS1553_Init: discrete module setup error
+[2026/03/12 09:21:02]
+ IF_MIL_STD_1553 BC manager thread terminated
+[2026/03/12 09:21:10]
+ IF_ETHERNET manager thread terminated
+[2026/03/12 09:21:11]
+ 
+Loading XML file [c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML\Ethernet\IF_Ethernet.xml]...
+
+[2026/03/12 09:21:11]
+ 
+------------------------------------
+[2026/03/12 09:21:11]
+ Reading IF_ETHERNET configuration...
+[2026/03/12 09:21:11]
+ - Number of sockets: 1
+[2026/03/12 09:21:11]
+ Done!
+[2026/03/12 09:21:11]
+ 
+------------------------------------
+[2026/03/12 09:21:11]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/03/12 09:21:11]
+ - Number of 1553 channels: 0
+[2026/03/12 09:21:11]
+ WARNING Xml_LoadIf1553: missing IF_MIL_STD_1553 channels
+[2026/03/12 09:21:11]
+ Done!/n
+[2026/03/12 09:21:16]
+ IF_ETHERNET manager thread started
+[2026/03/12 09:21:42]
+ ERROR Eth_SocketUDP_Open: bind() failed with error 10022
+[2026/03/12 09:21:42]
+ IfEth

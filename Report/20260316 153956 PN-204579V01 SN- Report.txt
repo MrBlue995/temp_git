@@ -1,0 +1,122 @@
+(Date Time: 03-16-2026 15:39:56) 
+****************************************************************
+LoadTestScript: ..\ESEMPI_XML\1553\AIM_Driver_Testing\Test_Sequence.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 03-16-2026 15:39:59) 
+============================================================
+TEST [T10] System Reset - Step 2, ITERATION 1
+============================================================
+
+(Date Time: 03-16-2026 15:40:01) CHECK - SignalName OPERATION_SUCCESS  Expected: [1]  Acquired: [1] Result:  PASS
+(Date Time: 03-16-2026 15:40:01) CHECK - SignalName OPERATION_FAILURE  Expected: [0]  Acquired: [0] Result:  PASS
+(Date Time: 03-16-2026 15:40:01) CHECK - SignalName OPERATION_EXECUTE  Expected: [1]  Acquired: [1] Result:  PASS
+(Date Time: 03-16-2026 15:40:03) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+(Date Time: 03-16-2026 15:40:03) 
+============================================================
+TEST [T10] System Reset - Step 2, ITERATION 2
+============================================================
+
+(Date Time: 03-16-2026 15:40:04) CHECK - SignalName OPERATION_SUCCESS  Expected: [1]  Acquired: [1] Result:  PASS
+(Date Time: 03-16-2026 15:40:04) CHECK - SignalName OPERATION_FAILURE  Expected: [0]  Acquired: [0] Result:  PASS
+(Date Time: 03-16-2026 15:40:04) CHECK - SignalName OPERATION_EXECUTE  Expected: [1]  Acquired: [1] Result:  PASS
+(Date Time: 03-16-2026 15:40:06) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+(Date Time: 03-16-2026 15:40:06) 
+============================================================
+TEST [T10] System Reset - Step 2, ITERATION 3
+============================================================
+
+(Date Time: 03-16-2026 15:40:08) CHECK - SignalName OPERATION_SUCCESS  Expected: [1]  Acquired: [1] Result:  PASS
+(Date Time: 03-16-2026 15:40:08) CHECK - SignalName OPERATION_FAILURE  Expected: [0]  Acquired: [0] Result:  PASS
+(Date Time: 03-16-2026 15:40:08) CHECK - SignalName OPERATION_EXECUTE  Expected: [1]  Acquired: [1] Result:  PASS
+(Date Time: 03-16-2026 15:40:10) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+(Date Time: 03-16-2026 15:40:10) 
+============================================================
+TEST [T10] System Reset - Step 2, ITERATION 4
+============================================================
+
+(Date Time: 03-16-2026 15:40:11) CHECK - SignalName OPERATION_SUCCESS  Expected: [1]  Acquired: [1] Result:  PASS
+(Date Time: 03-16-2026 15:40:11) CHECK - SignalName OPERATION_FAILURE  Expected: [0]  Acquired: [0] Result:  PASS
+(Date Time: 03-16-2026 15:40:12) CHECK - SignalName OPERATION_EXECUTE  Expected: [1]  Acquired: [1] Result:  PASS
+(Date Time: 03-16-2026 15:40:14) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+(Date Time: 03-16-2026 15:40:14) 
+============================================================
+TEST [T10] System Reset - Step 2, ITERATION 5
+============================================================
+
+(Date Time: 03-16-2026 15:40:15) CHECK - SignalName OPERATION_SUCCESS  Expected: [1]  Acquired: [1] Result:  PASS
+(Date Time: 03-16-2026 15:40:15) CHECK - SignalName OPERATION_FAILURE  Expected: [0]  Acquired: [0] Result:  PASS
+(Date Time: 03-16-2026 15:40:15) CHECK - SignalName OPERATION_EXECUTE  Expected: [1]  Acquired: [1] Result:  PASS
+(Date Time: 03-16-2026 15:40:17) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+(Date Time: 03-16-2026 15:40:17) 
+============================================================
+TEST [T10] System Reset - Step 2, ITERATION 6
+============================================================
+
+(Date Time: 03-16-2026 15:40:18) CHECK - SignalName OPERATION_SUCCESS  Expected: [1]  Acquired: [1] Result:  PASS
+(Date Time: 03-16-2026 15:40:19) CHECK - SignalName OPERATION_FAILURE  Expected: [0]  Acquired: [0] Result:  PASS
+(Date Time: 03-16-2026 15:40:19) CHECK - SignalName OPERATION_EXECUTE  Expected: [1]  Acquired: [1] Result:  PASS
+(Date Time: 03-16-2026 15:40:21) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+(Date Time: 03-16-2026 15:40:21) 
+============================================================
+TEST [T10] System Reset - Step 2, ITERATION 7
+============================================================
+
+(Date Time: 03-16-2026 15:40:22) CHECK - SignalName OPERATION_SUCCESS  Expected: [1]  Acquired: [1] Result:  PASS
+(Date Time: 03-16-2026 15:40:22) CHECK - SignalName OPERATION_FAILURE  Expected: [0]  Acquired: [0] Result:  PASS
+(Date Time: 03-16-2026 15:40:22) CHECK - SignalName OPERATION_EXECUTE  Expected: [1]  Acquired: [1] Result:  PASS
+(Date Time: 03-16-2026 15:40:22) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+(Date Time: 03-16-2026 15:40:22) Test execution completed!
+
+
+

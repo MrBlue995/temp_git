@@ -1,0 +1,61 @@
+[2026/03/23 14:47:33]
+ 
+============================================================
+TEST [T11] Device Format 5 Words, ITERATION 1
+============================================================
+
+[2026/03/23 14:47:33]
+ Step 01: set signal [DEVICE_FORMAT_5_DEVICE] to [01]
+
+[2026/03/23 14:47:33]
+ Step 02: set signal [DEVICE_FORMAT_5_LV] to [00]
+
+[2026/03/23 14:47:33]
+ Step 03: set signal [DEVICE_FORMAT_5_KEY_0] to [23 01]
+
+[2026/03/23 14:47:33]
+ Step 04: set signal [DEVICE_FORMAT_5_KEY_1] to [67 45]
+
+[2026/03/23 14:47:33]
+ Step 05: set signal [DEVICE_FORMAT_5_KEY_2] to [01 89]
+
+[2026/03/23 14:47:33]
+ Step 06: set signal [DEVICE_FORMAT_5_KEY_3] to [45 23]
+
+[2026/03/23 14:47:33]
+ Step 07: set signal [DEVICE_FORMAT_5_TRN_FLAG] to [1]
+
+[2026/03/23 14:47:33]
+ Step 08: set signal [ACYCF_FORMAT_5_WORDS_FLAG] to [1]
+
+TX [Device Format (5 Words)] : 0100 2301 6745 0189 4523
+[2026/03/23 14:47:34]
+ If1553Manager_Thread - ACYCLIC FRAME 3 TRANSMITTED
+
+[2026/03/23 14:47:34]
+ Step 09: check signal [OPERATION_SUCCESS] data
+  Expected: [1]
+  Acquired: [1]
+  Tolerance [0]
+
+[2026/03/23 14:47:36]
+ Step 10: check signal [OPERATION_FAILURE] data
+  Expected: [0]
+  Acquired: [0]
+  Tolerance [0]
+
+[2026/03/23 14:47:37]
+ Step 11: check signal [DEVICE_KEY_INVALID] data
+  Expected: [0]
+  Acquired: [0]
+  Tolerance [0]
+
+[2026/03/23 14:47:38]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+

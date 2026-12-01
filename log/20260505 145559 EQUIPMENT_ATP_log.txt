@@ -1,0 +1,64 @@
+[2026/05/05 14:55:59]
+ 
+============================================================
+TEST [T20] Send SA2 5 Words, ITERATION 1
+============================================================
+
+[2026/05/05 14:55:59]
+ Step 01: set signal [STATUS_SA2_TX_WORD_0] to [11 11]
+
+[2026/05/05 14:55:59]
+ Step 02: set signal [STATUS_SA2_TX_WORD_1] to [17 17]
+
+[2026/05/05 14:55:59]
+ Step 03: set signal [STATUS_SA2_TX_WORD_2] to [33 33]
+
+RX [Status_VSM] : 00FF E35F 001C 0F87 0000
+[2026/05/05 14:56:00]
+ Step 04: set signal [STATUS_SA2_TX_WORD_3] to [00 00]
+
+[2026/05/05 14:56:00]
+ Step 05: set signal [STATUS_SA2_TX_WORD_4] to [22 22]
+
+[2026/05/05 14:56:00]
+ Step 06: set signal [STATUS_SA2_TX_TRN_FLAG] to [1]
+
+[2026/05/05 14:56:00]
+ Step 07: set signal [ACYCF_STATUS_SA2_TX_FLAG] to [1]
+
+TX [Status_Tx] : 1111 1717 3333 0000 2222
+[2026/05/05 14:56:00]
+ If1553Manager_Thread - ACYCLIC FRAME 1 TRANSMITTED
+
+RX [Status_VSM] : 00FF E362 001C 0F8A 0000
+[2026/05/05 14:56:01]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+RX [Status_VSM] : 00FF E365 001C 0F8D 0000
+RX [Status_VSM] : 00FF E36B 001C 0F93 0000
+RX [Status_VSM] : 00FF E36E 001C 0F96 0000
+RX [Status_VSM] : 00FF E372 001C 0F9A 0000
+RX [Status_VSM] : 00FF E375 001C 0F9D 0000
+RX [Status_VSM] : 00FF E37B 001C 0FA3 0000
+RX [Status_VSM] : 00FF E37E 001C 0FA6 0000
+RX [Status_VSM] : 00FF E381 001C 0FA9 0000
+RX [Status_VSM] : 00FF E387 001C 0FAF 0000
+RX [Status_VSM] : 00FF E38A 001C 0FB2 0000
+RX [Status_VSM] : 00FF E38D 001C 0FB5 0000
+RX [Status_VSM] : 00FF E393 001C 0FBB 0000
+RX [Status_VSM] : 00FF E396 001C 0FBE 0000
+RX [Status_VSM] : 00FF E39B 001C 0FC3 0000
+RX [Status_VSM] : 00FF E39F 001C 0FC7 0000
+RX [Status_VSM] : 00FF E3A1 001C 0FC9 0000
+RX [Status_VSM] : 00FF E3A7 001C 0FCF 0000
+RX [Status_VSM] : 00FF E3AB 001C 0FD3 0000
+RX [Status_VSM] : 00FF E3AE 001C 0FD6 0000
+RX [Status_VSM] : 00FF E3B3 001C 0FDB 0000
+RX [Status_VSM] : 00FF E3B7 001C 0FDF 0000
+RX [Status_VSM] : 00FF E3BA 001C 0FE2 0000

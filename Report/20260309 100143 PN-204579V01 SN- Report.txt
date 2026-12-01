@@ -1,0 +1,52 @@
+(Date Time: 03-09-2026 10:01:43) 
+****************************************************************
+LoadTestScript: ..\ESEMPI_XML\1553\Test\Test_Sequence.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 03-09-2026 10:02:17) 
+****************************************************************
+LoadTestScript: c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML\1553\Test\Test_Sequence_RESET_FILE_AC.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 03-09-2026 10:02:27) 
+============================================================
+TEST [T10] System Reset - Step 1, ITERATION 1
+============================================================
+
+(Date Time: 03-09-2026 10:02:29) CHECK - SignalName READ_FILE_NAME  Expected: [54 45 53 54 20 20 20 20]  Acquired: [00 00 00 00 00 00 00 00] Result:  FAIL
+(Date Time: 03-09-2026 10:02:29) CHECK - SignalName READ_FILE_EXTENSION  Expected: [54 58 54]  Acquired: [00 00 00] Result:  FAIL
+(Date Time: 03-09-2026 10:02:30) CHECK - SignalName READ_FILE_AC  Expected: [01]  Acquired: [00] Result:  FAIL
+(Date Time: 03-09-2026 10:02:30) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+(Date Time: 03-09-2026 10:02:30) Test execution completed!
+
+
+
+(Date Time: 03-09-2026 10:02:41) 
+============================================================
+TEST [T10] System Reset - Step 1, ITERATION 1
+============================================================
+
+(Date Time: 03-09-2026 10:02:44) CHECK - SignalName READ_FILE_NAME  Expected: [54 45 53 54 20 20 20 20]  Acquired: [54 45 53 54 20 20 20 20] Result:  PASS
+(Date Time: 03-09-2026 10:02:44) CHECK - SignalName READ_FILE_EXTENSION  Expected: [54 58 54]  Acquired: [54 58 54] Result:  PASS
+(Date Time: 03-09-2026 10:02:44) CHECK - SignalName READ_FILE_AC  Expected: [01]  Acquired: [00] Result:  FAIL
+(Date Time: 03-09-2026 10:02:45) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+(Date Time: 03-09-2026 10:02:45) Test execution completed!
+
+
+

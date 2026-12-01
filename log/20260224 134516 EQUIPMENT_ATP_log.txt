@@ -1,0 +1,150 @@
+[2026/02/24 13:45:16]
+ 
+****************************************************************
+[2026/02/24 13:45:16]
+ LoadTestScript: ..\ESEMPI_XML\1553\Test_Sequence_Lisa.xml 
+[2026/02/24 13:45:16]
+ ****************************************************************
+
+[2026/02/24 13:45:16]
+    ATP TESTS     P/N [204579V01]     S/N [123]     Operator [GC]
+
+[2026/02/24 13:45:16]
+ 
+Loading XML file [..\ESEMPI_XML\1553\IF_1553 _Part_2.xml]...
+
+[2026/02/24 13:45:16]
+ 
+------------------------------------
+[2026/02/24 13:45:16]
+ Reading IF_ETHERNET configuration...
+[2026/02/24 13:45:16]
+ - Number of sockets: 0
+[2026/02/24 13:45:16]
+ Done!
+[2026/02/24 13:45:16]
+ 
+------------------------------------
+[2026/02/24 13:45:16]
+ Reading IF_ARINC_429 configuration...
+[2026/02/24 13:45:16]
+ - Number of TX channels: 0
+[2026/02/24 13:45:16]
+ WARNING Xml_LoadIfArinc429: missing IF_ARINC_429 TX channels
+[2026/02/24 13:45:16]
+ - Number of RX channels: 0
+[2026/02/24 13:45:16]
+ WARNING Xml_LoadIfArinc429: missing IF_ARINC_429 RX channels
+[2026/02/24 13:45:16]
+ Done!
+[2026/02/24 13:45:16]
+ 
+------------------------------------
+[2026/02/24 13:45:16]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/02/24 13:45:16]
+ - Number of 1553 channels: 1
+[2026/02/24 13:45:18]
+ Done!/n
+[2026/02/24 13:45:18]
+ 
+--------------------
+WARNING: INTERFACEIDADDRESS not found, application won't be able to toggles interfaces with signals
+--------------------
+
+[2026/02/24 13:45:18]
+ 
+--------------------
+WARNING: OUTRANGEADDRSTART not found, application won't be able to send out of range signals
+--------------------
+
+[2026/02/24 13:45:20]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/02/24 13:45:21]
+ Board status is:
+- Self Test Ok
+- Ram Ok
+- Timers Ok
+- Board READY
+[2026/02/24 13:45:21]
+ Board Id = E
+[2026/02/24 13:45:21]
+ Board correctly configured as Bus Controller concurrent RT(s)
+[2026/02/24 13:45:21]
+ Board revision level: 9.5
+[2026/02/24 13:45:21]
+ 1553 card started
+[2026/02/24 13:58:04]
+ IF_MIL_STD_1553 BC manager thread terminated
+[2026/02/24 13:58:05]
+ 
+Loading XML file [c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML\1553\IF_1553.xml]...
+
+[2026/02/24 13:58:05]
+ 
+------------------------------------
+[2026/02/24 13:58:05]
+ Reading IF_ETHERNET configuration...
+[2026/02/24 13:58:05]
+ - Number of sockets: 0
+[2026/02/24 13:58:05]
+ Done!
+[2026/02/24 13:58:05]
+ 
+------------------------------------
+[2026/02/24 13:58:05]
+ Reading IF_ARINC_429 configuration...
+[2026/02/24 13:58:05]
+ - Number of TX channels: 0
+[2026/02/24 13:58:05]
+ WARNING Xml_LoadIfArinc429: missing IF_ARINC_429 TX channels
+[2026/02/24 13:58:05]
+ - Number of RX channels: 0
+[2026/02/24 13:58:05]
+ WARNING Xml_LoadIfArinc429: missing IF_ARINC_429 RX channels
+[2026/02/24 13:58:05]
+ Done!
+[2026/02/24 13:58:05]
+ 
+------------------------------------
+[2026/02/24 13:58:05]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/02/24 13:58:05]
+ - Number of 1553 channels: 1
+[2026/02/24 13:58:06]
+ Done!/n
+[2026/02/24 13:58:06]
+ 
+--------------------
+WARNING: OUTRANGEADDRSTART not found, application won't be able to send out of range signals
+--------------------
+
+[2026/02/24 13:58:11]
+ 
+****************************************************************
+[2026/02/24 13:58:11]
+ LoadTestScript: c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML\1553\Test\Test_Sequence_Lisa.xml 
+[2026/02/24 13:58:11]
+ ****************************************************************
+
+[2026/02/24 13:58:12]
+    ATP TESTS     P/N [204579V01]     S/N [123]     Operator [GC]
+
+[2026/02/24 13:58:13]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/02/24 13:58:14]
+ Board status is:
+- Self Test Ok
+- Ram Ok
+- Timers Ok
+- Board READY
+[2026/02/24 13:58:14]
+ Board Id = E
+[2026/02/24 13:58:14]
+ Board correctly configured as Bus Controller concurrent RT(s)
+[2026/02/24 13:58:14]
+ Board revision level: 9.5
+[2026/02/24 13:58:14]
+ 1553 card started

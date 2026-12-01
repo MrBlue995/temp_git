@@ -1,0 +1,383 @@
+[2026/02/25 16:55:12]
+ 
+****************************************************************
+[2026/02/25 16:55:12]
+ LoadTestScript: ..\ESEMPI_XML\1553\Test\Test_Sequence.xml 
+[2026/02/25 16:55:12]
+ ****************************************************************
+
+[2026/02/25 16:55:12]
+    ATP TESTS     P/N [204579V01]     S/N [123]     Operator [GC]
+
+[2026/02/25 16:55:12]
+ 
+Loading XML file [..\ESEMPI_XML\1553\Test\IF_1553.xml]...
+
+[2026/02/25 16:55:12]
+ 
+------------------------------------
+[2026/02/25 16:55:12]
+ Reading IF_ETHERNET configuration...
+[2026/02/25 16:55:12]
+ - Number of sockets: 0
+[2026/02/25 16:55:12]
+ Done!
+[2026/02/25 16:55:12]
+ 
+------------------------------------
+[2026/02/25 16:55:12]
+ Reading IF_ARINC_429 configuration...
+[2026/02/25 16:55:12]
+ - Number of TX channels: 0
+[2026/02/25 16:55:12]
+ WARNING Xml_LoadIfArinc429: missing IF_ARINC_429 TX channels
+[2026/02/25 16:55:12]
+ - Number of RX channels: 0
+[2026/02/25 16:55:12]
+ WARNING Xml_LoadIfArinc429: missing IF_ARINC_429 RX channels
+[2026/02/25 16:55:12]
+ Done!
+[2026/02/25 16:55:12]
+ 
+------------------------------------
+[2026/02/25 16:55:12]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/02/25 16:55:12]
+ - Number of 1553 channels: 1
+[2026/02/25 16:55:13]
+ Done!/n
+[2026/02/25 16:55:13]
+ 
+--------------------
+WARNING: INTERFACEIDADDRESS not found, application won't be able to toggles interfaces with signals
+--------------------
+
+[2026/02/25 16:55:13]
+ 
+--------------------
+WARNING: OUTRANGEADDRSTART not found, application won't be able to send out of range signals
+--------------------
+
+[2026/02/25 16:55:13]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/02/25 16:55:15]
+ Board status is:
+- Self Test Ok
+- Ram Ok
+- Timers Ok
+- Board READY
+[2026/02/25 16:55:15]
+ Board Id = E
+[2026/02/25 16:55:15]
+ Board correctly configured as Bus Controller concurrent RT(s)
+[2026/02/25 16:55:15]
+ Board revision level: 9.5
+[2026/02/25 16:55:15]
+ 1553 card started
+RX [Status] in_wa: CC6E 0400 0000 0000 F852 0004 0004 0000 DF00 01E7 6000 01E7 DF00 01E7 8000 01E7 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 278B 007D 1CE1 0000
+SHMEM->GUI | SIG=OPERATION_FAILURE | addr=1 | start=2 | bytes=1 | raw: 00 | value=0 | ctrlId=86 | type=0
+SHMEM->GUI | SIG=OPERATION_SUCCESS | addr=2 | start=3 | bytes=1 | raw: 00 | value=0 | ctrlId=88 | type=0
+SHMEM->GUI | SIG=OPERATION_DATA | addr=3 | start=4 | bytes=1 | raw: 00 | value=0 | ctrlId=90 | type=0
+SHMEM->GUI | SIG=OPERATION_EXECUTE | addr=4 | start=5 | bytes=1 | raw: 00 | value=0 | ctrlId=92 | type=0
+SHMEM->GUI | SIG=DATA_OPERATION | addr=5 | start=6 | bytes=1 | raw: 00 | value=0 | ctrlId=95 | type=2
+SHMEM->GUI | SIG=DEVICE_1_90_FULL | addr=6 | start=7 | bytes=1 | raw: 00 | value=0 | ctrlId=96 | type=0
+SHMEM->GUI | SIG=DEVICE_1_FULL | addr=7 | start=8 | bytes=1 | raw: 00 | value=0 | ctrlId=98 | type=0
+SHMEM->GUI | SIG=DEVICE_1_FORMATTED | addr=8 | start=9 | bytes=1 | raw: 00 | value=0 | ctrlId=100 | type=0
+SHMEM->GUI | SIG=DEVICE_1_INSTALLED | addr=9 | start=10 | bytes=1 | raw: 00 | value=0 | ctrlId=102 | type=0
+SHMEM->GUI | SIG=DEVICE_0_90_FULL | addr=16 | start=17 | bytes=1 | raw: 00 | value=0 | ctrlId=104 | type=0
+SHMEM->GUI | SIG=DEVICE_0_FULL | addr=17 | start=18 | bytes=1 | raw: 00 | value=0 | ctrlId=106 | type=0
+SHMEM->GUI | SIG=DEVICE_0_FORMATTED | addr=18 | start=19 | bytes=1 | raw: 00 | value=0 | ctrlId=108 | type=0
+SHMEM->GUI | SIG=DEVICE_0_INSTALLED | addr=19 | start=20 | bytes=1 | raw: 00 | value=0 | ctrlId=110 | type=0
+SHMEM->GUI | SIG=DEVICE | addr=20 | start=21 | bytes=1 | raw: 00 | value=0 | ctrlId=113 | type=2
+SHMEM->GUI | SIG=DEVICE_DATA | addr=21 | start=22 | bytes=1 | raw: 00 | value=0 | ctrlId=114 | type=0
+SHMEM->GUI | SIG=DEVICE_CLUSTER | addr=22 | start=23 | bytes=1 | raw: 00 | value=0 | ctrlId=116 | type=0
+SHMEM->GUI | SIG=DEVICE_KEY_INVALID | addr=23 | start=24 | bytes=1 | raw: 00 | value=0 | ctrlId=118 | type=0
+SHMEM->GUI | SIG=FILE_FIELD_INVALID | addr=24 | start=25 | bytes=1 | raw: 00 | value=0 | ctrlId=121 | type=0
+SHMEM->GUI | SIG=FILE_SERIAL | addr=25 | start=26 | bytes=1 | raw: 00 | value=0 | ctrlId=124 | type=2
+SHMEM->GUI | SIG=FILE_NAME_INVALID | addr=32 | start=33 | bytes=1 | raw: 00 | value=0 | ctrlId=125 | type=0
+SHMEM->GUI | SIG=FILE_READ_ONLY | addr=33 | start=34 | bytes=1 | raw: 00 | value=0 | ctrlId=127 | type=0
+SHMEM->GUI | SIG=FILE_POSITION | addr=34 | start=35 | bytes=1 | raw: 00 | value=0 | ctrlId=129 | type=0
+SHMEM->GUI | SIG=FILE_EXISTS | addr=35 | start=36 | bytes=1 | raw: 00 | value=0 | ctrlId=131 | type=0
+SHMEM->GUI | SIG=FILE_NON_EXISTENT | addr=36 | start=37 | bytes=1 | raw: 00 | value=0 | ctrlId=133 | type=0
+SHMEM->GUI | SIG=DEVICE_DIR_FULL | addr=37 | start=38 | bytes=1 | raw: 00 | value=0 | ctrlId=135 | type=0
+SHMEM->GUI | SIG=DEVICE_FULL | addr=38 | start=39 | bytes=1 | raw: 00 | value=0 | ctrlId=137 | type=0
+SHMEM->GUI | SIG=DEVICE_SYSTEM | addr=39 | start=40 | bytes=1 | raw: 00 | value=0 | ctrlId=139 | type=0
+SHMEM->GUI | SIG=DEVICE_NON_EXISTENT | addr=40 | start=41 | bytes=1 | raw: 00 | value=0 | ctrlId=141 | type=0
+SHMEM->GUI | SIG=DEVICE_1_USER_AREA | addr=41 | start=42 | bytes=1 | raw: 00 | value=0 | ctrlId=143 | type=0
+SHMEM->GUI | SIG=DEVICE_1_DIR | addr=48 | start=49 | bytes=1 | raw: 00 | value=0 | ctrlId=145 | type=0
+SHMEM->GUI | SIG=DEVICE_1_FAT2FAULT | addr=49 | start=50 | bytes=1 | raw: 00 | value=0 | ctrlId=147 | type=0
+SHMEM->GUI | SIG=DEVICE_1_FAT1FAULT | addr=50 | start=51 | bytes=1 | raw: 00 | value=0 | ctrlId=149 | type=0
+SHMEM->GUI | SIG=DEVICE_1_BOOTFAULT | addr=51 | start=52 | bytes=1 | raw: 00 | value=0 | ctrlId=151 | type=0
+SHMEM->GUI | SIG=DEVICE_1_PARTITIONFAULT | addr=52 | start=53 | bytes=1 | raw: 00 | value=0 | ctrlId=153 | type=0
+SHMEM->GUI | SIG=DEVICE_0_USER_AREA | addr=53 | start=54 | bytes=1 | raw: 00 | value=0 | ctrlId=156 | type=0
+SHMEM->GUI | SIG=DEVICE_0_DIR | addr=54 | start=55 | bytes=1 | raw: 00 | value=0 | ctrlId=158 | type=0
+SHMEM->GUI | SIG=DEVICE_0_FAT2FAULT | addr=55 | start=56 | bytes=1 | raw: 00 | value=0 | ctrlId=160 | type=0
+SHMEM->GUI | SIG=DEVICE_0_FAT1FAULT | addr=56 | start=57 | bytes=1 | raw: 00 | value=0 | ctrlId=162 | type=0
+SHMEM->GUI | SIG=DEVICE_0_BOOTFAULT | addr=57 | start=58 | bytes=1 | raw: 00 | value=0 | ctrlId=164 | type=0
+SHMEM->GUI | SIG=DEVICE_0_PARTITIONFAULT | addr=64 | start=65 | bytes=1 | raw: 00 | value=0 | ctrlId=166 | type=0
+SHMEM->GUI | SIG=TEST_DEV1_FAULT | addr=65 | start=66 | bytes=1 | raw: 00 | value=0 | ctrlId=28 | type=0
+SHMEM->GUI | SIG=TEST_DEV0_FAULT | addr=66 | start=67 | bytes=1 | raw: 00 | value=0 | ctrlId=30 | type=0
+SHMEM->GUI | SIG=TEST_1553_FAULT | addr=67 | start=68 | bytes=1 | raw: 00 | value=0 | ctrlId=32 | type=0
+SHMEM->GUI | SIG=TEST_FILESYSTEM_FAULT | addr=68 | start=69 | bytes=1 | raw: 00 | value=0 | ctrlId=34 | type=0
+SHMEM->GUI | SIG=TEST_RTSHAREDMEM_FAULT | addr=69 | start=70 | bytes=1 | raw: 00 | value=0 | ctrlId=36 | type=0
+SHMEM->GUI | SIG=TEST_NOVRAM_FAULT | addr=70 | start=71 | bytes=1 | raw: 00 | value=0 | ctrlId=38 | type=0
+SHMEM->GUI | SIG=TEST_RAM_FAULT | addr=71 | start=72 | bytes=1 | raw: 00 | value=0 | ctrlId=40 | type=0
+SHMEM->GUI | SIG=TEST_FLASH_FAULT | addr=72 | start=73 | bytes=1 | raw: 00 | value=0 | ctrlId=42 | type=0
+SHMEM->GUI | SIG=TIMEOUT_DEV1 | addr=73 | start=74 | bytes=1 | raw: 00 | value=0 | ctrlId=44 | type=0
+SHMEM->GUI | SIG=TIMEOUT_DEV0 | addr=80 | start=81 | bytes=1 | raw: 00 | value=0 | ctrlId=46 | type=0
+SHMEM->GUI | SIG=NOVRAM_POWERON_FAULT | addr=81 | start=82 | bytes=1 | raw: 00 | value=0 | ctrlId=48 | type=0
+SHMEM->GUI | SIG=RESET_INTERRUPT | addr=82 | start=83 | bytes=1 | raw: 00 | value=0 | ctrlId=50 | type=0
+SHMEM->GUI | SIG=POWER_LOSS | addr=83 | start=84 | bytes=1 | raw: 00 | value=0 | ctrlId=52 | type=0
+SHMEM->GUI | SIG=DOOR_OPEN | addr=84 | start=85 | bytes=1 | raw: 00 | value=0 | ctrlId=54 | type=0
+SHMEM->GUI | SIG=RESET_SYS_WATCHDOG | addr=85 | start=86 | bytes=1 | raw: 00 | value=0 | ctrlId=56 | type=0
+SHMEM->GUI | SIG=RESET_SYS_POWERON | addr=86 | start=87 | bytes=1 | raw: 00 | value=0 | ctrlId=58 | type=0
+SHMEM->GUI | SIG=SSD_OPERATION_FAILURE | addr=87 | start=88 | bytes=1 | raw: 00 | value=0 | ctrlId=185 | type=0
+SHMEM->GUI | SIG=SSD_OPERATION_SUCCESS | addr=88 | start=89 | bytes=1 | raw: 00 | value=0 | ctrlId=187 | type=0
+SHMEM->GUI | SIG=SSD_OPERATION_DATA | addr=89 | start=90 | bytes=1 | raw: 00 | value=0 | ctrlId=189 | type=0
+SHMEM->GUI | SIG=SSD_OPERATION_EXECUTE | addr=96 | start=97 | bytes=1 | raw: 00 | value=0 | ctrlId=191 | type=0
+SHMEM->GUI | SIG=SSD_OPERATION | addr=97 | start=98 | bytes=1 | raw: 00 | value=0 | ctrlId=229 | type=2
+SHMEM->GUI | SIG=OPERATION_ON_PARTITION | addr=98 | start=99 | bytes=1 | raw: 00 | value=0 | ctrlId=194 | type=2
+SHMEM->GUI | SIG=SSD_PART3_FORMATTED | addr=99 | start=100 | bytes=1 | raw: 00 | value=0 | ctrlId=195 | type=0
+SHMEM->GUI | SIG=SSD_PART2_FORMATTED | addr=100 | start=101 | bytes=1 | raw: 00 | value=0 | ctrlId=197 | type=0
+SHMEM->GUI | SIG=SSD_PART1_FORMATTED | addr=101 | start=102 | bytes=1 | raw: 00 | value=0 | ctrlId=199 | type=0
+SHMEM->GUI | SIG=SSD_PART0_FORMATTED | addr=102 | start=103 | bytes=1 | raw: 00 | value=0 | ctrlId=201 | type=0
+SHMEM->GUI | SIG=SSD_INSTALLED | addr=103 | start=104 | bytes=1 | raw: 00 | value=0 | ctrlId=203 | type=0
+SHMEM->GUI | SIG=DASSMD3_VALID | addr=104 | start=105 | bytes=1 | raw: 00 | value=0 | ctrlId=205 | type=0
+SHMEM->GUI | SIG=DASSMD2_VALID | addr=105 | start=106 | bytes=1 | raw: 00 | value=0 | ctrlId=207 | type=0
+SHMEM->GUI | SIG=DASSMD1_VALID | addr=112 | start=113 | bytes=1 | raw: 00 | value=0 | ctrlId=209 | type=0
+SHMEM->GUI | SIG=TRANSFER_MODE | addr=113 | start=114 | bytes=1 | raw: 00 | value=0 | ctrlId=211 | type=0
+SHMEM->GUI | SIG=TRANSFER_ON_PARTITION | addr=114 | start=115 | bytes=1 | raw: 00 | value=0 | ctrlId=214 | type=2
+SHMEM->GUI | SIG=INVALID_SSD | addr=115 | start=116 | bytes=1 | raw: 00 | value=0 | ctrlId=215 | type=0
+SHMEM->GUI | SIG=SSD_PART_NON_EXISTENT | addr=116 | start=117 | bytes=1 | raw: 00 | value=0 | ctrlId=218 | type=0
+SHMEM->GUI | SIG=SSD_PART3_FULL | addr=117 | start=118 | bytes=1 | raw: 00 | value=0 | ctrlId=220 | type=0
+SHMEM->GUI | SIG=SSD_PART2_FULL | addr=118 | start=119 | bytes=1 | raw: 00 | value=0 | ctrlId=222 | type=0
+SHMEM->GUI | SIG=SSD_PART1_FULL | addr=119 | start=120 | bytes=1 | raw: 00 | value=0 | ctrlId=224 | type=0
+SHMEM->GUI | SIG=SSD_PART0_FULL | addr=120 | start=121 | bytes=1 | raw: 00 | value=0 | ctrlId=226 | type=0
+SHMEM->GUI | SIG=USB_UPLOAD | addr=121 | start=122 | bytes=1 | raw: 00 | value=0 | ctrlId=230 | type=0
+SHMEM->GUI | SIG=USB_DOWNLOAD | addr=128 | start=129 | bytes=1 | raw: 00 | value=0 | ctrlId=232 | type=0
+SHMEM->GUI | SIG=USB_EMPTY | addr=129 | start=130 | bytes=1 | raw: 00 | value=0 | ctrlId=234 | type=0
+SHMEM->GUI | SIG=TEST_ETH_PING | addr=130 | start=131 | bytes=1 | raw: 00 | value=0 | ctrlId=61 | type=0
+SHMEM->GUI | SIG=TEST_USB_INT | addr=131 | start=132 | bytes=1 | raw: 00 | value=0 | ctrlId=63 | type=0
+SHMEM->GUI | SIG=TEST_ETH_LINK | addr=132 | start=133 | bytes=1 | raw: 00 | value=0 | ctrlId=65 | type=0
+SHMEM->GUI | SIG=TEST_SSD_DEVICE | addr=133 | start=134 | bytes=1 | raw: 00 | value=0 | ctrlId=67 | type=0
+SHMEM->GUI | SIG=TEST_XUARTPS | addr=134 | start=135 | bytes=1 | raw: 00 | value=0 | ctrlId=69 | type=0
+SHMEM->GUI | SIG=TEST_AXI_UART | addr=135 | start=136 | bytes=1 | raw: 00 | value=0 | ctrlId=71 | type=0
+SHMEM->GUI | SIG=TEST_SSD_INT | addr=146 | start=147 | bytes=1 | raw: 00 | value=0 | ctrlId=73 | type=0
+SHMEM->GUI | SIG=TEST_USB_PART | addr=147 | start=148 | bytes=1 | raw: 00 | value=0 | ctrlId=75 | type=0
+SHMEM->GUI | SIG=TEST_PART3_FAULT | addr=136 | start=137 | bytes=1 | raw: 00 | value=0 | ctrlId=77 | type=0
+SHMEM->GUI | SIG=TEST_PART2_FAULT | addr=137 | start=138 | bytes=1 | raw: 00 | value=0 | ctrlId=79 | type=0
+SHMEM->GUI | SIG=TEST_PART1_FAULT | addr=144 | start=145 | bytes=1 | raw: 00 | value=0 | ctrlId=81 | type=0
+SHMEM->GUI | SIG=TEST_PART0_FAULT | addr=145 | start=146 | bytes=1 | raw: 00 | value=0 | ctrlId=83 | type=0
+SHMEM->GUI | SIG=RTBC_DEVICE0_CAPACITY | addr=256 | start=257 | bytes=4 | raw: 00 DF E7 01 | value=31973120 | ctrlId=168 | type=1
+SHMEM->GUI | SIG=RTBC_DEVICE0_FREE | addr=272 | start=273 | bytes=4 | raw: 00 60 E7 01 | value=31940608 | ctrlId=170 | type=1
+SHMEM->GUI | SIG=RTBC_DEVICE1_CAPACITY | addr=288 | start=289 | bytes=4 | raw: 00 DF E7 01 | value=31973120 | ctrlId=172 | type=1
+SHMEM->GUI | SIG=RTBC_DEVICE1_FREE | addr=304 | start=305 | bytes=4 | raw: 00 80 E7 01 | value=31948800 | ctrlId=174 | type=1
+SHMEM->GUI | SIG=RTBC_DEVICE0_CAPACITY_UNFORMATTED | addr=320 | start=321 | bytes=4 | raw: 00 00 00 00 | value=0 | ctrlId=176 | type=1
+SHMEM->GUI | SIG=RTBC_DEVICE1_CAPACITY_UNFORMATTED | addr=336 | start=337 | bytes=4 | raw: 00 00 00 00 | value=0 | ctrlId=178 | type=1
+SHMEM->GUI | SIG=RTBC_ELAPSED_TIME_TOT | addr=352 | start=353 | bytes=4 | raw: 8B 27 7D 00 | value=8202123 | ctrlId=180 | type=1
+SHMEM->GUI | SIG=RTBC_ELAPSED_TIME_SESS | addr=368 | start=369 | bytes=4 | raw: E1 1C 00 00 | value=7393 | ctrlId=182 | type=1
+RX [Status] in_wa: CC6E 0400 0000 0000 F852 0004 0004 0000 DF00 01E7 6000 01E7 DF00 01E7 8000 01E7 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 28F1 007D 1E47 0000
+SHMEM->GUI | SIG=OPERATION_FAILURE | addr=1 | start=2 | bytes=1 | raw: 00 | value=0 | ctrlId=86 | type=0
+SHMEM->GUI | SIG=OPERATION_SUCCESS | addr=2 | start=3 | bytes=1 | raw: 00 | value=0 | ctrlId=88 | type=0
+SHMEM->GUI | SIG=OPERATION_DATA | addr=3 | start=4 | bytes=1 | raw: 00 | value=0 | ctrlId=90 | type=0
+SHMEM->GUI | SIG=OPERATION_EXECUTE | addr=4 | start=5 | bytes=1 | raw: 00 | value=0 | ctrlId=92 | type=0
+SHMEM->GUI | SIG=DATA_OPERATION | addr=5 | start=6 | bytes=1 | raw: 00 | value=0 | ctrlId=95 | type=2
+SHMEM->GUI | SIG=DEVICE_1_90_FULL | addr=6 | start=7 | bytes=1 | raw: 00 | value=0 | ctrlId=96 | type=0
+SHMEM->GUI | SIG=DEVICE_1_FULL | addr=7 | start=8 | bytes=1 | raw: 00 | value=0 | ctrlId=98 | type=0
+SHMEM->GUI | SIG=DEVICE_1_FORMATTED | addr=8 | start=9 | bytes=1 | raw: 00 | value=0 | ctrlId=100 | type=0
+SHMEM->GUI | SIG=DEVICE_1_INSTALLED | addr=9 | start=10 | bytes=1 | raw: 00 | value=0 | ctrlId=102 | type=0
+SHMEM->GUI | SIG=DEVICE_0_90_FULL | addr=16 | start=17 | bytes=1 | raw: 00 | value=0 | ctrlId=104 | type=0
+SHMEM->GUI | SIG=DEVICE_0_FULL | addr=17 | start=18 | bytes=1 | raw: 00 | value=0 | ctrlId=106 | type=0
+SHMEM->GUI | SIG=DEVICE_0_FORMATTED | addr=18 | start=19 | bytes=1 | raw: 00 | value=0 | ctrlId=108 | type=0
+SHMEM->GUI | SIG=DEVICE_0_INSTALLED | addr=19 | start=20 | bytes=1 | raw: 00 | value=0 | ctrlId=110 | type=0
+SHMEM->GUI | SIG=DEVICE | addr=20 | start=21 | bytes=1 | raw: 00 | value=0 | ctrlId=113 | type=2
+SHMEM->GUI | SIG=DEVICE_DATA | addr=21 | start=22 | bytes=1 | raw: 00 | value=0 | ctrlId=114 | type=0
+SHMEM->GUI | SIG=DEVICE_CLUSTER | addr=22 | start=23 | bytes=1 | raw: 00 | value=0 | ctrlId=116 | type=0
+SHMEM->GUI | SIG=DEVICE_KEY_INVALID | addr=23 | start=24 | bytes=1 | raw: 00 | value=0 | ctrlId=118 | type=0
+SHMEM->GUI | SIG=FILE_FIELD_INVALID | addr=24 | start=25 | bytes=1 | raw: 00 | value=0 | ctrlId=121 | type=0
+SHMEM->GUI | SIG=FILE_SERIAL | addr=25 | start=26 | bytes=1 | raw: 00 | value=0 | ctrlId=124 | type=2
+SHMEM->GUI | SIG=FILE_NAME_INVALID | addr=32 | start=33 | bytes=1 | raw: 00 | value=0 | ctrlId=125 | type=0
+SHMEM->GUI | SIG=FILE_READ_ONLY | addr=33 | start=34 | bytes=1 | raw: 00 | value=0 | ctrlId=127 | type=0
+SHMEM->GUI | SIG=FILE_POSITION | addr=34 | start=35 | bytes=1 | raw: 00 | value=0 | ctrlId=129 | type=0
+SHMEM->GUI | SIG=FILE_EXISTS | addr=35 | start=36 | bytes=1 | raw: 00 | value=0 | ctrlId=131 | type=0
+SHMEM->GUI | SIG=FILE_NON_EXISTENT | addr=36 | start=37 | bytes=1 | raw: 00 | value=0 | ctrlId=133 | type=0
+SHMEM->GUI | SIG=DEVICE_DIR_FULL | addr=37 | start=38 | bytes=1 | raw: 00 | value=0 | ctrlId=135 | type=0
+SHMEM->GUI | SIG=DEVICE_FULL | addr=38 | start=39 | bytes=1 | raw: 00 | value=0 | ctrlId=137 | type=0
+SHMEM->GUI | SIG=DEVICE_SYSTEM | addr=39 | start=40 | bytes=1 | raw: 00 | value=0 | ctrlId=139 | type=0
+SHMEM->GUI | SIG=DEVICE_NON_EXISTENT | addr=40 | start=41 | bytes=1 | raw: 00 | value=0 | ctrlId=141 | type=0
+SHMEM->GUI | SIG=DEVICE_1_USER_AREA | addr=41 | start=42 | bytes=1 | raw: 00 | value=0 | ctrlId=143 | type=0
+SHMEM->GUI | SIG=DEVICE_1_DIR | addr=48 | start=49 | bytes=1 | raw: 00 | value=0 | ctrlId=145 | type=0
+SHMEM->GUI | SIG=DEVICE_1_FAT2FAULT | addr=49 | start=50 | bytes=1 | raw: 00 | value=0 | ctrlId=147 | type=0
+SHMEM->GUI | SIG=DEVICE_1_FAT1FAULT | addr=50 | start=51 | bytes=1 | raw: 00 | value=0 | ctrlId=149 | type=0
+SHMEM->GUI | SIG=DEVICE_1_BOOTFAULT | addr=51 | start=52 | bytes=1 | raw: 00 | value=0 | ctrlId=151 | type=0
+SHMEM->GUI | SIG=DEVICE_1_PARTITIONFAULT | addr=52 | start=53 | bytes=1 | raw: 00 | value=0 | ctrlId=153 | type=0
+SHMEM->GUI | SIG=DEVICE_0_USER_AREA | addr=53 | start=54 | bytes=1 | raw: 00 | value=0 | ctrlId=156 | type=0
+SHMEM->GUI | SIG=DEVICE_0_DIR | addr=54 | start=55 | bytes=1 | raw: 00 | value=0 | ctrlId=158 | type=0
+SHMEM->GUI | SIG=DEVICE_0_FAT2FAULT | addr=55 | start=56 | bytes=1 | raw: 00 | value=0 | ctrlId=160 | type=0
+SHMEM->GUI | SIG=DEVICE_0_FAT1FAULT | addr=56 | start=57 | bytes=1 | raw: 00 | value=0 | ctrlId=162 | type=0
+SHMEM->GUI | SIG=DEVICE_0_BOOTFAULT | addr=57 | start=58 | bytes=1 | raw: 00 | value=0 | ctrlId=164 | type=0
+SHMEM->GUI | SIG=DEVICE_0_PARTITIONFAULT | addr=64 | start=65 | bytes=1 | raw: 00 | value=0 | ctrlId=166 | type=0
+SHMEM->GUI | SIG=TEST_DEV1_FAULT | addr=65 | start=66 | bytes=1 | raw: 00 | value=0 | ctrlId=28 | type=0
+SHMEM->GUI | SIG=TEST_DEV0_FAULT | addr=66 | start=67 | bytes=1 | raw: 00 | value=0 | ctrlId=30 | type=0
+SHMEM->GUI | SIG=TEST_1553_FAULT | addr=67 | start=68 | bytes=1 | raw: 00 | value=0 | ctrlId=32 | type=0
+SHMEM->GUI | SIG=TEST_FILESYSTEM_FAULT | addr=68 | start=69 | bytes=1 | raw: 00 | value=0 | ctrlId=34 | type=0
+SHMEM->GUI | SIG=TEST_RTSHAREDMEM_FAULT | addr=69 | start=70 | bytes=1 | raw: 00 | value=0 | ctrlId=36 | type=0
+SHMEM->GUI | SIG=TEST_NOVRAM_FAULT | addr=70 | start=71 | bytes=1 | raw: 00 | value=0 | ctrlId=38 | type=0
+SHMEM->GUI | SIG=TEST_RAM_FAULT | addr=71 | start=72 | bytes=1 | raw: 00 | value=0 | ctrlId=40 | type=0
+SHMEM->GUI | SIG=TEST_FLASH_FAULT | addr=72 | start=73 | bytes=1 | raw: 00 | value=0 | ctrlId=42 | type=0
+SHMEM->GUI | SIG=TIMEOUT_DEV1 | addr=73 | start=74 | bytes=1 | raw: 00 | value=0 | ctrlId=44 | type=0
+SHMEM->GUI | SIG=TIMEOUT_DEV0 | addr=80 | start=81 | bytes=1 | raw: 00 | value=0 | ctrlId=46 | type=0
+SHMEM->GUI | SIG=NOVRAM_POWERON_FAULT | addr=81 | start=82 | bytes=1 | raw: 00 | value=0 | ctrlId=48 | type=0
+SHMEM->GUI | SIG=RESET_INTERRUPT | addr=82 | start=83 | bytes=1 | raw: 00 | value=0 | ctrlId=50 | type=0
+SHMEM->GUI | SIG=POWER_LOSS | addr=83 | start=84 | bytes=1 | raw: 00 | value=0 | ctrlId=52 | type=0
+SHMEM->GUI | SIG=DOOR_OPEN | addr=84 | start=85 | bytes=1 | raw: 00 | value=0 | ctrlId=54 | type=0
+SHMEM->GUI | SIG=RESET_SYS_WATCHDOG | addr=85 | start=86 | bytes=1 | raw: 00 | value=0 | ctrlId=56 | type=0
+SHMEM->GUI | SIG=RESET_SYS_POWERON | addr=86 | start=87 | bytes=1 | raw: 00 | value=0 | ctrlId=58 | type=0
+SHMEM->GUI | SIG=SSD_OPERATION_FAILURE | addr=87 | start=88 | bytes=1 | raw: 00 | value=0 | ctrlId=185 | type=0
+SHMEM->GUI | SIG=SSD_OPERATION_SUCCESS | addr=88 | start=89 | bytes=1 | raw: 00 | value=0 | ctrlId=187 | type=0
+SHMEM->GUI | SIG=SSD_OPERATION_DATA | addr=89 | start=90 | bytes=1 | raw: 00 | value=0 | ctrlId=189 | type=0
+SHMEM->GUI | SIG=SSD_OPERATION_EXECUTE | addr=96 | start=97 | bytes=1 | raw: 00 | value=0 | ctrlId=191 | type=0
+SHMEM->GUI | SIG=SSD_OPERATION | addr=97 | start=98 | bytes=1 | raw: 00 | value=0 | ctrlId=229 | type=2
+SHMEM->GUI | SIG=OPERATION_ON_PARTITION | addr=98 | start=99 | bytes=1 | raw: 00 | value=0 | ctrlId=194 | type=2
+SHMEM->GUI | SIG=SSD_PART3_FORMATTED | addr=99 | start=100 | bytes=1 | raw: 00 | value=0 | ctrlId=195 | type=0
+SHMEM->GUI | SIG=SSD_PART2_FORMATTED | addr=100 | start=101 | bytes=1 | raw: 00 | value=0 | ctrlId=197 | type=0
+SHMEM->GUI | SIG=SSD_PART1_FORMATTED | addr=101 | start=102 | bytes=1 | raw: 00 | value=0 | ctrlId=199 | type=0
+SHMEM->GUI | SIG=SSD_PART0_FORMATTED | addr=102 | start=103 | bytes=1 | raw: 00 | value=0 | ctrlId=201 | type=0
+SHMEM->GUI | SIG=SSD_INSTALLED | addr=103 | start=104 | bytes=1 | raw: 00 | value=0 | ctrlId=203 | type=0
+SHMEM->GUI | SIG=DASSMD3_VALID | addr=104 | start=105 | bytes=1 | raw: 00 | value=0 | ctrlId=205 | type=0
+SHMEM->GUI | SIG=DASSMD2_VALID | addr=105 | start=106 | bytes=1 | raw: 00 | value=0 | ctrlId=207 | type=0
+SHMEM->GUI | SIG=DASSMD1_VALID | addr=112 | start=113 | bytes=1 | raw: 00 | value=0 | ctrlId=209 | type=0
+SHMEM->GUI | SIG=TRANSFER_MODE | addr=113 | start=114 | bytes=1 | raw: 00 | value=0 | ctrlId=211 | type=0
+SHMEM->GUI | SIG=TRANSFER_ON_PARTITION | addr=114 | start=115 | bytes=1 | raw: 00 | value=0 | ctrlId=214 | type=2
+SHMEM->GUI | SIG=INVALID_SSD | addr=115 | start=116 | bytes=1 | raw: 00 | value=0 | ctrlId=215 | type=0
+SHMEM->GUI | SIG=SSD_PART_NON_EXISTENT | addr=116 | start=117 | bytes=1 | raw: 00 | value=0 | ctrlId=218 | type=0
+SHMEM->GUI | SIG=SSD_PART3_FULL | addr=117 | start=118 | bytes=1 | raw: 00 | value=0 | ctrlId=220 | type=0
+SHMEM->GUI | SIG=SSD_PART2_FULL | addr=118 | start=119 | bytes=1 | raw: 00 | value=0 | ctrlId=222 | type=0
+SHMEM->GUI | SIG=SSD_PART1_FULL | addr=119 | start=120 | bytes=1 | raw: 00 | value=0 | ctrlId=224 | type=0
+SHMEM->GUI | SIG=SSD_PART0_FULL | addr=120 | start=121 | bytes=1 | raw: 00 | value=0 | ctrlId=226 | type=0
+SHMEM->GUI | SIG=USB_UPLOAD | addr=121 | start=122 | bytes=1 | raw: 00 | value=0 | ctrlId=230 | type=0
+SHMEM->GUI | SIG=USB_DOWNLOAD | addr=128 | start=129 | bytes=1 | raw: 00 | value=0 | ctrlId=232 | type=0
+SHMEM->GUI | SIG=USB_EMPTY | addr=129 | start=130 | bytes=1 | raw: 00 | value=0 | ctrlId=234 | type=0
+SHMEM->GUI | SIG=TEST_ETH_PING | addr=130 | start=131 | bytes=1 | raw: 00 | value=0 | ctrlId=61 | type=0
+SHMEM->GUI | SIG=TEST_USB_INT | addr=131 | start=132 | bytes=1 | raw: 00 | value=0 | ctrlId=63 | type=0
+SHMEM->GUI | SIG=TEST_ETH_LINK | addr=132 | start=133 | bytes=1 | raw: 00 | value=0 | ctrlId=65 | type=0
+SHMEM->GUI | SIG=TEST_SSD_DEVICE | addr=133 | start=134 | bytes=1 | raw: 00 | value=0 | ctrlId=67 | type=0
+SHMEM->GUI | SIG=TEST_XUARTPS | addr=134 | start=135 | bytes=1 | raw: 00 | value=0 | ctrlId=69 | type=0
+SHMEM->GUI | SIG=TEST_AXI_UART | addr=135 | start=136 | bytes=1 | raw: 00 | value=0 | ctrlId=71 | type=0
+SHMEM->GUI | SIG=TEST_SSD_INT | addr=146 | start=147 | bytes=1 | raw: 00 | value=0 | ctrlId=73 | type=0
+SHMEM->GUI | SIG=TEST_USB_PART | addr=147 | start=148 | bytes=1 | raw: 00 | value=0 | ctrlId=75 | type=0
+SHMEM->GUI | SIG=TEST_PART3_FAULT | addr=136 | start=137 | bytes=1 | raw: 00 | value=0 | ctrlId=77 | type=0
+SHMEM->GUI | SIG=TEST_PART2_FAULT | addr=137 | start=138 | bytes=1 | raw: 00 | value=0 | ctrlId=79 | type=0
+SHMEM->GUI | SIG=TEST_PART1_FAULT | addr=144 | start=145 | bytes=1 | raw: 00 | value=0 | ctrlId=81 | type=0
+SHMEM->GUI | SIG=TEST_PART0_FAULT | addr=145 | start=146 | bytes=1 | raw: 00 | value=0 | ctrlId=83 | type=0
+SHMEM->GUI | SIG=RTBC_DEVICE0_CAPACITY | addr=256 | start=257 | bytes=4 | raw: 00 DF E7 01 | value=31973120 | ctrlId=168 | type=1
+SHMEM->GUI | SIG=RTBC_DEVICE0_FREE | addr=272 | start=273 | bytes=4 | raw: 00 60 E7 01 | value=31940608 | ctrlId=170 | type=1
+SHMEM->GUI | SIG=RTBC_DEVICE1_CAPACITY | addr=288 | start=289 | bytes=4 | raw: 00 DF E7 01 | value=31973120 | ctrlId=172 | type=1
+SHMEM->GUI | SIG=RTBC_DEVICE1_FREE | addr=304 | start=305 | bytes=4 | raw: 00 80 E7 01 | value=31948800 | ctrlId=174 | type=1
+SHMEM->GUI | SIG=RTBC_DEVICE0_CAPACITY_UNFORMATTED | addr=320 | start=321 | bytes=4 | raw: 00 00 00 00 | value=0 | ctrlId=176 | type=1
+SHMEM->GUI | SIG=RTBC_DEVICE1_CAPACITY_UNFORMATTED | addr=336 | start=337 | bytes=4 | raw: 00 00 00 00 | value=0 | ctrlId=178 | type=1
+SHMEM->GUI | SIG=RTBC_ELAPSED_TIME_TOT | addr=352 | start=353 | bytes=4 | raw: F1 28 7D 00 | value=8202481 | ctrlId=180 | type=1
+SHMEM->GUI | SIG=RTBC_ELAPSED_TIME_SESS | addr=368 | start=369 | bytes=4 | raw: 47 1E 00 00 | value=7751 | ctrlId=182 | type=1
+RX [Status] in_wa: CC6E 0400 0000 0000 F852 0004 0004 0000 DF00 01E7 6000 01E7 DF00 01E7 8000 01E7 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 28F2 007D 1E48 0000
+SHMEM->GUI | SIG=OPERATION_FAILURE | addr=1 | start=2 | bytes=1 | raw: 00 | value=0 | ctrlId=86 | type=0
+SHMEM->GUI | SIG=OPERATION_SUCCESS | addr=2 | start=3 | bytes=1 | raw: 00 | value=0 | ctrlId=88 | type=0
+SHMEM->GUI | SIG=OPERATION_DATA | addr=3 | start=4 | bytes=1 | raw: 00 | value=0 | ctrlId=90 | type=0
+SHMEM->GUI | SIG=OPERATION_EXECUTE | addr=4 | start=5 | bytes=1 | raw: 00 | value=0 | ctrlId=92 | type=0
+SHMEM->GUI | SIG=DATA_OPERATION | addr=5 | start=6 | bytes=1 | raw: 00 | value=0 | ctrlId=95 | type=2
+SHMEM->GUI | SIG=DEVICE_1_90_FULL | addr=6 | start=7 | bytes=1 | raw: 00 | value=0 | ctrlId=96 | type=0
+SHMEM->GUI | SIG=DEVICE_1_FULL | addr=7 | start=8 | bytes=1 | raw: 00 | value=0 | ctrlId=98 | type=0
+SHMEM->GUI | SIG=DEVICE_1_FORMATTED | addr=8 | start=9 | bytes=1 | raw: 00 | value=0 | ctrlId=100 | type=0
+SHMEM->GUI | SIG=DEVICE_1_INSTALLED | addr=9 | start=10 | bytes=1 | raw: 00 | value=0 | ctrlId=102 | type=0
+SHMEM->GUI | SIG=DEVICE_0_90_FULL | addr=16 | start=17 | bytes=1 | raw: 00 | value=0 | ctrlId=104 | type=0
+SHMEM->GUI | SIG=DEVICE_0_FULL | addr=17 | start=18 | bytes=1 | raw: 00 | value=0 | ctrlId=106 | type=0
+SHMEM->GUI | SIG=DEVICE_0_FORMATTED | addr=18 | start=19 | bytes=1 | raw: 00 | value=0 | ctrlId=108 | type=0
+SHMEM->GUI | SIG=DEVICE_0_INSTALLED | addr=19 | start=20 | bytes=1 | raw: 00 | value=0 | ctrlId=110 | type=0
+SHMEM->GUI | SIG=DEVICE | addr=20 | start=21 | bytes=1 | raw: 00 | value=0 | ctrlId=113 | type=2
+SHMEM->GUI | SIG=DEVICE_DATA | addr=21 | start=22 | bytes=1 | raw: 00 | value=0 | ctrlId=114 | type=0
+SHMEM->GUI | SIG=DEVICE_CLUSTER | addr=22 | start=23 | bytes=1 | raw: 00 | value=0 | ctrlId=116 | type=0
+SHMEM->GUI | SIG=DEVICE_KEY_INVALID | addr=23 | start=24 | bytes=1 | raw: 00 | value=0 | ctrlId=118 | type=0
+SHMEM->GUI | SIG=FILE_FIELD_INVALID | addr=24 | start=25 | bytes=1 | raw: 00 | value=0 | ctrlId=121 | type=0
+SHMEM->GUI | SIG=FILE_SERIAL | addr=25 | start=26 | bytes=1 | raw: 00 | value=0 | ctrlId=124 | type=2
+SHMEM->GUI | SIG=FILE_NAME_INVALID | addr=32 | start=33 | bytes=1 | raw: 00 | value=0 | ctrlId=125 | type=0
+SHMEM->GUI | SIG=FILE_READ_ONLY | addr=33 | start=34 | bytes=1 | raw: 00 | value=0 | ctrlId=127 | type=0
+SHMEM->GUI | SIG=FILE_POSITION | addr=34 | start=35 | bytes=1 | raw: 00 | value=0 | ctrlId=129 | type=0
+SHMEM->GUI | SIG=FILE_EXISTS | addr=35 | start=36 | bytes=1 | raw: 00 | value=0 | ctrlId=131 | type=0
+SHMEM->GUI | SIG=FILE_NON_EXISTENT | addr=36 | start=37 | bytes=1 | raw: 00 | value=0 | ctrlId=133 | type=0
+SHMEM->GUI | SIG=DEVICE_DIR_FULL | addr=37 | start=38 | bytes=1 | raw: 00 | value=0 | ctrlId=135 | type=0
+SHMEM->GUI | SIG=DEVICE_FULL | addr=38 | start=39 | bytes=1 | raw: 00 | value=0 | ctrlId=137 | type=0
+SHMEM->GUI | SIG=DEVICE_SYSTEM | addr=39 | start=40 | bytes=1 | raw: 00 | value=0 | ctrlId=139 | type=0
+SHMEM->GUI | SIG=DEVICE_NON_EXISTENT | addr=40 | start=41 | bytes=1 | raw: 00 | value=0 | ctrlId=141 | type=0
+SHMEM->GUI | SIG=DEVICE_1_USER_AREA | addr=41 | start=42 | bytes=1 | raw: 00 | value=0 | ctrlId=143 | type=0
+SHMEM->GUI | SIG=DEVICE_1_DIR | addr=48 | start=49 | bytes=1 | raw: 00 | value=0 | ctrlId=145 | type=0
+SHMEM->GUI | SIG=DEVICE_1_FAT2FAULT | addr=49 | start=50 | bytes=1 | raw: 00 | value=0 | ctrlId=147 | type=0
+SHMEM->GUI | SIG=DEVICE_1_FAT1FAULT | addr=50 | start=51 | bytes=1 | raw: 00 | value=0 | ctrlId=149 | type=0
+SHMEM->GUI | SIG=DEVICE_1_BOOTFAULT | addr=51 | start=52 | bytes=1 | raw: 00 | value=0 | ctrlId=151 | type=0
+SHMEM->GUI | SIG=DEVICE_1_PARTITIONFAULT | addr=52 | start=53 | bytes=1 | raw: 00 | value=0 | ctrlId=153 | type=0
+SHMEM->GUI | SIG=DEVICE_0_USER_AREA | addr=53 | start=54 | bytes=1 | raw: 00 | value=0 | ctrlId=156 | type=0
+SHMEM->GUI | SIG=DEVICE_0_DIR | addr=54 | start=55 | bytes=1 | raw: 00 | value=0 | ctrlId=158 | type=0
+SHMEM->GUI | SIG=DEVICE_0_FAT2FAULT | addr=55 | start=56 | bytes=1 | raw: 00 | value=0 | ctrlId=160 | type=0
+SHMEM->GUI | SIG=DEVICE_0_FAT1FAULT | addr=56 | start=57 | bytes=1 | raw: 00 | value=0 | ctrlId=162 | type=0
+SHMEM->GUI | SIG=DEVICE_0_BOOTFAULT | addr=57 | start=58 | bytes=1 | raw: 00 | value=0 | ctrlId=164 | type=0
+SHMEM->GUI | SIG=DEVICE_0_PARTITIONFAULT | addr=64 | start=65 | bytes=1 | raw: 00 | value=0 | ctrlId=166 | type=0
+SHMEM->GUI | SIG=TEST_DEV1_FAULT | addr=65 | start=66 | bytes=1 | raw: 00 | value=0 | ctrlId=28 | type=0
+SHMEM->GUI | SIG=TEST_DEV0_FAULT | addr=66 | start=67 | bytes=1 | raw: 00 | value=0 | ctrlId=30 | type=0
+SHMEM->GUI | SIG=TEST_1553_FAULT | addr=67 | start=68 | bytes=1 | raw: 00 | value=0 | ctrlId=32 | type=0
+SHMEM->GUI | SIG=TEST_FILESYSTEM_FAULT | addr=68 | start=69 | bytes=1 | raw: 00 | value=0 | ctrlId=34 | type=0
+SHMEM->GUI | SIG=TEST_RTSHAREDMEM_FAULT | addr=69 | start=70 | bytes=1 | raw: 00 | value=0 | ctrlId=36 | type=0
+SHMEM->GUI | SIG=TEST_NOVRAM_FAULT | addr=70 | start=71 | bytes=1 | raw: 00 | value=0 | ctrlId=38 | type=0
+SHMEM->GUI | SIG=TEST_RAM_FAULT | addr=71 | start=72 | bytes=1 | raw: 00 | value=0 | ctrlId=40 | type=0
+SHMEM->GUI | SIG=TEST_FLASH_FAULT | addr=72 | start=73 | bytes=1 | raw: 00 | value=0 | ctrlId=42 | type=0
+SHMEM->GUI | SIG=TIMEOUT_DEV1 | addr=73 | start=74 | bytes=1 | raw: 00 | value=0 | ctrlId=44 | type=0
+SHMEM->GUI | SIG=TIMEOUT_DEV0 | addr=80 | start=81 | bytes=1 | raw: 00 | value=0 | ctrlId=46 | type=0
+SHMEM->GUI | SIG=NOVRAM_POWERON_FAULT | addr=81 | start=82 | bytes=1 | raw: 00 | value=0 | ctrlId=48 | type=0
+SHMEM->GUI | SIG=RESET_INTERRUPT | addr=82 | start=83 | bytes=1 | raw: 00 | value=0 | ctrlId=50 | type=0
+SHMEM->GUI | SIG=POWER_LOSS | addr=83 | start=84 | bytes=1 | raw: 00 | value=0 | ctrlId=52 | type=0
+SHMEM->GUI | SIG=DOOR_OPEN | addr=84 | start=85 | bytes=1 | raw: 00 | value=0 | ctrlId=54 | type=0
+SHMEM->GUI | SIG=RESET_SYS_WATCHDOG | addr=85 | start=86 | bytes=1 | raw: 00 | value=0 | ctrlId=56 | type=0
+SHMEM->GUI | SIG=RESET_SYS_POWERON | addr=86 | start=87 | bytes=1 | raw: 00 | value=0 | ctrlId=58 | type=0
+SHMEM->GUI | SIG=SSD_OPERATION_FAILURE | addr=87 | start=88 | bytes=1 | raw: 00 | value=0 | ctrlId=185 | type=0
+SHMEM->GUI | SIG=SSD_OPERATION_SUCCESS | addr=88 | start=89 | bytes=1 | raw: 00 | value=0 | ctrlId=187 | type=0
+SHMEM->GUI | SIG=SSD_OPERATION_DATA | addr=89 | start=90 | bytes=1 | raw: 00 | value=0 | ctrlId=189 | type=0
+SHMEM->GUI | SIG=SSD_OPERATION_EXECUTE | addr=96 | start=97 | bytes=1 | raw: 00 | value=0 | ctrlId=191 | type=0
+SHMEM->GUI | SIG=SSD_OPERATION | addr=97 | start=98 | bytes=1 | raw: 00 | value=0 | ctrlId=229 | type=2
+SHMEM->GUI | SIG=OPERATION_ON_PARTITION | addr=98 | start=99 | bytes=1 | raw: 00 | value=0 | ctrlId=194 | type=2
+SHMEM->GUI | SIG=SSD_PART3_FORMATTED | addr=99 | start=100 | bytes=1 | raw: 00 | value=0 | ctrlId=195 | type=0
+SHMEM->GUI | SIG=SSD_PART2_FORMATTED | addr=100 | start=101 | bytes=1 | raw: 00 | value=0 | ctrlId=197 | type=0
+SHMEM->GUI | SIG=SSD_PART1_FORMATTED | addr=101 | start=102 | bytes=1 | raw: 00 | value=0 | ctrlId=199 | type=0
+SHMEM->GUI | SIG=SSD_PART0_FORMATTED | addr=102 | start=103 | bytes=1 | raw: 00 | value=0 | ctrlId=201 | type=0
+SHMEM->GUI | SIG=SSD_INSTALLED | addr=103 | start=104 | bytes=1 | raw: 00 | value=0 | ctrlId=203 | type=0
+SHMEM->GUI | SIG=DASSMD3_VALID | addr=104 | start=105 | bytes=1 | raw: 00 | value=0 | ctrlId=205 | type=0
+SHMEM->GUI | SIG=DASSMD2_VALID | addr=105 | start=106 | bytes=1 | raw: 00 | value=0 | ctrlId=207 | type=0
+SHMEM->GUI | SIG=DASSMD1_VALID | addr=112 | start=113 | bytes=1 | raw: 00 | value=0 | ctrlId=209 | type=0
+SHMEM->GUI | SIG=TRANSFER_MODE | addr=113 | start=114 | bytes=1 | raw: 00 | value=0 | ctrlId=211 | type=0
+SHMEM->GUI | SIG=TRANSFER_ON_PARTITION | addr=114 | start=115 | bytes=1 | raw: 00 | value=0 | ctrlId=214 | type=2
+SHMEM->GUI | SIG=INVALID_SSD | addr=115 | start=116 | bytes=1 | raw: 00 | value=0 | ctrlId=215 | type=0
+SHMEM->GUI | SIG=SSD_PART_NON_EXISTENT | addr=116 | start=117 | bytes=1 | raw: 00 | value=0 | ctrlId=218 | type=0
+SHMEM->GUI | SIG=SSD_PART3_FULL | addr=117 | start=118 | bytes=1 | raw: 00 | value=0 | ctrlId=220 | type=0
+SHMEM->GUI | SIG=SSD_PART2_FULL | addr=118 | start=119 | bytes=1 | raw: 00 | value=0 | ctrlId=222 | type=0
+SHMEM->GUI | SIG=SSD_PART1_FULL | addr=119 | start=120 | bytes=1 | raw: 00 | value=0 | ctrlId=224 | type=0
+SHMEM->GUI | SIG=SSD_PART0_FULL | addr=120 | start=121 | bytes=1 | raw: 00 | value=0 | ctrlId=226 | type=0
+SHMEM->GUI | SIG=USB_UPLOAD | addr=121 | start=122 | bytes=1 | raw: 00 | value=0 | ctrlId=230 | type=0
+SHMEM->GUI | SIG=USB_DOWNLOAD | addr=128 | start=129 | bytes=1 | raw: 00 | value=0 | ctrlId=232 | type=0
+SHMEM->GUI | SIG=USB_EMPTY | addr=129 | start=130 | bytes=1 | raw: 00 | value=0 | ctrlId=234 | type=0
+SHMEM->GUI | SIG=TEST_ETH_PING | addr=130 | start=131 | bytes=1 | raw: 00 | value=0 | ctrlId=61 | type=0
+SHMEM->GUI | SIG=TEST_USB_INT | addr=131 | start=132 | bytes=1 | raw: 00 | value=0 | ctrlId=63 | type=0
+SHMEM->GUI | SIG=TEST_ETH_LINK | addr=132 | start=133 | bytes=1 | raw: 00 | value=0 | ctrlId=65 | type=0
+SHMEM->GUI | SIG=TEST_SSD_DEVICE | addr=133 | start=134 | bytes=1 | raw: 00 | value=0 | ctrlId=67 | type=0
+SHMEM->GUI | SIG=TEST_XUARTPS | addr=134 | start=135 | bytes=1 | raw: 00 | value=0 | ctrlId=69 | type=0
+SHMEM->GUI | SIG=TEST_AXI_UART | addr=135 | start=136 | bytes=1 | raw: 00 | value=0 | ctrlId=71 | type=0
+SHMEM->GUI | SIG=TEST_SSD_INT | addr=146 | start=147 | bytes=1 | raw: 00 | value=0 | ctrlId=73 | type=0
+SHMEM->GUI | SIG=TEST_USB_PART | addr=147 | start=148 | bytes=1 | raw: 00 | value=0 | ctrlId=75 | type=0
+SHMEM->GUI | SIG=TEST_PART3_FAULT | addr=136 | start=137 | bytes=1 | raw: 00 | value=0 | ctrlId=77 | type=0
+SHMEM->GUI | SIG=TEST_PART2_FAULT | addr=137 | start=138 | bytes=1 | raw: 00 | value=0 | ctrlId=79 | type=0
+SHMEM->GUI | SIG=TEST_PART1_FAULT | addr=144 | start=145 | bytes=1 | raw: 00 | value=0 | ctrlId=81 | type=0
+SHMEM->GUI | SIG=TEST_PART0_FAULT | addr=145 | start=146 | bytes=1 | raw: 00 | value=0 | ctrlId=83 | type=0
+SHMEM->GUI | SIG=RTBC_DEVICE0_CAPACITY | addr=256 | start=257 | bytes=4 | raw: 00 DF E7 01 | value=31973120 | ctrlId=168 | type=1
+SHMEM->GUI | SIG=RTBC_DEVICE0_FREE | addr=272 | start=273 | bytes=4 | raw: 00 60 E7 01 | value=31940608 | ctrlId=170 | type=1
+SHMEM->GUI | SIG=RTBC_DEVICE1_CAPACITY | addr=288 | start=289 | bytes=4 | raw: 00 DF E7 01 | value=31973120 | ctrlId=172 | type=1
+SHMEM->GUI | SIG=RTBC_DEVICE1_FREE | addr=304 | start=305 | bytes=4 | raw: 00 80 E7 01 | value=31948800 | ctrlId=174 | type=1
+SHMEM->GUI | SIG=RTBC_DEVICE0_CAPACITY_UNFORMATTED | addr=320 | start=321 | bytes=4 | raw: 00 00 00 00 | value=0 | ctrlId=176 | type=1
+SHMEM->GUI | SIG=RTBC_DEVICE1_CAPACITY_UNFORMATTED | addr=336 | start=337 | bytes=4 | raw: 00 00 00 00 | value=0 | ctrlId=178 | type=1
+SHMEM->GUI | SIG=RTBC_ELAPSED_TIME_TOT | addr=352 | start=353 | bytes=4 | raw: F2 28 7D 00 | value=8202482 | ctrlId=180 | type=1
+SHMEM->GUI | SIG=RTBC_ELAPSED_TIME_SESS | addr=368 | start=369 | bytes=4 | raw: 48 1E 00 00 | value=7752 | ctr

@@ -1,0 +1,87 @@
+[2026/03/06 12:30:31]
+ 
+============================================================
+TEST [T01] Create a New File and Write Data, ITERATION 1
+============================================================
+
+[2026/03/06 12:30:31]
+ Step 01: set signal [WRITE_OPEN_10_FILE_NAME] to [54 45 53 54]
+
+[2026/03/06 12:30:31]
+ Step 02: set signal [WRITE_OPEN_10_FILE_EXT] to [54 58 54]
+
+[2026/03/06 12:30:31]
+ Step 03: set signal [WRITE_OPEN_10_DE] to [00]
+
+[2026/03/06 12:30:31]
+ Step 04: set signal [WRITE_OPEN_10_RO] to [00]
+
+[2026/03/06 12:30:31]
+ Step 05: set signal [WRITE_OPEN_10_AP] to [00]
+
+[2026/03/06 12:30:31]
+ Step 06: set signal [WRITE_OPEN_10_FILE_SIZE] to [FF FF]
+
+[2026/03/06 12:30:31]
+ Step 07: set signal [WRITE_OPEN_10_TIME] to [62 6A 5C 44]
+
+[2026/03/06 12:30:31]
+ Step 08: set signal [FILE_WRITE_OPEN_10_TRN_FLAG] to [1]
+
+[2026/03/06 12:30:32]
+ Step 09: set signal [ACYCF_FILE_WRITE_OPEN_10_WORDS_FLAG] to [1]
+
+TX [File Write Open (10 Words)] : 5445 5354 0000 0000 5458 5400 FFFF 0000 626A 5C44
+[2026/03/06 12:30:32]
+ If1553Manager_Thread - ACYCLIC FRAME 11 TRANSMITTED
+
+[2026/03/06 12:30:33]
+ Step 10: set signal [WRITE_DATA_BUF] to [AA BB CC DD]
+
+[2026/03/06 12:30:33]
+ Step 11: set signal [FILE_WRITE_DATA_TRN_FLAG] to [1]
+
+TX [File Write Data] : AABB CCDD 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000
+[2026/03/06 12:30:33]
+ Step 12: set signal [ACYCF_FILE_WRITE_DATA_FLAG] to [1]
+
+[2026/03/06 12:30:33]
+ If1553Manager_Thread - ACYCLIC FRAME 12 TRANSMITTED
+
+[2026/03/06 12:30:34]
+ Step 13: set signal [WRITE_CLOSE_10_FILE_NAME] to [50 52 4F 56 41]
+
+[2026/03/06 12:30:34]
+ Step 14: set signal [WRITE_CLOSE_10_FILE_EXT] to [44 41 54]
+
+[2026/03/06 12:30:34]
+ Step 15: set signal [WRITE_CLOSE_10_DE] to [00]
+
+[2026/03/06 12:30:34]
+ Step 16: set signal [WRITE_CLOSE_10_RO] to [00]
+
+[2026/03/06 12:30:34]
+ Step 17: set signal [WRITE_CLOSE_10_FILE_SIZE] to [FF FF]
+
+[2026/03/06 12:30:34]
+ Step 18: set signal [WRITE_CLOSE_10_TIME] to [62 6A 5C 44]
+
+[2026/03/06 12:30:34]
+ Step 19: set signal [FILE_WRITE_CLOSE_10_TRN_FLAG] to [1]
+
+[2026/03/06 12:30:35]
+ Step 20: set signal [ACYCF_FILE_WRITE_CLOSE_10_WORDS_FLAG] to [1]
+
+TX [File Write Close (10 Words)] : 5052 4F56 4100 0000 4441 5400 FFFF 0000 626A 5C44
+[2026/03/06 12:30:35]
+ If1553Manager_Thread - ACYCLIC FRAME 14 TRANSMITTED
+
+[2026/03/06 12:30:36]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+

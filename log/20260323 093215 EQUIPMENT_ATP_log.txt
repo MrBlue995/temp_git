@@ -1,0 +1,95 @@
+[2026/03/23 09:32:15]
+ 
+============================================================
+TEST [T04] Read File Directory, ITERATION 1
+============================================================
+
+[2026/03/23 09:32:15]
+ Step 01: set signal [READ_FILE_DIRECTORY_FILE_NAME] to [2A 2A 2A 2A 2A 2A 2A 2A]
+
+[2026/03/23 09:32:15]
+ Step 02: set signal [READ_FILE_DIRECTORY_FILE_EXTENSION] to [2A 2A 2A]
+
+[2026/03/23 09:32:15]
+ Step 03: set signal [READ_FILE_DIRECTORY_RO] to [00]
+
+[2026/03/23 09:32:15]
+ Step 04: set signal [READ_FILE_DIRECTORY_DEVICE] to [00]
+
+[2026/03/23 09:32:15]
+ Step 05: set signal [READ_FILE_DIRECTORY_TRN_FLAG] to [1]
+
+[2026/03/23 09:32:15]
+ Step 06: set signal [ACYCF_READ_FILE_DIR_FLAG] to [1]
+
+TX [Read File Directory] : 2A2A 2A2A 2A2A 2A2A 2A2A 2A00
+[2026/03/23 09:32:15]
+ If1553Manager_Thread - ACYCLIC FRAME 5 TRANSMITTED
+
+[2026/03/23 09:32:16]
+ Step 07: set signal [ACYCF_READ_FILE_DIR_DATA_16_WORDS_FLAG] to [1]
+
+[2026/03/23 09:32:16]
+ If1553Manager_Thread - ACYCLIC FRAME 7 TRANSMITTED
+
+RX [Read File Directory Data (16 Words)] : 0020 000A DF00 01E7 6000 01E7 80AD 0032 0004 0000 2A2A 2A2A 2A2A 2A2A 2A2A 002A
+[2026/03/23 09:32:17]
+ Step 08: set signal [ACYCF_READ_FILE_DIR_DATA_16_WORDS_FLAG] to [1]
+
+[2026/03/23 09:32:17]
+ If1553Manager_Thread - ACYCLIC FRAME 7 TRANSMITTED
+
+RX [Read File Directory Data (16 Words)] : 5250 564F 2041 2020 4144 2054 6A62 445C 0040 0000 2A2A 2A2A 2A2A 2A2A 2A2A 002A
+[2026/03/23 09:32:18]
+ Step 09: check signal [READ_FILE_DIRECTORY_DATA_16_BUF] data
+  Expected: [40 00 00 00]
+  Acquired: [50 52 4F 56 41 20 20 20 44 41 54 20 62 6A 5C 44 40 00 00 00 2A 2A 2A 2A 2A 2A 2A 2A 2A 2A 2A 00]
+  Tolerance [0]
+
+[2026/03/23 09:32:18]
+ Step 09 Result: FAIL
+
+[2026/03/23 09:32:18]
+ Step 10: check signal [OPERATION_SUCCESS] data
+  Expected: [1]
+  Acquired: [1]
+  Tolerance [0]
+
+[2026/03/23 09:32:19]
+ Step 11: check signal [OPERATION_FAILURE] data
+  Expected: [0]
+  Acquired: [0]
+  Tolerance [0]
+
+[2026/03/23 09:32:19]
+ Step 12: check signal [OPERATION_EXECUTE] data
+  Expected: [1]
+  Acquired: [1]
+  Tolerance [0]
+
+[2026/03/23 09:32:19]
+ Step 13: check signal [FILE_NAME_INVALID] data
+  Expected: [0]
+  Acquired: [0]
+  Tolerance [0]
+
+[2026/03/23 09:32:19]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+[2026/03/23 09:33:08]
+ 
+****************************************************************
+[2026/03/23 09:33:08]
+ LoadTestScript: c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML\1553\Test\Test_Sequence_3.xml 
+[2026/03/23 09:33:09]
+ ****************************************************************
+
+[2026/03/23 09:33:09]
+    ATP TESTS     P/N [1234]     S/N [5678]     Operator [LP]
+

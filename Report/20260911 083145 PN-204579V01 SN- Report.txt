@@ -1,0 +1,84 @@
+(Date Time: 09-11-2026 08:31:45) 
+****************************************************************
+LoadTestScript: ..\ESEMPI_XML - NIU\Test_Sequence.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 09-11-2026 08:31:54) 
+============================================================
+TEST [T01] NIU Fault Reset, ITERATION 1
+============================================================
+
+(Date Time: 09-11-2026 08:32:08) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 09-11-2026 08:32:08) Test execution completed!
+
+
+
+(Date Time: 09-11-2026 08:33:55) 
+============================================================
+TEST [T01] NIU Fault Reset, ITERATION 1
+============================================================
+
+(Date Time: 09-11-2026 08:33:58) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 09-11-2026 08:33:58) Test execution completed!
+
+
+
+(Date Time: 09-11-2026 08:34:10) 
+****************************************************************
+LoadTestScript: c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML - NIU\Test_Sequence.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 09-11-2026 08:34:15) 
+============================================================
+TEST [T01] NIU Fault Reset, ITERATION 1
+============================================================
+
+(Date Time: 09-11-2026 08:34:17) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 09-11-2026 08:34:17) Test execution completed!
+
+
+
+(Date Time: 09-11-2026 08:35:18) 
+****************************************************************
+LoadTestScript: c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML - NIU\Test_Sequence.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 09-11-2026 08:35:27) 
+============================================================
+TEST [T01] NIU Fault Reset, ITERATION 1
+============================================================
+
+(Date Time: 09-11-2026 08:35:28) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 09-11-2026 08:35:28) Test execution completed!
+
+
+
+(Date Time: 09-11-2026 08:35:35) 
+============================================================
+TEST [T01] NIU Fault Reset, ITERATION 1
+============================================================
+
+(Date Time: 09-11-2026 08:35:36) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 09-11-2026 08:35:36) Test execution completed!
+
+
+
+(Date Time: 09-11-2026 08:35:47) 
+============================================================
+TEST [T01] NIU Fault Reset, ITERATION 1
+============================================================
+
+(Date Time: 09-11-2026 08:36:45) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 09-11-2026 08:36:45) Test execution completed!
+
+
+

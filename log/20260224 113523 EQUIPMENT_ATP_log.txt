@@ -1,0 +1,54 @@
+[2026/02/24 11:35:23]
+ 
+****************************************************************
+[2026/02/24 11:35:23]
+ LoadTestScript: ..\ESEMPI_XML\1553\Test_Sequence_Lisa.xml 
+[2026/02/24 11:35:23]
+ ****************************************************************
+
+[2026/02/24 11:35:23]
+    ATP TESTS     P/N [204579V01]     S/N [123]     Operator [GC]
+
+[2026/02/24 11:35:24]
+ 
+Loading XML file [..\ESEMPI_XML\1553\IF_1553.xml]...
+
+[2026/02/24 11:35:24]
+ 
+------------------------------------
+[2026/02/24 11:35:24]
+ Reading IF_ETHERNET configuration...
+[2026/02/24 11:35:24]
+ - Number of sockets: 0
+[2026/02/24 11:35:24]
+ Done!
+[2026/02/24 11:35:24]
+ 
+------------------------------------
+[2026/02/24 11:35:24]
+ Reading IF_ARINC_429 configuration...
+[2026/02/24 11:35:24]
+ - Number of TX channels: 0
+[2026/02/24 11:35:24]
+ WARNING Xml_LoadIfArinc429: missing IF_ARINC_429 TX channels
+[2026/02/24 11:35:24]
+ - Number of RX channels: 0
+[2026/02/24 11:35:24]
+ WARNING Xml_LoadIfArinc429: missing IF_ARINC_429 RX channels
+[2026/02/24 11:35:24]
+ Done!
+[2026/02/24 11:35:24]
+ 
+------------------------------------
+[2026/02/24 11:35:24]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/02/24 11:35:24]
+ - Number of 1553 channels: 1
+[2026/02/24 11:35:25]
+ Done!/n
+[2026/02/24 11:35:25]
+ 
+--------------------
+WARNING: OUTRANGEADDRSTART not found, application won't be able to send out of range signals
+--------------------
+

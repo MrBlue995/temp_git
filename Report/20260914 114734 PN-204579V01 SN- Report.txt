@@ -1,0 +1,12 @@
+(Date Time: 09-14-2026 11:47:34) 
+****************************************************************
+LoadTestScript: ..\ESEMPI_XML - NIU\Test_Sequence.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 09-14-2026 11:48:25) 
+****************************************************************
+LoadTestScript: c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML - VSM\AIM_1553\Test_Sequence.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+

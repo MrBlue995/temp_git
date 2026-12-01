@@ -1,0 +1,52 @@
+(Date Time: 03-16-2026 15:02:45) 
+****************************************************************
+LoadTestScript: ..\ESEMPI_XML\1553\Test\Test_Sequence.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 03-16-2026 15:02:54) 
+****************************************************************
+LoadTestScript: c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML\1553\Test\Test_Sequence_RESET_FILE_AC.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 03-16-2026 15:02:56) 
+============================================================
+TEST [T10] System Reset - Step 2, ITERATION 1
+============================================================
+
+(Date Time: 03-16-2026 15:02:57) CHECK - SignalName OPERATION_SUCCESS  Expected: [1]  Acquired: [1] Result:  PASS
+(Date Time: 03-16-2026 15:02:58) CHECK - SignalName OPERATION_FAILURE  Expected: [0]  Acquired: [0] Result:  PASS
+(Date Time: 03-16-2026 15:02:58) CHECK - SignalName OPERATION_EXECUTE  Expected: [1]  Acquired: [1] Result:  PASS
+(Date Time: 03-16-2026 15:03:00) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+(Date Time: 03-16-2026 15:03:00) Test execution completed!
+
+
+
+(Date Time: 03-16-2026 15:03:02) 
+============================================================
+TEST [T10] System Reset - Step 2, ITERATION 1
+============================================================
+
+(Date Time: 03-16-2026 15:03:03) CHECK - SignalName OPERATION_SUCCESS  Expected: [1]  Acquired: [1] Result:  PASS
+(Date Time: 03-16-2026 15:03:03) CHECK - SignalName OPERATION_FAILURE  Expected: [0]  Acquired: [0] Result:  PASS
+(Date Time: 03-16-2026 15:03:03) CHECK - SignalName OPERATION_EXECUTE  Expected: [1]  Acquired: [1] Result:  PASS
+(Date Time: 03-16-2026 15:03:05) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+(Date Time: 03-16-2026 15:03:06) Test execution completed!
+
+
+

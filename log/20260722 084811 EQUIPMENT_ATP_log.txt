@@ -1,0 +1,67 @@
+[2026/07/22 08:48:11]
+ 
+****************************************************************
+[2026/07/22 08:48:11]
+ LoadTestScript: ..\ESEMPI_XML - VSM\AIM_1553\Test_Sequence.xml 
+[2026/07/22 08:48:11]
+ ****************************************************************
+
+[2026/07/22 08:48:11]
+    ATP TESTS     P/N [1234]     S/N [5678]     Operator [LP]
+
+[2026/07/22 08:48:11]
+ 
+Loading XML file [..\ESEMPI_XML - VSM\AIM_1553\IF_1553.xml]...
+
+[2026/07/22 08:48:11]
+ 
+------------------------------------
+[2026/07/22 08:48:11]
+ Reading IF_RSCOM configuration...
+[2026/07/22 08:48:11]
+ - Number of COM ports: 0
+[2026/07/22 08:48:11]
+ Done!
+[2026/07/22 08:48:11]
+ 
+------------------------------------
+[2026/07/22 08:48:11]
+ Reading IF_ETHERNET configuration...
+[2026/07/22 08:48:11]
+ - Number of sockets: 0
+[2026/07/22 08:48:11]
+ Done!
+[2026/07/22 08:48:11]
+ 
+------------------------------------
+[2026/07/22 08:48:11]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/07/22 08:48:11]
+ - Number of 1553 channels: 1
+[2026/07/22 08:48:11]
+ Done!/n
+[2026/07/22 08:48:11]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/07/22 08:48:11]
+ Error on 3910 card: Error in connecting to socket
+
+[2026/07/22 08:48:11]
+ Error on 3910 card: No device extension could be found for the specified module handle
+
+[2026/07/22 08:48:11]
+ Error on 3910 card: Failed to get module extension
+
+[2026/07/22 08:48:11]
+ IF_MIL_STD_1553 BC manager thread terminated
+[2026/07/22 08:48:16]
+ 
+****************************************************************
+[2026/07/22 08:48:16]
+ LoadTestScript: c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\NIU - XML\Test_Sequence.xml 
+[2026/07/22 08:48:16]
+ ****************************************************************
+
+[2026/07/22 08:48:16]
+    ATP TESTS     P/N [1234]     S/N [5678]     Operator [GC]
+

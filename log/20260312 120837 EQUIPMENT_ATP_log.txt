@@ -1,0 +1,89 @@
+[2026/03/12 12:08:37]
+ 
+============================================================
+TEST [TCXXXX] Ethernet Pattern, ITERATION 1
+============================================================
+
+[2026/03/12 12:08:37]
+ Step 01: set signal [Interface_ID] to [3]
+
+[2026/03/12 12:08:37]
+ Step 02: set signal [Interface_Time] to [01]
+
+[2026/03/12 12:08:37]
+ IF_ETHERNET manager thread started
+[2026/03/12 12:08:37]
+ IfEthManager_Init: Socket [TestLocalHost_UDP] OK
+[2026/03/12 12:08:38]
+ Step 03: set signal [Udp_FlagTx] to [0]
+
+[2026/03/12 12:08:38]
+ Step 04: set signal [Udp_FlagRx] to [0]
+
+[2026/03/12 12:08:38]
+ Step 05: set signal [Udp_TX_Data] to [0]
+
+[2026/03/12 12:08:38]
+ Step 06: set signal [Udp_RX_Data] to [0]
+
+[2026/03/12 12:08:38]
+ Step 07: set signal [Udp_FlagTx] to [1]
+
+[2026/03/12 12:08:38]
+ SCK TestLocalHost_UDP - TX Message Send Test Pattern TX len 10
+
+[2026/03/12 12:08:38]
+ [aa][55][aa][55][00][00][00][00][0f][db]
+
+[2026/03/12 12:08:42]
+ Step 08: check signal [Udp_FlagRx] data
+  Expected: [1]
+  Acquired: [0]
+  Tolerance [0]
+
+[2026/03/12 12:08:42]
+ Step 08 Result: FAIL
+
+[2026/03/12 12:08:42]
+ Step 09: check signal [Udp_RX_Data] data
+  Expected: [3.55]
+  Acquired: [0.000000]
+  Tolerance [0.10]
+
+[2026/03/12 12:08:42]
+ Step 09 Result: FAIL
+
+[2026/03/12 12:08:42]
+ Step 10: set signal [Udp_FlagTx] to [0]
+
+[2026/03/12 12:08:42]
+ Step 11: set signal [Udp_FlagRx] to [0]
+
+[2026/03/12 12:08:42]
+ Step 12: set signal [Udp_TX_Data] to [0]
+
+[2026/03/12 12:08:42]
+ Step 13: set signal [Udp_RX_Data] to [0]
+
+[2026/03/12 12:08:44]
+ Step 14: set signal [Interface_ID] to [3]
+
+[2026/03/12 12:08:44]
+ Step 15: set signal [Interface_Time] to [02]
+
+[2026/03/12 12:08:44]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+[2026/03/12 12:08:45]
+ IF_ETHERNET manager thread terminated
+[2026/03/12 12:08:50]
+ IF_ETHERNET manager thread started
+[2026/03/12 12:08:50]
+ IfEthManager_Init: Socket [TestLocalHost_UDP] OK
+[2026/03/12 12:09:07

@@ -1,0 +1,55 @@
+[2026/10/14 12:08:24]
+ 
+============================================================
+TEST [T01] Send HELLO, ITERATION 1
+============================================================
+
+[2026/10/14 12:08:24]
+ Step 01: set signal [TX_FLAG] to [1]
+[2026/10/14 12:08:24]
+ OVERALL TEST ITERATION RESULT: PASS
+
+[2026/10/14 12:08:25]
+ COM10 - TX Message Test TX Message len 5
+[2026/10/14 12:08:25]
+ [48][45][4c][4c][4f]
+
+[2026/10/14 12:09:48]
+ IF_RSCOM manager thread terminated
+[2026/10/14 12:10:04]
+ 
+Loading XML file [c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML - VSM\SERIAL_COM\IF_SERIAL_COM.xml]...
+
+[2026/10/14 12:10:04]
+ 
+------------------------------------
+[2026/10/14 12:10:04]
+ Reading IF_RSCOM configuration...
+[2026/10/14 12:10:04]
+ - Number of COM ports: 1
+[2026/10/14 12:10:04]
+ Done!
+[2026/10/14 12:10:04]
+ 
+------------------------------------
+[2026/10/14 12:10:04]
+ Reading IF_ETHERNET configuration...
+[2026/10/14 12:10:04]
+ - Number of sockets: 0
+[2026/10/14 12:10:04]
+ Done!
+[2026/10/14 12:10:04]
+ 
+------------------------------------
+[2026/10/14 12:10:04]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/10/14 12:10:04]
+ - Number of 1553 channels: 0
+[2026/10/14 12:10:04]
+ WARNING Xml_LoadIf1553: missing IF_MIL_STD_1553 channels
+[2026/10/14 12:10:04]
+ Done!/n
+[2026/10/14 12:10:06]
+ IF_RSCOM manager thread started
+[2026/10/14 12:10:06]
+ IfRsComManager_Init: RsCom 10 OK

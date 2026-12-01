@@ -1,0 +1,19 @@
+[2025/10/08 15:41:41]
+ WARNING: no outOfRangeAddress found, out of range values check will be disabled for this execution
+
+[2025/10/08 15:41:41]
+ 
+============================================================
+TEST [ACYCF.06] Interface ID Address Test, ITERATION 1
+============================================================
+
+[2025/10/08 15:41:41]
+ Step 01: set signal [INTERFACE_TOGGLE_MS] to [0B]
+
+[2025/10/08 15:41:41]
+ Step 02: set signal [INTERFACE_ID] to [05]
+
+[2025/10/08 15:41:41]
+ 
+
+=====================

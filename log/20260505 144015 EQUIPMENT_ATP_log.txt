@@ -1,0 +1,97 @@
+[2026/05/05 14:40:15]
+ 
+============================================================
+TEST [T01] Send SA2 5 Words, ITERATION 1
+============================================================
+
+[2026/05/05 14:40:15]
+ ShMem_SignalSet: ATTENTION !!! The name of signal STATUS_SA2_TX_WORD_0 not found
+
+[2026/05/05 14:40:15]
+ Step 01: set signal [STATUS_SA2_TX_WORD_0] to [11 11]
+
+[2026/05/05 14:40:15]
+ Step 01 Result: NOT EXECUTED
+
+[2026/05/05 14:40:15]
+ ShMem_SignalSet: ATTENTION !!! The name of signal STATUS_SA2_TX_WORD_1 not found
+
+[2026/05/05 14:40:15]
+ Step 02: set signal [STATUS_SA2_TX_WORD_1] to [17 17]
+
+[2026/05/05 14:40:15]
+ Step 02 Result: NOT EXECUTED
+
+[2026/05/05 14:40:15]
+ ShMem_SignalSet: ATTENTION !!! The name of signal STATUS_SA2_TX_WORD_2 not found
+
+RX [Status_VSM] : 00FF D48D 001C 00B5 0000
+[2026/05/05 14:40:15]
+ Step 03: set signal [STATUS_SA2_TX_WORD_2] to [33 33]
+
+RX [Test Status] : 0000 0000 8040 00C8 0000 0000 8040 00C9 0000 241F 2219 1919 1931
+[2026/05/05 14:40:15]
+ Step 03 Result: NOT EXECUTED
+
+[2026/05/05 14:40:15]
+ ShMem_SignalSet: ATTENTION !!! The name of signal STATUS_SA2_TX_WORD_3 not found
+
+[2026/05/05 14:40:15]
+ Step 04: set signal [STATUS_SA2_TX_WORD_3] to [00 00]
+
+[2026/05/05 14:40:15]
+ Step 04 Result: NOT EXECUTED
+
+[2026/05/05 14:40:15]
+ ShMem_SignalSet: ATTENTION !!! The name of signal STATUS_SA2_TX_WORD_4 not found
+
+[2026/05/05 14:40:15]
+ Step 05: set signal [STATUS_SA2_TX_WORD_4] to [22 22]
+
+[2026/05/05 14:40:15]
+ Step 05 Result: NOT EXECUTED
+
+[2026/05/05 14:40:15]
+ ShMem_SignalSet: ATTENTION !!! The name of signal STATUS_SA2_TX_TRN_FLAG not found
+
+[2026/05/05 14:40:15]
+ Step 06: set signal [STATUS_SA2_TX_TRN_FLAG] to [1]
+
+[2026/05/05 14:40:15]
+ Step 06 Result: NOT EXECUTED
+
+[2026/05/05 14:40:15]
+ ShMem_SignalSet: ATTENTION !!! The name of signal ACYCF_STATUS_SA2_TX_FLAG not found
+
+[2026/05/05 14:40:15]
+ Step 07: set signal [ACYCF_STATUS_SA2_TX_FLAG] to [1]
+
+RX [Status_VSM] : 00FF D492 001C 00BA 0000
+RX [Test Status] : 0000 0000 8040 00C8 0000 0000 8040 00C8 0000 241F 2219 1919 1931
+[2026/05/05 14:40:16]
+ Step 07 Result: NOT EXECUTED
+
+[2026/05/05 14:40:16]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+RX [Status_VSM] : 00FF D496 001C 00BE 0000
+RX [Test Status] : 0000 0000 8040 00C8 0000 0000 8040 00C9 0000 241F 2219 1919 1931
+RX [Status_VSM] : 00FF D499 001C 00C1 0000
+RX [Test Status] : 0000 0000 8040 00C8 0000 0000 8040 00C8 0000 241F 2219 1919 1931
+RX [Status_VSM] : 00FF D49E 001C 00C6 0000
+RX [Test Status] : 0000 0000 8040 00C8 0000 0000 8040 00C9 0000 241F 2219 1919 1931
+RX [Status_VSM] : 00FF D4A2 001C 00CA 0000
+RX [Test Status] : 0000 0000 8040 00C8 0000 0000 8040 00C8 0000 241F 2219 1919 1931
+RX [Status_VSM] : 00FF D4A5 001C 00CD 0000
+RX [Test Status] : 0000 0000 8040 00C8 0000 0000 8040 00C9 0000 241F 2219 1919 1931
+RX [Status_VSM] : 00FF D4AB 001C 00D3 0000
+RX [Status_VSM] : 00FF D4AE 001C 00D6 0000
+RX [Status_VSM] : 00FF D4B1 001C 00D9 0000
+RX [Status_VSM] : 00FF D4B7 001C 00DF 0000
+RX [Test Status] : 0000 0000 8040 00C8 0000 0000 8040 00C8 0000 241F 2219 1919 1931

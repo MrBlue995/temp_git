@@ -1,0 +1,98 @@
+[2026/07/31 09:50:42]
+ 
+****************************************************************
+[2026/07/31 09:50:42]
+ LoadTestScript: ..\ESEMPI_XML - NIU\Test_Sequence.xml 
+[2026/07/31 09:50:42]
+ ****************************************************************
+
+[2026/07/31 09:50:42]
+    ATP TESTS     P/N [1234]     S/N [5678]     Operator [GC]
+
+[2026/07/31 09:50:42]
+ 
+Loading XML file [..\ESEMPI_XML - NIU\IF_1553.xml]...
+
+[2026/07/31 09:50:42]
+ 
+------------------------------------
+[2026/07/31 09:50:42]
+ Reading IF_RSCOM configuration...
+[2026/07/31 09:50:42]
+ - Number of COM ports: 0
+[2026/07/31 09:50:42]
+ Done!
+[2026/07/31 09:50:42]
+ 
+------------------------------------
+[2026/07/31 09:50:42]
+ Reading IF_ETHERNET configuration...
+[2026/07/31 09:50:42]
+ - Number of sockets: 0
+[2026/07/31 09:50:42]
+ Done!
+[2026/07/31 09:50:42]
+ 
+------------------------------------
+[2026/07/31 09:50:42]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/07/31 09:50:42]
+ - Number of 1553 channels: 1
+[2026/07/31 09:50:42]
+ Done!/n
+[2026/07/31 09:50:42]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/07/31 09:50:42]
+ Error on 3910 card: Error in connecting to socket
+
+[2026/07/31 09:50:42]
+ Error on 3910 card: No device extension could be found for the specified module handle
+
+[2026/07/31 09:50:42]
+ Error on 3910 card: Failed to get module extension
+
+[2026/07/31 09:50:43]
+ IF_MIL_STD_1553 BC manager thread terminated
+[2026/07/31 09:51:04]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/07/31 09:51:04]
+ Error on 3910 card: Error in server communication
+
+[2026/07/31 09:51:04]
+ Error on 3910 card: No device extension could be found for the specified module handle
+
+[2026/07/31 09:51:04]
+ Error on 3910 card: Failed to get module extension
+
+[2026/07/31 09:51:05]
+ IF_MIL_STD_1553 BC manager thread terminated
+[2026/07/31 09:51:12]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/07/31 09:51:12]
+ Error on 3910 card: Error in server communication
+
+[2026/07/31 09:51:12]
+ Error on 3910 card: No device extension could be found for the specified module handle
+
+[2026/07/31 09:51:12]
+ Error on 3910 card: Failed to get module extension
+
+[2026/07/31 09:51:13]
+ IF_MIL_STD_1553 BC manager thread terminated
+[2026/07/31 09:51:13]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/07/31 09:51:13]
+ Error on 3910 card: Error in server communication
+
+[2026/07/31 09:51:13]
+ Error on 3910 card: No device extension could be found for the specified module handle
+
+[2026/07/31 09:51:13]
+ Error on 3910 card: Failed to get module extension
+
+[2026/07/31 09:51:14]
+ IF_MIL_STD_1553 BC manager thread terminated

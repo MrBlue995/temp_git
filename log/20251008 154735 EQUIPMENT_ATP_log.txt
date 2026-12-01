@@ -1,0 +1,59 @@
+[2025/10/08 15:47:35]
+ WARNING: no outOfRangeAddress found, out of range values check will be disabled for this execution
+
+[2025/10/08 15:47:36]
+ 
+============================================================
+TEST [ACYCF.06] Interface ID Address Test, ITERATION 1
+============================================================
+
+[2025/10/08 15:47:36]
+ Step 01: set signal [INTERFACE_TOGGLE_MS] to [0B]
+
+[2025/10/08 15:47:36]
+ Step 02: set signal [INTERFACE_ID] to [00 05]
+
+[2025/10/08 15:47:36]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+[2025/10/08 15:47:36]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2025/10/08 15:47:36]
+ ERROR MS1553_SetupDiscrete: Init_Module_DISCR failure [No such error -3288
+]
+[2025/10/08 15:47:36]
+ ERROR MS1553_Init: discrete module setup error
+[2025/10/08 15:47:36]
+ IF_MIL_STD_1553 BC manager thread terminated
+[2025/10/08 15:59:14]
+ IF_ETHERNET manager thread started
+[2025/10/08 15:59:16]
+ IF_ETHERNET manager thread terminated
+[2025/10/08 15:59:18]
+ 
+IF_ARINC_429 manager thread started
+[2025/10/08 15:59:18]
+ 
+Arinc429 ERROR during init: Module handle is invalid
+[2025/10/08 15:59:21]
+ 
+Arinc429 ERROR: Module handle is invalid
+[2025/10/08 15:59:21]
+ IF_ARINC_429 manager thread terminated
+[2025/10/08 15:59:22]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2025/10/08 15:59:23]
+ ERROR MS1553_SetupDiscrete: Init_Module_DISCR failure [No such error -3288
+]
+[2025/10/08 15:59:23]
+ ERROR MS1553_Init: discrete module setup error
+[2025/10/08 15:59:23]
+ IF_MIL_STD_1553 BC manager thread terminated

@@ -1,0 +1,102 @@
+[2026/07/27 12:09:49]
+ 
+****************************************************************
+[2026/07/27 12:09:49]
+ LoadTestScript: ..\ESEMPI_XML - VSM\AIM_1553\Test_Sequence.xml 
+[2026/07/27 12:09:49]
+ ****************************************************************
+
+[2026/07/27 12:09:49]
+    ATP TESTS     P/N [1234]     S/N [5678]     Operator [LP]
+
+[2026/07/27 12:09:49]
+ 
+Loading XML file [..\ESEMPI_XML - VSM\AIM_1553\IF_1553.xml]...
+
+[2026/07/27 12:09:49]
+ 
+------------------------------------
+[2026/07/27 12:09:49]
+ Reading IF_RSCOM configuration...
+[2026/07/27 12:09:49]
+ - Number of COM ports: 0
+[2026/07/27 12:09:49]
+ Done!
+[2026/07/27 12:09:49]
+ 
+------------------------------------
+[2026/07/27 12:09:49]
+ Reading IF_ETHERNET configuration...
+[2026/07/27 12:09:49]
+ - Number of sockets: 0
+[2026/07/27 12:09:49]
+ Done!
+[2026/07/27 12:09:49]
+ 
+------------------------------------
+[2026/07/27 12:09:49]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/07/27 12:09:49]
+ - Number of 1553 channels: 1
+[2026/07/27 12:09:50]
+ Done!/n
+[2026/07/27 12:09:50]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/07/27 12:09:50]
+ Error on 3910 card: Error in connecting to socket
+
+[2026/07/27 12:09:50]
+ Error on 3910 card: No device extension could be found for the specified module handle
+
+[2026/07/27 12:09:50]
+ Error on 3910 card: Failed to get module extension
+
+[2026/07/27 12:09:50]
+ IF_MIL_STD_1553 BC manager thread terminated
+[2026/07/27 12:09:57]
+ ERROR Xml_LoadShMemSignals: cannot access c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML - NIU\ShMem_Def_1553.xml configuration file
+[2026/07/27 12:10:53]
+ 
+Loading XML file [c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML - NIU\IF_1553.xml]...
+
+[2026/07/27 12:10:53]
+ ERROR Xml_Check: [The XML document is invalid.]
+[2026/07/27 12:10:53]
+ ERROR Xml_Check: [Handle non valido.]
+[2026/07/27 12:10:53]
+ ERROR Xml_FileLoad: could not load XML file contents
+[2026/07/27 12:11:03]
+ ERROR Xml_LoadLedConfig: cannot access XML file
+
+[2026/07/27 12:14:20]
+ 
+Loading XML file [c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML - NIU\IF_1553.xml]...
+
+[2026/07/27 12:14:20]
+ 
+------------------------------------
+[2026/07/27 12:14:20]
+ Reading IF_RSCOM configuration...
+[2026/07/27 12:14:20]
+ - Number of COM ports: 0
+[2026/07/27 12:14:20]
+ Done!
+[2026/07/27 12:14:20]
+ 
+------------------------------------
+[2026/07/27 12:14:20]
+ Reading IF_ETHERNET configuration...
+[2026/07/27 12:14:20]
+ - Number of sockets: 0
+[2026/07/27 12:14:20]
+ Done!
+[2026/07/27 12:14:20]
+ 
+------------------------------------
+[2026/07/27 12:14:20]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/07/27 12:14:20]
+ - Number of 1553 channels: 1
+[2026/07/27 12:14:21]
+ Done!/n

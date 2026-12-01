@@ -1,0 +1,17 @@
+(Date Time: 09-10-2026 15:54:37) 
+****************************************************************
+LoadTestScript: ..\ESEMPI_XML - NIU\Test_Sequence.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 09-10-2026 15:54:49) 
+============================================================
+TEST [T01] Prova subaddress 17 - WORD10, ITERATION 1
+============================================================
+
+(Date Time: 09-10-2026 15:54:50) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 09-10-2026 15:54:51) Test execution completed!
+
+
+

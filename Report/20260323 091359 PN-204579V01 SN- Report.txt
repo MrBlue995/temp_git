@@ -1,0 +1,65 @@
+(Date Time: 03-23-2026 09:13:59) 
+****************************************************************
+LoadTestScript: ..\ESEMPI_XML\1553\AIM_Driver_Testing\Test_Sequence.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 03-23-2026 09:14:42) 
+****************************************************************
+LoadTestScript: c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML\1553\Test\Test_Sequence.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 03-23-2026 09:14:45) 
+============================================================
+TEST [CHECK] CHECK, ITERATION 1
+============================================================
+
+(Date Time: 03-23-2026 09:14:45) CHECK - SignalName DOOR_OPEN  Expected: [0]  Acquired: [0] Result:  PASS
+(Date Time: 03-23-2026 09:14:46) CHECK - SignalName READ_FILE_AC  Expected: [00]  Acquired: [00] Result:  PASS
+(Date Time: 03-23-2026 09:14:46) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+(Date Time: 03-23-2026 09:14:46) Test execution completed!
+
+
+
+(Date Time: 03-23-2026 09:14:53) 
+============================================================
+TEST [T01] Create a New File and Write Data, ITERATION 1
+============================================================
+
+(Date Time: 03-23-2026 09:14:58) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+(Date Time: 03-23-2026 09:14:58) Test execution completed!
+
+
+
+(Date Time: 03-23-2026 09:15:03) 
+============================================================
+TEST [T02] Append data to a file, ITERATION 1
+============================================================
+
+(Date Time: 03-23-2026 09:15:08) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+(Date Time: 03-23-2026 09:15:08) Test execution completed!
+
+
+

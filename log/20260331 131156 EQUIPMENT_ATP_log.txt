@@ -1,0 +1,31 @@
+[2026/03/31 13:11:56]
+ 
+============================================================
+TEST [T03] Test Status, ITERATION 1
+============================================================
+
+[2026/03/31 13:11:56]
+ Step 01: set signal [ACYCF_TEST_STATUS_FLAG] to [1]
+
+[2026/03/31 13:11:57]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+[2026/03/31 13:12:19]
+ 
+IF_MIL_STD_1553 BC manager thread started
+RX [Status_VSM] : 00FF 23A0 000C 0455 0000
+RX [Test Status] : 0000 0000 8040 0079 0000 0000 8240 00F9 FFFF 231C 2219 1919 1900
+RX [Status_VSM] : 00FF 2712 000C 07C7 0000
+RX [Status_VSM] : 00FF 2715 000C 07CA 0000
+RX [Status_VSM] : 00FF 2719 000C 07CE 0000
+RX [Status_VSM] : 00FF 271D 000C 07D2 0000
+RX [Status_VSM] : 00FF 2722 000C 07D7 0000
+RX [Status_VSM] : 00FF 2725 000C 07DA 0000
+RX [Status_VSM] : 00FF 2729 000C 07DE 0000
+RX [Status_VSM] : 00FF 272E 000C 07E3 0000

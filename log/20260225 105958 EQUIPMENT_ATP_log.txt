@@ -1,0 +1,159 @@
+[2026/02/25 10:59:58]
+ WARNING: no outOfRangeAddress found, out of range values check will be disabled for this execution
+
+[2026/02/25 10:59:58]
+ 
+============================================================
+TEST [T01] Create a New File and Write Data, ITERATION 1
+============================================================
+
+[2026/02/25 10:59:58]
+ Step 01: check signal [DOOR_OPEN] data
+  Expected: [0]
+  Acquired: [0]
+  Tolerance [0]
+
+[2026/02/25 10:59:58]
+ Step 02: set signal [WRITE_OPEN_10_FILE_NAME] to [54 45 53 54]
+
+[2026/02/25 10:59:58]
+ Step 03: set signal [WRITE_OPEN_10_FILE_EXT] to [44 41 54]
+
+[2026/02/25 10:59:58]
+ Step 04: set signal [WRITE_OPEN_10_DE] to [00]
+
+[2026/02/25 10:59:58]
+ Step 05: set signal [WRITE_OPEN_10_RO] to [00]
+
+[2026/02/25 10:59:58]
+ Step 06: set signal [WRITE_OPEN_10_AP] to [00]
+
+[2026/02/25 10:59:59]
+ Step 07: set signal [WRITE_OPEN_10_FILE_SIZE] to [FF FF]
+
+[2026/02/25 10:59:59]
+ Step 08: set signal [WRITE_OPEN_10_TIME] to [62 6A 5C 44]
+
+[2026/02/25 10:59:59]
+ Step 09: set signal [FILE_WRITE_OPEN_10_TRN_FLAG] to [1]
+
+[2026/02/25 10:59:59]
+ Step 10: set signal [ACYCF_FILE_WRITE_OPEN_10_WORDS_FLAG] to [1]
+
+TRN SHMEM FLD:0 DW:0 BS:0 BL:16 coding:2 type:2 SH:5633 SZ:2 | 54 45
+TRN SHMEM FLD:1 DW:1 BS:0 BL:16 coding:2 type:2 SH:5635 SZ:2 | 53 54
+TRN SHMEM FLD:2 DW:2 BS:0 BL:16 coding:2 type:2 SH:5637 SZ:2 | 00 00
+TRN SHMEM FLD:3 DW:3 BS:0 BL:16 coding:2 type:2 SH:5639 SZ:2 | 00 00
+TRN SHMEM FLD:4 DW:4 BS:0 BL:16 coding:2 type:2 SH:5641 SZ:2 | 44 41
+TRN SHMEM FLD:5 DW:5 BS:0 BL:8 coding:2 type:1 SH:5643 SZ:1 | 54
+TRN SHMEM FLD:6 DW:5 BS:8 BL:1 coding:2 type:1 SH:5644 SZ:1 | 00
+TRN SHMEM FLD:7 DW:5 BS:14 BL:1 coding:2 type:1 SH:5645 SZ:1 | 00
+TRN SHMEM FLD:8 DW:5 BS:15 BL:1 coding:2 type:1 SH:5646 SZ:1 | 00
+TRN SHMEM FLD:9 DW:6 BS:0 BL:16 coding:2 type:2 SH:5647 SZ:2 | FF FF
+TRN SHMEM FLD:10 DW:7 BS:0 BL:16 coding:2 type:2 SH:5649 SZ:2 | 00 00
+TRN SHMEM FLD:11 DW:8 BS:0 BL:16 coding:2 type:2 SH:5651 SZ:2 | 62 6A
+TRN SHMEM FLD:12 DW:9 BS:0 BL:16 coding:2 type:2 SH:5653 SZ:2 | 5C 44
+[2026/02/25 10:59:59]
+ If1553Manager_Thread - TX (BC_TO_RT) DATA UPDATED (bc_ch: 0)(trn: 15) (rx_rt_addres:1) (rx_rt_sa:1), word 5445
+
+[2026/02/25 10:59:59]
+ If1553Manager_Thread - ACYCLIC FRAME 11 TRANSMITTED
+
+[2026/02/25 11:00:00]
+ Step 11: set signal [WRITE_DATA_BUF] to [AA BB CC DD]
+
+[2026/02/25 11:00:00]
+ Step 12: set signal [FILE_WRITE_DATA_TRN_FLAG] to [1]
+
+[2026/02/25 11:00:00]
+ Step 13: set signal [ACYCF_FILE_WRITE_DATA_FLAG] to [1]
+
+TRN SHMEM FLD:0 DW:0 BS:0 BL:16 coding:2 type:2 SH:5889 SZ:2 | AA BB
+TRN SHMEM FLD:1 DW:1 BS:0 BL:16 coding:2 type:2 SH:5891 SZ:2 | CC DD
+TRN SHMEM FLD:2 DW:2 BS:0 BL:16 coding:2 type:2 SH:5893 SZ:2 | 00 00
+TRN SHMEM FLD:3 DW:3 BS:0 BL:16 coding:2 type:2 SH:5895 SZ:2 | 00 00
+TRN SHMEM FLD:4 DW:4 BS:0 BL:16 coding:2 type:2 SH:5897 SZ:2 | 00 00
+TRN SHMEM FLD:5 DW:5 BS:0 BL:16 coding:2 type:2 SH:5899 SZ:2 | 00 00
+TRN SHMEM FLD:6 DW:6 BS:0 BL:16 coding:2 type:2 SH:5901 SZ:2 | 00 00
+TRN SHMEM FLD:7 DW:7 BS:0 BL:16 coding:2 type:2 SH:5903 SZ:2 | 00 00
+TRN SHMEM FLD:8 DW:8 BS:0 BL:16 coding:2 type:2 SH:5905 SZ:2 | 00 00
+TRN SHMEM FLD:9 DW:9 BS:0 BL:16 coding:2 type:2 SH:5907 SZ:2 | 00 00
+TRN SHMEM FLD:10 DW:10 BS:0 BL:16 coding:2 type:2 SH:5909 SZ:2 | 00 00
+TRN SHMEM FLD:11 DW:11 BS:0 BL:16 coding:2 type:2 SH:5911 SZ:2 | 00 00
+TRN SHMEM FLD:12 DW:12 BS:0 BL:16 coding:2 type:2 SH:5913 SZ:2 | 00 00
+TRN SHMEM FLD:13 DW:13 BS:0 BL:16 coding:2 type:2 SH:5915 SZ:2 | 00 00
+TRN SHMEM FLD:14 DW:14 BS:0 BL:16 coding:2 type:2 SH:5917 SZ:2 | 00 00
+TRN SHMEM FLD:15 DW:15 BS:0 BL:16 coding:2 type:2 SH:5919 SZ:2 | 00 00
+TRN SHMEM FLD:16 DW:16 BS:0 BL:16 coding:2 type:2 SH:5921 SZ:2 | 00 00
+TRN SHMEM FLD:17 DW:17 BS:0 BL:16 coding:2 type:2 SH:5923 SZ:2 | 00 00
+TRN SHMEM FLD:18 DW:18 BS:0 BL:16 coding:2 type:2 SH:5925 SZ:2 | 00 00
+TRN SHMEM FLD:19 DW:19 BS:0 BL:16 coding:2 type:2 SH:5927 SZ:2 | 00 00
+TRN SHMEM FLD:20 DW:20 BS:0 BL:16 coding:2 type:2 SH:5929 SZ:2 | 00 00
+TRN SHMEM FLD:21 DW:21 BS:0 BL:16 coding:2 type:2 SH:5931 SZ:2 | 00 00
+TRN SHMEM FLD:22 DW:22 BS:0 BL:16 coding:2 type:2 SH:5933 SZ:2 | 00 00
+TRN SHMEM FLD:23 DW:23 BS:0 BL:16 coding:2 type:2 SH:5935 SZ:2 | 00 00
+TRN SHMEM FLD:24 DW:24 BS:0 BL:16 coding:2 type:2 SH:5937 SZ:2 | 00 00
+TRN SHMEM FLD:25 DW:25 BS:0 BL:16 coding:2 type:2 SH:5939 SZ:2 | 00 00
+TRN SHMEM FLD:26 DW:26 BS:0 BL:16 coding:2 type:2 SH:5941 SZ:2 | 00 00
+TRN SHMEM FLD:27 DW:27 BS:0 BL:16 coding:2 type:2 SH:5943 SZ:2 | 00 00
+TRN SHMEM FLD:28 DW:28 BS:0 BL:16 coding:2 type:2 SH:5945 SZ:2 | 00 00
+TRN SHMEM FLD:29 DW:29 BS:0 BL:16 coding:2 type:2 SH:5947 SZ:2 | 00 00
+TRN SHMEM FLD:30 DW:30 BS:0 BL:16 coding:2 type:2 SH:5949 SZ:2 | 00 00
+TRN SHMEM FLD:31 DW:31 BS:0 BL:16 coding:2 type:2 SH:5951 SZ:2 | 00 00
+[2026/02/25 11:00:01]
+ If1553Manager_Thread - TX (BC_TO_RT) DATA UPDATED (bc_ch: 0)(trn: 16) (rx_rt_addres:1) (rx_rt_sa:7), word AABB
+
+[2026/02/25 11:00:01]
+ If1553Manager_Thread - ACYCLIC FRAME 12 TRANSMITTED
+
+[2026/02/25 11:00:01]
+ Step 14: set signal [WRITE_CLOSE_10_FILE_NAME] to [54 45 53 54]
+
+[2026/02/25 11:00:01]
+ Step 15: set signal [WRITE_CLOSE_10_FILE_EXT] to [44 41 54]
+
+[2026/02/25 11:00:01]
+ Step 16: set signal [WRITE_CLOSE_10_DE] to [00]
+
+[2026/02/25 11:00:01]
+ Step 17: set signal [WRITE_CLOSE_10_RO] to [00]
+
+[2026/02/25 11:00:01]
+ Step 18: set signal [WRITE_CLOSE_10_FILE_SIZE] to [FF FF]
+
+[2026/02/25 11:00:02]
+ Step 19: set signal [WRITE_CLOSE_10_TIME] to [62 6A 5C 44]
+
+[2026/02/25 11:00:02]
+ Step 20: set signal [FILE_WRITE_CLOSE_10_TRN_FLAG] to [1]
+
+[2026/02/25 11:00:02]
+ Step 21: set signal [ACYCF_FILE_WRITE_CLOSE_10_WORDS_FLAG] to [1]
+
+TRN SHMEM FLD:0 DW:0 BS:0 BL:16 coding:2 type:2 SH:6401 SZ:2 | 54 45
+TRN SHMEM FLD:1 DW:1 BS:0 BL:16 coding:2 type:2 SH:6403 SZ:2 | 53 54
+TRN SHMEM FLD:2 DW:2 BS:0 BL:16 coding:2 type:2 SH:6405 SZ:2 | 00 00
+TRN SHMEM FLD:3 DW:3 BS:0 BL:16 coding:2 type:2 SH:6407 SZ:2 | 00 00
+TRN SHMEM FLD:4 DW:4 BS:0 BL:16 coding:2 type:2 SH:6409 SZ:2 | 44 41
+TRN SHMEM FLD:5 DW:5 BS:0 BL:8 coding:2 type:1 SH:6411 SZ:1 | 54
+TRN SHMEM FLD:6 DW:5 BS:8 BL:1 coding:2 type:1 SH:6412 SZ:1 | 00
+TRN SHMEM FLD:7 DW:5 BS:15 BL:1 coding:2 type:1 SH:6413 SZ:1 | 00
+TRN SHMEM FLD:8 DW:6 BS:0 BL:16 coding:2 type:2 SH:6414 SZ:2 | FF FF
+TRN SHMEM FLD:9 DW:7 BS:0 BL:16 coding:2 type:2 SH:6416 SZ:2 | 00 00
+TRN SHMEM FLD:10 DW:8 BS:0 BL:16 coding:2 type:2 SH:6418 SZ:2 | 62 6A
+TRN SHMEM FLD:11 DW:9 BS:0 BL:16 coding:2 type:2 SH:6420 SZ:2 | 5C 44
+[2026/02/25 11:00:02]
+ If1553Manager_Thread - TX (BC_TO_RT) DATA UPDATED (bc_ch: 0)(trn: 18) (rx_rt_addres:1) (rx_rt_sa:3), word 5445
+
+[2026/02/25 11:00:02]
+ If1553Manager_Thread - ACYCLIC FRAME 14 TRANSMITTED
+
+[2026/02/25 11:00:03]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+

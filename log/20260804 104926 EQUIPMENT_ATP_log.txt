@@ -1,0 +1,16 @@
+[2026/08/04 10:49:26]
+ 
+============================================================
+TEST [T01] Download EMS Data, ITERATION 1
+============================================================
+
+[2026/08/04 10:49:26]
+ Step 01: set signal [EMS_COMMAND] to [00 01]
+
+[2026/08/04 10:49:26]
+ Step 02: set signal [ACKNOWLEDGE_BUFFER_COUNT] to [00 00]
+
+[2026/08/04 10:49:26]
+ Step 03: set signal [BC_TO_RT_SUBADDRESS_3_FLAG] to [1]
+
+TX [MC-NIU SubAddress 3] : 0100 0000 0000

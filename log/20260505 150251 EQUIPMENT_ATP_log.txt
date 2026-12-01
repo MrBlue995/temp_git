@@ -1,0 +1,56 @@
+[2026/05/05 15:02:51]
+ 
+============================================================
+TEST [T20] Send SA2 5 Words, ITERATION 1
+============================================================
+
+[2026/05/05 15:02:51]
+ Step 01: set signal [STATUS_SA2_TX_WORD_0] to [11 11]
+
+[2026/05/05 15:02:51]
+ Step 02: set signal [STATUS_SA2_TX_WORD_1] to [17 17]
+
+[2026/05/05 15:02:51]
+ Step 03: set signal [STATUS_SA2_TX_WORD_2] to [33 33]
+
+[2026/05/05 15:02:51]
+ Step 04: set signal [STATUS_SA2_TX_WORD_3] to [00 00]
+
+RX [Status_VSM] : 00FF E9D5 001C 0511 0000
+[2026/05/05 15:02:51]
+ Step 05: set signal [STATUS_SA2_TX_WORD_4] to [22 22]
+
+[2026/05/05 15:02:52]
+ Step 06: set signal [STATUS_SA2_TX_TRN_FLAG] to [1]
+
+TX [Status_Tx] : 1111 1717 3333 0000 2222
+[2026/05/05 15:02:52]
+ Step 07: set signal [ACYCF_STATUS_SA2_TX_FLAG] to [1]
+
+[2026/05/05 15:02:52]
+ If1553Manager_Thread - ACYCLIC FRAME 1 TRANSMITTED
+
+RX [Status_VSM] : 00FF E9D8 001C 0514 0000
+[2026/05/05 15:02:53]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+RX [Status_VSM] : 00FF E9DB 001C 0517 0000
+RX [Status_VSM] : 00FF EA28 001C 0564 0000
+RX [Status_VSM] : 00FF EA62 001C 059E 0000
+RX [Status_VSM] : 00FF EBA9 001C 06E5 0000
+RX [Status_VSM] : 00FF EC12 001C 074E 0000
+RX [Status_VSM] : 00FF EC4D 001C 0789 0000
+RX [Status_VSM] : 00FF EC54 001C 0790 0000
+RX [Status_VSM] : 00FF EC58 001C 0794 0000
+RX [Status_VSM] : 00FF EC5B 001C 0797 0000
+RX [Status_VSM] : 00FF EC5E 001C 079A 0000
+RX [Status_VSM] : 00FF EC64 001C 07A0 0000
+RX [Status_VSM] : 00FF EC67 001C 07A3 0000
+RX [Status_VSM] : 00FF EC6A 001C 07A6 0000
+RX [Status_VSM] : 00FF EC70 001C 07AC 0000

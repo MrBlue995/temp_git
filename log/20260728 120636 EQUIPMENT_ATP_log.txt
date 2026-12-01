@@ -1,0 +1,177 @@
+[2026/07/28 12:06:36]
+ 
+============================================================
+TEST [T03] Test Status, ITERATION 1
+============================================================
+
+[2026/07/28 12:06:36]
+ Step 01: set signal [TEST_STATUS_TRN_FLAG] to [1]
+
+[2026/07/28 12:06:36]
+ Step 02: set signal [ACYCF_TEST_STATUS_FLAG] to [1]
+
+[2026/07/28 12:06:36]
+ If1553Manager_Thread - ACYCLIC FRAME 0 TRANSMITTED
+
+[2026/07/28 12:06:36]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+[2026/07/28 12:06:41]
+ IF_ETHERNET manager thread started
+[2026/07/28 12:06:42]
+ IF_ETHERNET manager thread terminated
+RX [Status_VSM] : 00CF 178D 003C 109E 0000
+RX [Test Status] : FFC4 FFFF 001F 0071 FF20 FFFD 001F 0000 0000 8080 80ED 0000 0080
+RX [Status_VSM] : 00CF 17EA 003C 10FB 0000
+RX [Test Status] : FFC4 FFFF 001F 0071 FF20 FFFD 001F 0001 0000 8080 80ED 0000 0080
+RX [Status_VSM] : 00CF 2813 003C 0062 0000
+RX [Test Status] : FFC4 FFFF 001F 0071 0000 0000 0000 0000 0000 8080 802E 232B 1E80
+RX [Status_VSM] : 00CF 282D 003C 007C 0000
+RX [Test Status] : FFC4 FFFF 001F 0071 FF20 FFFD 001F 0000 0000 8080 80ED 0000 0080
+RX [Status_VSM] : 00CF 2841 003C 0090 0000
+RX [Test Status] : FFC4 FFFF 001F 0071 FF20 FFFD 001F 0001 0000 8080 80ED 0000 0080
+RX [Status_VSM] : 00CF 2849 003C 0098 0000
+RX [Status_VSM] : 00CF 28D1 003C 0120 0000
+RX [Test Status] : FFC4 FFFF 001F 0071 FF20 FFFD 001F 0071 0000 1C1A 1BED 0000 0080
+RX [Status_VSM] : 00CF 2911 003C 0160 0000
+RX [Status_VSM] : 00CF 2921 003C 0170 0000
+RX [Status_VSM] : 00CF 2928 003C 0177 0000
+RX [Status_VSM] : 00CF 2C0E 003C 003D 0000
+RX [Test Status] : FFC4 FFFF 001F 0071 0000 0000 0000 0000 0000 8080 802E 232B 1E80
+RX [Status_VSM] : 00CF 2C2C 003C 005B 0000
+RX [Test Status] : FFC4 FFFF 001F 0071 FF20 FFFD 001F 0000 0000 8080 80ED 0000 0080
+RX [Status_VSM] : 00CF 2C66 003C 0095 0000
+RX [Test Status] : FFC4 FFFF 001F 0071 FF20 FFFD 001F 0001 0000 8080 80ED 0000 0080
+RX [Status_VSM] : 00CF 2C81 003C 00B0 0000
+RX [Status_VSM] : 00CF 2CFE 003C 012D 0000
+RX [Test Status] : FFC4 FFFF 001F 0071 FF20 FFFD 001F 0071 0000 1C1A 1BED 0000 0080
+RX [Status_VSM] : 00CF 2D0C 003C 013B 0000
+[2026/07/28 12:40:05]
+ IF_MIL_STD_1553 BC manager thread terminated
+[2026/07/28 12:40:06]
+ 
+Loading XML file [c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML - VSM\AIM_1553\IF_1553.xml]...
+
+[2026/07/28 12:40:06]
+ 
+------------------------------------
+[2026/07/28 12:40:06]
+ Reading IF_RSCOM configuration...
+[2026/07/28 12:40:06]
+ - Number of COM ports: 0
+[2026/07/28 12:40:06]
+ Done!
+[2026/07/28 12:40:06]
+ 
+------------------------------------
+[2026/07/28 12:40:06]
+ Reading IF_ETHERNET configuration...
+[2026/07/28 12:40:06]
+ - Number of sockets: 0
+[2026/07/28 12:40:06]
+ Done!
+[2026/07/28 12:40:06]
+ 
+------------------------------------
+[2026/07/28 12:40:06]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/07/28 12:40:06]
+ - Number of 1553 channels: 1
+[2026/07/28 12:40:06]
+ Done!/n
+[2026/07/28 12:40:08]
+ 
+IF_MIL_STD_1553 BC manager thread started
+RX [Status_VSM] : 00CF 2D0C 003C 013B 0000
+RX [Test Status] : FFC4 FFFF 001F 0071 FF20 FFFD 001F 0071 0000 1C1A 1BED 0000 0080
+RX [Wrap Data] : 0080 E7A6 003B 00FF 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000
+[2026/07/28 12:40:13]
+ IF_ETHERNET manager thread started
+[2026/07/28 12:40:27]
+ IF_ETHERNET manager thread terminated
+[2026/07/28 12:40:28]
+ IF_MIL_STD_1553 BC manager thread terminated
+[2026/07/28 12:40:28]
+ 
+Loading XML file [c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML - VSM\1553\AIM\IF_1553.xml]...
+
+[2026/07/28 12:40:28]
+ 
+------------------------------------
+[2026/07/28 12:40:28]
+ Reading IF_RSCOM configuration...
+[2026/07/28 12:40:28]
+ - Number of COM ports: 0
+[2026/07/28 12:40:28]
+ Done!
+[2026/07/28 12:40:28]
+ 
+------------------------------------
+[2026/07/28 12:40:28]
+ Reading IF_ETHERNET configuration...
+[2026/07/28 12:40:29]
+ - Number of sockets: 0
+[2026/07/28 12:40:29]
+ Done!
+[2026/07/28 12:40:29]
+ 
+------------------------------------
+[2026/07/28 12:40:29]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/07/28 12:40:29]
+ - Number of 1553 channels: 1
+[2026/07/28 12:40:29]
+ Done!/n
+[2026/07/28 12:40:31]
+ 
+IF_MIL_STD_1553 BC manager thread started
+RX [Status_VSM] : 00CF 2D0C 003C 013B 0000
+[2026/07/28 12:40:33]
+ IF_ETHERNET manager thread started
+[2026/07/28 12:41:10]
+ IF_ETHERNET manager thread terminated
+[2026/07/28 12:41:11]
+ IF_MIL_STD_1553 BC manager thread terminated
+[2026/07/28 12:41:12]
+ 
+Loading XML file [c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML\1553\AIM_Driver_Testing\IF_1553_ALL.xml]...
+
+[2026/07/28 12:41:12]
+ 
+------------------------------------
+[2026/07/28 12:41:12]
+ Reading IF_RSCOM configuration...
+[2026/07/28 12:41:12]
+ - Number of COM ports: 0
+[2026/07/28 12:41:12]
+ Done!
+[2026/07/28 12:41:12]
+ 
+------------------------------------
+[2026/07/28 12:41:12]
+ Reading IF_ETHERNET configuration...
+[2026/07/28 12:41:12]
+ - Number of sockets: 0
+[2026/07/28 12:41:12]
+ Done!
+[2026/07/28 12:41:12]
+ 
+------------------------------------
+[2026/07/28 12:41:12]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/07/28 12:41:12]
+ - Number of 1553 channels: 1
+[2026/07/28 12:41:13]
+ Done!/n
+[2026/07/28 12:41:15]
+ 
+IF_MIL_STD_1553 BC manager thread started
+RX [Device Status] : FFC4 FFFF 001F 0071 FF20 FFFD 001F 0001 0000 8080 80ED 0000 0080 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000
+[2026/07/28 12:41:17]
+ IF_ETHERNET manager thread started

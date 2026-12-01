@@ -1,0 +1,66 @@
+[2026/03/02 13:54:33]
+ 
+============================================================
+TEST [T04] Read File Directory, ITERATION 1
+============================================================
+
+[2026/03/02 13:54:33]
+ Step 01: set signal [READ_FILE_DIRECTORY_FILE_NAME] to [2A 2A 2A 2A 2A 2A 2A 2A]
+
+[2026/03/02 13:54:33]
+ Step 02: set signal [READ_FILE_DIRECTORY_FILE_EXTENSION] to [2A 2A 2A]
+
+[2026/03/02 13:54:33]
+ Step 03: set signal [READ_FILE_DIRECTORY_RO] to [00]
+
+[2026/03/02 13:54:33]
+ Step 04: set signal [READ_FILE_DIRECTORY_DEVICE] to [00]
+
+[2026/03/02 13:54:34]
+ Step 05: set signal [READ_FILE_DIRECTORY_TRN_FLAG] to [1]
+
+[2026/03/02 13:54:34]
+ Step 06: set signal [ACYCF_READ_FILE_DIR_FLAG] to [1]
+
+TX [Read File Directory] : 2A2A 2A2A 2A2A 2A2A 2A2A 2A00
+[2026/03/02 13:54:34]
+ If1553Manager_Thread - ACYCLIC FRAME 5 TRANSMITTED
+
+[2026/03/02 13:54:35]
+ Step 07: set signal [ACYCF_READ_FILE_DIR_DATA_10_WORDS_FLAG] to [1]
+
+[2026/03/02 13:54:35]
+ If1553Manager_Thread - ACYCLIC FRAME 6 TRANSMITTED
+
+RX [Read File Directory Data (10 Words)] : 2000 0A00 00DF E701 0050 E701 CD80 3200 0500 0000
+[2026/03/02 13:54:36]
+ Step 08: set signal [ACYCF_READ_FILE_DIR_DATA_16_WORDS_FLAG] to [1]
+
+[2026/03/02 13:54:36]
+ If1553Manager_Thread - ACYCLIC FRAME 7 TRANSMITTED
+
+RX [Read File Directory Data (16 Words)] : 5052 4F56 4120 2020 4441 5420 626A 5C44 4000 0000 2A2A 2A2A 2A2A 2A2A 2A2A 2A00
+[2026/03/02 13:54:37]
+ Step 09: check signal [RFD_10_DEVICE] data
+  Expected: [00]
+  Acquired: [00]
+  Tolerance [0]
+
+[2026/03/02 13:54:37]
+ Step 10: check signal [RFD_16_FILE_ENTRY_SIZE] data
+  Expected: [50 52 4F 56 41 20 20 20 44 41 54 20]
+  Acquired: [4F 56]
+  Tolerance [0]
+
+[2026/03/02 13:54:37]
+ Step 10 Result: FAIL
+
+[2026/03/02 13:54:37]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+

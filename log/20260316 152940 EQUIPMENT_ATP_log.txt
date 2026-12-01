@@ -1,0 +1,59 @@
+[2026/03/16 15:29:40]
+ 
+============================================================
+TEST [T10] System Reset - Step 2, ITERATION 1
+============================================================
+
+[2026/03/16 15:29:40]
+ Step 01: set signal [RESET_WORD_BUF] to [01]
+
+[2026/03/16 15:29:40]
+ Step 02: set signal [RESET_TRN_FLAG] to [1]
+
+[2026/03/16 15:29:40]
+ Step 03: set signal [ACYCF_RESET_FLAG] to [1]
+
+[2026/03/16 15:29:41]
+ Step 04: check signal [OPERATION_SUCCESS] data
+  Expected: [1]
+  Acquired: [1]
+  Tolerance [0]
+
+[2026/03/16 15:29:42]
+ Step 05: check signal [OPERATION_FAILURE] data
+  Expected: [0]
+  Acquired: [0]
+  Tolerance [0]
+
+[2026/03/16 15:29:42]
+ Step 06: check signal [OPERATION_EXECUTE] data
+  Expected: [1]
+  Acquired: [1]
+  Tolerance [0]
+
+[2026/03/16 15:29:44]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+[2026/03/16 15:29:47]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/03/16 15:29:47]
+ Board status is:
+- Self Test Ok
+- Ram Ok
+- Timers Ok
+- Board READY
+[2026/03/16 15:29:47]
+ Board Id = E
+[2026/03/16 15:29:48]
+ Board correctly configured as Bus Controller concurrent RT(s)
+[2026/03/16 15:29:48]
+ Board revision level: 9.5
+[2026/03/16 15:29:48]
+ 1553 card started

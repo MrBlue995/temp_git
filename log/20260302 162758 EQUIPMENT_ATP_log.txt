@@ -1,0 +1,75 @@
+[2026/03/02 16:27:58]
+ 
+============================================================
+TEST [T05] Rename an existent file, ITERATION 1
+============================================================
+
+[2026/03/02 16:27:58]
+ Step 01: set signal [RENAME_FILE_NAME] to [50 52 4F 56 41]
+
+[2026/03/02 16:27:58]
+ Step 02: set signal [RENAME_FILE_EXT] to [44 41 54]
+
+[2026/03/02 16:27:58]
+ Step 03: set signal [RENAME_RO] to [00]
+
+[2026/03/02 16:27:58]
+ Step 04: set signal [RENAME_DE] to [00]
+
+[2026/03/02 16:27:58]
+ Step 05: set signal [RENAME_FILE_NAME_NEW] to [54 45 53 54]
+
+[2026/03/02 16:27:58]
+ Step 06: set signal [RENAME_FILE_EXT_NEW] to [54 58 54]
+
+[2026/03/02 16:27:59]
+ Step 07: set signal [FILE_RENAME_TRN_FLAG] to [1]
+
+[2026/03/02 16:27:59]
+ Step 08: set signal [ACYCF_FILE_RENAME_FLAG] to [1]
+
+TX [File Rename] : 5445 5400 0000 0000 5458 5400
+[2026/03/02 16:27:59]
+ If1553Manager_Thread - ACYCLIC FRAME 17 TRANSMITTED
+
+[2026/03/02 16:28:00]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+[2026/03/02 16:28:11]
+ IF_MIL_STD_1553 BC manager thread terminated
+[2026/03/02 16:28:11]
+ 
+Loading XML file [c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML\1553\Test\IF_1553 - Copia.xml]...
+
+[2026/03/02 16:28:11]
+ 
+------------------------------------
+[2026/03/02 16:28:11]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/03/02 16:28:11]
+ - Number of 1553 channels: 1
+[2026/03/02 16:28:12]
+ Done!/n
+[2026/03/02 16:28:41]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/03/02 16:28:42]
+ Board status is:
+- Self Test Ok
+- Ram Ok
+- Timers Ok
+- Board READY
+[2026/03/02 16:28:42]
+ Board Id = E
+[2026/03/02 16:28:42]
+ Board correctly configured as Bus Controller concurrent RT(s)
+[2026/03/02 16:28:42]
+ Board revision level: 9.5
+[2026/03/02 16:28:42]
+ 1553 card started

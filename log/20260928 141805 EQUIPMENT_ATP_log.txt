@@ -1,0 +1,154 @@
+[2026/09/28 14:18:05]
+ 
+****************************************************************
+[2026/09/28 14:18:05]
+ LoadTestScript: ..\ESEMPI_XML - NIU\Test_Sequence.xml 
+[2026/09/28 14:18:05]
+ ****************************************************************
+
+[2026/09/28 14:18:05]
+    ATP TESTS     P/N [1234]     S/N [5678]     Operator [GC]
+
+[2026/09/28 14:18:05]
+ 
+Loading XML file [..\ESEMPI_XML - NIU\IF_1553.xml]...
+
+[2026/09/28 14:18:05]
+ 
+------------------------------------
+[2026/09/28 14:18:05]
+ Reading IF_RSCOM configuration...
+[2026/09/28 14:18:05]
+ - Number of COM ports: 0
+[2026/09/28 14:18:05]
+ Done!
+[2026/09/28 14:18:05]
+ 
+------------------------------------
+[2026/09/28 14:18:05]
+ Reading IF_ETHERNET configuration...
+[2026/09/28 14:18:05]
+ - Number of sockets: 0
+[2026/09/28 14:18:05]
+ Done!
+[2026/09/28 14:18:05]
+ 
+------------------------------------
+[2026/09/28 14:18:05]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/09/28 14:18:06]
+ - Number of 1553 channels: 1
+[2026/09/28 14:18:07]
+ Done!/n
+[2026/09/28 14:18:07]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/09/28 14:18:08]
+ ERROR BC1553_Setup: Init_Module_Px failure (Could not connect to the specified USB UNet device [eUsbUnetDeviceNotFound])
+[2026/09/28 14:18:08]
+ IF_MIL_STD_1553 BC manager thread terminated
+[2026/09/28 14:18:57]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/09/28 14:18:57]
+ Board status is:
+- Self Test Ok
+- Ram Ok
+- Timers Ok
+- Board READY
+[2026/09/28 14:18:57]
+ Board Id = E
+[2026/09/28 14:18:57]
+ Board correctly configured as Bus Controller concurrent RT(s)
+[2026/09/28 14:18:57]
+ Board revision level: 9.5
+[2026/09/28 14:18:57]
+ EXC_SetupMajorMinorFrames: too many transfers for one frame
+[2026/09/28 14:18:57]
+ EXC SetupBusController failed for channel 1
+[2026/09/28 14:18:58]
+ IF_MIL_STD_1553 BC manager thread terminated
+[2026/09/28 14:19:01]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/09/28 14:19:01]
+ Board status is:
+- Self Test Ok
+- Ram Ok
+- Timers Ok
+- Board READY
+[2026/09/28 14:19:01]
+ Board Id = E
+[2026/09/28 14:19:01]
+ Board correctly configured as Bus Controller concurrent RT(s)
+[2026/09/28 14:19:02]
+ Board revision level: 9.5
+[2026/09/28 14:19:02]
+ EXC_SetupMajorMinorFrames: too many transfers for one frame
+[2026/09/28 14:19:02]
+ EXC SetupBusController failed for channel 1
+[2026/09/28 14:19:02]
+ IF_MIL_STD_1553 BC manager thread terminated
+[2026/09/28 14:19:02]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/09/28 14:19:02]
+ Board status is:
+- Self Test Ok
+- Ram Ok
+- Timers Ok
+- Board READY
+[2026/09/28 14:19:02]
+ Board Id = E
+[2026/09/28 14:19:02]
+ Board correctly configured as Bus Controller concurrent RT(s)
+[2026/09/28 14:19:02]
+ Board revision level: 9.5
+[2026/09/28 14:19:02]
+ EXC_SetupMajorMinorFrames: too many transfers for one frame
+[2026/09/28 14:19:03]
+ EXC SetupBusController failed for channel 1
+[2026/09/28 14:19:03]
+ IF_MIL_STD_1553 BC manager thread terminated
+[2026/09/28 14:19:03]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/09/28 14:19:03]
+ Board status is:
+- Self Test Ok
+- Ram Ok
+- Timers Ok
+- Board READY
+[2026/09/28 14:19:03]
+ Board Id = E
+[2026/09/28 14:19:03]
+ Board correctly configured as Bus Controller concurrent RT(s)
+[2026/09/28 14:19:03]
+ Board revision level: 9.5
+[2026/09/28 14:19:03]
+ EXC_SetupMajorMinorFrames: too many transfers for one frame
+[2026/09/28 14:19:03]
+ EXC SetupBusController failed for channel 1
+[2026/09/28 14:19:04]
+ IF_MIL_STD_1553 BC manager thread terminated
+[2026/09/28 14:19:04]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/09/28 14:19:04]
+ Board status is:
+- Self Test Ok
+- Ram Ok
+- Timers Ok
+- Board READY
+[2026/09/28 14:19:04]
+ Board Id = E
+[2026/09/28 14:19:04]
+ Board correctly configured as Bus Controller concurrent RT(s)
+[2026/09/28 14:19:05]
+ Board revision level: 9.5
+[2026/09/28 14:19:05]
+ EXC_SetupMajorMinorFrames: too many transfers for one frame
+[2026/09/28 14:19:05]
+ EXC SetupBusController failed for channel 1
+[2026/09/28 14:19:05]
+ IF_MIL_STD_1553 BC manager thread terminated

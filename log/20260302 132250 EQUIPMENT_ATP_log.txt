@@ -1,0 +1,86 @@
+[2026/03/02 13:22:50]
+ 
+============================================================
+TEST [T03] Open a file for reading, ITERATION 1
+============================================================
+
+[2026/03/02 13:22:50]
+ Step 01: set signal [READ_OPEN_8_FILE_NAME] to [50 52 4F 56 41]
+
+[2026/03/02 13:22:50]
+ Step 02: set signal [READ_OPEN_8_FILE_EXT] to [44 41 54]
+
+[2026/03/02 13:22:50]
+ Step 03: set signal [READ_OPEN_8_DE] to [00]
+
+[2026/03/02 13:22:50]
+ Step 04: set signal [READ_OPEN_8_RO] to [00]
+
+[2026/03/02 13:22:50]
+ Step 05: set signal [READ_OPEN_8_FILE_POINTER] to [00]
+
+[2026/03/02 13:22:50]
+ Step 06: set signal [FILE_READ_OPEN_8_TRN_FLAG] to [1]
+
+TX [File Read Open (8 Words)] : 5052 4F56 4100 0000 4441 5400 0000 0000
+[2026/03/02 13:22:50]
+ Step 07: set signal [ACYCF_FILE_READ_OPEN_8_WORDS_FLAG] to [1]
+
+[2026/03/02 13:22:51]
+ If1553Manager_Thread - ACYCLIC FRAME 1 TRANSMITTED
+
+[2026/03/02 13:22:51]
+ Step 08: set signal [ACYCF_FILE_READ_DATA_FLAG] to [1]
+
+[2026/03/02 13:22:52]
+ If1553Manager_Thread - ACYCLIC FRAME 2 TRANSMITTED
+
+[2026/03/02 13:22:52]
+ Step 09: check signal [READ_DATA_BUF] data
+  Expected: [AA BB CC DD 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00]
+  Acquired: [EE FF 00 11 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00]
+  Tolerance [0]
+
+[2026/03/02 13:22:53]
+ Step 09 Result: FAIL
+
+[2026/03/02 13:22:53]
+ Step 10: set signal [ACYCF_FILE_READ_DATA_FLAG] to [1]
+
+[2026/03/02 13:22:53]
+ If1553Manager_Thread - ACYCLIC FRAME 2 TRANSMITTED
+
+[2026/03/02 13:22:54]
+ Step 11: check signal [READ_DATA_BUF] data
+  Expected: [EE FF 00 11 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00]
+  Acquired: [EE FF 00 11 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00]
+  Tolerance [0]
+
+[2026/03/02 13:22:54]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+[2026/03/02 13:22:58]
+ IF_MIL_STD_1553 BC manager thread terminated
+[2026/03/02 13:23:00]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/03/02 13:23:01]
+ Board status is:
+- Self Test Ok
+- Ram Ok
+- Timers Ok
+- Board READY
+[2026/03/02 13:23:01]
+ Board Id = E
+[2026/03/02 13:23:01]
+ Board correctly configured as Bus Controller concurrent RT(s)
+[2026/03/02 13:23:01]
+ Board revision level: 9.5
+[2026/03/02 13:23:01]
+ 1553 card started

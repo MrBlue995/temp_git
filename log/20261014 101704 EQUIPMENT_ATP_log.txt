@@ -1,0 +1,119 @@
+[2026/10/14 10:17:04]
+ 
+****************************************************************
+[2026/10/14 10:17:04]
+ LoadTestScript: ..\ESEMPI_XML - NIU\Test_Sequence.xml 
+[2026/10/14 10:17:04]
+ ****************************************************************
+
+[2026/10/14 10:17:04]
+    ATP TESTS     P/N [1234]     S/N [5678]     Operator [GC]
+
+[2026/10/14 10:17:05]
+ 
+Loading XML file [..\ESEMPI_XML - NIU\IF_1553.xml]...
+
+[2026/10/14 10:17:05]
+ 
+------------------------------------
+[2026/10/14 10:17:05]
+ Reading IF_RSCOM configuration...
+[2026/10/14 10:17:05]
+ - Number of COM ports: 0
+[2026/10/14 10:17:05]
+ Done!
+[2026/10/14 10:17:05]
+ 
+------------------------------------
+[2026/10/14 10:17:05]
+ Reading IF_ETHERNET configuration...
+[2026/10/14 10:17:05]
+ - Number of sockets: 0
+[2026/10/14 10:17:05]
+ Done!
+[2026/10/14 10:17:05]
+ 
+------------------------------------
+[2026/10/14 10:17:05]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/10/14 10:17:05]
+ - Number of 1553 channels: 1
+[2026/10/14 10:17:05]
+ Done!/n
+[2026/10/14 10:17:11]
+ 
+Loading XML file [c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML - VSM\SERIAL_COM\IF_SERIAL_COM.xml]...
+
+[2026/10/14 10:17:11]
+ 
+------------------------------------
+[2026/10/14 10:17:11]
+ Reading IF_RSCOM configuration...
+[2026/10/14 10:17:11]
+ - Number of COM ports: 1
+[2026/10/14 10:17:11]
+ Done!
+[2026/10/14 10:17:11]
+ 
+------------------------------------
+[2026/10/14 10:17:11]
+ Reading IF_ETHERNET configuration...
+[2026/10/14 10:17:11]
+ - Number of sockets: 0
+[2026/10/14 10:17:11]
+ Done!
+[2026/10/14 10:17:11]
+ 
+------------------------------------
+[2026/10/14 10:17:11]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/10/14 10:17:11]
+ - Number of 1553 channels: 0
+[2026/10/14 10:17:11]
+ WARNING Xml_LoadIf1553: missing IF_MIL_STD_1553 channels
+[2026/10/14 10:17:11]
+ Done!/n
+[2026/10/14 10:25:00]
+ 
+Loading XML file [c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML - VSM\SERIAL_COM\IF_SERIAL_COM.xml]...
+
+[2026/10/14 10:25:00]
+ 
+------------------------------------
+[2026/10/14 10:25:00]
+ Reading IF_RSCOM configuration...
+[2026/10/14 10:25:00]
+ - Number of COM ports: 1
+[2026/10/14 10:25:00]
+ Done!
+[2026/10/14 10:25:00]
+ 
+------------------------------------
+[2026/10/14 10:25:00]
+ Reading IF_ETHERNET configuration...
+[2026/10/14 10:25:00]
+ - Number of sockets: 0
+[2026/10/14 10:25:00]
+ Done!
+[2026/10/14 10:25:00]
+ 
+------------------------------------
+[2026/10/14 10:25:00]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/10/14 10:25:00]
+ - Number of 1553 channels: 0
+[2026/10/14 10:25:00]
+ WARNING Xml_LoadIf1553: missing IF_MIL_STD_1553 channels
+[2026/10/14 10:25:00]
+ Done!/n
+[2026/10/14 10:25:10]
+ 
+****************************************************************
+[2026/10/14 10:25:10]
+ LoadTestScript: c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML - VSM\SERIAL_COM\Test_Sequence.xml 
+[2026/10/14 10:25:10]
+ ****************************************************************
+
+[2026/10/14 10:25:10]
+    SERIAL COMMUNIcATION TEST     P/N [1234]     S/N [5678]     Operator [LP]
+

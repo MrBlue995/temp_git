@@ -1,0 +1,47 @@
+[2026/05/11 15:20:53]
+ 
+****************************************************************
+[2026/05/11 15:20:53]
+ LoadTestScript: ..\ESEMPI_XML - VSM\AIM_1553\Test_Sequence.xml 
+[2026/05/11 15:20:54]
+ ****************************************************************
+
+[2026/05/11 15:20:54]
+    ATP TESTS     P/N [1234]     S/N [5678]     Operator [LP]
+
+[2026/05/11 15:20:54]
+ 
+Loading XML file [..\ESEMPI_XML - VSM\AIM_1553\IF_1553.xml]...
+
+[2026/05/11 15:20:54]
+ 
+------------------------------------
+[2026/05/11 15:20:54]
+ Reading IF_ETHERNET configuration...
+[2026/05/11 15:20:54]
+ - Number of sockets: 0
+[2026/05/11 15:20:54]
+ Done!
+[2026/05/11 15:20:54]
+ 
+------------------------------------
+[2026/05/11 15:20:54]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/05/11 15:20:54]
+ - Number of 1553 channels: 1
+[2026/05/11 15:20:54]
+ Done!/n
+[2026/05/11 15:20:54]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/05/11 15:20:54]
+ Error on 3910 card: Error in connecting to socket
+
+[2026/05/11 15:20:55]
+ Error on 3910 card: No device extension could be found for the specified module handle
+
+[2026/05/11 15:20:55]
+ Error on 3910 card: Failed to get module extension
+
+[2026/05/11 15:20:55]
+ IF_MIL_STD_1553 BC manager thread terminated

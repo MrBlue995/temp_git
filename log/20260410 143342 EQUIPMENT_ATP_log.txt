@@ -1,0 +1,72 @@
+[2026/04/10 14:33:42]
+ 
+****************************************************************
+[2026/04/10 14:33:42]
+ LoadTestScript: ..\ESEMPI_XML - VSM\AIM_1553\Test_Sequence.xml 
+[2026/04/10 14:33:42]
+ ****************************************************************
+
+[2026/04/10 14:33:42]
+    ATP TESTS     P/N [1234]     S/N [5678]     Operator [LP]
+
+[2026/04/10 14:33:42]
+ 
+Loading XML file [..\ESEMPI_XML - VSM\AIM_1553\IF_1553.xml]...
+
+[2026/04/10 14:33:43]
+ 
+------------------------------------
+[2026/04/10 14:33:43]
+ Reading IF_ETHERNET configuration...
+[2026/04/10 14:33:43]
+ - Number of sockets: 0
+[2026/04/10 14:33:43]
+ Done!
+[2026/04/10 14:33:43]
+ 
+------------------------------------
+[2026/04/10 14:33:43]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/04/10 14:33:43]
+ - Number of 1553 channels: 1
+[2026/04/10 14:33:43]
+ Done!/n
+[2026/04/10 14:33:43]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/04/10 14:33:43]
+ Error on 3910 card: Error in connecting to socket
+
+[2026/04/10 14:33:43]
+ Error on 3910 card: No device extension could be found for the specified module handle
+
+[2026/04/10 14:33:43]
+ Error on 3910 card: Failed to get module extension
+
+[2026/04/10 14:33:44]
+ IF_MIL_STD_1553 BC manager thread terminated
+[2026/04/10 14:34:33]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/04/10 14:34:33]
+ Error on 3910 card: Error in server communication
+
+[2026/04/10 14:34:38]
+ Error on 3910 card: No device extension could be found for the specified module handle
+
+[2026/04/10 14:34:38]
+ Error on 3910 card: Failed to get module extension
+
+[2026/04/10 14:34:38]
+ IF_MIL_STD_1553 BC manager thread terminated
+[2026/04/10 14:34:47]
+ 
+****************************************************************
+[2026/04/10 14:34:47]
+ LoadTestScript: c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML - VSM\AIM_1553\Test_Sequence.xml 
+[2026/04/10 14:34:48]
+ ****************************************************************
+
+[2026/04/10 14:34:48]
+    ATP TESTS     P/N [1234]     S/N [5678]     Operator [LP]
+

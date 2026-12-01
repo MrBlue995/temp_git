@@ -1,0 +1,80 @@
+[2026/03/23 11:21:42]
+ 
+****************************************************************
+[2026/03/23 11:21:42]
+ LoadTestScript: ..\ESEMPI_XML\1553\Test\Test_Sequence.xml 
+[2026/03/23 11:21:42]
+ ****************************************************************
+
+[2026/03/23 11:21:42]
+    ATP TESTS     P/N [1234]     S/N [5678]     Operator [LP]
+
+[2026/03/23 11:21:43]
+ 
+Loading XML file [..\ESEMPI_XML\1553\Test\IF_1553.xml]...
+
+[2026/03/23 11:21:43]
+ 
+------------------------------------
+[2026/03/23 11:21:43]
+ Reading IF_ETHERNET configuration...
+[2026/03/23 11:21:43]
+ - Number of sockets: 0
+[2026/03/23 11:21:43]
+ Done!
+[2026/03/23 11:21:43]
+ 
+------------------------------------
+[2026/03/23 11:21:43]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/03/23 11:21:43]
+ - Number of 1553 channels: 1
+[2026/03/23 11:21:43]
+ Done!/n
+[2026/03/23 11:21:43]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/03/23 11:21:44]
+ Board status is:
+- Self Test Ok
+- Ram Ok
+- Timers Ok
+- Board READY
+[2026/03/23 11:21:44]
+ Board Id = E
+[2026/03/23 11:21:44]
+ Board correctly configured as Bus Controller concurrent RT(s)
+[2026/03/23 11:21:44]
+ Board revision level: 9.5
+[2026/03/23 11:21:44]
+ 1553 card started
+[2026/03/23 11:21:46]
+ 
+****************************************************************
+[2026/03/23 11:21:46]
+ LoadTestScript: c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML\1553\Test\Test_Sequence_3.xml 
+[2026/03/23 11:21:46]
+ ****************************************************************
+
+[2026/03/23 11:21:46]
+    ATP TESTS     P/N [1234]     S/N [5678]     Operator [LP]
+
+[2026/03/23 11:21:52]
+ IF_MIL_STD_1553 BC manager thread terminated
+[2026/03/23 11:21:52]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/03/23 11:21:53]
+ Board status is:
+- Self Test Ok
+- Ram Ok
+- Timers Ok
+- Board READY
+[2026/03/23 11:21:53]
+ Board Id = E
+[2026/03/23 11:21:53]
+ Board correctly configured as Bus Controller concurrent RT(s)
+[2026/03/23 11:21:53]
+ Board revision level: 9.5
+[2026/03/23 11:21:53]
+ 1553 card started

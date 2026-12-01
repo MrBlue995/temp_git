@@ -1,0 +1,53 @@
+[2026/09/10 15:11:23]
+ 
+============================================================
+TEST [T01] Set Propeller Speed = 250 , ITERATION 1
+============================================================
+
+[2026/09/10 15:11:23]
+ Step 01: set signal [PROPELLER_SPEED] to [00 00 00 FA]
+[2026/09/10 15:11:23]
+ Step 02: set signal [SUBADDRESS_18_FLAG] to [1]
+TX [MC-NIU SubAddress 18] : 0FA0 0000 0000 0000 0000 0000 0000 0000 0000 0000
+[2026/09/10 15:11:24]
+ OVERALL TEST ITERATION RESULT: PASS
+
+[2026/09/10 15:11:24]
+ 
+============================================================
+TEST [T01] Delete All EMS DATA, ITERATION 1
+============================================================
+
+[2026/09/10 15:11:24]
+ Step 01: set signal [EMS_STORAGE_ERASE] to [1]
+[2026/09/10 15:11:24]
+ Step 02: set signal [SUBADDRESS_17_FLAG] to [1]
+[2026/09/10 15:11:25]
+ OVERALL TEST ITERATION RESULT: PASS
+
+[2026/09/10 15:11:25]
+ 
+============================================================
+TEST [T01] NIU Fault Reset, ITERATION 1
+============================================================
+
+[2026/09/10 15:11:25]
+ Step 01: set signal [NIU_FAULT_RESET] to [1]
+[2026/09/10 15:11:25]
+ Step 02: set signal [SUBADDRESS_17_FLAG] to [1]
+[2026/09/10 15:11:26]
+ OVERALL TEST ITERATION RESULT: PASS
+
+[2026/09/10 15:11:27]
+ 
+============================================================
+TEST [T01] Prova subaddress 17, ITERATION 1
+============================================================
+
+[2026/09/10 15:11:27]
+ Step 01: set signal [CORRECTED_STATIC_PRESS] to [00 00 02 EE]
+[2026/09/10 15:11:27]
+ Step 02: set signal [SUBADDRESS_17_FLAG] to [1]
+[2026/09/10 15:11:28]
+ OVERALL TEST ITERATION RESULT: PASS
+

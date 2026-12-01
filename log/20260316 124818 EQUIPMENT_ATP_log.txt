@@ -1,0 +1,50 @@
+[2026/03/16 12:48:18]
+ 
+****************************************************************
+[2026/03/16 12:48:18]
+ LoadTestScript: ..\ESEMPI_XML\1553\Test\Test_Sequence.xml 
+[2026/03/16 12:48:18]
+ ****************************************************************
+
+[2026/03/16 12:48:19]
+    ATP TESTS     P/N [1234]     S/N [5678]     Operator [LP]
+
+[2026/03/16 12:48:19]
+ 
+Loading XML file [..\ESEMPI_XML\1553\Test\IF_1553.xml]...
+
+[2026/03/16 12:48:19]
+ 
+------------------------------------
+[2026/03/16 12:48:19]
+ Reading IF_ETHERNET configuration...
+[2026/03/16 12:48:19]
+ - Number of sockets: 0
+[2026/03/16 12:48:19]
+ Done!
+[2026/03/16 12:48:19]
+ 
+------------------------------------
+[2026/03/16 12:48:19]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/03/16 12:48:19]
+ - Number of 1553 channels: 1
+[2026/03/16 12:48:20]
+ Done!/n
+[2026/03/16 12:48:20]
+ 
+IF_MIL_STD_1553 BC manager thread started
+TRN:0 Words: CC00 0000 0000 0000 F852 0004 0004 0000 DF00 01E7 7000 01E7 DF00 01E7 8000 01E7 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 CDC7 007E 027B 0000
+[2026/03/16 12:50:59]
+ IF_MIL_STD_1553 BC manager thread terminated
+[2026/03/16 12:51:02]
+ 
+IF_MIL_STD_1553 BC manager thread started
+TRN:0 Words: CC00 0000 0000 0000 F852 0004 0004 0000 DF00 01E7 7000 01E7 DF00 01E7 8000 01E7 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 CDF3 007E 02A7 0000
+[2026/03/16 12:51:06]
+ IF_MIL_STD_1553 BC manager thread terminated
+[2026/03/16 12:51:07]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/03/16 12:51:11]
+ IF_MIL_STD_1553 BC manager thread terminated

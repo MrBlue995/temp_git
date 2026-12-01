@@ -1,0 +1,95 @@
+Excalibur EXC-UNET & Host2Dpr (USB & Ethernet) Software Tools Additions
+(This is a collection of files with which to build a DLL -or- a static lib to communicate with a USB/NIC device.)
+
+
+Version 2.4 29-Dec-2014
+
+- Added an optimization to UNet devices, to only send a single packet response to Wait_For_Module_Interrupt calls.
+- Added support for EXC-429UNET/RTx devices.
+- Fixed bug when identifying module type.
+- Added UNet battery support.
+- Added new UNet UNetBatteryDataLogger utility.
+- Updated UNet UNETToolGUI utility.
+
+Version 2.3  28-Sep-2014
+
+- Fixed bug when assigning multiple USB UNet devices.
+- Fixed bug during interrupt initialization on USB UNet devices.
+- Fixed bug in function GetLastErrorMsg_UNet.
+- Deprecated function GetLastErrorMsg_UNet; function is replaced by GetLastH2DErrorMsg_UNet.
+
+Version 2.2  5-Jun-2014
+
+- Added an optimization to UNet1553 to read (and mark as read) multiple 1553 monitor messages in a single UNet request. This update contains all of the underlying Host2Dpr changes necessary to support that functionality.
+- Added function b2drmGetEventHandleForModule(), to support UNet1553 Wait_For_Multiple_Interrupts_Px().
+
+Version 2.1  12-May-2014
+
+- Generalized the Read and Write macros to work with generic handle names.
+- Removed the USB Bridge device from the general build.
+- Added functions b2drmExc_Request_Interrupt_Notification and b2drmExc_Cancel_Interrupt_Notification.
+- Minor bug fixes.
+
+Version 2.0  18-Mar-2014
+
+- Added the subset of CUsbUnet functions that are required to support PxTest and UNet4000.
+- Added the option of building Host2Dpr as a DLL (ExcUnetMs.dll)
+
+Version 1.9  3-Feb-2014
+
+- Added the UNet Interface, which gives a clean interface to access Bank 4 ("Module 4") of UNet devices.
+
+Version 1.8  13-Jan-2014
+- Replaced 55x errors with more descriptive, better-integrated errors.
+- Set the initialization of USB channels to work with serial numbers.
+- Added an additional-info field to pass error messages back to users.
+
+Version 1.7  27-November-2013
+
+- Added interrupt support
+- Numerous bug fixes
+- Added critical section protection for reads and writes
+- Added read-error retries to provide some resiliency against read errors
+- Added UNetPhex utility
+
+Version 1.6  2-July-2013
+
+- Made these RegTools functions public: GetRegVal_SZ, GetRegVal_DWORD
+- Added RegTools functions: GetDeviceType, SetRegVal_SZ, SetRegVal_DWORD
+- Updated UnetRegTool (to v0.2): Added 'Add Device' and 'Remove Device' functionality
+
+Version 1.5  23-June-2013
+
+- Added RegTools functions: IsRemoteDevice, GetConnectionType, GetNetInfo, GetUsbInfo, IsDebugDeviceEnabled, & IsDebugModuleEnabled
+- Added UnetRegTool v0.1 utility. (At this point the Utility ONLY reads from the registry.)
+
+Version 1.4  4-June-2013
+
+- Added Win32NicHost2Dpr support and constructor for IP addresses specified in dotted decimal notation (eg "192.168.1.49").
+- Added a pair of IP Address format conversion functions (IP_UI2Str and IP_Str2UI).
+- Added a connection check to Win32NicHost2Dpr constructors
+- BugFix: GetErrorString write outside of allocated memory error
+
+Version 1.3  2-June-2013
+
+- Included Projects and EXEs for the NIC implementation of Space and ExploreSpace.
+- Set UT_Space to listen to Port 41553 on all of the server-PC's IP addresses, and to reply to the sender's IP address and UDP Port.
+- Numerous minor bug fixes
+
+Version 1.2  27-May-2013
+
+- Added the Win32NicHost2Dpr derived class.
+- Added support for Error & Connection Callback functions.
+- Numerous minor bug fixes
+
+Version 1.1  10-March-2013
+
+- Added the UsbFtd2Px derived class.
+- Ooops - subsequently discovered this release needed an additional patched file (LibUsbK3Bridge-fixfor10Mar2013.c)
+
+Version 1.0  20-February-2013
+
+Initial release:
+
+- Host2Dpr and UsbBridge classes are in pretty good shape.
+- UsbFtd2Px is under development - Constructor and destructor (Init and Release) are close to okay; the write and read functions have not been looked at.

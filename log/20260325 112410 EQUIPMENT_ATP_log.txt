@@ -1,0 +1,36 @@
+[2026/03/25 11:24:10]
+ 
+============================================================
+TEST [CHECK] CHECK, ITERATION 1
+============================================================
+
+[2026/03/25 11:24:10]
+ Step 01: check signal [DOOR_OPEN] data
+  Expected: [0]
+  Acquired: [1]
+  Tolerance [0]
+
+[2026/03/25 11:24:10]
+ Step 01 Result: FAIL
+
+[2026/03/25 11:24:10]
+ Step 02: set signal [ACYCF_DEVICE_STATUS_FLAG] to [1]
+
+[2026/03/25 11:24:10]
+ If1553Manager_Thread - ACYCLIC FRAME 8 TRANSMITTED
+
+[2026/03/25 11:24:11]
+ Step 03: check signal [READ_FILE_AC] data
+  Expected: [00]
+  Acquired: [00]
+  Tolerance [0]
+
+[2026/03/25 11:24:12]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+

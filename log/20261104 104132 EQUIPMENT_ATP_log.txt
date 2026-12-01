@@ -1,0 +1,27 @@
+[2026/11/04 10:41:32]
+ 
+============================================================
+TEST [T03] Test Status, ITERATION 1
+============================================================
+
+[2026/11/04 10:41:32]
+ ShMem_SignalSet: ATTENTION !!! The name of signal TEST_STATUS_TRN_FLAG not found
+
+[2026/11/04 10:41:32]
+ Step 01: set signal [TEST_STATUS_TRN_FLAG] to [1]
+[2026/11/04 10:41:32]
+ Step 01 Result: NOT EXECUTED
+
+[2026/11/04 10:41:32]
+ ShMem_SignalSet: ATTENTION !!! The name of signal ACYCF_TEST_STATUS_FLAG not found
+
+[2026/11/04 10:41:32]
+ Step 02: set signal [ACYCF_TEST_STATUS_FLAG] to [1]
+[2026/11/04 10:41:32]
+ Step 02 Result: NOT EXECUTED
+
+[2026/11/04 10:41:32]
+ OVERALL TEST ITERATION RESULT: FAIL
+
+[2026/11/04 10:41:41]
+ IF_MIL_STD_1553 BC manager thread terminated

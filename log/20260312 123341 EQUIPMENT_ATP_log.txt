@@ -1,0 +1,47 @@
+[2026/03/12 12:33:41]
+ 
+============================================================
+TEST [TCXXXX] Ethernet Pattern, ITERATION 1
+============================================================
+
+[2026/03/12 12:33:41]
+ Step 01: set signal [Udp_FlagTx] to [0]
+
+[2026/03/12 12:33:41]
+ Step 02: set signal [Udp_FlagRx] to [0]
+
+[2026/03/12 12:33:41]
+ Step 03: set signal [Udp_TX_Data] to [0]
+
+[2026/03/12 12:33:41]
+ Step 04: set signal [Udp_RX_Data] to [0]
+
+[2026/03/12 12:33:41]
+ Step 05: set signal [Udp_Periodic_TX_Data1] to [10]
+
+[2026/03/12 12:33:41]
+ Step 06: set signal [Udp_TX_Data] to [-3.00]
+
+[2026/03/12 12:33:41]
+ Step 07: set signal [Udp_FlagTx] to [1]
+
+[2026/03/12 12:33:42]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+[2026/03/12 12:34:13]
+ 
+****************************************************************
+[2026/03/12 12:34:13]
+ LoadTestScript: c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML\Ethernet\TestSequence_Ethernet.xml 
+[2026/03/12 12:34:13]
+ ****************************************************************
+
+[2026/03/12 12:34:13]
+    MICS HW_ATP     P/N [TBD]     S/N [TBD]     Operator [TBD]
+

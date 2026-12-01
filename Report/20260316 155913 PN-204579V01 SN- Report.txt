@@ -1,0 +1,276 @@
+(Date Time: 03-16-2026 15:59:13) 
+****************************************************************
+LoadTestScript: ..\ESEMPI_XML\1553\AIM_Driver_Testing\Test_Sequence.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 03-16-2026 15:59:48) 
+============================================================
+TEST [T03] Device Status, ITERATION 1
+============================================================
+
+(Date Time: 03-16-2026 15:59:49) CHECK - SignalName READ_FILE_NAME  Expected: [54 45 53 54 20 20 20 20]  Acquired: [00 00 00 00 00 00 00 00] Result:  FAIL
+(Date Time: 03-16-2026 15:59:49) CHECK - SignalName READ_FILE_EXTENSION  Expected: [54 58 54]  Acquired: [00 00 00] Result:  FAIL
+(Date Time: 03-16-2026 15:59:49) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+(Date Time: 03-16-2026 15:59:49) 
+============================================================
+TEST [T03] Device Status, ITERATION 2
+============================================================
+
+(Date Time: 03-16-2026 15:59:51) CHECK - SignalName READ_FILE_NAME  Expected: [54 45 53 54 20 20 20 20]  Acquired: [00 00 00 00 00 00 00 00] Result:  FAIL
+(Date Time: 03-16-2026 15:59:51) CHECK - SignalName READ_FILE_EXTENSION  Expected: [54 58 54]  Acquired: [00 00 00] Result:  FAIL
+(Date Time: 03-16-2026 15:59:51) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+(Date Time: 03-16-2026 15:59:51) 
+============================================================
+TEST [T03] Device Status, ITERATION 3
+============================================================
+
+(Date Time: 03-16-2026 15:59:52) CHECK - SignalName READ_FILE_NAME  Expected: [54 45 53 54 20 20 20 20]  Acquired: [00 00 00 00 00 00 00 00] Result:  FAIL
+(Date Time: 03-16-2026 15:59:52) CHECK - SignalName READ_FILE_EXTENSION  Expected: [54 58 54]  Acquired: [00 00 00] Result:  FAIL
+(Date Time: 03-16-2026 15:59:52) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+(Date Time: 03-16-2026 15:59:53) 
+============================================================
+TEST [T03] Device Status, ITERATION 4
+============================================================
+
+(Date Time: 03-16-2026 15:59:54) CHECK - SignalName READ_FILE_NAME  Expected: [54 45 53 54 20 20 20 20]  Acquired: [00 00 00 00 00 00 00 00] Result:  FAIL
+(Date Time: 03-16-2026 15:59:54) CHECK - SignalName READ_FILE_EXTENSION  Expected: [54 58 54]  Acquired: [00 00 00] Result:  FAIL
+(Date Time: 03-16-2026 15:59:54) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+(Date Time: 03-16-2026 15:59:54) 
+============================================================
+TEST [T03] Device Status, ITERATION 5
+============================================================
+
+(Date Time: 03-16-2026 15:59:55) CHECK - SignalName READ_FILE_NAME  Expected: [54 45 53 54 20 20 20 20]  Acquired: [00 00 00 00 00 00 00 00] Result:  FAIL
+(Date Time: 03-16-2026 15:59:55) CHECK - SignalName READ_FILE_EXTENSION  Expected: [54 58 54]  Acquired: [00 00 00] Result:  FAIL
+(Date Time: 03-16-2026 15:59:56) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+(Date Time: 03-16-2026 15:59:56) 
+============================================================
+TEST [T03] Device Status, ITERATION 6
+============================================================
+
+(Date Time: 03-16-2026 15:59:57) CHECK - SignalName READ_FILE_NAME  Expected: [54 45 53 54 20 20 20 20]  Acquired: [00 00 00 00 00 00 00 00] Result:  FAIL
+(Date Time: 03-16-2026 15:59:57) CHECK - SignalName READ_FILE_EXTENSION  Expected: [54 58 54]  Acquired: [00 00 00] Result:  FAIL
+(Date Time: 03-16-2026 15:59:57) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+(Date Time: 03-16-2026 15:59:57) 
+============================================================
+TEST [T03] Device Status, ITERATION 7
+============================================================
+
+(Date Time: 03-16-2026 15:59:59) CHECK - SignalName READ_FILE_NAME  Expected: [54 45 53 54 20 20 20 20]  Acquired: [00 00 00 00 00 00 00 00] Result:  FAIL
+(Date Time: 03-16-2026 15:59:59) CHECK - SignalName READ_FILE_EXTENSION  Expected: [54 58 54]  Acquired: [00 00 00] Result:  FAIL
+(Date Time: 03-16-2026 15:59:59) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+(Date Time: 03-16-2026 15:59:59) 
+============================================================
+TEST [T03] Device Status, ITERATION 8
+============================================================
+
+(Date Time: 03-16-2026 16:00:00) CHECK - SignalName READ_FILE_NAME  Expected: [54 45 53 54 20 20 20 20]  Acquired: [00 00 00 00 00 00 00 00] Result:  FAIL
+(Date Time: 03-16-2026 16:00:00) CHECK - SignalName READ_FILE_EXTENSION  Expected: [54 58 54]  Acquired: [00 00 00] Result:  FAIL
+(Date Time: 03-16-2026 16:00:00) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+(Date Time: 03-16-2026 16:00:00) 
+============================================================
+TEST [T03] Device Status, ITERATION 9
+============================================================
+
+(Date Time: 03-16-2026 16:00:02) CHECK - SignalName READ_FILE_NAME  Expected: [54 45 53 54 20 20 20 20]  Acquired: [00 00 00 00 00 00 00 00] Result:  FAIL
+(Date Time: 03-16-2026 16:00:02) CHECK - SignalName READ_FILE_EXTENSION  Expected: [54 58 54]  Acquired: [00 00 00] Result:  FAIL
+(Date Time: 03-16-2026 16:00:02) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+(Date Time: 03-16-2026 16:00:02) 
+============================================================
+TEST [T03] Device Status, ITERATION 10
+============================================================
+
+(Date Time: 03-16-2026 16:00:03) CHECK - SignalName READ_FILE_NAME  Expected: [54 45 53 54 20 20 20 20]  Acquired: [00 00 00 00 00 00 00 00] Result:  FAIL
+(Date Time: 03-16-2026 16:00:03) CHECK - SignalName READ_FILE_EXTENSION  Expected: [54 58 54]  Acquired: [00 00 00] Result:  FAIL
+(Date Time: 03-16-2026 16:00:04) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+(Date Time: 03-16-2026 16:00:04) Test execution completed!
+
+
+
+(Date Time: 03-16-2026 16:00:09) 
+============================================================
+TEST [T10] System Reset - Step 2, ITERATION 1
+============================================================
+
+(Date Time: 03-16-2026 16:00:10) CHECK - SignalName OPERATION_SUCCESS  Expected: [1]  Acquired: [1] Result:  PASS
+(Date Time: 03-16-2026 16:00:10) CHECK - SignalName OPERATION_FAILURE  Expected: [0]  Acquired: [0] Result:  PASS
+(Date Time: 03-16-2026 16:00:10) CHECK - SignalName OPERATION_EXECUTE  Expected: [1]  Acquired: [1] Result:  PASS
+(Date Time: 03-16-2026 16:00:12) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+(Date Time: 03-16-2026 16:00:12) 
+============================================================
+TEST [T10] System Reset - Step 2, ITERATION 2
+============================================================
+
+(Date Time: 03-16-2026 16:00:14) CHECK - SignalName OPERATION_SUCCESS  Expected: [1]  Acquired: [1] Result:  PASS
+(Date Time: 03-16-2026 16:00:14) CHECK - SignalName OPERATION_FAILURE  Expected: [0]  Acquired: [0] Result:  PASS
+(Date Time: 03-16-2026 16:00:14) CHECK - SignalName OPERATION_EXECUTE  Expected: [1]  Acquired: [1] Result:  PASS
+(Date Time: 03-16-2026 16:00:16) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+(Date Time: 03-16-2026 16:00:16) 
+============================================================
+TEST [T10] System Reset - Step 2, ITERATION 3
+============================================================
+
+(Date Time: 03-16-2026 16:00:17) CHECK - SignalName OPERATION_SUCCESS  Expected: [1]  Acquired: [1] Result:  PASS
+(Date Time: 03-16-2026 16:00:17) CHECK - SignalName OPERATION_FAILURE  Expected: [0]  Acquired: [0] Result:  PASS
+(Date Time: 03-16-2026 16:00:17) CHECK - SignalName OPERATION_EXECUTE  Expected: [1]  Acquired: [1] Result:  PASS
+(Date Time: 03-16-2026 16:00:19) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+(Date Time: 03-16-2026 16:00:20) 
+============================================================
+TEST [T10] System Reset - Step 2, ITERATION 4
+============================================================
+
+(Date Time: 03-16-2026 16:00:21) CHECK - SignalName OPERATION_SUCCESS  Expected: [1]  Acquired: [1] Result:  PASS
+(Date Time: 03-16-2026 16:00:21) CHECK - SignalName OPERATION_FAILURE  Expected: [0]  Acquired: [0] Result:  PASS
+(Date Time: 03-16-2026 16:00:21) CHECK - SignalName OPERATION_EXECUTE  Expected: [1]  Acquired: [1] Result:  PASS
+(Date Time: 03-16-2026 16:00:23) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+(Date Time: 03-16-2026 16:00:23) 
+============================================================
+TEST [T10] System Reset - Step 2, ITERATION 5
+============================================================
+
+(Date Time: 03-16-2026 16:00:24) CHECK - SignalName OPERATION_SUCCESS  Expected: [1]  Acquired: [1] Result:  PASS
+(Date Time: 03-16-2026 16:00:24) CHECK - SignalName OPERATION_FAILURE  Expected: [0]  Acquired: [0] Result:  PASS
+(Date Time: 03-16-2026 16:00:25) CHECK - SignalName OPERATION_EXECUTE  Expected: [1]  Acquired: [1] Result:  PASS
+(Date Time: 03-16-2026 16:00:27) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+(Date Time: 03-16-2026 16:00:27) 
+============================================================
+TEST [T10] System Reset - Step 2, ITERATION 6
+============================================================
+
+(Date Time: 03-16-2026 16:00:28) CHECK - SignalName OPERATION_SUCCESS  Expected: [1]  Acquired: [1] Result:  PASS
+(Date Time: 03-16-2026 16:00:28) CHECK - SignalName OPERATION_FAILURE  Expected: [0]  Acquired: [0] Result:  PASS
+(Date Time: 03-16-2026 16:00:28) CHECK - SignalName OPERATION_EXECUTE  Expected: [1]  Acquired: [1] Result:  PASS
+(Date Time: 03-16-2026 16:00:30) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+(Date Time: 03-16-2026 16:00:30) 
+============================================================
+TEST [T10] System Reset - Step 2, ITERATION 7
+============================================================
+
+(Date Time: 03-16-2026 16:00:31) CHECK - SignalName OPERATION_SUCCESS  Expected: [1]  Acquired: [1] Result:  PASS
+(Date Time: 03-16-2026 16:00:32) CHECK - SignalName OPERATION_FAILURE  Expected: [0]  Acquired: [0] Result:  PASS
+(Date Time: 03-16-2026 16:00:32) CHECK - SignalName OPERATION_EXECUTE  Expected: [1]  Acquired: [1] Result:  PASS
+(Date Time: 03-16-2026 16:00:34) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+(Date Time: 03-16-2026 16:00:34) Test execution completed!
+
+
+

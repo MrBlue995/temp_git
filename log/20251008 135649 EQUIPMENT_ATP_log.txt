@@ -1,0 +1,60 @@
+[2025/10/08 13:56:49]
+ 
+****************************************************************
+[2025/10/08 13:56:49]
+ LoadTestScript: ..\ESEMPI_XML\1553\Test_Sequence.xml 
+[2025/10/08 13:56:49]
+ ****************************************************************
+
+[2025/10/08 13:56:49]
+    Acyclic Frame Send     P/N [204579V01]     S/N [3232]     Operator [GC]
+
+[2025/10/08 13:56:49]
+ 
+Loading XML file [..\ESEMPI_XML\1553\IF_1553.xml]...
+
+[2025/10/08 13:56:49]
+ 
+------------------------------------
+[2025/10/08 13:56:49]
+ Reading IF_ETHERNET configuration...
+[2025/10/08 13:56:49]
+ - Number of sockets: 0
+[2025/10/08 13:56:49]
+ Done!
+[2025/10/08 13:56:49]
+ 
+------------------------------------
+[2025/10/08 13:56:49]
+ Reading IF_ARINC_429 configuration...
+[2025/10/08 13:56:49]
+ - Number of TX channels: 0
+[2025/10/08 13:56:49]
+ WARNING Xml_LoadIfArinc429: missing IF_ARINC_429 TX channels
+[2025/10/08 13:56:49]
+ - Number of RX channels: 0
+[2025/10/08 13:56:49]
+ WARNING Xml_LoadIfArinc429: missing IF_ARINC_429 RX channels
+[2025/10/08 13:56:49]
+ Done!
+[2025/10/08 13:56:49]
+ 
+------------------------------------
+[2025/10/08 13:56:49]
+ Reading IF_MIL_STD_1553 configuration...
+[2025/10/08 13:56:49]
+ - Number of 1553 channels: 1
+[2025/10/08 13:56:50]
+ Done!/n
+[2025/10/08 13:56:50]
+ 
+--------------------
+WARNING: INTERFACEIDADDRESS not found, application won't be able to toggles interfaces with signals
+--------------------
+
+[2025/10/08 13:56:50]
+ 
+--------------------
+WARNING: OUTRANGEADDRSTART not found, application won't be able to send out of range signals
+--------------------
+

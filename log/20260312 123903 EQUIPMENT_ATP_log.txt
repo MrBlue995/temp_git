@@ -1,0 +1,270 @@
+[2026/03/12 12:39:03]
+ 
+============================================================
+TEST [TCXXXX] Ethernet Pattern, ITERATION 1
+============================================================
+
+[2026/03/12 12:39:03]
+ Step 01: set signal [Interface_ID] to [3]
+
+[2026/03/12 12:39:03]
+ Step 02: set signal [Interface_Time] to [01]
+
+[2026/03/12 12:39:03]
+ IF_ETHERNET manager thread started
+[2026/03/12 12:39:03]
+ IfEthManager_Init: Socket [TestLocalHost_UDP] OK
+[2026/03/12 12:39:03]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 12:39:03]
+ [a0][50][0a][05][00][00][20][41][2c][0f]
+
+[2026/03/12 12:39:03]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 12:39:03]
+ [a0][50][0a][05][00][00][20][41][2c][0f]
+
+[2026/03/12 12:39:03]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 12:39:03]
+ [a0][50][0a][05][00][00][20][41][2c][0f]
+
+[2026/03/12 12:39:03]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 12:39:03]
+ [a0][50][0a][05][00][00][20][41][2c][0f]
+
+[2026/03/12 12:39:03]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 12:39:03]
+ [a0][50][0a][05][00][00][20][41][2c][0f]
+
+[2026/03/12 12:39:04]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 12:39:04]
+ [a0][50][0a][05][00][00][20][41][2c][0f]
+
+[2026/03/12 12:39:04]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 12:39:04]
+ [a0][50][0a][05][00][00][20][41][2c][0f]
+
+[2026/03/12 12:39:04]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 12:39:04]
+ [a0][50][0a][05][00][00][20][41][2c][0f]
+
+[2026/03/12 12:39:04]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 12:39:04]
+ [a0][50][0a][05][00][00][20][41][2c][0f]
+
+[2026/03/12 12:39:04]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 12:39:04]
+ [a0][50][0a][05][00][00][20][41][2c][0f]
+
+[2026/03/12 12:39:04]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 12:39:04]
+ [a0][50][0a][05][00][00][20][41][2c][0f]
+
+[2026/03/12 12:39:04]
+ Step 03: set signal [Udp_FlagTx] to [0]
+
+[2026/03/12 12:39:04]
+ Step 04: set signal [Udp_FlagRx] to [0]
+
+[2026/03/12 12:39:04]
+ Step 05: set signal [Udp_TX_Data] to [0]
+
+[2026/03/12 12:39:04]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 12:39:04]
+ Step 06: set signal [Udp_RX_Data] to [0]
+
+[2026/03/12 12:39:04]
+ [a0][50][0a][05][00][00][20][41][2c][0f]
+
+[2026/03/12 12:39:04]
+ Step 07: set signal [Udp_Periodic_TX_Data1] to [10]
+
+[2026/03/12 12:39:04]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 12:39:04]
+ [a0][50][0a][05][00][00][20][41][2c][0f]
+
+[2026/03/12 12:39:04]
+ Step 08: set signal [Udp_TX_Data] to [-3.00]
+
+[2026/03/12 12:39:04]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 12:39:04]
+ [a0][50][0a][05][00][00][20][41][2c][0f]
+
+[2026/03/12 12:39:04]
+ Step 09: set signal [Udp_FlagTx] to [1]
+
+[2026/03/12 12:39:04]
+ SCK TestLocalHost_UDP - TX Message Send Test Pattern TX len 10
+
+[2026/03/12 12:39:04]
+ [aa][55][aa][55][00][00][40][c0][9f][ea]
+
+[2026/03/12 12:39:04]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 12:39:04]
+ [a0][50][0a][05][00][00][20][41][2c][0f]
+
+[2026/03/12 12:39:04]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 12:39:04]
+ [a0][50][0a][05][00][00][20][41][2c][0f]
+
+[2026/03/12 12:39:04]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 12:39:04]
+ [a0][50][0a][05][00][00][20][41][2c][0f]
+
+[2026/03/12 12:39:04]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 12:39:04]
+ [a0][50][0a][05][00][00][20][41][2c][0f]
+
+[2026/03/12 12:39:04]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 12:39:04]
+ [a0][50][0a][05][00][00][20][41][2c][0f]
+
+[2026/03/12 12:39:04]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 12:39:04]
+ [a0][50][0a][05][00][00][20][41][2c][0f]
+
+[2026/03/12 12:39:04]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 12:39:04]
+ [a0][50][0a][05][00][00][20][41][2c][0f]
+
+[2026/03/12 12:39:05]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 12:39:05]
+ [a0][50][0a][05][00][00][20][41][2c][0f]
+
+[2026/03/12 12:39:05]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 12:39:05]
+ [a0][50][0a][05][00][00][20][41][2c][0f]
+
+[2026/03/12 12:39:05]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 12:39:05]
+ [a0][50][0a][05][00][00][20][41][2c][0f]
+
+[2026/03/12 12:39:05]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 12:39:05]
+ [a0][50][0a][05][00][00][20][41][2c][0f]
+
+[2026/03/12 12:39:05]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 12:39:05]
+ [a0][50][0a][05][00][00][20][41][2c][0f]
+
+[2026/03/12 12:39:05]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 12:39:05]
+ [a0][50][0a][05][00][00][20][41][2c][0f]
+
+[2026/03/12 12:39:05]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 12:39:05]
+ [a0][50][0a][05][00][00][20][41][2c][0f]
+
+[2026/03/12 12:39:05]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 12:39:05]
+ [a0][50][0a][05][00][00][20][41][2c][0f]
+
+[2026/03/12 12:39:05]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 12:39:05]
+ [a0][50][0a][05][00][00][20][41][2c][0f]
+
+[2026/03/12 12:39:05]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 12:39:05]
+ [a0][50][0a][05][00][00][20][41][2c][0f]
+
+[2026/03/12 12:39:05]
+ Step 10: set signal [Interface_ID] to [3]
+
+[2026/03/12 12:39:05]
+ Step 11: set signal [Interface_Time] to [02]
+
+[2026/03/12 12:39:05]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 12:39:05]
+ [a0][50][0a][05][00][00][20][41][2c][0f]
+
+[2026/03/12 12:39:05]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 12:39:05]
+ [a0][50][0a][05][00][00][20][41][2c][0f]
+
+[2026/03/12 12:39:05]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+[2026/03/12 12:39:05]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 12:39:05]
+ [a0][50][0a][05][00][00][20][41][2c][0f]
+
+[2026/03/12 12:39:05]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 12:39:05]
+ [a0][50][0a][05][00][00][20][41][2c][0f]
+
+[2026/03/12 12:39:05]
+ IF_ETHERNET manager thread terminated

@@ -1,0 +1,74 @@
+[2026/03/02 09:40:38]
+ 
+============================================================
+TEST [T03] Read File Directory, ITERATION 1
+============================================================
+
+[2026/03/02 09:40:38]
+ Step 01: check signal [DOOR_OPEN] data
+  Expected: [0]
+  Acquired: [0]
+  Tolerance [0]
+
+[2026/03/02 09:40:38]
+ Step 02: set signal [READ_FILE_DIRECTORY_FILE_NAME] to [54 45 53 54]
+
+[2026/03/02 09:40:39]
+ Step 03: set signal [READ_FILE_DIRECTORY_FILE_EXTENSION] to [44 41 54]
+
+[2026/03/02 09:40:39]
+ Step 04: set signal [READ_FILE_DIRECTORY_RO] to [00]
+
+[2026/03/02 09:40:39]
+ Step 05: set signal [READ_FILE_DIRECTORY_DEVICE] to [00]
+
+[2026/03/02 09:40:39]
+ Step 06: set signal [READ_FILE_DIRECTORY_TRN_FLAG] to [1]
+
+[2026/03/02 09:40:39]
+ Step 07: set signal [ACYCF_READ_FILE_DIR_FLAG] to [1]
+
+TX [Read File Directory] : 5445 5354 0000 0000 4441 5400
+[2026/03/02 09:40:39]
+ If1553Manager_Thread - ACYCLIC FRAME 5 TRANSMITTED
+
+[2026/03/02 09:40:40]
+ Step 08: set signal [ACYCF_READ_FILE_DIR_DATA_10_WORDS_FLAG] to [1]
+
+[2026/03/02 09:40:40]
+ If1553Manager_Thread - ACYCLIC FRAME 6 TRANSMITTED
+
+RX [Read File Directory Data (10 Words)] : 2000 0A00 00DF E701 0060 E701 4000 0000 0100 0000
+[2026/03/02 09:40:41]
+ Step 09: set signal [ACYCF_READ_FILE_DIR_DATA_10_WORDS_FLAG] to [1]
+
+[2026/03/02 09:40:41]
+ If1553Manager_Thread - ACYCLIC FRAME 6 TRANSMITTED
+
+RX [Read File Directory Data (10 Words)] : 5445 5354 2020 2020 4441 5420 626A 5C44 4000 0000
+[2026/03/02 09:40:42]
+ Step 10: check signal [RFD_10_DEVICE] data
+  Expected: [00]
+  Acquired: [00]
+  Tolerance [0]
+
+[2026/03/02 09:40:42]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+[2026/03/02 09:40:54]
+ 
+****************************************************************
+[2026/03/02 09:40:54]
+ LoadTestScript: c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML\1553\Test\Test_Sequence.xml 
+[2026/03/02 09:40:54]
+ ****************************************************************
+
+[2026/03/02 09:40:54]
+    ATP TESTS     P/N [1234]     S/N [5678]     Operator [LP]
+

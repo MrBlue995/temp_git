@@ -1,0 +1,67 @@
+[2026/03/16 15:17:59]
+ 
+============================================================
+TEST [T10] Read Open (8 Words) - Step 1, ITERATION 1
+============================================================
+
+[2026/03/16 15:17:59]
+ Step 01: set signal [READ_OPEN_8_FILE_NAME] to [54 45 53 54]
+
+[2026/03/16 15:17:59]
+ Step 02: set signal [READ_OPEN_8_FILE_EXT] to [54 58 54]
+
+[2026/03/16 15:17:59]
+ Step 03: set signal [READ_OPEN_8_DE] to [00]
+
+[2026/03/16 15:17:59]
+ Step 04: set signal [READ_OPEN_8_RO] to [00]
+
+[2026/03/16 15:17:59]
+ Step 05: set signal [READ_OPEN_8_FILE_POINTER] to [00 00 00 00]
+
+[2026/03/16 15:17:59]
+ Step 06: set signal [FILE_READ_OPEN_8_TRN_FLAG] to [1]
+
+[2026/03/16 15:18:00]
+ Step 07: set signal [ACYCF_FILE_READ_OPEN_8_WORDS_FLAG] to [1]
+
+TX [File Read Open (8 Words)] : 5445 5354 0000 0000 5458 5400 0000 0000
+[2026/03/16 15:18:00]
+ If1553Manager_Thread - ACYCLIC FRAME 1 TRANSMITTED
+
+[2026/03/16 15:18:01]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+[2026/03/16 15:18:21]
+ IF_MIL_STD_1553 BC manager thread terminated
+[2026/03/16 15:18:25]
+ 
+Loading XML file [c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML\1553\AIM_Driver_Testing\IF_1553.xml]...
+
+[2026/03/16 15:18:25]
+ 
+------------------------------------
+[2026/03/16 15:18:25]
+ Reading IF_ETHERNET configuration...
+[2026/03/16 15:18:25]
+ - Number of sockets: 0
+[2026/03/16 15:18:25]
+ Done!
+[2026/03/16 15:18:25]
+ 
+------------------------------------
+[2026/03/16 15:18:26]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/03/16 15:18:26]
+ - Number of 1553 channels: 1
+[2026/03/16 15:18:26]
+ Done!/n
+[2026/03/16 15:18:26]
+ 
+IF_MIL_STD_1553 BC manager thread started

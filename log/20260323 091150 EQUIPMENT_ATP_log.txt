@@ -1,0 +1,76 @@
+[2026/03/23 09:11:50]
+ 
+============================================================
+TEST [T04] Read File Directory, ITERATION 1
+============================================================
+
+[2026/03/23 09:11:50]
+ Step 01: set signal [READ_FILE_DIRECTORY_FILE_NAME] to [2A 2A 2A 2A 2A 2A 2A 2A]
+
+[2026/03/23 09:11:50]
+ Step 02: set signal [READ_FILE_DIRECTORY_FILE_EXTENSION] to [2A 2A 2A]
+
+[2026/03/23 09:11:50]
+ Step 03: set signal [READ_FILE_DIRECTORY_RO] to [00]
+
+[2026/03/23 09:11:50]
+ Step 04: set signal [READ_FILE_DIRECTORY_DEVICE] to [00]
+
+[2026/03/23 09:11:50]
+ Step 05: set signal [READ_FILE_DIRECTORY_TRN_FLAG] to [1]
+
+[2026/03/23 09:11:51]
+ Step 06: set signal [ACYCF_READ_FILE_DIR_FLAG] to [1]
+
+[2026/03/23 09:11:52]
+ Step 07: set signal [ACYCF_READ_FILE_DIR_DATA_16_WORDS_FLAG] to [1]
+
+[2026/03/23 09:11:53]
+ Step 08: set signal [ACYCF_READ_FILE_DIR_DATA_16_WORDS_FLAG] to [1]
+
+[2026/03/23 09:11:54]
+ Step 09: set signal [ACYCF_READ_FILE_DIR_DATA_16_WORDS_FLAG] to [1]
+
+[2026/03/23 09:12:00]
+ Step 10: manual action
+[Check in the second raw the correct update of directory]
+
+[2026/03/23 09:12:00]
+ Step 11: check signal [OPERATION_SUCCESS] data
+  Expected: [1]
+  Acquired: [0]
+  Tolerance [0]
+
+[2026/03/23 09:12:00]
+ Step 11 Result: FAIL
+
+[2026/03/23 09:12:00]
+ Step 12: check signal [OPERATION_FAILURE] data
+  Expected: [0]
+  Acquired: [0]
+  Tolerance [0]
+
+[2026/03/23 09:12:01]
+ Step 13: check signal [OPERATION_EXECUTE] data
+  Expected: [1]
+  Acquired: [0]
+  Tolerance [0]
+
+[2026/03/23 09:12:01]
+ Step 13 Result: FAIL
+
+[2026/03/23 09:12:01]
+ Step 14: check signal [FILE_NAME_INVALID] data
+  Expected: [0]
+  Acquired: [0]
+  Tolerance [0]
+
+[2026/03/23 09:12:01]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+

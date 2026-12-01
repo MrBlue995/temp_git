@@ -1,0 +1,75 @@
+[2026/03/02 14:20:23]
+ 
+============================================================
+TEST [T00_c] Check door is closed, ITERATION 1
+============================================================
+
+[2026/03/02 14:20:23]
+ Step 01: check signal [DOOR_OPEN] data
+  Expected: [0]
+  Acquired: [0]
+  Tolerance [0]
+
+[2026/03/02 14:20:23]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+[2026/03/02 14:20:23]
+ 
+============================================================
+TEST [T04] Read File Directory, ITERATION 1
+============================================================
+
+[2026/03/02 14:20:23]
+ Step 01: set signal [READ_FILE_DIRECTORY_FILE_NAME] to [2A 2A 2A 2A 2A 2A 2A 2A]
+
+[2026/03/02 14:20:24]
+ Step 02: set signal [READ_FILE_DIRECTORY_FILE_EXTENSION] to [2A 2A 2A]
+
+[2026/03/02 14:20:24]
+ Step 03: set signal [READ_FILE_DIRECTORY_RO] to [00]
+
+[2026/03/02 14:20:24]
+ Step 04: set signal [READ_FILE_DIRECTORY_DEVICE] to [00]
+
+[2026/03/02 14:20:24]
+ Step 05: set signal [READ_FILE_DIRECTORY_TRN_FLAG] to [1]
+
+[2026/03/02 14:20:24]
+ Step 06: set signal [ACYCF_READ_FILE_DIR_FLAG] to [1]
+
+[2026/03/02 14:20:25]
+ Step 07: set signal [ACYCF_READ_FILE_DIR_DATA_10_WORDS_FLAG] to [1]
+
+[2026/03/02 14:20:26]
+ Step 08: check signal [RFD_10_DEVICE] data
+  Expected: [00]
+  Acquired: [00]
+  Tolerance [0]
+
+[2026/03/02 14:20:26]
+ Step 09: set signal [ACYCF_READ_FILE_DIR_DATA_16_WORDS_FLAG] to [1]
+
+[2026/03/02 14:20:27]
+ Step 10: check signal [RFD_16_FILE_ENTRY_SIZE] data
+  Expected: [50 52 4F 56 41 20 20 20 44 41 54 20]
+  Acquired: [00 49]
+  Tolerance [0]
+
+[2026/03/02 14:20:27]
+ Step 10 Result: FAIL
+
+[2026/03/02 14:20:27]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+

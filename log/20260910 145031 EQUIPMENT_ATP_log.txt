@@ -1,0 +1,14 @@
+[2026/09/10 14:50:31]
+ 
+============================================================
+TEST [T01] Prova subaddress 17, ITERATION 1
+============================================================
+
+[2026/09/10 14:50:31]
+ Step 01: set signal [AIRSPEED_CALIBRATED] to [00 00 02 EE]
+[2026/09/10 14:50:31]
+ Step 02: set signal [SUBADDRESS_17_FLAG] to [1]
+TX [MC-NIU SubAddress 17] : 0000 5DC0 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000
+[2026/09/10 14:50:33]
+ OVERALL TEST ITERATION RESULT: PASS
+

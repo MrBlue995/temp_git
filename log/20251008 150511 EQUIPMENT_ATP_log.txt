@@ -1,0 +1,31 @@
+[2025/10/08 15:05:11]
+ WARNING: no outOfRangeAddress found, out of range values check will be disabled for this execution
+
+[2025/10/08 15:05:11]
+ 
+============================================================
+TEST [ACYCF.06] Interface ID Address Test, ITERATION 1
+============================================================
+
+[2025/10/08 15:05:11]
+ Step 01: set signal [INTERFACE_ID] to [4]
+
+[2025/10/08 15:05:11]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+[2025/10/08 15:05:18]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2025/10/08 15:05:18]
+ ERROR MS1553_SetupDiscrete: Init_Module_DISCR failure [No such error -3288
+]
+[2025/10/08 15:05:18]
+ ERROR MS1553_Init: discrete module setup error
+[2025/10/08 15:05:18]
+ IF_MIL_STD_1553 BC manager thread terminated

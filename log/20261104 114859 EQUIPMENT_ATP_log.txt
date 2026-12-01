@@ -1,0 +1,122 @@
+[2026/11/04 11:48:59]
+ 
+****************************************************************
+[2026/11/04 11:48:59]
+ LoadTestScript: ..\ESEMPI_XML - NIU\Test_Sequence.xml 
+[2026/11/04 11:48:59]
+ ****************************************************************
+
+[2026/11/04 11:48:59]
+    ATP TESTS     P/N [1234]     S/N [5678]     Operator [GC]
+
+[2026/11/04 11:48:59]
+ 
+Loading XML file [..\ESEMPI_XML - NIU\IF_1553.xml]...
+
+[2026/11/04 11:48:59]
+ 
+------------------------------------
+[2026/11/04 11:48:59]
+ Reading IF_RSCOM configuration...
+[2026/11/04 11:48:59]
+ - Number of COM ports: 0
+[2026/11/04 11:48:59]
+ Done!
+[2026/11/04 11:48:59]
+ 
+------------------------------------
+[2026/11/04 11:48:59]
+ Reading IF_ETHERNET configuration...
+[2026/11/04 11:49:00]
+ - Number of sockets: 0
+[2026/11/04 11:49:00]
+ Done!
+[2026/11/04 11:49:00]
+ 
+------------------------------------
+[2026/11/04 11:49:00]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/11/04 11:49:00]
+ - Number of 1553 channels: 1
+[2026/11/04 11:49:00]
+ Done!/n
+[2026/11/04 11:49:41]
+ 
+Loading XML file [c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML - VSM\AIM_1553\IF_1553.xml]...
+
+[2026/11/04 11:49:41]
+ 
+------------------------------------
+[2026/11/04 11:49:41]
+ Reading IF_RSCOM configuration...
+[2026/11/04 11:49:42]
+ - Number of COM ports: 0
+[2026/11/04 11:49:42]
+ Done!
+[2026/11/04 11:49:42]
+ 
+------------------------------------
+[2026/11/04 11:49:42]
+ Reading IF_ETHERNET configuration...
+[2026/11/04 11:49:42]
+ - Number of sockets: 0
+[2026/11/04 11:49:42]
+ Done!
+[2026/11/04 11:49:42]
+ 
+------------------------------------
+[2026/11/04 11:49:42]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/11/04 11:49:42]
+ - Number of 1553 channels: 1
+[2026/11/04 11:49:42]
+ Done!/n
+[2026/11/04 11:49:55]
+ 
+Loading XML file [c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML - VSM\AIM_1553\IF_1553.xml]...
+
+[2026/11/04 11:49:55]
+ 
+------------------------------------
+[2026/11/04 11:49:55]
+ Reading IF_RSCOM configuration...
+[2026/11/04 11:49:55]
+ - Number of COM ports: 0
+[2026/11/04 11:49:55]
+ Done!
+[2026/11/04 11:49:55]
+ 
+------------------------------------
+[2026/11/04 11:49:55]
+ Reading IF_ETHERNET configuration...
+[2026/11/04 11:49:55]
+ - Number of sockets: 0
+[2026/11/04 11:49:55]
+ Done!
+[2026/11/04 11:49:55]
+ 
+------------------------------------
+[2026/11/04 11:49:55]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/11/04 11:49:55]
+ - Number of 1553 channels: 1
+[2026/11/04 11:49:56]
+ Done!/n
+[2026/11/04 11:49:57]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/11/04 11:50:03]
+ IF_ETHERNET manager thread started
+[2026/11/04 11:50:04]
+ IF_ETHERNET manager thread terminated
+[2026/11/04 11:58:29]
+ IF_ETHERNET manager thread started
+[2026/11/04 11:58:31]
+ IF_ETHERNET manager thread terminated
+[2026/11/04 11:58:34]
+ IF_MIL_STD_1553 BC manager thread terminated
+[2026/11/04 11:58:34]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/11/04 11:58:38]
+ IF_MIL_STD_1553 BC manager thread terminated

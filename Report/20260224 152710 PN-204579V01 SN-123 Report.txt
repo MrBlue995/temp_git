@@ -1,0 +1,48 @@
+(Date Time: 02-24-2026 15:27:10) 
+****************************************************************
+LoadTestScript: ..\ESEMPI_XML\1553\Test\Test_Sequence_Lisa.xml 
+P/N [204579V01]     S/N [123]     Operator [GC]
+****************************************************************
+
+(Date Time: 02-24-2026 15:27:16) 
+============================================================
+TEST [T01] Create a New File and Write Data, ITERATION 1
+============================================================
+
+(Date Time: 02-24-2026 15:27:16) CHECK - SignalName DOOR_OPEN  Expected: [0]  Acquired: [0] Result:  PASS
+(Date Time: 02-24-2026 15:27:21) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+(Date Time: 02-24-2026 15:27:21) Test execution completed!
+
+
+
+(Date Time: 02-24-2026 15:35:42) 
+****************************************************************
+LoadTestScript: c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML\1553\Test\Test_Sequence_Lisa_temp.xml 
+P/N [204579V01]     S/N [123]     Operator [GC]
+****************************************************************
+
+(Date Time: 02-24-2026 15:35:45) 
+============================================================
+TEST [T01] Create a New File and Write Data, ITERATION 1
+============================================================
+
+(Date Time: 02-24-2026 15:35:45) CHECK - SignalName DOOR_OPEN  Expected: [0]  Acquired: [0] Result:  PASS
+(Date Time: 02-24-2026 15:35:50) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+(Date Time: 02-24-2026 15:35:50) Test execution completed!
+
+
+

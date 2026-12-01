@@ -1,0 +1,78 @@
+[2026/03/12 08:17:21]
+ 
+****************************************************************
+[2026/03/12 08:17:21]
+ LoadTestScript: ..\ESEMPI_XML\1553\Test\Test_Sequence.xml 
+[2026/03/12 08:17:21]
+ ****************************************************************
+
+[2026/03/12 08:17:21]
+    ATP TESTS     P/N [1234]     S/N [5678]     Operator [LP]
+
+[2026/03/12 08:17:22]
+ 
+Loading XML file [..\ESEMPI_XML\1553\Test\IF_1553.xml]...
+
+[2026/03/12 08:17:22]
+ 
+------------------------------------
+[2026/03/12 08:17:22]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/03/12 08:17:22]
+ - Number of 1553 channels: 1
+[2026/03/12 08:17:23]
+ Done!/n
+[2026/03/12 08:17:23]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/03/12 08:17:23]
+ ERROR MS1553_SetupDiscrete: Init_Module_DISCR failure [No such error -3288
+]
+[2026/03/12 08:17:23]
+ ERROR MS1553_Init: discrete module setup error
+[2026/03/12 08:17:23]
+ IF_MIL_STD_1553 BC manager thread terminated
+[2026/03/12 08:17:27]
+ IF_ETHERNET manager thread started
+[2026/03/12 08:17:33]
+ IF_ETHERNET manager thread terminated
+[2026/03/12 08:18:14]
+ IF_ETHERNET manager thread started
+[2026/03/12 08:18:17]
+ IF_ETHERNET manager thread terminated
+[2026/03/12 08:18:19]
+ IF_ETHERNET manager thread started
+[2026/03/12 08:18:23]
+ IF_ETHERNET manager thread terminated
+[2026/03/12 08:18:39]
+ IF_ETHERNET manager thread started
+[2026/03/12 08:20:04]
+ IF_ETHERNET manager thread terminated
+[2026/03/12 08:20:52]
+ 
+Loading XML file [c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML\Ethernet\IF_Ethernet.xml]...
+
+[2026/03/12 08:20:52]
+ 
+------------------------------------
+[2026/03/12 08:20:52]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/03/12 08:20:52]
+ - Number of 1553 channels: 0
+[2026/03/12 08:20:52]
+ WARNING Xml_LoadIf1553: missing IF_MIL_STD_1553 channels
+[2026/03/12 08:20:52]
+ Done!/n
+[2026/03/12 08:20:55]
+ 
+****************************************************************
+[2026/03/12 08:20:55]
+ LoadTestScript: c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML\Ethernet\TestSequence_Ethernet.xml 
+[2026/03/12 08:20:55]
+ ****************************************************************
+
+[2026/03/12 08:20:55]
+    MICS HW_ATP     P/N [TBD]     S/N [TBD]     Operator [TBD]
+
+[2026/03/12 08:21:05]
+ IF_ETHERNET manager thread started

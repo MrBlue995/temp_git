@@ -1,0 +1,105 @@
+[2026/03/04 08:20:10]
+ 
+============================================================
+TEST [T06] Open the new file for reading to check rename, ITERATION 1
+============================================================
+
+[2026/03/04 08:20:10]
+ Step 01: set signal [READ_OPEN_8_FILE_NAME] to [54 45 53 54]
+
+[2026/03/04 08:20:11]
+ Step 02: set signal [READ_OPEN_8_FILE_EXT] to [54 58 54]
+
+[2026/03/04 08:20:11]
+ Step 03: set signal [READ_OPEN_8_DE] to [00]
+
+[2026/03/04 08:20:11]
+ Step 04: set signal [READ_OPEN_8_RO] to [00]
+
+[2026/03/04 08:20:11]
+ Step 05: set signal [READ_OPEN_8_FILE_POINTER] to [00]
+
+[2026/03/04 08:20:11]
+ Step 06: set signal [FILE_READ_OPEN_8_TRN_FLAG] to [1]
+
+[2026/03/04 08:20:11]
+ Step 07: set signal [ACYCF_FILE_READ_OPEN_8_WORDS_FLAG] to [1]
+
+TX [File Read Open (8 Words)] : 5445 5354 4100 0000 5458 5400 0000 0000
+[2026/03/04 08:20:11]
+ If1553Manager_Thread - ACYCLIC FRAME 1 TRANSMITTED
+
+[2026/03/04 08:20:12]
+ Step 08: set signal [ACYCF_FILE_READ_DATA_FLAG] to [1]
+
+[2026/03/04 08:20:12]
+ If1553Manager_Thread - ACYCLIC FRAME 2 TRANSMITTED
+
+RX [File Read Data] : 5445 5354 4100 0000 5458 5400 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000
+[2026/03/04 08:20:13]
+ Step 09: check signal [READ_DATA_BUF] data
+  Expected: [AA BB CC DD 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00]
+  Acquired: [54 45 53 54 41 00 00 00 54 58 54 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00]
+  Tolerance [0]
+
+[2026/03/04 08:20:13]
+ Step 09 Result: FAIL
+
+[2026/03/04 08:20:13]
+ Step 10: set signal [ACYCF_FILE_READ_DATA_FLAG] to [1]
+
+[2026/03/04 08:20:13]
+ If1553Manager_Thread - ACYCLIC FRAME 2 TRANSMITTED
+
+RX [File Read Data] : EEFF 0011 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000
+[2026/03/04 08:20:14]
+ Step 11: check signal [READ_DATA_BUF] data
+  Expected: [EE FF 00 11 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00]
+  Acquired: [EE FF 00 11 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00]
+  Tolerance [0]
+
+[2026/03/04 08:20:14]
+ Step 12: set signal [ACYCF_DEVICE_STATUS_FLAG] to [1]
+
+[2026/03/04 08:20:15]
+ If1553Manager_Thread - ACYCLIC FRAME 8 TRANSMITTED
+
+RX [Device Status] : 5052 4F56 4120 2020 4441 5420 4000 0000 4000 0000 0000 2120 0000 0000 0000 0000 5052 4F56 4120 2020 4441 5420 4000 0000 4000 0000 0000 0000 0000 0000 0000 0000
+[2026/03/04 08:20:15]
+ Step 13: check signal [READ_FILE_NAME] data
+  Expected: [54 45 53 54 20 20 20 20]
+  Acquired: [50 52 4F 56 41 20 20 20]
+  Tolerance [0]
+
+[2026/03/04 08:20:16]
+ Step 13 Result: FAIL
+
+[2026/03/04 08:20:16]
+ Step 14: check signal [READ_FILE_EXTENSION] data
+  Expected: [54 58 54]
+  Acquired: [44 41 54]
+  Tolerance [0]
+
+[2026/03/04 08:20:16]
+ Step 14 Result: FAIL
+
+[2026/03/04 08:20:16]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+[2026/03/04 08:29:04]
+ 
+****************************************************************
+[2026/03/04 08:29:04]
+ LoadTestScript: c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML\1553\Test\Test_Sequence.xml 
+[2026/03/04 08:29:04]
+ ****************************************************************
+
+[2026/03/04 08:29:04]
+    ATP TESTS     P/N [1234]     S/N [5678]     Operator [LP]
+

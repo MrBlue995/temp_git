@@ -1,0 +1,80 @@
+[2025/10/08 13:11:20]
+ 
+****************************************************************
+[2025/10/08 13:11:20]
+ LoadTestScript: ..\ESEMPI_XML\1553\Test_Sequence.xml 
+[2025/10/08 13:11:20]
+ ****************************************************************
+
+[2025/10/08 13:11:20]
+    Acyclic Frame Send     P/N [204579V01]     S/N [12312]     Operator [GC]
+
+[2025/10/08 13:11:20]
+ 
+Loading XML file [..\ESEMPI_XML\1553\IF_1553.xml]...
+
+[2025/10/08 13:11:21]
+ 
+------------------------------------
+[2025/10/08 13:11:21]
+ Reading IF_ETHERNET configuration...
+[2025/10/08 13:11:21]
+ - Number of sockets: 0
+[2025/10/08 13:11:21]
+ Done!
+[2025/10/08 13:11:21]
+ 
+------------------------------------
+[2025/10/08 13:11:21]
+ Reading IF_ARINC_429 configuration...
+[2025/10/08 13:11:21]
+ - Number of TX channels: 0
+[2025/10/08 13:11:21]
+ WARNING Xml_LoadIfArinc429: missing IF_ARINC_429 TX channels
+[2025/10/08 13:11:21]
+ - Number of RX channels: 0
+[2025/10/08 13:11:21]
+ WARNING Xml_LoadIfArinc429: missing IF_ARINC_429 RX channels
+[2025/10/08 13:11:21]
+ Done!
+[2025/10/08 13:11:21]
+ 
+------------------------------------
+[2025/10/08 13:11:21]
+ Reading IF_MIL_STD_1553 configuration...
+[2025/10/08 13:11:21]
+ - Number of 1553 channels: 1
+[2025/10/08 13:11:22]
+ Done!/n
+[2025/10/08 13:11:22]
+ 
+--------------------
+WARNING: INTERFACEIDADDRESS not found, application won't be able to toggles interfaces with signals
+--------------------
+
+[2025/10/08 13:11:22]
+ 
+--------------------
+WARNING: OUTRANGEADDRSTART not found, application won't be able to send out of range signals
+--------------------
+
+[2025/10/08 13:11:23]
+ 
+IF_ARINC_429 manager thread started
+[2025/10/08 13:11:23]
+ 
+Arinc429 ERROR during init: Module handle is invalid
+[2025/10/08 13:11:26]
+ 
+Arinc429 ERROR: Module handle is invalid
+[2025/10/08 13:11:26]
+ IF_ARINC_429 manager thread terminated
+[2025/10/08 13:11:36]
+ 
+IF_ARINC_429 manager thread started
+[2025/10/08 13:11:36]
+ 
+Arinc429 ERROR during init: Module handle is invalid
+[2025/10/08 13:11:39]
+ 
+Arinc429 ERROR: Module handle is invalid

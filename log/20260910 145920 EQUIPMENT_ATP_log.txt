@@ -1,0 +1,17 @@
+[2026/09/10 14:59:20]
+ 
+============================================================
+TEST [T01] Prova subaddress 17, ITERATION 1
+============================================================
+
+[2026/09/10 14:59:20]
+ Step 01: set signal [NTO_MGT_MARGIN_INFO] to [00 00 69 69]
+[2026/09/10 14:59:20]
+ Step 02: set signal [SUBADDRESS_17_FLAG] to [1]
+[2026/09/10 14:59:21]
+ OVERALL TEST ITERATION RESULT: PASS
+
+[2026/09/10 14:59:22]
+ IF_ETHERNET manager thread terminated
+[2026/09/10 14:59:23]
+ IF_ETHERNET manager thread started

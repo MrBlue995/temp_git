@@ -1,0 +1,68 @@
+[2026/05/05 14:41:40]
+ 
+============================================================
+TEST [T02] Send Wrap 1234, ITERATION 1
+============================================================
+
+[2026/05/05 14:41:40]
+ Step 01: set signal [WRAP_BUF] to [12 34]
+
+[2026/05/05 14:41:40]
+ Step 02: set signal [WRAP_TRN_FLAG] to [1]
+
+[2026/05/05 14:41:41]
+ Step 03: set signal [ACYCF_WRAP_FLAG] to [1]
+
+TX [Wrap] : 1234 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000
+[2026/05/05 14:41:41]
+ If1553Manager_Thread - ACYCLIC FRAME 3 TRANSMITTED
+
+RX [Status_VSM] : 00FF D5E7 001C 020F 0000
+[2026/05/05 14:41:42]
+ Step 04: set signal [ACYCF_WRAP_DATA_FLAG] to [1]
+
+[2026/05/05 14:41:42]
+ If1553Manager_Thread - ACYCLIC FRAME 4 TRANSMITTED
+
+RX [Status_VSM] : 00FF D5EA 001C 0212 0000
+[2026/05/05 14:41:43]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+[2026/05/05 14:41:43]
+ 
+============================================================
+TEST [T03] Test Status, ITERATION 1
+============================================================
+
+[2026/05/05 14:41:43]
+ Step 01: set signal [TEST_STATUS_TRN_FLAG] to [1]
+
+[2026/05/05 14:41:43]
+ Step 02: set signal [ACYCF_TEST_STATUS_FLAG] to [1]
+
+[2026/05/05 14:41:43]
+ If1553Manager_Thread - ACYCLIC FRAME 0 TRANSMITTED
+
+RX [Test Status] : 0000 0000 8040 00C8 0000 0000 8040 00C8 0000 241F 2219 1919 1932
+[2026/05/05 14:41:43]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+RX [Status_VSM] : 00FF D5F0 001C 0218 0000
+RX [Test Status] : 0000 0000 8040 00C8 0000 0000 8040 00C9 0000 241F 2219 1919 1932
+RX [Status_VSM] : 00FF D5F3 001C 021B 0000
+RX [Status_VSM] : 00FF D5F6 001C 021E 0000
+RX [Status_VSM] : 00FF D5FA 001C 0222 0000
+RX [Status_VSM] : 00FF D600 001C 0228 0000
+RX [Status_VSM] : 00FF D603 001C 022B 0000

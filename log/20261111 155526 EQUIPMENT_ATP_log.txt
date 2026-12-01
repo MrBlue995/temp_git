@@ -1,0 +1,29 @@
+[2026/11/11 15:55:26]
+ 
+============================================================
+TEST [D01] Test 3, ITERATION 1
+============================================================
+
+[2026/11/11 15:55:26]
+ Step 01: set signal [CMD_DVI_O1] to [00]
+[2026/11/11 15:55:26]
+ Step 02: set signal [CMD_DVI_O2] to [01]
+[2026/11/11 15:55:26]
+ Step 03: set signal [CMD_DVI_O3] to [01]
+[2026/11/11 15:55:26]
+ Step 04: set signal [CONTROL_TRN_FLAG] to [1]
+[2026/11/11 15:55:26]
+ Step 05: set signal [ACYCF_CONTROL_FLAG] to [1]
+TX [Control] : 0014
+[2026/11/11 15:55:26]
+ If1553Manager_Thread - ACYCLIC FRAME 1 TRANSMITTED
+
+[2026/11/11 15:55:29]
+ Step 06: manual action
+[Only one screen powered on?]
+
+[2026/11/11 15:55:29]
+ OVERALL TEST ITERATION RESULT: PASS
+
+[2026/11/11 15:55:31]
+ IF_MIL_STD_1553 BC manager thread terminated

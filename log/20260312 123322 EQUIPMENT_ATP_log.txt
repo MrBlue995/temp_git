@@ -1,0 +1,36 @@
+[2026/03/12 12:33:22]
+ 
+============================================================
+TEST [TCXXXX] Ethernet Pattern, ITERATION 1
+============================================================
+
+[2026/03/12 12:33:22]
+ Step 01: set signal [Udp_FlagTx] to [0]
+
+[2026/03/12 12:33:23]
+ Step 02: set signal [Udp_FlagRx] to [0]
+
+[2026/03/12 12:33:23]
+ Step 03: set signal [Udp_TX_Data] to [0]
+
+[2026/03/12 12:33:23]
+ Step 04: set signal [Udp_RX_Data] to [0]
+
+[2026/03/12 12:33:23]
+ Step 05: set signal [Udp_Periodic_TX_Data1] to [10]
+
+[2026/03/12 12:33:23]
+ Step 06: set signal [Udp_TX_Data] to [-3.00]
+
+[2026/03/12 12:33:23]
+ Step 07: set signal [Udp_FlagTx] to [1]
+
+[2026/03/12 12:33:24]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+

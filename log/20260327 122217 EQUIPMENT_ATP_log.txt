@@ -1,0 +1,162 @@
+[2026/03/27 12:22:17]
+ 
+****************************************************************
+[2026/03/27 12:22:17]
+ LoadTestScript: ..\ESEMPI_XML - VSM\1553\AIM\Test_Sequence.xml 
+[2026/03/27 12:22:17]
+ ****************************************************************
+
+[2026/03/27 12:22:17]
+    ATP TESTS     P/N [1234]     S/N [5678]     Operator [LP]
+
+[2026/03/27 12:22:17]
+ 
+Loading XML file [..\ESEMPI_XML - VSM\1553\AIM\IF_1553.xml]...
+
+[2026/03/27 12:22:17]
+ 
+------------------------------------
+[2026/03/27 12:22:17]
+ Reading IF_ETHERNET configuration...
+[2026/03/27 12:22:17]
+ - Number of sockets: 0
+[2026/03/27 12:22:17]
+ Done!
+[2026/03/27 12:22:17]
+ 
+------------------------------------
+[2026/03/27 12:22:17]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/03/27 12:22:17]
+ - Number of 1553 channels: 1
+[2026/03/27 12:22:17]
+ Done!/n
+[2026/03/27 12:22:17]
+ 
+IF_MIL_STD_1553 BC manager thread started
+RX [Status_VSM] : 0017 0017 0017 0017 0017
+[2026/03/27 12:22:19]
+ Error on 3910 card: Failed to get module extension
+
+[2026/03/27 12:22:19]
+ Error on 3910 card: Failed to get module extension
+
+[2026/03/27 12:22:19]
+ Error on 3910 card: Failed to get module extension
+
+[2026/03/27 12:22:19]
+ Error on 3910 card: Failed to get module extension
+
+[2026/03/27 12:22:19]
+ Error on 3910 card: Failed to get module extension
+
+[2026/03/27 12:22:19]
+ Error on 3910 card: Failed to get module extension
+
+[2026/03/27 12:22:19]
+ Error on 3910 card: Failed to get module extension
+
+[2026/03/27 12:22:19]
+ Error on 3910 card: Failed to get module extension
+
+[2026/03/27 12:22:19]
+ Error on 3910 card: Failed to get module extension
+
+[2026/03/27 12:22:19]
+ Error on 3910 card: Failed to get module extension
+
+[2026/03/27 12:22:19]
+ Error on 3910 card: Failed to get module extension
+
+[2026/03/27 12:22:20]
+ Error on 3910 card: Failed to get module extension
+
+[2026/03/27 12:22:20]
+ Error on 3910 card: Failed to get module extension
+
+[2026/03/27 12:22:20]
+ Error on 3910 card: Failed to get module extension
+
+[2026/03/27 12:22:20]
+ Error on 3910 card: Failed to get module extension
+
+[2026/03/27 12:22:20]
+ Error on 3910 card: Failed to get module extension
+
+[2026/03/27 12:22:20]
+ Error on 3910 card: Failed to get module extension
+
+[2026/03/27 12:22:20]
+ Error on 3910 card: Failed to get module extension
+
+[2026/03/27 12:22:20]
+ Error on 3910 card: Failed to get module extension
+
+[2026/03/27 12:22:20]
+ Error on 3910 card: Failed to get module extension
+
+[2026/03/27 12:22:20]
+ Error on 3910 card: Failed to get module extension
+
+[2026/03/27 12:22:20]
+ Error on 3910 card: Failed to get module extension
+
+[2026/03/27 12:22:20]
+ IF_MIL_STD_1553 BC manager thread terminated
+[2026/03/27 12:22:33]
+ 
+IF_MIL_STD_1553 BC manager thread started
+RX [Status_VSM] : 1120 1726 3342 000F 2231
+[2026/03/27 12:22:37]
+ Error on 3910 card: Failed to get module extension
+
+[2026/03/27 12:22:37]
+ Error on 3910 card: Failed to get module extension
+
+[2026/03/27 12:22:37]
+ Error on 3910 card: Failed to get module extension
+
+[2026/03/27 12:22:37]
+ Error on 3910 card: Failed to get module extension
+
+[2026/03/27 12:22:37]
+ Error on 3910 card: Failed to get module extension
+
+[2026/03/27 12:22:37]
+ Error on 3910 card: Failed to get module extension
+
+[2026/03/27 12:22:37]
+ Error on 3910 card: Failed to get module extension
+
+[2026/03/27 12:22:37]
+ Error on 3910 card: Failed to get module extension
+
+[2026/03/27 12:22:37]
+ Error on 3910 card: Failed to get module extension
+
+[2026/03/27 12:22:37]
+ Error on 3910 card: Failed to get module extension
+
+[2026/03/27 12:22:37]
+ Error on 3910 card: Failed to get module extension
+
+[2026/03/27 12:22:37]
+ Error on 3910 card: Failed to get module extension
+
+[2026/03/27 12:22:37]
+ Error on 3910 card: Failed to get module extension
+
+[2026/03/27 12:22:37]
+ Error on 3910 card: Failed to get module extension
+
+[2026/03/27 12:22:37]
+ Error on 3910 card: Failed to get module extension
+
+[2026/03/27 12:22:37]
+ Error on 3910 card: Failed to get module extension
+
+[2026/03/27 12:22:37]
+ Error on 3910 card: Failed to get module extension
+
+[2026/03/27 12:22:37]
+ IF_MIL_STD_1553 BC m

@@ -1,0 +1,72 @@
+[2026/08/03 10:39:09]
+ 
+============================================================
+TEST [T01] Set Propeller Speed, ITERATION 1
+============================================================
+
+[2026/08/03 10:39:09]
+ Step 01: set signal [PROPELLER_SPEED] to [00 00 0C 80]
+
+[2026/08/03 10:39:09]
+ Step 02: set signal [SUBADDRESS_18_FLAG] to [1]
+
+TX [MC-NIU SubAddress 18] : 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000
+[2026/08/03 10:39:10]
+ Step 03: set signal [PROPELLER_SPEED] to [00 00 0E 10]
+
+[2026/08/03 10:39:10]
+ Step 04: set signal [SUBADDRESS_18_FLAG] to [1]
+
+TX [MC-NIU SubAddress 18] : 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000
+[2026/08/03 10:39:11]
+ Step 05: set signal [PROPELLER_SPEED] to [00 00 0F A0]
+
+[2026/08/03 10:39:11]
+ Step 06: set signal [SUBADDRESS_18_FLAG] to [1]
+
+TX [MC-NIU SubAddress 18] : 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000
+[2026/08/03 10:39:12]
+ Step 07: set signal [PROPELLER_SPEED] to [00 00 11 30]
+
+[2026/08/03 10:39:12]
+ Step 08: set signal [SUBADDRESS_18_FLAG] to [1]
+
+TX [MC-NIU SubAddress 18] : 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000
+[2026/08/03 10:39:13]
+ Step 09: set signal [PROPELLER_SPEED] to [00 00 12 C0]
+
+[2026/08/03 10:39:13]
+ Step 10: set signal [SUBADDRESS_18_FLAG] to [1]
+
+TX [MC-NIU SubAddress 18] : DBFF 0000 0000 0000 0000 0000 0000 0000 0000 0000
+[2026/08/03 10:39:14]
+ Step 11: set signal [ACYCF_FLAG_18] to [1]
+
+[2026/08/03 10:39:15]
+ If1553Manager_Thread - ACYCLIC FRAME 1 TRANSMITTED
+
+[2026/08/03 10:39:15]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+RX [NIU SubAddress 2] : 0000 0000 0000 0000 0000 0000 0000 0040 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000
+RX [NIU SubAddress 2] : 0000 0000 0000 0000 0000 0000 0000 0041 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000
+[2026/08/03 10:39:33]
+ IF_ETHERNET manager thread started
+RX [NIU SubAddress 2] : 0000 0000 0000 0000 0000 0000 0000 0042 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000
+[2026/08/03 10:41:33]
+ 
+****************************************************************
+[2026/08/03 10:41:33]
+ LoadTestScript: c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML - NIU\Test_Sequence.xml 
+[2026/08/03 10:41:33]
+ ****************************************************************
+
+[2026/08/03 10:41:33]
+    ATP TESTS     P/N [1234]     S/N [5678]     Operator [GC]
+

@@ -1,0 +1,19 @@
+(Date Time: 03-06-2026 14:37:33) 
+****************************************************************
+LoadTestScript: ..\ESEMPI_XML\1553\Test\Test_Sequence.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 03-06-2026 14:37:50) 
+****************************************************************
+LoadTestScript: c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML\1553\Test\Test_Sequence_RESET_FILE_AC.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 03-06-2026 14:37:51) 
+============================================================
+TEST [T10] System Reset - Step 1, ITERATION 1
+============================================================
+
+(Date Time: 03-06-2026 14:37:54) CHECK - SignalName READ_FILE_NAME  Expected: [54 45 53 54 20 20 20 20]  Acquired: [54 45 53 54 20 20 20 20] Result:  PASS
+(Date Time: 03-06-2026 14:37:54) CHECK - SignalName READ_

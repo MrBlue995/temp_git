@@ -1,0 +1,416 @@
+[2026/03/25 08:58:35]
+ 
+============================================================
+TEST [T10] System Reset - Step 2, ITERATION 1
+============================================================
+
+[2026/03/25 08:58:35]
+ Step 01: set signal [RESET_WORD_BUF] to [01]
+
+[2026/03/25 08:58:35]
+ Step 02: set signal [RESET_TRN_FLAG] to [1]
+
+TX [Reset] : 0001
+[2026/03/25 08:58:35]
+ Step 03: set signal [ACYCF_RESET_FLAG] to [1]
+
+[2026/03/25 08:58:35]
+ If1553Manager_Thread - ACYCLIC FRAME 0 TRANSMITTED
+
+[2026/03/25 08:58:36]
+ Step 04: check signal [OPERATION_SUCCESS] data
+  Expected: [1]
+  Acquired: [1]
+  Tolerance [0]
+
+[2026/03/25 08:58:36]
+ Step 05: check signal [OPERATION_FAILURE] data
+  Expected: [0]
+  Acquired: [0]
+  Tolerance [0]
+
+[2026/03/25 08:58:36]
+ Step 06: check signal [OPERATION_EXECUTE] data
+  Expected: [1]
+  Acquired: [1]
+  Tolerance [0]
+
+[2026/03/25 08:58:38]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+[2026/03/25 08:58:38]
+ 
+============================================================
+TEST [T10] System Reset - Step 2, ITERATION 2
+============================================================
+
+[2026/03/25 08:58:38]
+ Step 01: set signal [RESET_WORD_BUF] to [01]
+
+[2026/03/25 08:58:38]
+ Step 02: set signal [RESET_TRN_FLAG] to [1]
+
+[2026/03/25 08:58:38]
+ Step 03: set signal [ACYCF_RESET_FLAG] to [1]
+
+TX [Reset] : 0001
+[2026/03/25 08:58:39]
+ If1553Manager_Thread - ACYCLIC FRAME 0 TRANSMITTED
+
+[2026/03/25 08:58:39]
+ Step 04: check signal [OPERATION_SUCCESS] data
+  Expected: [1]
+  Acquired: [1]
+  Tolerance [0]
+
+[2026/03/25 08:58:40]
+ Step 05: check signal [OPERATION_FAILURE] data
+  Expected: [0]
+  Acquired: [0]
+  Tolerance [0]
+
+[2026/03/25 08:58:40]
+ Step 06: check signal [OPERATION_EXECUTE] data
+  Expected: [1]
+  Acquired: [1]
+  Tolerance [0]
+
+[2026/03/25 08:58:42]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+[2026/03/25 08:58:42]
+ 
+============================================================
+TEST [T10] System Reset - Step 2, ITERATION 3
+============================================================
+
+[2026/03/25 08:58:42]
+ Step 01: set signal [RESET_WORD_BUF] to [01]
+
+[2026/03/25 08:58:42]
+ Step 02: set signal [RESET_TRN_FLAG] to [1]
+
+[2026/03/25 08:58:42]
+ Step 03: set signal [ACYCF_RESET_FLAG] to [1]
+
+TX [Reset] : 0001
+[2026/03/25 08:58:42]
+ If1553Manager_Thread - ACYCLIC FRAME 0 TRANSMITTED
+
+[2026/03/25 08:58:43]
+ Step 04: check signal [OPERATION_SUCCESS] data
+  Expected: [1]
+  Acquired: [1]
+  Tolerance [0]
+
+[2026/03/25 08:58:43]
+ Step 05: check signal [OPERATION_FAILURE] data
+  Expected: [0]
+  Acquired: [0]
+  Tolerance [0]
+
+[2026/03/25 08:58:43]
+ Step 06: check signal [OPERATION_EXECUTE] data
+  Expected: [1]
+  Acquired: [1]
+  Tolerance [0]
+
+[2026/03/25 08:58:45]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+[2026/03/25 08:58:45]
+ 
+============================================================
+TEST [T10] System Reset - Step 2, ITERATION 4
+============================================================
+
+[2026/03/25 08:58:45]
+ Step 01: set signal [RESET_WORD_BUF] to [01]
+
+[2026/03/25 08:58:46]
+ Step 02: set signal [RESET_TRN_FLAG] to [1]
+
+TX [Reset] : 0001
+[2026/03/25 08:58:46]
+ Step 03: set signal [ACYCF_RESET_FLAG] to [1]
+
+[2026/03/25 08:58:46]
+ If1553Manager_Thread - ACYCLIC FRAME 0 TRANSMITTED
+
+[2026/03/25 08:58:47]
+ Step 04: check signal [OPERATION_SUCCESS] data
+  Expected: [1]
+  Acquired: [1]
+  Tolerance [0]
+
+[2026/03/25 08:58:47]
+ Step 05: check signal [OPERATION_FAILURE] data
+  Expected: [0]
+  Acquired: [0]
+  Tolerance [0]
+
+[2026/03/25 08:58:47]
+ Step 06: check signal [OPERATION_EXECUTE] data
+  Expected: [1]
+  Acquired: [1]
+  Tolerance [0]
+
+[2026/03/25 08:58:49]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+[2026/03/25 08:58:49]
+ 
+============================================================
+TEST [T10] System Reset - Step 2, ITERATION 5
+============================================================
+
+[2026/03/25 08:58:49]
+ Step 01: set signal [RESET_WORD_BUF] to [01]
+
+[2026/03/25 08:58:49]
+ Step 02: set signal [RESET_TRN_FLAG] to [1]
+
+[2026/03/25 08:58:49]
+ Step 03: set signal [ACYCF_RESET_FLAG] to [1]
+
+TX [Reset] : 0001
+[2026/03/25 08:58:49]
+ If1553Manager_Thread - ACYCLIC FRAME 0 TRANSMITTED
+
+[2026/03/25 08:58:50]
+ Step 04: check signal [OPERATION_SUCCESS] data
+  Expected: [1]
+  Acquired: [1]
+  Tolerance [0]
+
+[2026/03/25 08:58:50]
+ Step 05: check signal [OPERATION_FAILURE] data
+  Expected: [0]
+  Acquired: [0]
+  Tolerance [0]
+
+[2026/03/25 08:58:50]
+ Step 06: check signal [OPERATION_EXECUTE] data
+  Expected: [1]
+  Acquired: [1]
+  Tolerance [0]
+
+[2026/03/25 08:58:52]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+[2026/03/25 08:58:52]
+ 
+============================================================
+TEST [T10] System Reset - Step 2, ITERATION 6
+============================================================
+
+[2026/03/25 08:58:52]
+ Step 01: set signal [RESET_WORD_BUF] to [01]
+
+[2026/03/25 08:58:53]
+ Step 02: set signal [RESET_TRN_FLAG] to [1]
+
+[2026/03/25 08:58:53]
+ Step 03: set signal [ACYCF_RESET_FLAG] to [1]
+
+TX [Reset] : 0001
+[2026/03/25 08:58:53]
+ If1553Manager_Thread - ACYCLIC FRAME 0 TRANSMITTED
+
+[2026/03/25 08:58:54]
+ Step 04: check signal [OPERATION_SUCCESS] data
+  Expected: [1]
+  Acquired: [1]
+  Tolerance [0]
+
+[2026/03/25 08:58:54]
+ Step 05: check signal [OPERATION_FAILURE] data
+  Expected: [0]
+  Acquired: [0]
+  Tolerance [0]
+
+[2026/03/25 08:58:54]
+ Step 06: check signal [OPERATION_EXECUTE] data
+  Expected: [1]
+  Acquired: [1]
+  Tolerance [0]
+
+[2026/03/25 08:58:56]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+[2026/03/25 08:58:56]
+ 
+============================================================
+TEST [T10] System Reset - Step 2, ITERATION 7
+============================================================
+
+[2026/03/25 08:58:56]
+ Step 01: set signal [RESET_WORD_BUF] to [01]
+
+[2026/03/25 08:58:56]
+ Step 02: set signal [RESET_TRN_FLAG] to [1]
+
+[2026/03/25 08:58:56]
+ Step 03: set signal [ACYCF_RESET_FLAG] to [1]
+
+TX [Reset] : 0001
+[2026/03/25 08:58:56]
+ If1553Manager_Thread - ACYCLIC FRAME 0 TRANSMITTED
+
+[2026/03/25 08:58:57]
+ Step 04: check signal [OPERATION_SUCCESS] data
+  Expected: [1]
+  Acquired: [1]
+  Tolerance [0]
+
+[2026/03/25 08:58:57]
+ Step 05: check signal [OPERATION_FAILURE] data
+  Expected: [0]
+  Acquired: [0]
+  Tolerance [0]
+
+[2026/03/25 08:58:57]
+ Step 06: check signal [OPERATION_EXECUTE] data
+  Expected: [1]
+  Acquired: [1]
+  Tolerance [0]
+
+[2026/03/25 08:59:00]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+[2026/03/25 08:59:00]
+ 
+============================================================
+TEST [T10] System Reset - Step 2, ITERATION 8
+============================================================
+
+[2026/03/25 08:59:00]
+ Step 01: set signal [RESET_WORD_BUF] to [01]
+
+[2026/03/25 08:59:00]
+ Step 02: set signal [RESET_TRN_FLAG] to [1]
+
+TX [Reset] : 0001
+[2026/03/25 08:59:00]
+ Step 03: set signal [ACYCF_RESET_FLAG] to [1]
+
+[2026/03/25 08:59:00]
+ If1553Manager_Thread - ACYCLIC FRAME 0 TRANSMITTED
+
+[2026/03/25 08:59:01]
+ Step 04: check signal [OPERATION_SUCCESS] data
+  Expected: [1]
+  Acquired: [1]
+  Tolerance [0]
+
+[2026/03/25 08:59:01]
+ Step 05: check signal [OPERATION_FAILURE] data
+  Expected: [0]
+  Acquired: [0]
+  Tolerance [0]
+
+[2026/03/25 08:59:01]
+ Step 06: check signal [OPERATION_EXECUTE] data
+  Expected: [1]
+  Acquired: [1]
+  Tolerance [0]
+
+[2026/03/25 08:59:03]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+[2026/03/25 08:59:03]
+ 
+============================================================
+TEST [T10] System Reset - Step 2, ITERATION 9
+============================================================
+
+[2026/03/25 08:59:03]
+ Step 01: set signal [RESET_WORD_BUF] to [01]
+
+[2026/03/25 08:59:03]
+ Step 02: set signal [RESET_TRN_FLAG] to [1]
+
+[2026/03/25 08:59:03]
+ Step 03: set signal [ACYCF_RESET_FLAG] to [1]
+
+TX [Reset] : 0001
+[2026/03/25 08:59:03]
+ If1553Manager_Thread - ACYCLIC FRAME 0 TRANSMITTED
+
+[2026/03/25 08:59:04]
+ Step 04: check signal [OPERATION_SUCCESS] data
+  Expected: [1]
+  Acquired: [1]
+  Tolerance [0]
+
+[2026/03/25 08:59:04]
+ Step 05: check signal [OPERATION_FAILURE] data
+  Expected: [0]
+  Acquired: [0]
+  Tolerance [0]
+
+[2026/03/25 08:59:05]
+ Step 06: check signal [OPERATION_EXECUTE] data
+  Expected: [1]
+  Acquired: [1]
+  Tolerance [0]
+
+[2026/03/25 08:59:05]
+ IF_MIL_STD_1553 BC manager thread terminated
+[2026/03/25 08:59:07]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+

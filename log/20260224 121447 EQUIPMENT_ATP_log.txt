@@ -1,0 +1,181 @@
+[2026/02/24 12:14:47]
+ WARNING: no outOfRangeAddress found, out of range values check will be disabled for this execution
+
+[2026/02/24 12:14:47]
+ 
+============================================================
+TEST [T03] Open a file for reading, ITERATION 1
+============================================================
+
+[2026/02/24 12:14:47]
+ Step 01: set signal [READ_OPEN_8_FILE_NAME] to [50 52 4F 56 41]
+
+[2026/02/24 12:14:47]
+ Step 02: set signal [READ_OPEN_8_FILE_EXT] to [44 41 54]
+
+[2026/02/24 12:14:47]
+ Step 03: set signal [READ_OPEN_8_DE] to [00]
+
+[2026/02/24 12:14:47]
+ Step 04: set signal [READ_OPEN_8_RO] to [00]
+
+[2026/02/24 12:14:47]
+ RT StatusWord (ch:0 trn:0): 0x1800
+[2026/02/24 12:14:48]
+ Step 05: set signal [READ_OPEN_8_FILE_POINTER] to [00]
+
+[2026/02/24 12:14:48]
+ Step 06: set signal [FILE_READ_OPEN_8_TRN_FLAG] to [1]
+
+[2026/02/24 12:14:48]
+ If1553Manager_Thread - TX (BC_TO_RT) DATA UPDATED (bc_ch: 0)(trn: 24) (rx_rt_addres:1) (rx_rt_sa:6), word 5052
+
+[2026/02/24 12:14:48]
+ Step 07: set signal [ACYCF_FILE_READ_OPEN_8_WORDS_FLAG] to [1]
+
+[2026/02/24 12:14:49]
+ RT StatusWord (ch:0 trn:0): 0x1800
+[2026/02/24 12:14:49]
+ Step 08: set signal [ACYCF_FILE_READ_DATA_FLAG] to [1]
+
+[2026/02/24 12:14:50]
+ RT StatusWord (ch:0 trn:0): 0x1800
+[2026/02/24 12:14:50]
+ Step 09: check signal [READ_DATA_BUF] data
+  Expected: [AA BB CC DD EE FF 00 11 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00]
+  Acquired: [00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00]
+  Tolerance [0]
+
+[2026/02/24 12:14:50]
+ Step 09 Result: FAIL
+
+[2026/02/24 12:14:50]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+[2026/02/24 12:14:51]
+ RT StatusWord (ch:0 trn:0): 0x1800
+[2026/02/24 12:14:52]
+ RT StatusWord (ch:0 trn:0): 0x1800
+[2026/02/24 12:14:52]
+ RT StatusWord (ch:0 trn:0): 0x1800
+[2026/02/24 12:14:53]
+ RT StatusWord (ch:0 trn:0): 0x1800
+[2026/02/24 12:14:54]
+ RT StatusWord (ch:0 trn:0): 0x1800
+[2026/02/24 12:14:55]
+ RT StatusWord (ch:0 trn:0): 0x1800
+[2026/02/24 12:14:57]
+ RT StatusWord (ch:0 trn:0): 0x1800
+[2026/02/24 12:14:58]
+ RT StatusWord (ch:0 trn:0): 0x1800
+[2026/02/24 12:14:59]
+ RT StatusWord (ch:0 trn:0): 0x1800
+[2026/02/24 12:15:00]
+ RT StatusWord (ch:0 trn:0): 0x1800
+[2026/02/24 12:15:01]
+ RT StatusWord (ch:0 trn:0): 0x1800
+[2026/02/24 12:15:02]
+ RT StatusWord (ch:0 trn:0): 0x1800
+[2026/02/24 12:15:03]
+ RT StatusWord (ch:0 trn:0): 0x1800
+[2026/02/24 12:15:04]
+ IF_MIL_STD_1553 BC manager thread terminated
+[2026/02/24 12:21:07]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/02/24 12:21:08]
+ Board status is:
+- Self Test Ok
+- Ram Ok
+- Timers Ok
+- Board READY
+[2026/02/24 12:21:08]
+ Board Id = E
+[2026/02/24 12:21:08]
+ Board correctly configured as Bus Controller concurrent RT(s)
+[2026/02/24 12:21:08]
+ Board revision level: 9.5
+[2026/02/24 12:21:08]
+ 1553 card started
+[2026/02/24 12:21:08]
+ RT StatusWord (ch:0 trn:0): 0x1800
+[2026/02/24 12:21:09]
+ RT StatusWord (ch:0 trn:0): 0x1800
+[2026/02/24 12:21:10]
+ RT StatusWord (ch:0 trn:0): 0x1800
+[2026/02/24 12:21:11]
+ IF_MIL_STD_1553 BC manager thread terminated
+[2026/02/24 12:21:12]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/02/24 12:21:12]
+ Board status is:
+- Self Test Ok
+- Ram Ok
+- Timers Ok
+- Board READY
+[2026/02/24 12:21:12]
+ Board Id = E
+[2026/02/24 12:21:12]
+ Board correctly configured as Bus Controller concurrent RT(s)
+[2026/02/24 12:21:12]
+ Board revision level: 9.5
+[2026/02/24 12:21:12]
+ 1553 card started
+[2026/02/24 12:21:13]
+ IF_MIL_STD_1553 BC manager thread terminated
+[2026/02/24 12:21:13]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/02/24 12:21:14]
+ Board status is:
+- Self Test Ok
+- Ram Ok
+- Timers Ok
+- Board READY
+[2026/02/24 12:21:14]
+ Board Id = E
+[2026/02/24 12:21:14]
+ Board correctly configured as Bus Controller concurrent RT(s)
+[2026/02/24 12:21:14]
+ Board revision level: 9.5
+[2026/02/24 12:21:14]
+ 1553 card started
+[2026/02/24 12:21:14]
+ RT StatusWord (ch:0 trn:0): 0x1800
+[2026/02/24 12:21:16]
+ RT StatusWord (ch:0 trn:0): 0x1800
+[2026/02/24 12:21:17]
+ RT StatusWord (ch:0 trn:0): 0x1800
+[2026/02/24 12:21:18]
+ RT StatusWord (ch:0 trn:0): 0x1800
+[2026/02/24 12:21:19]
+ RT StatusWord (ch:0 trn:0): 0x1800
+[2026/02/24 12:21:20]
+ RT StatusWord (ch:0 trn:0): 0x1800
+[2026/02/24 12:21:21]
+ RT StatusWord (ch:0 trn:0): 0x1800
+[2026/02/24 12:21:22]
+ RT StatusWord (ch:0 trn:0): 0x1800
+[2026/02/24 12:21:23]
+ RT StatusWord (ch:0 trn:0): 0x1800
+[2026/02/24 12:21:24]
+ RT StatusWord (ch:0 trn:0): 0x1800
+[2026/02/24 12:21:25]
+ RT StatusWord (ch:0 trn:0): 0x1800
+[2026/02/24 12:21:26]
+ RT StatusWord (ch:0 trn:0): 0x1800
+[2026/02/24 12:21:27]
+ RT StatusWord (ch:0 trn:0): 0x1800
+[2026/02/24 12:21:28]
+ RT StatusWord (ch:0 trn:0): 0x1800
+[2026/02/24 12:21:29]
+ RT StatusWord (ch:0 trn:0): 0x1800
+[2026/02/24 12:21:30]
+ RT StatusW

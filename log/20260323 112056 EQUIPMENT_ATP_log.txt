@@ -1,0 +1,517 @@
+[2026/03/23 11:20:56]
+ 
+============================================================
+TEST [T01] Create a New File and Write Data, ITERATION 1
+============================================================
+
+[2026/03/23 11:20:56]
+ Step 01: set signal [WRITE_OPEN_10_FILE_NAME] to [50 52 4F 56 41]
+
+[2026/03/23 11:20:57]
+ Step 02: set signal [WRITE_OPEN_10_FILE_EXT] to [44 41 54]
+
+[2026/03/23 11:20:57]
+ Step 03: set signal [WRITE_OPEN_10_DE] to [00]
+
+[2026/03/23 11:20:57]
+ Step 04: set signal [WRITE_OPEN_10_RO] to [00]
+
+[2026/03/23 11:20:57]
+ Step 05: set signal [WRITE_OPEN_10_AP] to [00]
+
+[2026/03/23 11:20:57]
+ Step 06: set signal [WRITE_OPEN_10_FILE_SIZE] to [FF FF]
+
+[2026/03/23 11:20:57]
+ Step 07: set signal [WRITE_OPEN_10_TIME] to [62 6A 5C 44]
+
+[2026/03/23 11:20:57]
+ Step 08: set signal [FILE_WRITE_OPEN_10_TRN_FLAG] to [1]
+
+[2026/03/23 11:20:57]
+ Step 09: set signal [ACYCF_FILE_WRITE_OPEN_10_WORDS_FLAG] to [1]
+
+[2026/03/23 11:20:58]
+ Step 10: set signal [ACYCF_DEVICE_STATUS_FLAG] to [1]
+
+[2026/03/23 11:20:59]
+ Step 11: check signal [WRITE_FILE_NAME] data
+  Expected: [50 52 4F 56 41 20 20 20]
+  Acquired: [00 00 00 00 00 00 00 00]
+  Tolerance [0]
+
+[2026/03/23 11:20:59]
+ Step 11 Result: FAIL
+
+[2026/03/23 11:20:59]
+ Step 12: check signal [WRITE_FILE_EXTENSION] data
+  Expected: [44 41 54]
+  Acquired: [00 00 00]
+  Tolerance [0]
+
+[2026/03/23 11:20:59]
+ Step 12 Result: FAIL
+
+[2026/03/23 11:20:59]
+ Step 13: check signal [WRITE_FILE_RO] data
+  Expected: [00]
+  Acquired: [00]
+  Tolerance [0]
+
+[2026/03/23 11:21:00]
+ Step 14: check signal [WRITE_FILE_AC] data
+  Expected: [01]
+  Acquired: [00]
+  Tolerance [0]
+
+[2026/03/23 11:21:00]
+ Step 14 Result: FAIL
+
+[2026/03/23 11:21:00]
+ Step 15: check signal [WRITE_FILE_DE] data
+  Expected: [00]
+  Acquired: [00]
+  Tolerance [0]
+
+[2026/03/23 11:21:00]
+ Step 16: check signal [WRITE_FILE_POINTER] data
+  Expected: [00 00 00 00]
+  Acquired: [00 00 00 00]
+  Tolerance [0]
+
+[2026/03/23 11:21:00]
+ Step 17: check signal [WRITE_FILE_SIZE] data
+  Expected: [00 00 00 00]
+  Acquired: [00 00 00 00]
+  Tolerance [0]
+
+[2026/03/23 11:21:00]
+ Step 18: set signal [WRITE_DATA_BUF] to [AA BB CC DD]
+
+[2026/03/23 11:21:00]
+ Step 19: set signal [FILE_WRITE_DATA_TRN_FLAG] to [1]
+
+[2026/03/23 11:21:00]
+ Step 20: set signal [ACYCF_FILE_WRITE_DATA_FLAG] to [1]
+
+[2026/03/23 11:21:01]
+ Step 21: set signal [ACYCF_DEVICE_STATUS_FLAG] to [1]
+
+[2026/03/23 11:21:02]
+ Step 22: check signal [WRITE_FILE_NAME] data
+  Expected: [50 52 4F 56 41 20 20 20]
+  Acquired: [00 00 00 00 00 00 00 00]
+  Tolerance [0]
+
+[2026/03/23 11:21:02]
+ Step 22 Result: FAIL
+
+[2026/03/23 11:21:02]
+ Step 23: check signal [WRITE_FILE_EXTENSION] data
+  Expected: [44 41 54]
+  Acquired: [00 00 00]
+  Tolerance [0]
+
+[2026/03/23 11:21:02]
+ Step 23 Result: FAIL
+
+[2026/03/23 11:21:02]
+ Step 24: check signal [WRITE_FILE_RO] data
+  Expected: [00]
+  Acquired: [00]
+  Tolerance [0]
+
+[2026/03/23 11:21:03]
+ Step 25: check signal [WRITE_FILE_AC] data
+  Expected: [01]
+  Acquired: [00]
+  Tolerance [0]
+
+[2026/03/23 11:21:03]
+ Step 25 Result: FAIL
+
+[2026/03/23 11:21:03]
+ Step 26: check signal [WRITE_FILE_DE] data
+  Expected: [00]
+  Acquired: [00]
+  Tolerance [0]
+
+[2026/03/23 11:21:03]
+ Step 27: check signal [WRITE_FILE_POINTER] data
+  Expected: [20 00 00 00]
+  Acquired: [00 00 00 00]
+  Tolerance [0]
+
+[2026/03/23 11:21:03]
+ Step 27 Result: FAIL
+
+[2026/03/23 11:21:03]
+ Step 28: check signal [WRITE_FILE_SIZE] data
+  Expected: [20 00 00 00]
+  Acquired: [00 00 00 00]
+  Tolerance [0]
+
+[2026/03/23 11:21:03]
+ Step 28 Result: FAIL
+
+[2026/03/23 11:21:03]
+ Step 29: set signal [WRITE_CLOSE_10_FILE_NAME] to [50 52 4F 56 41]
+
+[2026/03/23 11:21:03]
+ Step 30: set signal [WRITE_CLOSE_10_FILE_EXT] to [44 41 54]
+
+[2026/03/23 11:21:03]
+ Step 31: set signal [WRITE_CLOSE_10_DE] to [00]
+
+[2026/03/23 11:21:03]
+ Step 32: set signal [WRITE_CLOSE_10_RO] to [00]
+
+[2026/03/23 11:21:03]
+ Step 33: set signal [WRITE_CLOSE_10_FILE_SIZE] to [FF FF]
+
+[2026/03/23 11:21:04]
+ Step 34: set signal [WRITE_CLOSE_10_TIME] to [62 6A 5C 44]
+
+[2026/03/23 11:21:04]
+ Step 35: set signal [FILE_WRITE_CLOSE_10_TRN_FLAG] to [1]
+
+[2026/03/23 11:21:04]
+ Step 36: set signal [ACYCF_FILE_WRITE_CLOSE_10_WORDS_FLAG] to [1]
+
+[2026/03/23 11:21:05]
+ Step 37: set signal [ACYCF_DEVICE_STATUS_FLAG] to [1]
+
+[2026/03/23 11:21:06]
+ Step 38: check signal [WRITE_FILE_NAME] data
+  Expected: [50 52 4F 56 41 20 20 20]
+  Acquired: [00 00 00 00 00 00 00 00]
+  Tolerance [0]
+
+[2026/03/23 11:21:06]
+ Step 38 Result: FAIL
+
+[2026/03/23 11:21:06]
+ Step 39: check signal [WRITE_FILE_EXTENSION] data
+  Expected: [44 41 54]
+  Acquired: [00 00 00]
+  Tolerance [0]
+
+[2026/03/23 11:21:06]
+ Step 39 Result: FAIL
+
+[2026/03/23 11:21:06]
+ Step 40: check signal [WRITE_FILE_RO] data
+  Expected: [00]
+  Acquired: [00]
+  Tolerance [0]
+
+[2026/03/23 11:21:06]
+ Step 41: check signal [WRITE_FILE_AC] data
+  Expected: [00]
+  Acquired: [00]
+  Tolerance [0]
+
+[2026/03/23 11:21:06]
+ Step 42: check signal [WRITE_FILE_DE] data
+  Expected: [00]
+  Acquired: [00]
+  Tolerance [0]
+
+[2026/03/23 11:21:06]
+ Step 43: check signal [WRITE_FILE_POINTER] data
+  Expected: [20 00 00 00]
+  Acquired: [00 00 00 00]
+  Tolerance [0]
+
+[2026/03/23 11:21:06]
+ Step 43 Result: FAIL
+
+[2026/03/23 11:21:06]
+ Step 44: check signal [WRITE_FILE_SIZE] data
+  Expected: [20 00 00 00]
+  Acquired: [00 00 00 00]
+  Tolerance [0]
+
+[2026/03/23 11:21:07]
+ Step 44 Result: FAIL
+
+[2026/03/23 11:21:07]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+[2026/03/23 11:21:07]
+ 
+============================================================
+TEST [T02] Append data to a file, ITERATION 1
+============================================================
+
+[2026/03/23 11:21:07]
+ Step 01: set signal [WRITE_OPEN_10_FILE_NAME] to [50 52 4F 56 41]
+
+[2026/03/23 11:21:07]
+ Step 02: set signal [WRITE_OPEN_10_FILE_EXT] to [44 41 54]
+
+[2026/03/23 11:21:07]
+ Step 03: set signal [WRITE_OPEN_10_DE] to [00]
+
+[2026/03/23 11:21:07]
+ Step 04: set signal [WRITE_OPEN_10_RO] to [00]
+
+[2026/03/23 11:21:07]
+ Step 05: set signal [WRITE_OPEN_10_AP] to [01]
+
+[2026/03/23 11:21:07]
+ Step 06: set signal [WRITE_OPEN_10_FILE_SIZE] to [FF FF]
+
+[2026/03/23 11:21:07]
+ Step 07: set signal [WRITE_OPEN_10_TIME] to [62 6A 5C 44]
+
+[2026/03/23 11:21:07]
+ Step 08: set signal [FILE_WRITE_OPEN_10_TRN_FLAG] to [1]
+
+[2026/03/23 11:21:08]
+ Step 09: set signal [ACYCF_FILE_WRITE_OPEN_10_WORDS_FLAG] to [1]
+
+[2026/03/23 11:21:09]
+ Step 10: set signal [ACYCF_DEVICE_STATUS_FLAG] to [1]
+
+[2026/03/23 11:21:10]
+ Step 11: check signal [WRITE_FILE_NAME] data
+  Expected: [50 52 4F 56 41 20 20 20]
+  Acquired: [00 00 00 00 00 00 00 00]
+  Tolerance [0]
+
+[2026/03/23 11:21:10]
+ Step 11 Result: FAIL
+
+[2026/03/23 11:21:10]
+ Step 12: check signal [WRITE_FILE_EXTENSION] data
+  Expected: [44 41 54]
+  Acquired: [00 00 00]
+  Tolerance [0]
+
+[2026/03/23 11:21:10]
+ Step 12 Result: FAIL
+
+[2026/03/23 11:21:10]
+ Step 13: check signal [WRITE_FILE_RO] data
+  Expected: [00]
+  Acquired: [00]
+  Tolerance [0]
+
+[2026/03/23 11:21:10]
+ Step 14: check signal [WRITE_FILE_AC] data
+  Expected: [01]
+  Acquired: [00]
+  Tolerance [0]
+
+[2026/03/23 11:21:10]
+ Step 14 Result: FAIL
+
+[2026/03/23 11:21:10]
+ Step 15: check signal [WRITE_FILE_DE] data
+  Expected: [00]
+  Acquired: [00]
+  Tolerance [0]
+
+[2026/03/23 11:21:10]
+ Step 16: check signal [WRITE_FILE_POINTER] data
+  Expected: [20 00 00 00]
+  Acquired: [00 00 00 00]
+  Tolerance [0]
+
+[2026/03/23 11:21:10]
+ Step 16 Result: FAIL
+
+[2026/03/23 11:21:10]
+ Step 17: check signal [WRITE_FILE_SIZE] data
+  Expected: [20 00 00 00]
+  Acquired: [00 00 00 00]
+  Tolerance [0]
+
+[2026/03/23 11:21:10]
+ Step 17 Result: FAIL
+
+[2026/03/23 11:21:10]
+ Step 18: set signal [WRITE_DATA_BUF] to [EE FF 00 11]
+
+[2026/03/23 11:21:10]
+ Step 19: set signal [FILE_WRITE_DATA_TRN_FLAG] to [1]
+
+[2026/03/23 11:21:11]
+ Step 20: set signal [ACYCF_FILE_WRITE_DATA_FLAG] to [1]
+
+[2026/03/23 11:21:11]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/03/23 11:21:12]
+ Step 21: set signal [ACYCF_DEVICE_STATUS_FLAG] to [1]
+
+[2026/03/23 11:21:12]
+ Board status is:
+- Self Test Ok
+- Ram Ok
+- Timers Ok
+- Board READY
+[2026/03/23 11:21:12]
+ Board Id = E
+[2026/03/23 11:21:12]
+ Board correctly configured as Bus Controller concurrent RT(s)
+[2026/03/23 11:21:12]
+ Board revision level: 9.5
+[2026/03/23 11:21:12]
+ 1553 card started
+[2026/03/23 11:21:13]
+ Step 22: check signal [WRITE_FILE_NAME] data
+  Expected: [50 52 4F 56 41 20 20 20]
+  Acquired: [00 00 00 00 00 00 00 00]
+  Tolerance [0]
+
+[2026/03/23 11:21:13]
+ Step 22 Result: FAIL
+
+[2026/03/23 11:21:13]
+ Step 23: check signal [WRITE_FILE_EXTENSION] data
+  Expected: [44 41 54]
+  Acquired: [00 00 00]
+  Tolerance [0]
+
+[2026/03/23 11:21:13]
+ Step 23 Result: FAIL
+
+[2026/03/23 11:21:13]
+ Step 24: check signal [WRITE_FILE_RO] data
+  Expected: [00]
+  Acquired: [00]
+  Tolerance [0]
+
+[2026/03/23 11:21:13]
+ Step 25: check signal [WRITE_FILE_AC] data
+  Expected: [01]
+  Acquired: [00]
+  Tolerance [0]
+
+[2026/03/23 11:21:13]
+ Step 25 Result: FAIL
+
+[2026/03/23 11:21:13]
+ Step 26: check signal [WRITE_FILE_DE] data
+  Expected: [00]
+  Acquired: [00]
+  Tolerance [0]
+
+[2026/03/23 11:21:13]
+ Step 27: check signal [WRITE_FILE_POINTER] data
+  Expected: [40 00 00 00]
+  Acquired: [00 00 00 00]
+  Tolerance [0]
+
+[2026/03/23 11:21:13]
+ Step 27 Result: FAIL
+
+[2026/03/23 11:21:13]
+ Step 28: check signal [WRITE_FILE_SIZE] data
+  Expected: [40 00 00 00]
+  Acquired: [00 00 00 00]
+  Tolerance [0]
+
+[2026/03/23 11:21:13]
+ Step 28 Result: FAIL
+
+[2026/03/23 11:21:13]
+ Step 29: set signal [WRITE_CLOSE_10_FILE_NAME] to [50 52 4F 56 41]
+
+[2026/03/23 11:21:13]
+ Step 30: set signal [WRITE_CLOSE_10_FILE_EXT] to [44 41 54]
+
+[2026/03/23 11:21:14]
+ Step 31: set signal [WRITE_CLOSE_10_DE] to [00]
+
+[2026/03/23 11:21:14]
+ Step 32: set signal [WRITE_CLOSE_10_RO] to [00]
+
+[2026/03/23 11:21:14]
+ IF_MIL_STD_1553 BC manager thread terminated
+[2026/03/23 11:21:14]
+ Step 33: set signal [WRITE_CLOSE_10_FILE_SIZE] to [FF FF]
+
+[2026/03/23 11:21:14]
+ Step 34: set signal [WRITE_CLOSE_10_TIME] to [62 6A 5C 44]
+
+[2026/03/23 11:21:14]
+ Step 35: set signal [FILE_WRITE_CLOSE_10_TRN_FLAG] to [1]
+
+[2026/03/23 11:21:14]
+ Step 36: set signal [ACYCF_FILE_WRITE_CLOSE_10_WORDS_FLAG] to [1]
+
+[2026/03/23 11:21:14]
+ Step 37: set signal [ACYCF_DEVICE_STATUS_FLAG] to [1]
+
+[2026/03/23 11:21:14]
+ Step 38: check signal [WRITE_FILE_NAME] data
+  Expected: [50 52 4F 56 41 20 20 20]
+  Acquired: [00 00 00 00 00 00 00 00]
+  Tolerance [0]
+
+[2026/03/23 11:21:14]
+ Step 38 Result: FAIL
+
+[2026/03/23 11:21:14]
+ Step 39: check signal [WRITE_FILE_EXTENSION] data
+  Expected: [44 41 54]
+  Acquired: [00 00 00]
+  Tolerance [0]
+
+[2026/03/23 11:21:14]
+ Step 39 Result: FAIL
+
+[2026/03/23 11:21:14]
+ Step 40: check signal [WRITE_FILE_RO] data
+  Expected: [00]
+  Acquired: [00]
+  Tolerance [0]
+
+[2026/03/23 11:21:14]
+ Step 41: check signal [WRITE_FILE_AC] data
+  Expected: [00]
+  Acquired: [00]
+  Tolerance [0]
+
+[2026/03/23 11:21:14]
+ Step 42: check signal [WRITE_FILE_DE] data
+  Expected: [00]
+  Acquired: [00]
+  Tolerance [0]
+
+[2026/03/23 11:21:14]
+ Step 43: check signal [WRITE_FILE_POINTER] data
+  Expected: [40 00 00 00]
+  Acquired: [00 00 00 00]
+  Tolerance [0]
+
+[2026/03/23 11:21:14]
+ Step 43 Result: FAIL
+
+[2026/03/23 11:21:14]
+ Step 44: check signal [WRITE_FILE_SIZE] data
+  Expected: [40 00 00 00]
+  Acquired: [00 00 00 00]
+  Tolerance [0]
+
+[2026/03/23 11:21:14]
+ Step 44 Result: FAIL
+
+[2026/03/23 11:21:14]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+

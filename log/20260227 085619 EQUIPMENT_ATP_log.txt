@@ -1,0 +1,128 @@
+[2026/02/27 08:56:19]
+ WARNING: no outOfRangeAddress found, out of range values check will be disabled for this execution
+
+[2026/02/27 08:56:19]
+ 
+============================================================
+TEST [T03] Read File Directory TEST.DAT, ITERATION 1
+============================================================
+
+[2026/02/27 08:56:19]
+ Step 01: check signal [DOOR_OPEN] data
+  Expected: [0]
+  Acquired: [0]
+  Tolerance [0]
+
+[2026/02/27 08:56:19]
+ ShMem_SignalSet: ATTENTION !!! The name of signal READ_FILE_DIRECTORY_FILENAME_0_1 not found
+
+[2026/02/27 08:56:19]
+ Step 02: set signal [READ_FILE_DIRECTORY_FILENAME_0_1] to [54 45]
+
+[2026/02/27 08:56:19]
+ Step 02 Result: NOT EXECUTED
+
+[2026/02/27 08:56:19]
+ ShMem_SignalSet: ATTENTION !!! The name of signal READ_FILE_DIRECTORY_FILENAME_2_3 not found
+
+[2026/02/27 08:56:19]
+ Step 03: set signal [READ_FILE_DIRECTORY_FILENAME_2_3] to [53 54]
+
+[2026/02/27 08:56:19]
+ Step 03 Result: NOT EXECUTED
+
+[2026/02/27 08:56:19]
+ ShMem_SignalSet: ATTENTION !!! The name of signal READ_FILE_DIRECTORY_FILENAME_4_5 not found
+
+[2026/02/27 08:56:19]
+ Step 04: set signal [READ_FILE_DIRECTORY_FILENAME_4_5] to [00 00]
+
+[2026/02/27 08:56:19]
+ Step 04 Result: NOT EXECUTED
+
+[2026/02/27 08:56:19]
+ ShMem_SignalSet: ATTENTION !!! The name of signal READ_FILE_DIRECTORY_FILENAME_6_7 not found
+
+[2026/02/27 08:56:19]
+ Step 05: set signal [READ_FILE_DIRECTORY_FILENAME_6_7] to [00 00]
+
+[2026/02/27 08:56:19]
+ Step 05 Result: NOT EXECUTED
+
+[2026/02/27 08:56:19]
+ ShMem_SignalSet: ATTENTION !!! The name of signal READ_FILE_DIRECTORY_FILEEXT_0_1 not found
+
+[2026/02/27 08:56:19]
+ Step 06: set signal [READ_FILE_DIRECTORY_FILEEXT_0_1] to [44 41]
+
+[2026/02/27 08:56:20]
+ Step 06 Result: NOT EXECUTED
+
+[2026/02/27 08:56:20]
+ ShMem_SignalSet: ATTENTION !!! The name of signal READ_FILE_DIRECTORY_FILEEXT_2 not found
+
+[2026/02/27 08:56:20]
+ Step 07: set signal [READ_FILE_DIRECTORY_FILEEXT_2] to [54]
+
+[2026/02/27 08:56:20]
+ Step 07 Result: NOT EXECUTED
+
+[2026/02/27 08:56:20]
+ Step 08: set signal [READ_FILE_DIRECTORY_RO] to [0]
+
+[2026/02/27 08:56:20]
+ Step 09: set signal [READ_FILE_DIRECTORY_DIR] to [0]
+
+[2026/02/27 08:56:20]
+ Step 10: set signal [READ_FILE_DIRECTORY_SSD_PARTITION] to [0]
+
+[2026/02/27 08:56:20]
+ Step 11: set signal [READ_FILE_DIRECTORY_DEVICE] to [0]
+
+[2026/02/27 08:56:20]
+ ShMem_SignalSet: ATTENTION !!! The name of signal FILE_READ_FILE_DIRECTORY_TRN_FLAG not found
+
+[2026/02/27 08:56:20]
+ Step 12: set signal [FILE_READ_FILE_DIRECTORY_TRN_FLAG] to [1]
+
+[2026/02/27 08:56:20]
+ Step 12 Result: NOT EXECUTED
+
+[2026/02/27 08:56:20]
+ ShMem_SignalSet: ATTENTION !!! The name of signal ACYCF_FILE_READ_FILE_DIRECTORY_FLAG not found
+
+[2026/02/27 08:56:20]
+ Step 13: set signal [ACYCF_FILE_READ_FILE_DIRECTORY_FLAG] to [1]
+
+[2026/02/27 08:56:21]
+ Step 13 Result: NOT EXECUTED
+
+[2026/02/27 08:56:21]
+ Step 14: check signal [FILE_ENTRIES] data
+  Expected: [01 00]
+  Acquired: []
+  Tolerance [0]
+
+[2026/02/27 08:56:21]
+ Step 14 Result: NOT EXECUTED
+
+[2026/02/27 08:56:21]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+[2026/02/27 08:59:05]
+ 
+****************************************************************
+[2026/02/27 08:59:05]
+ LoadTestScript: c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML\1553\Test\Test_Sequence.xml 
+[2026/02/27 08:59:05]
+ ****************************************************************
+
+[2026/02/27 08:59:05]
+    ATP TESTS     P/N [1234]     S/N [5678]     Operator [LP]
+

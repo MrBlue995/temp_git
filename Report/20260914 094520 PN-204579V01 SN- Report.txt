@@ -1,0 +1,28 @@
+(Date Time: 09-14-2026 09:45:20) 
+****************************************************************
+LoadTestScript: ..\ESEMPI_XML - NIU\Test_Sequence.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 09-14-2026 09:46:37) 
+============================================================
+TEST [T01] NIU Fault Reset, ITERATION 1
+============================================================
+
+(Date Time: 09-14-2026 09:46:38) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 09-14-2026 09:46:38) Test execution completed!
+
+
+
+(Date Time: 09-14-2026 09:46:42) 
+============================================================
+TEST [T01] Delete All EMS DATA, ITERATION 1
+============================================================
+
+(Date Time: 09-14-2026 09:46:43) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 09-14-2026 09:46:43) Test execution completed!
+
+
+

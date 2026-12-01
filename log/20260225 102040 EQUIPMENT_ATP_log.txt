@@ -1,0 +1,103 @@
+[2026/02/25 10:20:40]
+ WARNING: no outOfRangeAddress found, out of range values check will be disabled for this execution
+
+[2026/02/25 10:20:40]
+ 
+============================================================
+TEST [ACYCF.01] Reset, ITERATION 1
+============================================================
+
+[2026/02/25 10:20:40]
+ Step 01: set signal [ACYCF_RESET_FLAG] to [1]
+
+[2026/02/25 10:20:41]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+[2026/02/25 10:20:41]
+ 
+============================================================
+TEST [ACYCF.02] Reset SD 1 - Acyclic Frame, ITERATION 1
+============================================================
+
+[2026/02/25 10:20:41]
+ Step 01: set signal [RESET_WORD_BUF] to [00 02]
+
+[2026/02/25 10:20:41]
+ Step 02: set signal [RESET_TRN_FLAG] to [1]
+
+[2026/02/25 10:20:42]
+ Step 03: set signal [ACYCF_RESET_FLAG] to [1]
+
+[2026/02/25 10:20:43]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+[2026/02/25 10:20:43]
+ 
+============================================================
+TEST [ACYCF.03] Reset SD 0 - Acyclic Frame, ITERATION 1
+============================================================
+
+[2026/02/25 10:20:43]
+ Step 01: set signal [RESET_WORD_BUF] to [00 01]
+
+[2026/02/25 10:20:43]
+ Step 02: set signal [RESET_TRN_FLAG] to [1]
+
+[2026/02/25 10:20:43]
+ Step 03: set signal [ACYCF_RESET_FLAG] to [1]
+
+[2026/02/25 10:20:44]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+[2026/02/25 10:20:44]
+ 
+============================================================
+TEST [ACYCF.04] Reset Cycle - Acyclic Frame, ITERATION 1
+============================================================
+
+[2026/02/25 10:20:44]
+ Step 01: set signal [RESET_WORD_BUF] to [00 01]
+
+[2026/02/25 10:20:44]
+ Step 02: set signal [RESET_TRN_FLAG] to [1]
+
+[2026/02/25 10:20:44]
+ Step 03: set signal [ACYCF_RESET_FLAG] to [1]
+
+[2026/02/25 10:20:47]
+ Step 04: manual action
+[Check the RESET LED]
+
+[2026/02/25 10:20:47]
+ Step 05: set signal [RESET_WORD_BUF] to [00 02]
+
+[2026/02/25 10:20:47]
+ Step 06: set signal [RESET_TRN_FLAG] to [1]
+
+[2026/02/25 10:20:48]
+ Step 07: set signal [ACYCF_RESET_FLAG] to [1]
+
+[2026/02/25 10:20:49]
+ Step 08: manual action
+[Check the RESET LED]
+
+[2026/02/25 10:20:49]
+ Step 09: set sig

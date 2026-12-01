@@ -1,0 +1,116 @@
+[2026/02/24 14:10:11]
+ WARNING: no outOfRangeAddress found, out of range values check will be disabled for this execution
+
+[2026/02/24 14:10:11]
+ 
+============================================================
+TEST [T03] Open a file for reading, ITERATION 1
+============================================================
+
+[2026/02/24 14:10:11]
+ Step 01: set signal [READ_OPEN_8_FILE_NAME] to [50 52 4F 56 41]
+
+[2026/02/24 14:10:12]
+ Step 02: set signal [READ_OPEN_8_FILE_EXT] to [44 41 54]
+
+[2026/02/24 14:10:12]
+ Step 03: set signal [READ_OPEN_8_DE] to [00]
+
+[2026/02/24 14:10:12]
+ Step 04: set signal [READ_OPEN_8_RO] to [00]
+
+[2026/02/24 14:10:12]
+ Step 05: set signal [READ_OPEN_8_FILE_POINTER] to [00]
+
+[2026/02/24 14:10:12]
+ Step 06: set signal [FILE_READ_OPEN_8_TRN_FLAG] to [1]
+
+[2026/02/24 14:10:12]
+ Step 07: set signal [ACYCF_FILE_READ_OPEN_8_WORDS_FLAG] to [1]
+
+[2026/02/24 14:10:12]
+ If1553Manager_Thread - ACYCLIC FRAME 2 TRANSMITTED
+
+[2026/02/24 14:10:13]
+ Step 08: set signal [FILE_READ_DATA_TRN_FLAG] to [1]
+
+[2026/02/24 14:10:13]
+ Step 09: set signal [ACYCF_FILE_READ_DATA_FLAG] to [1]
+
+[2026/02/24 14:10:14]
+ If1553Manager_Thread - ACYCLIC FRAME 3 TRANSMITTED
+
+[2026/02/24 14:10:14]
+ TRN:25 Words: EEFF 0011 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000
+[2026/02/24 14:10:15]
+ Step 10: set signal [FILE_READ_DATA_TRN_FLAG] to [1]
+
+[2026/02/24 14:10:16]
+ Step 11: check signal [READ_DATA_BUF] data
+  Expected: [AA BB CC DD EE FF 00 11 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00]
+  Acquired: [ff 00 11 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00]
+  Tolerance [0]
+
+[2026/02/24 14:10:17]
+ Step 11 Result: FAIL
+
+[2026/02/24 14:10:17]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+[2026/02/24 14:10:17]
+ 
+============================================================
+TEST [T08] Delete a file, ITERATION 1
+============================================================
+
+[2026/02/24 14:10:17]
+ Step 01: set signal [DELETE_FILE_NAME] to [54 45 53 54]
+
+[2026/02/24 14:10:17]
+ Step 02: set signal [DELETE_FILE_EXT] to [54 58 54]
+
+[2026/02/24 14:10:17]
+ Step 03: set signal [DELETE_RO] to [00]
+
+[2026/02/24 14:10:17]
+ Step 04: set signal [DELETE_DE] to [00]
+
+[2026/02/24 14:10:17]
+ Step 05: set signal [FILE_DELETE_TRN_FLAG] to [1]
+
+[2026/02/24 14:10:17]
+ Step 06: set signal [ACYCF_FILE_DELETE_FLAG] to [1]
+
+[2026/02/24 14:10:18]
+ Step 07: set signal [READ_FILE_DIRECTORY_FILE_NAME] to [2A]
+
+[2026/02/24 14:10:18]
+ Step 08: set signal [READ_FILE_DIRECTORY_FILE_EXTENSION] to [2A]
+
+[2026/02/24 14:10:19]
+ Step 09: set signal [READ_FILE_DIRECTORY_RO] to [00]
+
+[2026/02/24 14:10:19]
+ Step 10: set signal [READ_FILE_DIRECTORY_DEVICE] to [00]
+
+[2026/02/24 14:10:19]
+ Step 11: set signal [READ_FILE_DIRECTORY_TRN_FLAG] to [1]
+
+[2026/02/24 14:10:19]
+ Step 12: set signal [ACYCF_READ_FILE_DIR_FLAG] to [1]
+
+[2026/02/24 14:10:20]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+

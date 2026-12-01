@@ -1,0 +1,44 @@
+[2026/02/25 12:42:21]
+ WARNING: no outOfRangeAddress found, out of range values check will be disabled for this execution
+
+[2026/02/25 12:42:21]
+ 
+============================================================
+TEST [ACYCF.02] Reset SD 1 - Acyclic Frame, ITERATION 1
+============================================================
+
+[2026/02/25 12:42:21]
+ Step 01: set signal [RESET_WORD_BUF] to [02]
+
+[2026/02/25 12:42:21]
+ Step 02: set signal [RESET_TRN_FLAG] to [1]
+
+[2026/02/25 12:42:21]
+ Step 03: set signal [ACYCF_RESET_FLAG] to [1]
+
+[2026/02/25 12:42:22]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+[2026/02/25 12:42:51]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/02/25 12:42:52]
+ Board status is:
+- Self Test Ok
+- Ram Ok
+- Timers Ok
+- Board READY
+[2026/02/25 12:42:52]
+ Board Id = E
+[2026/02/25 12:42:52]
+ Board correctly configured as Bus Controller concurrent RT(s)
+[2026/02/25 12:42:52]
+ Board revision level: 9.5
+[2026/02/25 12:42:52]
+ 1553 card started

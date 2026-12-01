@@ -1,0 +1,22 @@
+[2025/10/03 15:49:24]
+ WARNING: no outOfRangeAddress found, out of range values check will be disabled for this execution
+
+[2025/10/03 15:49:24]
+ 
+============================================================
+TEST [ACYCF.06] Dummy - Time Bytes order check, ITERATION 1
+============================================================
+
+[2025/10/03 15:49:24]
+ Step 01: get signal [RTBC_ELAPSED_TIME_TOT] data
+  Acquired: [00 00 00 00]
+
+[2025/10/03 15:49:24]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+

@@ -1,0 +1,63 @@
+[2026/09/10 14:57:45]
+ 
+============================================================
+TEST [T01] Set Propeller Speed = 750, ITERATION 1
+============================================================
+
+[2026/09/10 14:57:45]
+ Step 01: set signal [PROPELLER_SPEED] to [00 00 02 EE]
+[2026/09/10 14:57:45]
+ Step 02: set signal [SUBADDRESS_18_FLAG] to [1]
+TX [MC-NIU SubAddress 18] : 2EE0 0000 0000 0000 0000 0000 0000 0000 0000 0000
+[2026/09/10 14:57:46]
+ OVERALL TEST ITERATION RESULT: PASS
+
+[2026/09/10 14:57:46]
+ 
+============================================================
+TEST [T01] Prova subaddress 17, ITERATION 1
+============================================================
+
+[2026/09/10 14:57:46]
+ Step 01: set signal [PITCH] to [00 00 69 69]
+[2026/09/10 14:57:46]
+ Step 02: set signal [SUBADDRESS_17_FLAG] to [1]
+[2026/09/10 14:57:47]
+ OVERALL TEST ITERATION RESULT: PASS
+
+[2026/09/10 14:57:52]
+ IF_MIL_STD_1553 BC manager thread terminated
+[2026/09/10 14:57:52]
+ 
+Loading XML file [c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML - NIU\IF_1553.xml]...
+
+[2026/09/10 14:57:52]
+ 
+------------------------------------
+[2026/09/10 14:57:52]
+ Reading IF_RSCOM configuration...
+[2026/09/10 14:57:52]
+ - Number of COM ports: 0
+[2026/09/10 14:57:52]
+ Done!
+[2026/09/10 14:57:52]
+ 
+------------------------------------
+[2026/09/10 14:57:52]
+ Reading IF_ETHERNET configuration...
+[2026/09/10 14:57:52]
+ - Number of sockets: 0
+[2026/09/10 14:57:53]
+ Done!
+[2026/09/10 14:57:53]
+ 
+------------------------------------
+[2026/09/10 14:57:53]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/09/10 14:57:53]
+ - Number of 1553 channels: 1
+[2026/09/10 14:57:53]
+ Done!/n
+[2026/09/10 14:57:54]
+ 
+IF_MIL_STD_1553 BC manager thread started

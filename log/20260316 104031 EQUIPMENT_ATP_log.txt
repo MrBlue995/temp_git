@@ -1,0 +1,21 @@
+[2026/03/16 10:40:31]
+ 
+============================================================
+TEST [T00_a] TEST_POWER_CYCLE, ITERATION 1
+============================================================
+
+[2026/03/16 10:40:34]
+ Step 03: set signal [RESET_WORD_BUF] to [00 01]
+
+[2026/03/16 10:40:34]
+ Step 03 Result: FAIL
+
+[2026/03/16 10:40:34]
+ Step 04: set signal [RESET_TRN_FLAG] to [1]
+
+[2026/03/16 10:40:34]
+ Step 05: set signal [ACYCF_RESET_FLAG] to [1]
+
+TX [Reset] : 0000
+[2026/03/16 10:40:34]
+ If1553Manager_Thread - ACY

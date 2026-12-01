@@ -1,0 +1,90 @@
+(Date Time: 08-05-2026 11:12:19) 
+****************************************************************
+LoadTestScript: ..\ESEMPI_XML - NIU\Test_Sequence.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 08-05-2026 11:12:26) 
+============================================================
+TEST [T01] Set Propeller Speed from 250 to 1250, ITERATION 1
+============================================================
+
+(Date Time: 08-05-2026 11:12:28) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 08-05-2026 11:12:28) Test execution completed!
+
+
+
+(Date Time: 08-05-2026 11:13:13) 
+============================================================
+TEST [T01] Abort EMS Data Download, ITERATION 1
+============================================================
+
+(Date Time: 08-05-2026 11:13:14) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 08-05-2026 11:13:14) Test execution completed!
+
+
+
+(Date Time: 08-05-2026 11:13:19) 
+============================================================
+TEST [T01] Download all EMS Data, ITERATION 1
+============================================================
+
+RX [NIU SubAddress 3] : 0005 0000 0000 0000 028B 0000 028B 000A 15F8 0000 0000 0000 0000 0000 0000 028B 0000 028B 000B 15F8 0000 0000 0000 0000 0000 0000 028B 0000 028B 000C 15F8 0000
+(Date Time: 08-05-2026 11:13:20) Test execution completed!
+
+
+
+(Date Time: 08-05-2026 11:16:36) 
+============================================================
+TEST [T02] Get Vibration Data, ITERATION 1
+============================================================
+
+(Date Time: 08-05-2026 11:16:37) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 08-05-2026 11:16:37) Test execution completed!
+
+
+
+(Date Time: 08-05-2026 11:16:49) 
+============================================================
+TEST [T01] Set Propeller Speed = 750, ITERATION 1
+============================================================
+
+(Date Time: 08-05-2026 11:16:51) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 08-05-2026 11:16:51) Test execution completed!
+
+
+
+(Date Time: 08-05-2026 11:16:54) 
+============================================================
+TEST [T02] Get Vibration Data, ITERATION 1
+============================================================
+
+(Date Time: 08-05-2026 11:16:55) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 08-05-2026 11:16:55) Test execution completed!
+
+
+
+(Date Time: 08-05-2026 11:17:02) 
+============================================================
+TEST [T01] Abort EMS Data Download, ITERATION 1
+============================================================
+
+(Date Time: 08-05-2026 11:17:03) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 08-05-2026 11:17:04) Test execution completed!
+
+
+
+(Date Time: 08-05-2026 11:17:06) 
+============================================================
+TEST [T01] Download all EMS Data, ITERATION 1
+============================================================
+
+(Date Time: 08-05-2026 11:17:08) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 08-05-2026 11:17:08) Test execution completed!

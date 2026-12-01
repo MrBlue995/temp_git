@@ -1,0 +1,62 @@
+[2026/03/31 13:50:49]
+ 
+============================================================
+TEST [T03] Test Status, ITERATION 1
+============================================================
+
+[2026/03/31 13:50:49]
+ Step 01: set signal [ACYCF_TEST_STATUS_FLAG] to [1]
+
+[2026/03/31 13:50:49]
+ Step 02: set signal [TEST_STATUS_TRN_FLAG] to [1]
+
+[2026/03/31 13:50:49]
+ If1553Manager_Thread - ACYCLIC FRAME 0 TRANSMITTED
+
+RX [Test Status] : 0000 0000 8040 0079 0000 0000 8240 0079 FFFF 231C 2200 0000 0000
+[2026/03/31 13:50:49]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+RX [Status_VSM] : 00FF 4B4A 000C 002E 0000
+RX [Status_VSM] : 00FF 4B4E 000C 0032 0000
+RX [Status_VSM] : 00FF 4B53 000C 0037 0000
+RX [Status_VSM] : 00FF 4B57 000C 003B 0000
+RX [Status_VSM] : 00FF 4B5B 000C 003F 0000
+RX [Status_VSM] : 00FF 4B5F 000C 0043 0000
+RX [Status_VSM] : 00FF 4B63 000C 0047 0000
+RX [Status_VSM] : 00FF 4B67 000C 004B 0000
+RX [Status_VSM] : 00FF 4B6B 000C 004F 0000
+RX [Status_VSM] : 00FF 4B6F 000C 0053 0000
+RX [Status_VSM] : 00FF 4B73 000C 0057 0000
+RX [Status_VSM] : 00FF 4B77 000C 005B 0000
+RX [Status_VSM] : 00FF 4B7B 000C 005F 0000
+RX [Status_VSM] : 00FF 4B7F 000C 0063 0000
+RX [Status_VSM] : 00FF 4B83 000C 0067 0000
+RX [Status_VSM] : 00FF 4B87 000C 006B 0000
+RX [Status_VSM] : 00FF 4B8B 000C 006F 0000
+RX [Status_VSM] : 00FF 4B8F 000C 0073 0000
+RX [Status_VSM] : 00FF 4B93 000C 0077 0000
+RX [Status_VSM] : 00FF 4B97 000C 007B 0000
+RX [Status_VSM] : 00FF 4B9B 000C 007F 0000
+[2026/03/31 13:51:22]
+ 
+****************************************************************
+[2026/03/31 13:51:22]
+ LoadTestScript: c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML - VSM\AIM_1553\Test_Sequence.xml 
+[2026/03/31 13:51:22]
+ ****************************************************************
+
+[2026/03/31 13:51:22]
+    ATP TESTS     P/N [1234]     S/N [5678]     Operator [LP]
+
+RX [Status_VSM] : 0000 0000 0000 0000 0000
+RX [Status_VSM] : 00FF 4BD3 000C 0002 0000
+RX [Status_VSM] : 00FF 4BD7 000C 0006 0000
+RX [Status_VSM] : 00FF 4BDB 000C 000A 0000
+RX [Status_VSM] : 00FF 4BDF 000C 000E 0000

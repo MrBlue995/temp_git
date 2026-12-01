@@ -1,0 +1,124 @@
+[2026/03/06 13:15:37]
+ 
+============================================================
+TEST [T01] Create a New File and Write Data, ITERATION 1
+============================================================
+
+[2026/03/06 13:15:37]
+ Step 01: set signal [WRITE_OPEN_10_FILE_NAME] to [54 45 53 54]
+
+[2026/03/06 13:15:37]
+ Step 02: set signal [WRITE_OPEN_10_FILE_EXT] to [54 58 54]
+
+[2026/03/06 13:15:37]
+ Step 03: set signal [WRITE_OPEN_10_DE] to [00]
+
+[2026/03/06 13:15:37]
+ Step 04: set signal [WRITE_OPEN_10_RO] to [00]
+
+[2026/03/06 13:15:37]
+ Step 05: set signal [WRITE_OPEN_10_AP] to [00]
+
+[2026/03/06 13:15:37]
+ Step 06: set signal [WRITE_OPEN_10_FILE_SIZE] to [FF FF]
+
+[2026/03/06 13:15:37]
+ Step 07: set signal [WRITE_OPEN_10_TIME] to [62 6A 5C 44]
+
+[2026/03/06 13:15:37]
+ Step 08: set signal [FILE_WRITE_OPEN_10_TRN_FLAG] to [1]
+
+[2026/03/06 13:15:37]
+ Step 09: set signal [ACYCF_FILE_WRITE_OPEN_10_WORDS_FLAG] to [1]
+
+TX [File Write Open (10 Words)] : 5445 5354 0000 0000 5458 5400 FFFF 0000 626A 5C44
+[2026/03/06 13:15:38]
+ If1553Manager_Thread - ACYCLIC FRAME 11 TRANSMITTED
+
+[2026/03/06 13:15:38]
+ Step 10: set signal [ACYCF_DEVICE_STATUS_FLAG] to [1]
+
+[2026/03/06 13:15:39]
+ If1553Manager_Thread - ACYCLIC FRAME 8 TRANSMITTED
+
+RX [Device Status] : 5445 5354 2020 2020 5458 5460 0000 0000 0000 0000 0000 2120 0000 0000 0000 0000 5445 5354 2020 2020 5458 5420 4000 0000 0000 0000 0000 0000 0000 0000 0000 0000
+[2026/03/06 13:15:40]
+ Step 11: check signal [WRITE_FILE_NAME] data
+  Expected: [54 45 53 54 20 20 20 20]
+  Acquired: [54 45 53 54 20 20 20 20]
+  Tolerance [0]
+
+[2026/03/06 13:15:40]
+ Step 12: check signal [WRITE_FILE_EXTENSION] data
+  Expected: [54 58 54]
+  Acquired: [54 58 54]
+  Tolerance [0]
+
+[2026/03/06 13:15:40]
+ Step 13: check signal [WRITE_FILE_AC] data
+  Expected: [01]
+  Acquired: [01]
+  Tolerance [0]
+
+[2026/03/06 13:15:40]
+ Step 14: set signal [WRITE_CLOSE_10_FILE_NAME] to [54 45 53 54]
+
+[2026/03/06 13:15:40]
+ Step 15: set signal [WRITE_CLOSE_10_FILE_EXT] to [54 58 54]
+
+[2026/03/06 13:15:40]
+ Step 16: set signal [WRITE_CLOSE_10_DE] to [00]
+
+[2026/03/06 13:15:40]
+ Step 17: set signal [WRITE_CLOSE_10_RO] to [00]
+
+[2026/03/06 13:15:40]
+ Step 18: set signal [WRITE_CLOSE_10_FILE_SIZE] to [FF FF]
+
+[2026/03/06 13:15:40]
+ Step 19: set signal [WRITE_CLOSE_10_TIME] to [62 6A 5C 44]
+
+[2026/03/06 13:15:40]
+ Step 20: set signal [FILE_WRITE_CLOSE_10_TRN_FLAG] to [1]
+
+TX [File Write Close (10 Words)] : 5445 5354 0000 0000 5458 5400 FFFF 0000 626A 5C44
+[2026/03/06 13:15:41]
+ Step 21: set signal [ACYCF_FILE_WRITE_CLOSE_10_WORDS_FLAG] to [1]
+
+[2026/03/06 13:15:41]
+ If1553Manager_Thread - ACYCLIC FRAME 14 TRANSMITTED
+
+[2026/03/06 13:15:42]
+ Step 22: set signal [ACYCF_DEVICE_STATUS_FLAG] to [1]
+
+[2026/03/06 13:15:42]
+ If1553Manager_Thread - ACYCLIC FRAME 8 TRANSMITTED
+
+RX [Device Status] : 5445 5354 2020 2020 5458 5420 0000 0000 0000 0000 0000 2120 0000 0000 0000 0000 5445 5354 2020 2020 5458 5420 4000 0000 0000 0000 0000 0000 0000 0000 0000 0000
+[2026/03/06 13:15:43]
+ Step 23: check signal [WRITE_FILE_NAME] data
+  Expected: [54 45 53 54 20 20 20 20]
+  Acquired: [54 45 53 54 20 20 20 20]
+  Tolerance [0]
+
+[2026/03/06 13:15:43]
+ Step 24: check signal [WRITE_FILE_EXTENSION] data
+  Expected: [54 58 54]
+  Acquired: [54 58 54]
+  Tolerance [0]
+
+[2026/03/06 13:15:43]
+ Step 25: check signal [WRITE_FILE_AC] data
+  Expected: [00]
+  Acquired: [00]
+  Tolerance [0]
+
+[2026/03/06 13:15:43]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+

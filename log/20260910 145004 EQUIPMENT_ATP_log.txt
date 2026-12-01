@@ -1,0 +1,13 @@
+[2026/09/10 14:50:04]
+ 
+============================================================
+TEST [T01] NIU Fault Reset, ITERATION 1
+============================================================
+
+[2026/09/10 14:50:04]
+ Step 01: set signal [NIU_FAULT_RESET] to [1]
+[2026/09/10 14:50:04]
+ Step 02: set signal [SUBADDRESS_17_FLAG] to [1]
+[2026/09/10 14:50:05]
+ OVERALL TEST ITERATION RESULT: PASS
+

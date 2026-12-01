@@ -1,0 +1,176 @@
+(Date Time: 03-12-2026 12:09:53) 
+****************************************************************
+LoadTestScript: ..\ESEMPI_XML\1553\Test\Test_Sequence.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 03-12-2026 12:10:15) 
+****************************************************************
+LoadTestScript: c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML\Ethernet\TestSequence_Ethernet.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 03-12-2026 12:11:53) 
+============================================================
+TEST [TCXXXX] Ethernet Pattern, ITERATION 1
+============================================================
+
+(Date Time: 03-12-2026 12:11:55) CHECK - SignalName Udp_FlagRx  Expected: [1]  Acquired: [0] Result:  FAIL
+(Date Time: 03-12-2026 12:11:55) CHECK - SignalName Udp_RX_Data  Expected: [-3.05]  Acquired: [0.000000] Result:  FAIL
+(Date Time: 03-12-2026 12:11:57) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+(Date Time: 03-12-2026 12:11:57) Test execution completed!
+
+
+
+(Date Time: 03-12-2026 12:32:01) 
+****************************************************************
+LoadTestScript: c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML\Ethernet\TestSequence_Ethernet.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 03-12-2026 12:33:06) 
+****************************************************************
+LoadTestScript: c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML\Ethernet\TestSequence_Ethernet.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 03-12-2026 12:33:11) 
+============================================================
+TEST [TCXXXX] Ethernet Pattern, ITERATION 1
+============================================================
+
+(Date Time: 03-12-2026 12:33:13) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+(Date Time: 03-12-2026 12:33:13) Test execution completed!
+
+
+
+(Date Time: 03-12-2026 12:33:22) 
+============================================================
+TEST [TCXXXX] Ethernet Pattern, ITERATION 1
+============================================================
+
+(Date Time: 03-12-2026 12:33:24) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+(Date Time: 03-12-2026 12:33:24) Test execution completed!
+
+
+
+(Date Time: 03-12-2026 12:33:34) 
+============================================================
+TEST [TCXXXX] Ethernet Pattern, ITERATION 1
+============================================================
+
+(Date Time: 03-12-2026 12:33:35) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+(Date Time: 03-12-2026 12:33:35) Test execution completed!
+
+
+
+(Date Time: 03-12-2026 12:33:41) 
+============================================================
+TEST [TCXXXX] Ethernet Pattern, ITERATION 1
+============================================================
+
+(Date Time: 03-12-2026 12:33:42) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+(Date Time: 03-12-2026 12:33:42) Test execution completed!
+
+
+
+(Date Time: 03-12-2026 12:34:13) 
+****************************************************************
+LoadTestScript: c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML\Ethernet\TestSequence_Ethernet.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 03-12-2026 12:34:15) 
+============================================================
+TEST [TCXXXX] Ethernet Pattern, ITERATION 1
+============================================================
+
+(Date Time: 03-12-2026 12:34:17) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+(Date Time: 03-12-2026 12:34:17) Test execution completed!
+
+
+
+(Date Time: 03-12-2026 12:34:20) 
+============================================================
+TEST [TCXXXX] Ethernet Pattern, ITERATION 1
+============================================================
+
+(Date Time: 03-12-2026 12:34:22) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+(Date Time: 03-12-2026 12:34:22) Test execution completed!
+
+
+
+(Date Time: 03-12-2026 12:34:46) 
+****************************************************************
+LoadTestScript: c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML\Ethernet\TestSequence_Ethernet.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 03-12-2026 12:34:49) 
+============================================================
+TEST [TCXXXX] Ethernet Pattern, ITERATION 1
+============================================================
+
+(Date Time: 03-12-2026 12:34:51) CHECK - SignalName Udp_FlagRx  Expected: [1]  Acquired: [0] Result:  FAIL
+(Date Time: 03-12-2026 12:34:51) CHECK - SignalName Udp_RX_Data  Expected: [-3.05]  Acquired: [0.000000] Result:  FAIL
+(Date Time: 03-12-2026 12:34:54) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+(Date Time: 03-12-2026 12:34:54) Test execution completed!
+
+
+

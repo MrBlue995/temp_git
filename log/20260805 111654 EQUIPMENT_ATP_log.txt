@@ -1,0 +1,16 @@
+[2026/08/05 11:16:54]
+ 
+============================================================
+TEST [T02] Get Vibration Data, ITERATION 1
+============================================================
+
+[2026/08/05 11:16:54]
+ Step 01: set signal [ACYCF_FLAG_4] to [1]
+[2026/08/05 11:16:54]
+ If1553Manager_Thread - ACYCLIC FRAME 0 TRANSMITTED
+
+[2026/08/05 11:16:55]
+ Step 02: set signal [SUBADDRESS_4_FLAG] to [1]
+[2026/08/05 11:16:55]
+ OVERALL TEST ITERATION RESULT: PASS
+

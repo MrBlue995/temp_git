@@ -1,0 +1,29 @@
+[2026/04/28 11:09:16]
+ 
+============================================================
+TEST [T03] Test Status, ITERATION 1
+============================================================
+
+[2026/04/28 11:09:16]
+ Step 01: set signal [TEST_STATUS_TRN_FLAG] to [1]
+
+[2026/04/28 11:09:16]
+ Step 02: set signal [ACYCF_TEST_STATUS_FLAG] to [1]
+
+[2026/04/28 11:09:16]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+[2026/04/28 11:09:16]
+ If1553Manager_Thread - ACYCLIC FRAME 0 TRANSMITTED
+
+RX [Status_VSM] : 00FF FC96 001A 00A2 0000
+RX [Status_VSM] : 00FF FC9B 001A 00A7 0000
+RX [Status_VSM] : 00FF FC9E 001A 00AA 0000
+RX [Status_VSM] : 00FF FCA4 001A 00B0 0000
+RX [Status_VSM] : 00FF FCA6 001A 00B2 0000

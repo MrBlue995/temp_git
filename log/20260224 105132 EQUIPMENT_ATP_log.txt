@@ -1,0 +1,82 @@
+[2026/02/24 10:51:32]
+ 
+****************************************************************
+[2026/02/24 10:51:32]
+ LoadTestScript: ..\ESEMPI_XML\1553\Test_Sequence.xml 
+[2026/02/24 10:51:32]
+ ****************************************************************
+
+[2026/02/24 10:51:32]
+    Acyclic Frame Send     P/N [204579V01]     S/N [12]     Operator [GC]
+
+[2026/02/24 10:51:32]
+ 
+Loading XML file [..\ESEMPI_XML\1553\IF_1553.xml]...
+
+[2026/02/24 10:51:32]
+ 
+------------------------------------
+[2026/02/24 10:51:32]
+ Reading IF_ETHERNET configuration...
+[2026/02/24 10:51:32]
+ - Number of sockets: 0
+[2026/02/24 10:51:32]
+ Done!
+[2026/02/24 10:51:32]
+ 
+------------------------------------
+[2026/02/24 10:51:32]
+ Reading IF_ARINC_429 configuration...
+[2026/02/24 10:51:32]
+ - Number of TX channels: 0
+[2026/02/24 10:51:32]
+ WARNING Xml_LoadIfArinc429: missing IF_ARINC_429 TX channels
+[2026/02/24 10:51:32]
+ - Number of RX channels: 0
+[2026/02/24 10:51:32]
+ WARNING Xml_LoadIfArinc429: missing IF_ARINC_429 RX channels
+[2026/02/24 10:51:32]
+ Done!
+[2026/02/24 10:51:32]
+ 
+------------------------------------
+[2026/02/24 10:51:32]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/02/24 10:51:33]
+ - Number of 1553 channels: 1
+[2026/02/24 10:51:34]
+ Done!/n
+[2026/02/24 10:51:34]
+ 
+--------------------
+WARNING: OUTRANGEADDRSTART not found, application won't be able to send out of range signals
+--------------------
+
+[2026/02/24 10:51:34]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/02/24 10:51:35]
+ Board status is:
+- Self Test Ok
+- Ram Ok
+- Timers Ok
+- Board READY
+[2026/02/24 10:51:35]
+ Board Id = E
+[2026/02/24 10:51:35]
+ Board correctly configured as Bus Controller concurrent RT(s)
+[2026/02/24 10:51:35]
+ Board revision level: 9.5
+[2026/02/24 10:51:35]
+ 1553 card started
+[2026/02/24 10:52:58]
+ 
+****************************************************************
+[2026/02/24 10:52:58]
+ LoadTestScript: c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML\1553\Test_Sequence_Lisa.xml 
+[2026/02/24 10:52:58]
+ ****************************************************************
+
+[2026/02/24 10:52:58]
+    ATP TESTS     P/N [204579V01]     S/N [12]     Operator [GC]
+

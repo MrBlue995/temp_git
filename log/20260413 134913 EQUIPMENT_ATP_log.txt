@@ -1,0 +1,207 @@
+[2026/04/13 13:49:13]
+ 
+============================================================
+TEST [T01] Send SA2 5 Words, ITERATION 1
+============================================================
+
+[2026/04/13 13:49:13]
+ ShMem_SignalSet: ATTENTION !!! The name of signal STATUS_SA2_TX_WORD_0 not found
+
+[2026/04/13 13:49:13]
+ Step 01: set signal [STATUS_SA2_TX_WORD_0] to [11 11]
+
+[2026/04/13 13:49:13]
+ Step 01 Result: NOT EXECUTED
+
+[2026/04/13 13:49:13]
+ ShMem_SignalSet: ATTENTION !!! The name of signal STATUS_SA2_TX_WORD_1 not found
+
+[2026/04/13 13:49:13]
+ Step 02: set signal [STATUS_SA2_TX_WORD_1] to [17 17]
+
+[2026/04/13 13:49:14]
+ Step 02 Result: NOT EXECUTED
+
+[2026/04/13 13:49:14]
+ ShMem_SignalSet: ATTENTION !!! The name of signal STATUS_SA2_TX_WORD_2 not found
+
+[2026/04/13 13:49:14]
+ Step 03: set signal [STATUS_SA2_TX_WORD_2] to [33 33]
+
+[2026/04/13 13:49:14]
+ Step 03 Result: NOT EXECUTED
+
+[2026/04/13 13:49:14]
+ ShMem_SignalSet: ATTENTION !!! The name of signal STATUS_SA2_TX_WORD_3 not found
+
+[2026/04/13 13:49:14]
+ Step 04: set signal [STATUS_SA2_TX_WORD_3] to [00 00]
+
+RX [Status_VSM] : 00FF 3B7F 0012 0CE9 0000
+[2026/04/13 13:49:14]
+ Step 04 Result: NOT EXECUTED
+
+[2026/04/13 13:49:14]
+ ShMem_SignalSet: ATTENTION !!! The name of signal STATUS_SA2_TX_WORD_4 not found
+
+[2026/04/13 13:49:14]
+ Step 05: set signal [STATUS_SA2_TX_WORD_4] to [22 22]
+
+[2026/04/13 13:49:14]
+ Step 05 Result: NOT EXECUTED
+
+[2026/04/13 13:49:14]
+ ShMem_SignalSet: ATTENTION !!! The name of signal STATUS_SA2_TX_TRN_FLAG not found
+
+[2026/04/13 13:49:14]
+ Step 06: set signal [STATUS_SA2_TX_TRN_FLAG] to [1]
+
+[2026/04/13 13:49:14]
+ Step 06 Result: NOT EXECUTED
+
+[2026/04/13 13:49:14]
+ ShMem_SignalSet: ATTENTION !!! The name of signal ACYCF_STATUS_SA2_TX_FLAG not found
+
+[2026/04/13 13:49:14]
+ Step 07: set signal [ACYCF_STATUS_SA2_TX_FLAG] to [1]
+
+RX [Status_VSM] : 00FF 3B84 0012 0CEE 0000
+[2026/04/13 13:49:15]
+ Step 07 Result: NOT EXECUTED
+
+[2026/04/13 13:49:15]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+[2026/04/13 13:49:15]
+ 
+============================================================
+TEST [T02] Send Wrap 1234, ITERATION 1
+============================================================
+
+[2026/04/13 13:49:15]
+ Step 01: set signal [WRAP_BUF] to [12 34]
+
+[2026/04/13 13:49:15]
+ Step 02: set signal [WRAP_TRN_FLAG] to [1]
+
+[2026/04/13 13:49:15]
+ Step 03: set signal [ACYCF_WRAP_FLAG] to [1]
+
+TX [Wrap] : 1234 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000
+[2026/04/13 13:49:15]
+ If1553Manager_Thread - ACYCLIC FRAME 3 TRANSMITTED
+
+[2026/04/13 13:49:16]
+ Step 04: set signal [ACYCF_WRAP_DATA_FLAG] to [1]
+
+[2026/04/13 13:49:16]
+ If1553Manager_Thread - ACYCLIC FRAME 4 TRANSMITTED
+
+RX [Status_VSM] : 00FF 3B88 0012 0CF2 0000
+[2026/04/13 13:49:17]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+[2026/04/13 13:49:17]
+ 
+============================================================
+TEST [T03] Test Status, ITERATION 1
+============================================================
+
+[2026/04/13 13:49:17]
+ Step 01: set signal [TEST_STATUS_TRN_FLAG] to [1]
+
+RX [Status_VSM] : 00FF 3B8D 0012 0CF7 0000
+[2026/04/13 13:49:18]
+ Step 02: set signal [ACYCF_TEST_STATUS_FLAG] to [1]
+
+[2026/04/13 13:49:18]
+ If1553Manager_Thread - ACYCLIC FRAME 0 TRANSMITTED
+
+RX [Test Status] : 0000 0000 8040 0059 0000 0000 8240 0058 0000 251E 2400 0000 0000
+[2026/04/13 13:49:18]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+RX [Status_VSM] : 00FF 3B91 0012 0CFB 0000
+[2026/04/13 13:49:20]
+ IF_MIL_STD_1553 BC manager thread terminated
+[2026/04/13 13:49:28]
+ 
+IF_MIL_STD_1553 BC manager thread started
+RX [Status_VSM] : 00FF 3B9A 0012 0D04 0000
+RX [Status_VSM] : 00FF 3BBF 0012 0D29 0000
+RX [Status_VSM] : 00FF 3BC3 0012 0D2D 0000
+RX [Status_VSM] : 00FF 3BC8 0012 0D32 0000
+RX [Status_VSM] : 00FF 3BCD 0012 0D37 0000
+RX [Status_VSM] : 00FF 3BD1 0012 0D3B 0000
+RX [Status_VSM] : 00FF 3BD5 0012 0D3F 0000
+RX [Status_VSM] : 00FF 3BDA 0012 0D44 0000
+RX [Status_VSM] : 00FF 3BDE 0012 0D48 0000
+RX [Status_VSM] : 00FF 3BE3 0012 0D4D 0000
+RX [Status_VSM] : 00FF 3BE8 0012 0D52 0000
+RX [Status_VSM] : 00FF 3BEC 0012 0D56 0000
+RX [Status_VSM] : 00FF 3BF1 0012 0D5B 0000
+RX [Status_VSM] : 00FF 3BF6 0012 0D60 0000
+RX [Status_VSM] : 00FF 3BFA 0012 0D64 0000
+RX [Status_VSM] : 00FF 3BFF 0012 0D69 0000
+RX [Status_VSM] : 00FF 3C04 0012 0D6E 0000
+RX [Status_VSM] : 00FF 3C08 0012 0D72 0000
+RX [Status_VSM] : 00FF 3C0C 0012 0D76 0000
+RX [Status_VSM] : 00FF 3C11 0012 0D7B 0000
+RX [Status_VSM] : 00FF 3C16 0012 0D80 0000
+RX [Status_VSM] : 00FF 3C1A 0012 0D84 0000
+RX [Status_VSM] : 00FF 3C1E 0012 0D88 0000
+RX [Status_VSM] : 00FF 3C23 0012 0D8D 0000
+RX [Status_VSM] : 00FF 3C27 0012 0D91 0000
+RX [Status_VSM] : 00FF 3C2C 0012 0D96 0000
+RX [Status_VSM] : 00FF 3C30 0012 0D9A 0000
+RX [Status_VSM] : 00FF 3C35 0012 0D9F 0000
+RX [Status_VSM] : 00FF 3C3A 0012 0DA4 0000
+RX [Status_VSM] : 00FF 3C3E 0012 0DA8 0000
+RX [Status_VSM] : 00FF 3C43 0012 0DAD 0000
+RX [Status_VSM] : 00FF 3C47 0012 0DB1 0000
+RX [Status_VSM] : 00FF 3C4C 0012 0DB6 0000
+RX [Status_VSM] : 00FF 3C51 0012 0DBB 0000
+RX [Status_VSM] : 00FF 3C55 0012 0DBF 0000
+RX [Status_VSM] : 00FF 3C5A 0012 0DC4 0000
+RX [Status_VSM] : 00FF 3C5F 0012 0DC9 0000
+RX [Status_VSM] : 00FF 3C63 0012 0DCD 0000
+RX [Status_VSM] : 00FF 3C68 0012 0DD2 0000
+RX [Status_VSM] : 00FF 3C6D 0012 0DD7 0000
+RX [Status_VSM] : 00FF 3C71 0012 0DDB 0000
+RX [Status_VSM] : 00FF 3C76 0012 0DE0 0000
+RX [Status_VSM] : 00FF 3C7A 0012 0DE4 0000
+RX [Status_VSM] : 00FF 3C7F 0012 0DE9 0000
+RX [Status_VSM] : 00FF 3C83 0012 0DED 0000
+RX [Status_VSM] : 00FF 3C88 0012 0DF2 0000
+RX [Status_VSM] : 00FF 3C8D 0012 0DF7 0000
+RX [Status_VSM] : 00FF 3C92 0012 0DFC 0000
+RX [Status_VSM] : 00FF 3C96 0012 0E00 0000
+RX [Status_VSM] : 00FF 3C9B 0012 0E05 0000
+RX [Status_VSM] : 00FF 3CA0 0012 0E0A 0000
+RX [Status_VSM] : 00FF 3CA4 0012 0E0E 0000
+RX [Status_VSM] : 00FF 3CA9 0012 0E13 0000
+RX [Status_VSM] : 0000 0000 0000 0000 0000
+RX [Status_VSM] : 00FF 4661 0012 0008 0000
+RX [Status_VSM] : 00FF 4666 0012 000D 0000
+RX [Status_VSM] : 00FF 466A 0012 0011 0000
+RX [Status_VSM] : 00FF 466E 0012 0015 0000
+RX [Status_VSM] : 00FF 4673 0012 001A 0000
+RX [Status_VSM] : 00FF 4678 0012 001F 0000

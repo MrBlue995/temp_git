@@ -1,0 +1,191 @@
+[2026/03/25 10:30:41]
+ 
+============================================================
+TEST [T10] System Reset, ITERATION 1
+============================================================
+
+[2026/03/25 10:30:41]
+ Step 01: set signal [READ_OPEN_8_FILE_NAME] to [54 45 53 54]
+
+[2026/03/25 10:30:41]
+ Step 02: set signal [READ_OPEN_8_FILE_EXT] to [54 58 54]
+
+[2026/03/25 10:30:41]
+ Step 03: set signal [READ_OPEN_8_DE] to [00]
+
+[2026/03/25 10:30:41]
+ Step 04: set signal [READ_OPEN_8_RO] to [00]
+
+[2026/03/25 10:30:41]
+ Step 05: set signal [READ_OPEN_8_FILE_POINTER] to [00]
+
+[2026/03/25 10:30:41]
+ Step 06: set signal [FILE_READ_OPEN_8_TRN_FLAG] to [1]
+
+[2026/03/25 10:30:41]
+ Step 07: set signal [ACYCF_FILE_READ_OPEN_8_WORDS_FLAG] to [1]
+
+TX [File Read Open (8 Words)] : 5445 5354 0000 0000 5458 5400 0000 0000
+[2026/03/25 10:30:41]
+ If1553Manager_Thread - ACYCLIC FRAME 1 TRANSMITTED
+
+[2026/03/25 10:30:42]
+ Step 08: set signal [ACYCF_DEVICE_STATUS_FLAG] to [1]
+
+[2026/03/25 10:30:43]
+ If1553Manager_Thread - ACYCLIC FRAME 8 TRANSMITTED
+
+[2026/03/25 10:30:43]
+ Step 09: check signal [READ_FILE_NAME] data
+  Expected: [54 45 53 54 20 20 20 20]
+  Acquired: [00 00 00 00 00 00 00 00]
+  Tolerance [0]
+
+[2026/03/25 10:30:43]
+ Step 09 Result: FAIL
+
+[2026/03/25 10:30:43]
+ Step 10: check signal [READ_FILE_EXTENSION] data
+  Expected: [54 58 54]
+  Acquired: [00 00 00]
+  Tolerance [0]
+
+[2026/03/25 10:30:44]
+ Step 10 Result: FAIL
+
+[2026/03/25 10:30:44]
+ Step 11: check signal [READ_FILE_AC] data
+  Expected: [01]
+  Acquired: [00]
+  Tolerance [0]
+
+[2026/03/25 10:30:44]
+ Step 11 Result: FAIL
+
+[2026/03/25 10:30:44]
+ Step 12: set signal [RESET_WORD_BUF] to [01]
+
+[2026/03/25 10:30:44]
+ Step 13: set signal [RESET_TRN_FLAG] to [1]
+
+TX [Reset] : 0001
+[2026/03/25 10:30:44]
+ Step 14: set signal [ACYCF_RESET_FLAG] to [1]
+
+[2026/03/25 10:30:44]
+ If1553Manager_Thread - ACYCLIC FRAME 0 TRANSMITTED
+
+[2026/03/25 10:30:45]
+ Step 15: check signal [OPERATION_SUCCESS] data
+  Expected: [1]
+  Acquired: [0]
+  Tolerance [0]
+
+[2026/03/25 10:30:45]
+ Step 15 Result: FAIL
+
+[2026/03/25 10:30:45]
+ Step 16: check signal [OPERATION_FAILURE] data
+  Expected: [0]
+  Acquired: [1]
+  Tolerance [0]
+
+[2026/03/25 10:30:45]
+ Step 16 Result: FAIL
+
+[2026/03/25 10:30:45]
+ Step 17: check signal [OPERATION_EXECUTE] data
+  Expected: [1]
+  Acquired: [1]
+  Tolerance [0]
+
+[2026/03/25 10:30:47]
+ Step 18: set signal [ACYCF_DEVICE_STATUS_FLAG] to [1]
+
+[2026/03/25 10:30:48]
+ If1553Manager_Thread - ACYCLIC FRAME 8 TRANSMITTED
+
+[2026/03/25 10:30:49]
+ Step 19: check signal [READ_FILE_NAME] data
+  Expected: [54 45 53 54 20 20 20 20]
+  Acquired: [00 00 00 00 00 00 00 00]
+  Tolerance [0]
+
+[2026/03/25 10:30:49]
+ Step 19 Result: FAIL
+
+[2026/03/25 10:30:49]
+ Step 20: check signal [READ_FILE_EXTENSION] data
+  Expected: [54 58 54]
+  Acquired: [00 00 00]
+  Tolerance [0]
+
+[2026/03/25 10:30:49]
+ Step 20 Result: FAIL
+
+[2026/03/25 10:30:49]
+ Step 21: check signal [READ_FILE_AC] data
+  Expected: [00]
+  Acquired: [00]
+  Tolerance [0]
+
+[2026/03/25 10:30:50]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+[2026/03/25 10:33:21]
+ IF_MIL_STD_1553 BC manager thread terminated
+[2026/03/25 10:33:21]
+ 
+Loading XML file [c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML\1553\Test\IF_1553.xml]...
+
+[2026/03/25 10:33:21]
+ ERROR Xml_Check: [The XML document is invalid.]
+[2026/03/25 10:33:21]
+ ERROR Xml_Check: [Handle non valido.]
+[2026/03/25 10:33:21]
+ ERROR Xml_FileLoad: could not load XML file contents
+[2026/03/25 10:33:45]
+ 
+Loading XML file [c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML\1553\Test\IF_1553.xml]...
+
+[2026/03/25 10:33:45]
+ 
+------------------------------------
+[2026/03/25 10:33:45]
+ Reading IF_ETHERNET configuration...
+[2026/03/25 10:33:45]
+ - Number of sockets: 0
+[2026/03/25 10:33:45]
+ Done!
+[2026/03/25 10:33:45]
+ 
+------------------------------------
+[2026/03/25 10:33:45]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/03/25 10:33:45]
+ - Number of 1553 channels: 1
+[2026/03/25 10:33:46]
+ Done!/n
+[2026/03/25 10:33:48]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/03/25 10:33:49]
+ Board status is:
+- Self Test Ok
+- Ram Ok
+- Timers Ok
+- Board READY
+[2026/03/25 10:33:49]
+ Board Id = E
+[2026/03/25 10:33:49]
+ Board correctly configured as Bus Controller concurrent RT(s)
+[2026/03/25 10:33:49]
+ Board revision level: 9.5
+[2026/03/25 10:33:49]
+ 1553 card started

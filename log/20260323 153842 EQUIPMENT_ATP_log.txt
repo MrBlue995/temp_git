@@ -1,0 +1,102 @@
+[2026/03/23 15:38:42]
+ 
+============================================================
+TEST [T11] Invalid name, ITERATION 1
+============================================================
+
+[2026/03/23 15:38:42]
+ Step 01: set signal [READ_FILE_DIRECTORY_FILE_NAME] to [5B]
+
+[2026/03/23 15:38:42]
+ Step 02: set signal [READ_FILE_DIRECTORY_FILE_EXTENSION] to [2A 2A 2A]
+
+[2026/03/23 15:38:42]
+ Step 03: set signal [READ_FILE_DIRECTORY_RO] to [00]
+
+[2026/03/23 15:38:42]
+ Step 04: set signal [READ_FILE_DIRECTORY_DEVICE] to [00]
+
+[2026/03/23 15:38:42]
+ Step 05: set signal [READ_FILE_DIRECTORY_TRN_FLAG] to [1]
+
+[2026/03/23 15:38:42]
+ Step 06: set signal [ACYCF_READ_FILE_DIR_FLAG] to [1]
+
+TX [Read File Directory] : 5B00 0000 0000 0000 2A2A 2A00
+[2026/03/23 15:38:42]
+ If1553Manager_Thread - ACYCLIC FRAME 5 TRANSMITTED
+
+[2026/03/23 15:38:43]
+ Step 07: check signal [OPERATION_SUCCESS] data
+  Expected: [0]
+  Acquired: [1]
+  Tolerance [0]
+
+[2026/03/23 15:38:44]
+ Step 07 Result: FAIL
+
+[2026/03/23 15:38:44]
+ Step 08: check signal [OPERATION_FAILURE] data
+  Expected: [1]
+  Acquired: [1]
+  Tolerance [0]
+
+[2026/03/23 15:38:45]
+ Step 09: check signal [FILE_NAME_INVALID] data
+  Expected: [1]
+  Acquired: [1]
+  Tolerance [0]
+
+[2026/03/23 15:38:46]
+ Step 10: set signal [READ_FILE_DIRECTORY_FILE_NAME] to [2A 2A 2A 2A 2A 2A 2A 2A]
+
+[2026/03/23 15:38:46]
+ Step 11: set signal [READ_FILE_DIRECTORY_FILE_EXTENSION] to [2A 2A 2A]
+
+[2026/03/23 15:38:46]
+ Step 12: set signal [READ_FILE_DIRECTORY_RO] to [00]
+
+[2026/03/23 15:38:47]
+ Step 13: set signal [READ_FILE_DIRECTORY_DEVICE] to [00]
+
+[2026/03/23 15:38:47]
+ Step 14: set signal [READ_FILE_DIRECTORY_TRN_FLAG] to [1]
+
+[2026/03/23 15:38:47]
+ Step 15: set signal [ACYCF_READ_FILE_DIR_FLAG] to [1]
+
+TX [Read File Directory] : 2A2A 2A2A 2A2A 2A2A 2A2A 2A00
+[2026/03/23 15:38:47]
+ If1553Manager_Thread - ACYCLIC FRAME 5 TRANSMITTED
+
+[2026/03/23 15:38:48]
+ Step 16: set signal [ACYCF_READ_FILE_DIR_DATA_16_WORDS_FLAG] to [1]
+
+[2026/03/23 15:38:48]
+ If1553Manager_Thread - ACYCLIC FRAME 7 TRANSMITTED
+
+RX [Read File Directory Data (16 Words)] : 0020 000A DF00 01E7 8000 01E7 0000 0000 0000 0000 2A2A 2A2A 2A2A 2A2A 2A2A 002A
+[2026/03/23 15:38:49]
+ Step 17: set signal [ACYCF_READ_FILE_DIR_DATA_16_WORDS_FLAG] to [1]
+
+[2026/03/23 15:38:49]
+ If1553Manager_Thread - ACYCLIC FRAME 7 TRANSMITTED
+
+RX [Read File Directory Data (16 Words)] : 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 2A2A 2A2A 2A2A 2A2A 2A2A 002A
+[2026/03/23 15:38:50]
+ Step 18: check signal [READ_FILE_DIRECTORY_DATA_16_BUF] data
+  Expected: [00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 2A 2A 2A 2A 2A 2A 2A 2A 2A 2A 2A 00]
+  Acquired: [00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 2A 2A 2A 2A 2A 2A 2A 2A 2A 2A 2A 00]
+  Tolerance [0]
+
+[2026/03/23 15:38:50]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+[2026/03/23 16:33:58]
+ IF_MIL_STD_1553 BC manager thread terminated

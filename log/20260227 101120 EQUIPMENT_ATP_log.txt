@@ -1,0 +1,20 @@
+[2026/02/27 10:11:20]
+ WARNING: no outOfRangeAddress found, out of range values check will be disabled for this execution
+
+[2026/02/27 10:11:20]
+ 
+============================================================
+TEST [T00] TEST_POWER_CYCLE, ITERATION 1
+============================================================
+
+[2026/02/27 10:11:42]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+[2026/02/27 10:12:26]
+ IF_MIL_STD_1553 BC manager thread terminated

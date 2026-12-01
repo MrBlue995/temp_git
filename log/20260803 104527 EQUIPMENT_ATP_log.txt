@@ -1,0 +1,41 @@
+[2026/08/03 10:45:27]
+ 
+============================================================
+TEST [T01] Set Propeller Speed, ITERATION 1
+============================================================
+
+[2026/08/03 10:45:27]
+ Step 01: set signal [PROPELLER_SPEED] to [00 00 0F A0]
+
+[2026/08/03 10:45:27]
+ Step 02: set signal [SUBADDRESS_18_FLAG] to [1]
+
+[2026/08/03 10:46:16]
+ Step 03: set signal [ACYCF_FLAG_18] to [1]
+
+TX [MC-NIU SubAddress 18] : 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000
+[2026/08/03 10:47:12]
+ Step 04: set signal [PROPELLER_SPEED] to [00 00 0C 80]
+
+[2026/08/03 10:47:12]
+ If1553Manager_Thread - ACYCLIC FRAME 1 TRANSMITTED
+
+[2026/08/03 10:47:12]
+ Step 05: set signal [SUBADDRESS_18_FLAG] to [1]
+
+[2026/08/03 10:47:30]
+ Step 06: set signal [ACYCF_FLAG_18] to [1]
+
+TX [MC-NIU SubAddress 18] : 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000
+[2026/08/03 10:47:30]
+ If1553Manager_Thread - ACYCLIC FRAME 1 TRANSMITTED
+
+[2026/08/03 10:47:30]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+

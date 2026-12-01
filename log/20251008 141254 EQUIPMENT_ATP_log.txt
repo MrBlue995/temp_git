@@ -1,0 +1,98 @@
+[2025/10/08 14:12:54]
+ 
+****************************************************************
+[2025/10/08 14:12:54]
+ LoadTestScript: ..\ESEMPI_XML\1553\Test_Sequence.xml 
+[2025/10/08 14:12:54]
+ ****************************************************************
+
+[2025/10/08 14:12:54]
+    Acyclic Frame Send     P/N [204579V01]     S/N [12123123]     Operator [GC]
+
+[2025/10/08 14:12:55]
+ 
+Loading XML file [..\ESEMPI_XML\1553\IF_1553.xml]...
+
+[2025/10/08 14:12:55]
+ 
+------------------------------------
+[2025/10/08 14:12:55]
+ Reading IF_ETHERNET configuration...
+[2025/10/08 14:12:55]
+ - Number of sockets: 0
+[2025/10/08 14:12:55]
+ Done!
+[2025/10/08 14:12:55]
+ 
+------------------------------------
+[2025/10/08 14:12:55]
+ Reading IF_ARINC_429 configuration...
+[2025/10/08 14:12:55]
+ - Number of TX channels: 0
+[2025/10/08 14:12:55]
+ WARNING Xml_LoadIfArinc429: missing IF_ARINC_429 TX channels
+[2025/10/08 14:12:55]
+ - Number of RX channels: 0
+[2025/10/08 14:12:55]
+ WARNING Xml_LoadIfArinc429: missing IF_ARINC_429 RX channels
+[2025/10/08 14:12:55]
+ Done!
+[2025/10/08 14:12:55]
+ 
+------------------------------------
+[2025/10/08 14:12:55]
+ Reading IF_MIL_STD_1553 configuration...
+[2025/10/08 14:12:55]
+ - Number of 1553 channels: 1
+[2025/10/08 14:12:56]
+ Done!/n
+[2025/10/08 14:12:56]
+ 
+--------------------
+WARNING: INTERFACEIDADDRESS not found, application won't be able to toggles interfaces with signals
+--------------------
+
+[2025/10/08 14:12:56]
+ 
+--------------------
+WARNING: OUTRANGEADDRSTART not found, application won't be able to send out of range signals
+--------------------
+
+[2025/10/08 14:13:01]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2025/10/08 14:13:01]
+ ERROR MS1553_SetupDiscrete: Init_Module_DISCR failure [No such error -3288
+]
+[2025/10/08 14:13:01]
+ ERROR MS1553_Init: discrete module setup error
+[2025/10/08 14:13:01]
+ IF_MIL_STD_1553 BC manager thread terminated
+[2025/10/08 14:13:02]
+ IF_ETHERNET manager thread started
+[2025/10/08 14:13:03]
+ IF_ETHERNET manager thread terminated
+[2025/10/08 14:13:05]
+ 
+IF_ARINC_429 manager thread started
+[2025/10/08 14:13:05]
+ 
+Arinc429 ERROR during init: Module handle is invalid
+[2025/10/08 14:13:08]
+ 
+Arinc429 ERROR: Module handle is invalid
+[2025/10/08 14:13:08]
+ IF_ARINC_429 manager thread terminated
+[2025/10/08 14:19:04]
+ 
+IF_ARINC_429 manager thread started
+[2025/10/08 14:19:04]
+ 
+Arinc429 ERROR during init: Module handle is invalid
+[2025/10/08 14:19:07]
+ 
+Arinc429 ERROR: Module handle is invalid
+[2025/10/08 14:19:07]
+ IF_ARINC_429 manager thread terminated
+[2025/10/08 14:19:07]
+ 

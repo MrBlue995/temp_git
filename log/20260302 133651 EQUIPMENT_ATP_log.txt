@@ -1,0 +1,90 @@
+[2026/03/02 13:36:51]
+ 
+============================================================
+TEST [T04] Read File Directory, ITERATION 1
+============================================================
+
+[2026/03/02 13:36:51]
+ Step 01: set signal [READ_FILE_DIRECTORY_FILE_NAME] to [50 52 4F 56 41]
+
+[2026/03/02 13:36:51]
+ Step 02: set signal [READ_FILE_DIRECTORY_FILE_EXTENSION] to [44 41 54]
+
+[2026/03/02 13:36:51]
+ Step 03: set signal [READ_FILE_DIRECTORY_RO] to [00]
+
+[2026/03/02 13:36:51]
+ Step 04: set signal [READ_FILE_DIRECTORY_DEVICE] to [00]
+
+[2026/03/02 13:36:51]
+ Step 05: set signal [READ_FILE_DIRECTORY_TRN_FLAG] to [1]
+
+[2026/03/02 13:36:51]
+ Step 06: set signal [ACYCF_READ_FILE_DIR_FLAG] to [1]
+
+[2026/03/02 13:36:52]
+ Step 07: set signal [ACYCF_READ_FILE_DIR_DATA_10_WORDS_FLAG] to [1]
+
+[2026/03/02 13:36:53]
+ Step 08: set signal [ACYCF_READ_FILE_DIR_DATA_16_WORDS_FLAG] to [1]
+
+[2026/03/02 13:36:54]
+ Step 09: check signal [RFD_10_DEVICE] data
+  Expected: [00]
+  Acquired: [00]
+  Tolerance [0]
+
+[2026/03/02 13:36:54]
+ Step 10: check signal [RFD_16_LABEL] data
+  Expected: [50 52 4F 56 41 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 44 41 54 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00]
+  Acquired: [00 00 00 00 00 00 00 00 00 00 00]
+  Tolerance [0]
+
+[2026/03/02 13:36:55]
+ Step 10 Result: FAIL
+
+[2026/03/02 13:36:55]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+[2026/03/02 13:36:57]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/03/02 13:36:58]
+ Board status is:
+- Self Test Ok
+- Ram Ok
+- Timers Ok
+- Board READY
+[2026/03/02 13:36:58]
+ Board Id = E
+[2026/03/02 13:36:58]
+ Board correctly configured as Bus Controller concurrent RT(s)
+[2026/03/02 13:36:58]
+ Board revision level: 9.5
+[2026/03/02 13:36:58]
+ 1553 card started
+[2026/03/02 13:37:00]
+ IF_MIL_STD_1553 BC manager thread terminated
+[2026/03/02 13:37:03]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/03/02 13:37:04]
+ Board status is:
+- Self Test Ok
+- Ram Ok
+- Timers Ok
+- Board READY
+[2026/03/02 13:37:04]
+ Board Id = E
+[2026/03/02 13:37:04]
+ Board correctly configured as Bus Controller concurrent RT(s)
+[2026/03/02 13:37:04]
+ Board revision level: 9.5
+[2026/03/02 13:37:04]
+ 1553 card started

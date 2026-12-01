@@ -1,0 +1,40 @@
+[2026/03/31 12:39:27]
+ 
+============================================================
+TEST [T03] Test Status, ITERATION 1
+============================================================
+
+[2026/03/31 12:39:27]
+ Step 01: set signal [ACYCF_TEST_STATUS_FLAG] to [1]
+
+[2026/03/31 12:39:27]
+ If1553Manager_Thread - ACYCLIC FRAME 0 TRANSMITTED
+
+[2026/03/31 12:39:28]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+RX [Status_VSM] : 00FF 0842 000C 003E 0000
+RX [Status_VSM] : 00FF 0877 000C 0073 0000
+RX [Status_VSM] : 00FF 08AC 000C 00A8 0000
+RX [Status_VSM] : 00FF 08E0 000C 00DC 0000
+RX [Status_VSM] : 00FF 0914 000C 0110 0000
+RX [Status_VSM] : 00FF 0948 000C 0144 0000
+RX [Status_VSM] : 00FF 097B 000C 0177 0000
+RX [Status_VSM] : 00FF 09AF 000C 01AB 0000
+[2026/03/31 12:42:41]
+ 
+****************************************************************
+[2026/03/31 12:42:41]
+ LoadTestScript: c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML - VSM\AIM_1553\Test_Sequence.xml 
+[2026/03/31 12:42:41]
+ ****************************************************************
+
+[2026/03/31 12:42:41]
+    ATP TESTS     P/N [1234]     S/N [5678]     Operator [LP]
+

@@ -1,0 +1,55 @@
+[2026/03/27 10:08:06]
+ 
+============================================================
+TEST [T20] Send SA2 5 Words, ITERATION 1
+============================================================
+
+[2026/03/27 10:08:06]
+ Step 01: set signal [STATUS_SA2_TX_WORD_0] to [11 11]
+
+[2026/03/27 10:08:06]
+ Step 02: set signal [STATUS_SA2_TX_WORD_1] to [17 17]
+
+[2026/03/27 10:08:06]
+ Step 03: set signal [STATUS_SA2_TX_WORD_2] to [33 33]
+
+RX [Status_VSM] : 1198 179E 33BA 0087 22A9
+[2026/03/27 10:08:06]
+ Step 04: set signal [STATUS_SA2_TX_WORD_3] to [00 00]
+
+[2026/03/27 10:08:06]
+ Step 05: set signal [STATUS_SA2_TX_WORD_4] to [22 22]
+
+[2026/03/27 10:08:06]
+ Step 06: set signal [STATUS_SA2_TX_TRN_FLAG] to [1]
+
+[2026/03/27 10:08:07]
+ Step 07: set signal [ACYCF_STATUS_SA2_TX_FLAG] to [1]
+
+TX [Status_Tx] : 1111 1717 3333 0000 2222
+[2026/03/27 10:08:07]
+ If1553Manager_Thread - ACYCLIC FRAME 1 TRANSMITTED
+
+RX [Status_VSM] : 1111 1717 3333 0000 2222
+[2026/03/27 10:08:08]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+RX [Status_VSM] : 1112 1718 3334 0001 2223
+RX [Status_VSM] : 1113 1719 3335 0002 2224
+RX [Status_VSM] : 1114 171A 3336 0003 2225
+RX [Status_VSM] : 1115 171B 3337 0004 2226
+RX [Status_VSM] : 1116 171C 3338 0005 2227
+RX [Status_VSM] : 1117 171D 3339 0006 2228
+RX [Status_VSM] : 1118 171E 333A 0007 2229
+RX [Status_VSM] : 1119 171F 333B 0008 222A
+RX [Status_VSM] : 111A 1720 333C 0009 222B
+RX [Status_VSM] : 111B 1721 333D 000A 222C
+RX [Status_VSM] : 111C 1722 333E 000B 222D
+[2026/03/27 10:08:28]
+ IF_MIL_STD_1553 BC manager thread terminated

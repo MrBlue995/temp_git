@@ -1,0 +1,105 @@
+(Date Time: 09-15-2026 09:42:50) 
+****************************************************************
+LoadTestScript: ..\ESEMPI_XML - NIU\Test_Sequence.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 09-15-2026 09:42:54) 
+============================================================
+TEST [T01] DELETE ALL NVM, ITERATION 1
+============================================================
+
+(Date Time: 09-15-2026 09:42:56) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 09-15-2026 09:42:56) Test execution completed!
+
+
+
+(Date Time: 09-15-2026 09:53:36) 
+============================================================
+TEST [T01] Delete ALL EMS, ITERATION 1
+============================================================
+
+(Date Time: 09-15-2026 09:53:37) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 09-15-2026 09:53:37) Test execution completed!
+
+
+
+(Date Time: 09-15-2026 09:54:27) 
+============================================================
+TEST [T01] NIU Fault Reset, ITERATION 1
+============================================================
+
+(Date Time: 09-15-2026 09:54:29) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 09-15-2026 09:54:29) Test execution completed!
+
+
+
+(Date Time: 09-15-2026 09:54:38) 
+============================================================
+TEST [T01] NIU Fault Reset, ITERATION 1
+============================================================
+
+(Date Time: 09-15-2026 09:54:39) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 09-15-2026 09:54:40) Test execution completed!
+
+
+
+(Date Time: 09-15-2026 09:55:06) 
+============================================================
+TEST [T01] NIU Fault Reset, ITERATION 1
+============================================================
+
+(Date Time: 09-15-2026 09:55:07) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 09-15-2026 09:55:07) Test execution completed!
+
+
+
+(Date Time: 09-15-2026 09:55:19) 
+============================================================
+TEST [T01] Delete ALL EMS, ITERATION 1
+============================================================
+
+(Date Time: 09-15-2026 09:55:21) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 09-15-2026 09:55:21) Test execution completed!
+
+
+
+(Date Time: 09-15-2026 09:56:35) 
+============================================================
+TEST [T01] DELETE ALL NVM, ITERATION 1
+============================================================
+
+(Date Time: 09-15-2026 09:56:37) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 09-15-2026 09:56:37) Test execution completed!
+
+
+
+(Date Time: 09-15-2026 09:56:45) 
+============================================================
+TEST [T01] DELETE ALL NVM, ITERATION 1
+============================================================
+
+(Date Time: 09-15-2026 09:56:46) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 09-15-2026 09:56:46) Test execution completed!
+
+
+
+(Date Time: 09-15-2026 09:56:46) 
+============================================================
+TEST [T01] DELETE ALL NVM, ITERATION 1
+============================================================
+
+(Date Time: 09-15-2026 09:56:48) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 09-15-2026 09:56:48) Test execution completed!
+
+
+

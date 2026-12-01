@@ -1,0 +1,59 @@
+[2026/03/02 12:24:19]
+ 
+============================================================
+TEST [T04] Read File Directory, ITERATION 1
+============================================================
+
+[2026/03/02 12:24:19]
+ Step 01: set signal [READ_FILE_DIRECTORY_FILE_NAME] to [2A]
+
+[2026/03/02 12:24:19]
+ Step 02: set signal [READ_FILE_DIRECTORY_FILE_EXTENSION] to [2A]
+
+[2026/03/02 12:24:19]
+ Step 03: set signal [READ_FILE_DIRECTORY_RO] to [00]
+
+[2026/03/02 12:24:20]
+ Step 04: set signal [READ_FILE_DIRECTORY_DEVICE] to [00]
+
+[2026/03/02 12:24:20]
+ Step 05: set signal [READ_FILE_DIRECTORY_TRN_FLAG] to [1]
+
+TX [Read File Directory] : 2A00 0000 0000 0000 2A00 0000
+[2026/03/02 12:24:20]
+ Step 06: set signal [ACYCF_READ_FILE_DIR_FLAG] to [1]
+
+[2026/03/02 12:24:20]
+ If1553Manager_Thread - ACYCLIC FRAME 5 TRANSMITTED
+
+[2026/03/02 12:24:21]
+ Step 07: set signal [ACYCF_READ_FILE_DIR_DATA_10_WORDS_FLAG] to [1]
+
+[2026/03/02 12:24:21]
+ If1553Manager_Thread - ACYCLIC FRAME 6 TRANSMITTED
+
+RX [Read File Directory Data (10 Words)] : 2000 0A00 00DF E701 0060 E701 AD80 3200 0400 0000
+[2026/03/02 12:24:22]
+ Step 08: check signal [RFD_10_DEVICE] data
+  Expected: [00]
+  Acquired: [00]
+  Tolerance [0]
+
+[2026/03/02 12:24:22]
+ Step 09: check signal [RFD_10_FILE_ENTRIES] data
+  Expected: [50 52 4F 56 41 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 44 41 54 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00]
+  Acquired: [04 00]
+  Tolerance [0]
+
+[2026/03/02 12:24:22]
+ Step 09 Result: FAIL
+
+[2026/03/02 12:24:22]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+

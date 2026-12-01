@@ -1,0 +1,62 @@
+(Date Time: 03-12-2026 12:04:17) 
+****************************************************************
+LoadTestScript: ..\ESEMPI_XML\1553\Test\Test_Sequence.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 03-12-2026 12:04:29) 
+****************************************************************
+LoadTestScript: c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML\Ethernet\TestSequence_Ethernet.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 03-12-2026 12:04:35) 
+============================================================
+TEST [TCXXXX] Ethernet Pattern, ITERATION 1
+============================================================
+
+[2026/Time: 03-12-2026 12:04:38) CHECK - SignalName Udp_FlagRx  Expected: [1]  Acquired: [0] Result:  FAIL
+(Date Time: 03-12-2026 12:04:38) CHECK - SignalName Udp_RX_Data  Expected: [-3.05]  Acquired: [0.000000] Result:  FAIL
+(Date Time: 03-12-2026 12:04:40) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+(Date Time: 03-12-2026 12:04:40) Test execution completed!
+
+
+
+(Date Time: 03-12-2026 12:08:03) 
+****************************************************************
+LoadTestScript: c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\1_ReferenceProject\HW-1076-STTE_MPMC_MDLP\MPMC_MDLP\ESEMPI XML\Test Echo\TestSequence_Ethernet.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 03-12-2026 12:08:06) 
+============================================================
+TEST [TCXXXX] Ethernet Pattern, ITERATION 1
+============================================================
+
+(Date Time: 03-12-2026 12:08:11) CHECK - SignalName Udp_FlagRx  Expected: [1]  Acquired: [0] Result:  FAIL
+(Date Time: 03-12-2026 12:08:11) CHECK - SignalName Udp_RX_Data  Expected: [3.55]  Acquired: [0.000000] Result:  FAIL
+(Date Time: 03-12-2026 12:08:13) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+(Date Time: 03-12-2026 12:08:13) Test execution completed!
+
+
+
+(Date Time: 03-12-2026 12:08:37) 
+============================================================
+TEST [TCXXXX] Ethernet Pattern, ITERATION 1
+============================================================
+
+(Date Time: 03-12-

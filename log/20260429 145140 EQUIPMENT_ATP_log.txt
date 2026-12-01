@@ -1,0 +1,50 @@
+[2026/04/29 14:51:40]
+ 
+****************************************************************
+[2026/04/29 14:51:40]
+ LoadTestScript: ..\ESEMPI_XML - VSM\AIM_1553\Test_Sequence.xml 
+[2026/04/29 14:51:40]
+ ****************************************************************
+
+[2026/04/29 14:51:40]
+    ATP TESTS     P/N [1234]     S/N [5678]     Operator [LP]
+
+[2026/04/29 14:51:40]
+ 
+Loading XML file [..\ESEMPI_XML - VSM\AIM_1553\IF_1553.xml]...
+
+[2026/04/29 14:51:40]
+ 
+------------------------------------
+[2026/04/29 14:51:40]
+ Reading IF_ETHERNET configuration...
+[2026/04/29 14:51:40]
+ - Number of sockets: 0
+[2026/04/29 14:51:40]
+ Done!
+[2026/04/29 14:51:40]
+ 
+------------------------------------
+[2026/04/29 14:51:40]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/04/29 14:51:40]
+ - Number of 1553 channels: 1
+[2026/04/29 14:51:43]
+ Done!/n
+[2026/04/29 14:51:43]
+ 
+IF_MIL_STD_1553 BC manager thread started
+RX [Status_VSM] : 00FF B3EA 001B 002C 0000
+RX [Status_VSM] : 00FF B3EE 001B 0030 0000
+RX [Status_VSM] : 00FF B3F2 001B 0034 0000
+RX [Status_VSM] : 00FF B3F6 001B 0038 0000
+RX [Status_VSM] : 00FF B3FA 001B 003C 0000
+RX [Status_VSM] : 00FF B3FE 001B 0040 0000
+RX [Status_VSM] : 00FF B402 001B 0044 0000
+RX [Status_VSM] : 00FF B406 001B 0048 0000
+RX [Status_VSM] : 00FF B40A 001B 004C 0000
+RX [Status_VSM] : 00FF B40E 001B 0050 0000
+RX [Status_VSM] : 00FF B412 001B 0054 0000
+RX [Status_VSM] : 00FF B416 001B 0058 0000
+RX [Status_VSM] : 00FF B41A 001B 005C 0000
+RX [Status_VSM] : 00FF B41E 001B 0060 0000

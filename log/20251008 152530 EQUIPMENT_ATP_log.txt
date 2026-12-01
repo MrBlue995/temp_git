@@ -1,0 +1,54 @@
+[2025/10/08 15:25:30]
+ 
+****************************************************************
+[2025/10/08 15:25:30]
+ LoadTestScript: ..\ESEMPI_XML\1553\Test_Sequence.xml 
+[2025/10/08 15:25:30]
+ ****************************************************************
+
+[2025/10/08 15:25:30]
+    Acyclic Frame Send     P/N [204579V01]     S/N [555]     Operator [GC]
+
+[2025/10/08 15:25:30]
+ 
+Loading XML file [..\ESEMPI_XML\1553\IF_1553.xml]...
+
+[2025/10/08 15:25:30]
+ 
+------------------------------------
+[2025/10/08 15:25:30]
+ Reading IF_ETHERNET configuration...
+[2025/10/08 15:25:30]
+ - Number of sockets: 0
+[2025/10/08 15:25:30]
+ Done!
+[2025/10/08 15:25:30]
+ 
+------------------------------------
+[2025/10/08 15:25:30]
+ Reading IF_ARINC_429 configuration...
+[2025/10/08 15:25:30]
+ - Number of TX channels: 0
+[2025/10/08 15:25:30]
+ WARNING Xml_LoadIfArinc429: missing IF_ARINC_429 TX channels
+[2025/10/08 15:25:30]
+ - Number of RX channels: 0
+[2025/10/08 15:25:30]
+ WARNING Xml_LoadIfArinc429: missing IF_ARINC_429 RX channels
+[2025/10/08 15:25:30]
+ Done!
+[2025/10/08 15:25:31]
+ 
+------------------------------------
+[2025/10/08 15:25:31]
+ Reading IF_MIL_STD_1553 configuration...
+[2025/10/08 15:25:31]
+ - Number of 1553 channels: 1
+[2025/10/08 15:25:32]
+ Done!/n
+[2025/10/08 15:25:32]
+ 
+--------------------
+WARNING: OUTRANGEADDRSTART not found, application won't be able to send out of range signals
+--------------------
+

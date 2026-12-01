@@ -1,0 +1,452 @@
+[2026/03/25 09:53:00]
+ 
+============================================================
+TEST [T03] Device Status, ITERATION 1
+============================================================
+
+[2026/03/25 09:53:00]
+ Step 01: set signal [DEVICE_STATUS_TRN_FLAG] to [1]
+
+[2026/03/25 09:53:00]
+ Step 02: set signal [ACYCF_DEVICE_STATUS_FLAG] to [1]
+
+[2026/03/25 09:53:00]
+ If1553Manager_Thread - ACYCLIC FRAME 2 TRANSMITTED
+
+[2026/03/25 09:53:01]
+ Step 03: set signal [DEVICE_STATUS_TRN_FLAG] to [1]
+
+[2026/03/25 09:53:01]
+ Step 04: check signal [READ_FILE_NAME] data
+  Expected: [54 45 53 54 20 20 20 20]
+  Acquired: [00 00 00 00 00 00 00 00]
+  Tolerance [0]
+
+[2026/03/25 09:53:02]
+ Step 04 Result: FAIL
+
+[2026/03/25 09:53:02]
+ Step 05: check signal [READ_FILE_EXTENSION] data
+  Expected: [54 58 54]
+  Acquired: [00 00 00]
+  Tolerance [0]
+
+[2026/03/25 09:53:02]
+ Step 05 Result: FAIL
+
+[2026/03/25 09:53:02]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+[2026/03/25 09:53:02]
+ 
+============================================================
+TEST [T03] Device Status, ITERATION 2
+============================================================
+
+[2026/03/25 09:53:02]
+ Step 01: set signal [DEVICE_STATUS_TRN_FLAG] to [1]
+
+[2026/03/25 09:53:02]
+ Step 02: set signal [ACYCF_DEVICE_STATUS_FLAG] to [1]
+
+[2026/03/25 09:53:02]
+ If1553Manager_Thread - ACYCLIC FRAME 2 TRANSMITTED
+
+[2026/03/25 09:53:03]
+ Step 03: set signal [DEVICE_STATUS_TRN_FLAG] to [1]
+
+[2026/03/25 09:53:03]
+ Step 04: check signal [READ_FILE_NAME] data
+  Expected: [54 45 53 54 20 20 20 20]
+  Acquired: [00 00 00 00 00 00 00 00]
+  Tolerance [0]
+
+[2026/03/25 09:53:03]
+ Step 04 Result: FAIL
+
+[2026/03/25 09:53:03]
+ Step 05: check signal [READ_FILE_EXTENSION] data
+  Expected: [54 58 54]
+  Acquired: [00 00 00]
+  Tolerance [0]
+
+[2026/03/25 09:53:03]
+ Step 05 Result: FAIL
+
+[2026/03/25 09:53:03]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+[2026/03/25 09:53:03]
+ 
+============================================================
+TEST [T03] Device Status, ITERATION 3
+============================================================
+
+[2026/03/25 09:53:03]
+ Step 01: set signal [DEVICE_STATUS_TRN_FLAG] to [1]
+
+[2026/03/25 09:53:04]
+ Step 02: set signal [ACYCF_DEVICE_STATUS_FLAG] to [1]
+
+[2026/03/25 09:53:04]
+ If1553Manager_Thread - ACYCLIC FRAME 2 TRANSMITTED
+
+[2026/03/25 09:53:05]
+ Step 03: set signal [DEVICE_STATUS_TRN_FLAG] to [1]
+
+[2026/03/25 09:53:05]
+ Step 04: check signal [READ_FILE_NAME] data
+  Expected: [54 45 53 54 20 20 20 20]
+  Acquired: [00 00 00 00 00 00 00 00]
+  Tolerance [0]
+
+[2026/03/25 09:53:05]
+ Step 04 Result: FAIL
+
+[2026/03/25 09:53:05]
+ Step 05: check signal [READ_FILE_EXTENSION] data
+  Expected: [54 58 54]
+  Acquired: [00 00 00]
+  Tolerance [0]
+
+[2026/03/25 09:53:05]
+ Step 05 Result: FAIL
+
+[2026/03/25 09:53:05]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+[2026/03/25 09:53:05]
+ 
+============================================================
+TEST [T03] Device Status, ITERATION 4
+============================================================
+
+[2026/03/25 09:53:05]
+ Step 01: set signal [DEVICE_STATUS_TRN_FLAG] to [1]
+
+[2026/03/25 09:53:05]
+ Step 02: set signal [ACYCF_DEVICE_STATUS_FLAG] to [1]
+
+[2026/03/25 09:53:05]
+ If1553Manager_Thread - ACYCLIC FRAME 2 TRANSMITTED
+
+[2026/03/25 09:53:06]
+ Step 03: set signal [DEVICE_STATUS_TRN_FLAG] to [1]
+
+[2026/03/25 09:53:06]
+ Step 04: check signal [READ_FILE_NAME] data
+  Expected: [54 45 53 54 20 20 20 20]
+  Acquired: [00 00 00 00 00 00 00 00]
+  Tolerance [0]
+
+[2026/03/25 09:53:06]
+ Step 04 Result: FAIL
+
+[2026/03/25 09:53:06]
+ Step 05: check signal [READ_FILE_EXTENSION] data
+  Expected: [54 58 54]
+  Acquired: [00 00 00]
+  Tolerance [0]
+
+[2026/03/25 09:53:06]
+ Step 05 Result: FAIL
+
+[2026/03/25 09:53:07]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+[2026/03/25 09:53:07]
+ 
+============================================================
+TEST [T03] Device Status, ITERATION 5
+============================================================
+
+[2026/03/25 09:53:07]
+ Step 01: set signal [DEVICE_STATUS_TRN_FLAG] to [1]
+
+[2026/03/25 09:53:07]
+ Step 02: set signal [ACYCF_DEVICE_STATUS_FLAG] to [1]
+
+[2026/03/25 09:53:07]
+ If1553Manager_Thread - ACYCLIC FRAME 2 TRANSMITTED
+
+[2026/03/25 09:53:08]
+ Step 03: set signal [DEVICE_STATUS_TRN_FLAG] to [1]
+
+[2026/03/25 09:53:08]
+ Step 04: check signal [READ_FILE_NAME] data
+  Expected: [54 45 53 54 20 20 20 20]
+  Acquired: [00 00 00 00 00 00 00 00]
+  Tolerance [0]
+
+[2026/03/25 09:53:08]
+ Step 04 Result: FAIL
+
+[2026/03/25 09:53:08]
+ Step 05: check signal [READ_FILE_EXTENSION] data
+  Expected: [54 58 54]
+  Acquired: [00 00 00]
+  Tolerance [0]
+
+[2026/03/25 09:53:08]
+ Step 05 Result: FAIL
+
+[2026/03/25 09:53:08]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+[2026/03/25 09:53:08]
+ 
+============================================================
+TEST [T03] Device Status, ITERATION 6
+============================================================
+
+[2026/03/25 09:53:08]
+ Step 01: set signal [DEVICE_STATUS_TRN_FLAG] to [1]
+
+[2026/03/25 09:53:08]
+ Step 02: set signal [ACYCF_DEVICE_STATUS_FLAG] to [1]
+
+[2026/03/25 09:53:08]
+ If1553Manager_Thread - ACYCLIC FRAME 2 TRANSMITTED
+
+[2026/03/25 09:53:09]
+ Step 03: set signal [DEVICE_STATUS_TRN_FLAG] to [1]
+
+[2026/03/25 09:53:09]
+ Step 04: check signal [READ_FILE_NAME] data
+  Expected: [54 45 53 54 20 20 20 20]
+  Acquired: [00 00 00 00 00 00 00 00]
+  Tolerance [0]
+
+[2026/03/25 09:53:10]
+ Step 04 Result: FAIL
+
+[2026/03/25 09:53:10]
+ Step 05: check signal [READ_FILE_EXTENSION] data
+  Expected: [54 58 54]
+  Acquired: [00 00 00]
+  Tolerance [0]
+
+[2026/03/25 09:53:10]
+ Step 05 Result: FAIL
+
+[2026/03/25 09:53:10]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+[2026/03/25 09:53:10]
+ 
+============================================================
+TEST [T03] Device Status, ITERATION 7
+============================================================
+
+[2026/03/25 09:53:10]
+ Step 01: set signal [DEVICE_STATUS_TRN_FLAG] to [1]
+
+[2026/03/25 09:53:10]
+ Step 02: set signal [ACYCF_DEVICE_STATUS_FLAG] to [1]
+
+[2026/03/25 09:53:10]
+ If1553Manager_Thread - ACYCLIC FRAME 2 TRANSMITTED
+
+[2026/03/25 09:53:11]
+ Step 03: set signal [DEVICE_STATUS_TRN_FLAG] to [1]
+
+[2026/03/25 09:53:11]
+ Step 04: check signal [READ_FILE_NAME] data
+  Expected: [54 45 53 54 20 20 20 20]
+  Acquired: [00 00 00 00 00 00 00 00]
+  Tolerance [0]
+
+[2026/03/25 09:53:11]
+ Step 04 Result: FAIL
+
+[2026/03/25 09:53:11]
+ Step 05: check signal [READ_FILE_EXTENSION] data
+  Expected: [54 58 54]
+  Acquired: [00 00 00]
+  Tolerance [0]
+
+[2026/03/25 09:53:11]
+ Step 05 Result: FAIL
+
+[2026/03/25 09:53:11]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+[2026/03/25 09:53:11]
+ 
+============================================================
+TEST [T03] Device Status, ITERATION 8
+============================================================
+
+[2026/03/25 09:53:11]
+ Step 01: set signal [DEVICE_STATUS_TRN_FLAG] to [1]
+
+[2026/03/25 09:53:11]
+ Step 02: set signal [ACYCF_DEVICE_STATUS_FLAG] to [1]
+
+[2026/03/25 09:53:12]
+ If1553Manager_Thread - ACYCLIC FRAME 2 TRANSMITTED
+
+[2026/03/25 09:53:12]
+ Step 03: set signal [DEVICE_STATUS_TRN_FLAG] to [1]
+
+[2026/03/25 09:53:13]
+ Step 04: check signal [READ_FILE_NAME] data
+  Expected: [54 45 53 54 20 20 20 20]
+  Acquired: [00 00 00 00 00 00 00 00]
+  Tolerance [0]
+
+[2026/03/25 09:53:13]
+ Step 04 Result: FAIL
+
+[2026/03/25 09:53:13]
+ Step 05: check signal [READ_FILE_EXTENSION] data
+  Expected: [54 58 54]
+  Acquired: [00 00 00]
+  Tolerance [0]
+
+[2026/03/25 09:53:13]
+ Step 05 Result: FAIL
+
+[2026/03/25 09:53:13]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+[2026/03/25 09:53:13]
+ 
+============================================================
+TEST [T03] Device Status, ITERATION 9
+============================================================
+
+[2026/03/25 09:53:13]
+ Step 01: set signal [DEVICE_STATUS_TRN_FLAG] to [1]
+
+[2026/03/25 09:53:13]
+ Step 02: set signal [ACYCF_DEVICE_STATUS_FLAG] to [1]
+
+[2026/03/25 09:53:13]
+ If1553Manager_Thread - ACYCLIC FRAME 2 TRANSMITTED
+
+[2026/03/25 09:53:14]
+ Step 03: set signal [DEVICE_STATUS_TRN_FLAG] to [1]
+
+[2026/03/25 09:53:14]
+ Step 04: check signal [READ_FILE_NAME] data
+  Expected: [54 45 53 54 20 20 20 20]
+  Acquired: [00 00 00 00 00 00 00 00]
+  Tolerance [0]
+
+[2026/03/25 09:53:14]
+ Step 04 Result: FAIL
+
+[2026/03/25 09:53:14]
+ Step 05: check signal [READ_FILE_EXTENSION] data
+  Expected: [54 58 54]
+  Acquired: [00 00 00]
+  Tolerance [0]
+
+[2026/03/25 09:53:14]
+ Step 05 Result: FAIL
+
+[2026/03/25 09:53:14]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+[2026/03/25 09:53:15]
+ 
+============================================================
+TEST [T03] Device Status, ITERATION 10
+============================================================
+
+[2026/03/25 09:53:15]
+ Step 01: set signal [DEVICE_STATUS_TRN_FLAG] to [1]
+
+[2026/03/25 09:53:15]
+ Step 02: set signal [ACYCF_DEVICE_STATUS_FLAG] to [1]
+
+[2026/03/25 09:53:15]
+ If1553Manager_Thread - ACYCLIC FRAME 2 TRANSMITTED
+
+[2026/03/25 09:53:16]
+ Step 03: set signal [DEVICE_STATUS_TRN_FLAG] to [1]
+
+[2026/03/25 09:53:16]
+ Step 04: check signal [READ_FILE_NAME] data
+  Expected: [54 45 53 54 20 20 20 20]
+  Acquired: [00 00 00 00 00 00 00 00]
+  Tolerance [0]
+
+[2026/03/25 09:53:16]
+ Step 04 Result: FAIL
+
+[2026/03/25 09:53:16]
+ Step 05: check signal [READ_FILE_EXTENSION] data
+  Expected: [54 58 54]
+  Acquired: [00 00 00]
+  Tolerance [0]
+
+[2026/03/25 09:53:16]
+ Step 05 Result: FAIL
+
+[2026/03/25 09:53:16]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+[2026/03/25 09:53:46]
+ IF_MIL_STD_1553 BC manager thread terminated

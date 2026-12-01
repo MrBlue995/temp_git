@@ -1,0 +1,14 @@
+[2026/09/11 08:10:57]
+ 
+============================================================
+TEST [T01] Set Propeller Speed = 250 , ITERATION 1
+============================================================
+
+[2026/09/11 08:10:57]
+ Step 01: set signal [PROPELLER_SPEED] to [00 00 00 FA]
+[2026/09/11 08:10:57]
+ Step 02: set signal [SUBADDRESS_18_FLAG] to [1]
+TX [MC-NIU SubAddress 18] : 0FA0 0000 0000 0000 0000 0000 0000 0000 0000 0000
+[2026/09/11 08:11:01]
+ OVERALL TEST ITERATION RESULT: PASS
+

@@ -1,0 +1,147 @@
+[2026/04/13 14:02:50]
+ 
+============================================================
+TEST [T01] Send SA2 5 Words, ITERATION 1
+============================================================
+
+[2026/04/13 14:02:50]
+ ShMem_SignalSet: ATTENTION !!! The name of signal STATUS_SA2_TX_WORD_0 not found
+
+[2026/04/13 14:02:50]
+ Step 01: set signal [STATUS_SA2_TX_WORD_0] to [11 11]
+
+[2026/04/13 14:02:50]
+ Step 01 Result: NOT EXECUTED
+
+[2026/04/13 14:02:50]
+ ShMem_SignalSet: ATTENTION !!! The name of signal STATUS_SA2_TX_WORD_1 not found
+
+[2026/04/13 14:02:50]
+ Step 02: set signal [STATUS_SA2_TX_WORD_1] to [17 17]
+
+[2026/04/13 14:02:50]
+ Step 02 Result: NOT EXECUTED
+
+[2026/04/13 14:02:50]
+ ShMem_SignalSet: ATTENTION !!! The name of signal STATUS_SA2_TX_WORD_2 not found
+
+[2026/04/13 14:02:50]
+ Step 03: set signal [STATUS_SA2_TX_WORD_2] to [33 33]
+
+[2026/04/13 14:02:51]
+ Step 03 Result: NOT EXECUTED
+
+[2026/04/13 14:02:51]
+ ShMem_SignalSet: ATTENTION !!! The name of signal STATUS_SA2_TX_WORD_3 not found
+
+[2026/04/13 14:02:51]
+ Step 04: set signal [STATUS_SA2_TX_WORD_3] to [00 00]
+
+RX [Status_VSM] : 00FF 4848 0012 01EF 0000
+[2026/04/13 14:02:51]
+ Step 04 Result: NOT EXECUTED
+
+[2026/04/13 14:02:51]
+ ShMem_SignalSet: ATTENTION !!! The name of signal STATUS_SA2_TX_WORD_4 not found
+
+[2026/04/13 14:02:51]
+ Step 05: set signal [STATUS_SA2_TX_WORD_4] to [22 22]
+
+[2026/04/13 14:02:51]
+ Step 05 Result: NOT EXECUTED
+
+[2026/04/13 14:02:51]
+ ShMem_SignalSet: ATTENTION !!! The name of signal STATUS_SA2_TX_TRN_FLAG not found
+
+[2026/04/13 14:02:51]
+ Step 06: set signal [STATUS_SA2_TX_TRN_FLAG] to [1]
+
+[2026/04/13 14:02:51]
+ Step 06 Result: NOT EXECUTED
+
+[2026/04/13 14:02:51]
+ ShMem_SignalSet: ATTENTION !!! The name of signal ACYCF_STATUS_SA2_TX_FLAG not found
+
+[2026/04/13 14:02:51]
+ Step 07: set signal [ACYCF_STATUS_SA2_TX_FLAG] to [1]
+
+[2026/04/13 14:02:52]
+ Step 07 Result: NOT EXECUTED
+
+[2026/04/13 14:02:52]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+[2026/04/13 14:02:52]
+ 
+============================================================
+TEST [T02] Send Wrap 1234, ITERATION 1
+============================================================
+
+[2026/04/13 14:02:52]
+ Step 01: set signal [WRAP_BUF] to [12 34]
+
+[2026/04/13 14:02:52]
+ Step 02: set signal [WRAP_TRN_FLAG] to [1]
+
+TX [Wrap] : 1234 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000
+[2026/04/13 14:02:52]
+ Step 03: set signal [ACYCF_WRAP_FLAG] to [1]
+
+[2026/04/13 14:02:53]
+ If1553Manager_Thread - ACYCLIC FRAME 3 TRANSMITTED
+
+RX [Status_VSM] : 00FF 484D 0012 01F4 0000
+[2026/04/13 14:02:53]
+ Step 04: set signal [ACYCF_WRAP_DATA_FLAG] to [1]
+
+[2026/04/13 14:02:53]
+ If1553Manager_Thread - ACYCLIC FRAME 4 TRANSMITTED
+
+RX [Status_VSM] : 00FF 4851 0012 01F8 0000
+[2026/04/13 14:02:54]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+RX [Status_VSM] : 00FF 4855 0012 01FC 0000
+[2026/04/13 14:02:54]
+ 
+============================================================
+TEST [T03] Test Status, ITERATION 1
+============================================================
+
+[2026/04/13 14:02:54]
+ Step 01: set signal [TEST_STATUS_TRN_FLAG] to [1]
+
+[2026/04/13 14:02:55]
+ Step 02: set signal [ACYCF_TEST_STATUS_FLAG] to [1]
+
+[2026/04/13 14:02:55]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+[2026/04/13 14:02:55]
+ If1553Manager_Thread - ACYCLIC FRAME 0 TRANSMITTED
+
+RX [Test Status] : 0000 0000 8040 0059 0000 0000 8240 0058 0000 251E 2400 0000 0000
+RX [Status_VSM] : 00FF 485A 0012 0201 0000
+RX [Status_VSM] : 00FF 485F 0012 0206 0000
+RX [Status_VSM] : 00FF 4863 0012 020A 0000
+RX [Status_VSM] : 00FF 4868 0012 020F 0000
+RX [Status_VSM] : 00FF 486D 0012 0214 0000
+RX [Status_VSM] : 00FF 4871 0012 0218 0000

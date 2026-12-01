@@ -1,0 +1,139 @@
+[2026/03/23 14:05:00]
+ 
+============================================================
+TEST [T11] Device Format, ITERATION 1
+============================================================
+
+[2026/03/23 14:05:00]
+ Step 01: set signal [DEVICE_FORMAT_5_DEVICE] to [00]
+
+[2026/03/23 14:05:01]
+ Step 02: set signal [DEVICE_FORMAT_5_LV] to [00]
+
+[2026/03/23 14:05:01]
+ Step 03: set signal [DEVICE_FORMAT_5_KEY_0] to [01 23]
+
+[2026/03/23 14:05:01]
+ Step 04: set signal [DEVICE_FORMAT_5_KEY_1] to [45 67]
+
+[2026/03/23 14:05:01]
+ Step 05: set signal [DEVICE_FORMAT_5_KEY_2] to [89 01]
+
+[2026/03/23 14:05:01]
+ Step 06: set signal [DEVICE_FORMAT_5_KEY_3] to [23 45]
+
+[2026/03/23 14:05:01]
+ Step 07: set signal [DEVICE_FORMAT_5_TRN_FLAG] to [1]
+
+[2026/03/23 14:05:01]
+ Step 08: set signal [ACYCF_FORMAT_5_WORDS_FLAG] to [1]
+
+TX [Device Format (5 Words)] : 0000 0123 4567 8901 2345
+[2026/03/23 14:05:01]
+ Send_Async_Frame_Px failed (id=4, rc=-20)
+[2026/03/23 14:05:01]
+ If1553Manager_Thread - ACYCLIC FRAME 3 TRANSMITTED
+
+[2026/03/23 14:05:02]
+ Step 09: check signal [OPERATION_SUCCESS] data
+  Expected: [0]
+  Acquired: [0]
+  Tolerance [0]
+
+[2026/03/23 14:05:03]
+ Step 10: check signal [OPERATION_FAILURE] data
+  Expected: [1]
+  Acquired: [0]
+  Tolerance [0]
+
+[2026/03/23 14:05:04]
+ Step 10 Result: FAIL
+
+[2026/03/23 14:05:04]
+ Step 11: check signal [DEVICE_KEY_INVALID] data
+  Expected: [1]
+  Acquired: [1]
+  Tolerance [0]
+
+[2026/03/23 14:05:05]
+ Step 12: set signal [DEVICE_FORMAT_5_DEVICE] to [00]
+
+[2026/03/23 14:05:05]
+ Step 13: set signal [DEVICE_FORMAT_5_LV] to [00]
+
+[2026/03/23 14:05:05]
+ Step 14: set signal [DEVICE_FORMAT_5_KEY_0] to [01 23]
+
+[2026/03/23 14:05:06]
+ Step 15: set signal [DEVICE_FORMAT_5_KEY_1] to [45 67]
+
+[2026/03/23 14:05:06]
+ Step 16: set signal [DEVICE_FORMAT_5_KEY_2] to [89 01]
+
+[2026/03/23 14:05:06]
+ Step 17: set signal [DEVICE_FORMAT_5_KEY_3] to [23 45]
+
+[2026/03/23 14:05:06]
+ Step 18: set signal [DEVICE_FORMAT_5_TRN_FLAG] to [1]
+
+[2026/03/23 14:05:06]
+ Step 19: set signal [ACYCF_FORMAT_5_WORDS_FLAG] to [1]
+
+TX [Device Format (5 Words)] : 0000 0123 4567 8901 2345
+[2026/03/23 14:05:06]
+ Send_Async_Frame_Px failed (id=4, rc=-20)
+[2026/03/23 14:05:06]
+ If1553Manager_Thread - ACYCLIC FRAME 3 TRANSMITTED
+
+[2026/03/23 14:05:07]
+ Step 20: check signal [OPERATION_SUCCESS] data
+  Expected: [1]
+  Acquired: [0]
+  Tolerance [0]
+
+[2026/03/23 14:05:08]
+ Step 20 Result: FAIL
+
+[2026/03/23 14:05:08]
+ Step 21: check signal [OPERATION_FAILURE] data
+  Expected: [0]
+  Acquired: [0]
+  Tolerance [0]
+
+[2026/03/23 14:05:09]
+ Step 22: check signal [DEVICE_KEY_INVALID] data
+  Expected: [0]
+  Acquired: [1]
+  Tolerance [0]
+
+[2026/03/23 14:05:10]
+ Step 22 Result: FAIL
+
+[2026/03/23 14:05:10]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+[2026/03/23 14:05:11]
+ IF_MIL_STD_1553 BC manager thread terminated
+[2026/03/23 14:05:11]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/03/23 14:05:12]
+ Board status is:
+- Self Test Ok
+- Ram Ok
+- Timers Ok
+- Board READY
+[2026/03/23 14:05:12]
+ Board Id = E
+[2026/03/23 14:05:12]
+ Board correctly configured as Bus Controller concurrent RT(s)
+[2026/03/23 14:05:12]
+ Board revision level: 9.5
+[2026/03/23 14:05:12]
+ 1553 card started

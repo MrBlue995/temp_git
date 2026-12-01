@@ -1,0 +1,89 @@
+[2026/11/06 10:05:26]
+ 
+****************************************************************
+[2026/11/06 10:05:26]
+ LoadTestScript: ..\ESEMPI_XML - NIU\Test_Sequence.xml 
+[2026/11/06 10:05:26]
+ ****************************************************************
+
+[2026/11/06 10:05:26]
+    ATP TESTS     P/N [1234]     S/N [5678]     Operator [GC]
+
+[2026/11/06 10:05:26]
+ 
+Loading XML file [..\ESEMPI_XML - NIU\IF_1553.xml]...
+
+[2026/11/06 10:05:26]
+ 
+------------------------------------
+[2026/11/06 10:05:26]
+ Reading IF_RSCOM configuration...
+[2026/11/06 10:05:26]
+ - Number of COM ports: 0
+[2026/11/06 10:05:26]
+ Done!
+[2026/11/06 10:05:27]
+ 
+------------------------------------
+[2026/11/06 10:05:27]
+ Reading IF_ETHERNET configuration...
+[2026/11/06 10:05:27]
+ - Number of sockets: 0
+[2026/11/06 10:05:27]
+ Done!
+[2026/11/06 10:05:27]
+ 
+------------------------------------
+[2026/11/06 10:05:27]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/11/06 10:05:27]
+ - Number of 1553 channels: 1
+[2026/11/06 10:05:28]
+ Done!/n
+[2026/11/06 10:05:36]
+ 
+Loading XML file [c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML - VSM\AIM_1553\IF_1553.xml]...
+
+[2026/11/06 10:05:36]
+ 
+------------------------------------
+[2026/11/06 10:05:36]
+ Reading IF_RSCOM configuration...
+[2026/11/06 10:05:36]
+ - Number of COM ports: 0
+[2026/11/06 10:05:36]
+ Done!
+[2026/11/06 10:05:36]
+ 
+------------------------------------
+[2026/11/06 10:05:36]
+ Reading IF_ETHERNET configuration...
+[2026/11/06 10:05:36]
+ - Number of sockets: 0
+[2026/11/06 10:05:36]
+ Done!
+[2026/11/06 10:05:36]
+ 
+------------------------------------
+[2026/11/06 10:05:36]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/11/06 10:05:36]
+ - Number of 1553 channels: 1
+[2026/11/06 10:05:37]
+ Done!/n
+[2026/11/06 10:05:42]
+ 
+****************************************************************
+[2026/11/06 10:05:42]
+ LoadTestScript: c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML - VSM\AIM_1553\Test_Sequence_DVI_Crosspoint.xml 
+[2026/11/06 10:05:42]
+ ****************************************************************
+
+[2026/11/06 10:05:42]
+    DVI CROSSPOINT COMMAND     P/N [1234]     S/N [5678]     Operator [LP]
+
+[2026/11/06 10:05:43]
+ 
+IF_MIL_STD_1553 BC manager thread started
+RX [Status_VSM] : 00CF 0000 613A 0094 0145 0000
+RX [Test Status] : 7EC4 003F 0012 00C2 7E38 003F 0012 00C0 0000 1715 1700 0000 0080

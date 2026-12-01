@@ -1,0 +1,26 @@
+[2026/09/10 14:34:54]
+ 
+============================================================
+TEST [T01] Delete All EMS DATA, ITERATION 1
+============================================================
+
+[2026/09/10 14:34:54]
+ Step 01: set signal [EMS_STORAGE_ERASE] to [1]
+[2026/09/10 14:34:54]
+ Step 02: set signal [SUBADDRESS_17_FLAG] to [1]
+[2026/09/10 14:34:55]
+ OVERALL TEST ITERATION RESULT: PASS
+
+[2026/09/10 14:34:55]
+ 
+============================================================
+TEST [T01] NIU Fault Reset, ITERATION 1
+============================================================
+
+[2026/09/10 14:34:55]
+ Step 01: set signal [NIU_FAULT_RESET] to [1]
+[2026/09/10 14:34:55]
+ Step 02: set signal [SUBADDRESS_17_FLAG] to [1]
+[2026/09/10 14:34:56]
+ OVERALL TEST ITERATION RESULT: PASS
+

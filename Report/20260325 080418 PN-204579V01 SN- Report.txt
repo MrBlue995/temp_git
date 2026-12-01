@@ -1,0 +1,30 @@
+(Date Time: 03-25-2026 08:04:18) 
+****************************************************************
+LoadTestScript: ..\ESEMPI_XML\1553\AIM_Driver_Testing\Test_Sequence.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 03-25-2026 08:04:24) 
+============================================================
+TEST [T10] System Reset - Step 2, ITERATION 1
+============================================================
+
+(Date Time: 03-25-2026 08:05:39) CHECK - SignalName OPERATION_SUCCESS  Expected: [1]  Acquired: [1] Result:  PASS
+(Date Time: 03-25-2026 08:05:39) CHECK - SignalName OPERATION_FAILURE  Expected: [0]  Acquired: [0] Result:  PASS
+(Date Time: 03-25-2026 08:05:39) CHECK - SignalName OPERATION_EXECUTE  Expected: [1]  Acquired: [1] Result:  PASS
+(Date Time: 03-25-2026 08:05:41) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+(Date Time: 03-25-2026 08:05:41) 
+============================================================
+TEST [T10] System Reset - Step 2, ITERATION 2
+============================================================
+
+(Date Time: 03-25-2026 08:06:06) CHECK - SignalName OPERATION_SUCCESS  Expected: [1]  Acquired: [1] Result:  PASS
+(Date Time: 03-25-2026 08:06:06) CHECK - SignalName OPERATION_FAILURE  Expected: [0]  Acquired: [0] Result:  PASS
+(Date Time: 03-25-2026 08:06:06) CHECK - SignalName OPERATION_EXECUTE  Expected: 

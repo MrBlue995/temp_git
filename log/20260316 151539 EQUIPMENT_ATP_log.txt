@@ -1,0 +1,38 @@
+[2026/03/16 15:15:39]
+ 
+============================================================
+TEST [T10] Read Open (8 Words) - Step 1, ITERATION 1
+============================================================
+
+[2026/03/16 15:15:39]
+ Step 01: set signal [READ_OPEN_8_FILE_NAME] to [54 45 53 54]
+
+[2026/03/16 15:15:39]
+ Step 02: set signal [READ_OPEN_8_FILE_EXT] to [54 58 54]
+
+[2026/03/16 15:15:40]
+ Step 03: set signal [READ_OPEN_8_DE] to [00]
+
+[2026/03/16 15:15:40]
+ Step 04: set signal [READ_OPEN_8_RO] to [00]
+
+[2026/03/16 15:15:40]
+ Step 05: set signal [READ_OPEN_8_FILE_POINTER] to [00 00 00 00]
+
+[2026/03/16 15:15:40]
+ Step 06: set signal [FILE_READ_OPEN_8_TRN_FLAG] to [1]
+
+[2026/03/16 15:15:40]
+ Step 07: set signal [ACYCF_FILE_READ_OPEN_8_WORDS_FLAG] to [1]
+
+[2026/03/16 15:15:41]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+[2026/03/16 15:16:40]
+ IF_MIL_STD_1553 BC manager thread terminated

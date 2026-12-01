@@ -1,0 +1,501 @@
+[2026/03/06 13:13:56]
+ 
+============================================================
+TEST [T01] Create a New File and Write Data, ITERATION 1
+============================================================
+
+[2026/03/06 13:13:56]
+ Step 01: set signal [WRITE_OPEN_10_FILE_NAME] to [50 52 4F 56 41]
+
+[2026/03/06 13:13:56]
+ Step 02: set signal [WRITE_OPEN_10_FILE_EXT] to [44 41 54]
+
+[2026/03/06 13:13:56]
+ Step 03: set signal [WRITE_OPEN_10_DE] to [00]
+
+[2026/03/06 13:13:57]
+ Step 04: set signal [WRITE_OPEN_10_RO] to [00]
+
+[2026/03/06 13:13:57]
+ Step 05: set signal [WRITE_OPEN_10_AP] to [00]
+
+[2026/03/06 13:13:57]
+ Step 06: set signal [WRITE_OPEN_10_FILE_SIZE] to [FF FF]
+
+[2026/03/06 13:13:57]
+ Step 07: set signal [WRITE_OPEN_10_TIME] to [62 6A 5C 44]
+
+[2026/03/06 13:13:57]
+ Step 08: set signal [FILE_WRITE_OPEN_10_TRN_FLAG] to [1]
+
+TX [File Write Open (10 Words)] : 5052 4F56 4100 0000 4441 5400 FFFF 0000 626A 5C44
+[2026/03/06 13:13:57]
+ Step 09: set signal [ACYCF_FILE_WRITE_OPEN_10_WORDS_FLAG] to [1]
+
+[2026/03/06 13:13:57]
+ If1553Manager_Thread - ACYCLIC FRAME 11 TRANSMITTED
+
+[2026/03/06 13:13:58]
+ Step 10: set signal [WRITE_DATA_BUF] to [AA BB CC DD]
+
+[2026/03/06 13:13:58]
+ Step 11: set signal [FILE_WRITE_DATA_TRN_FLAG] to [1]
+
+[2026/03/06 13:13:58]
+ Step 12: set signal [ACYCF_FILE_WRITE_DATA_FLAG] to [1]
+
+TX [File Write Data] : AABB CCDD 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000
+[2026/03/06 13:13:59]
+ If1553Manager_Thread - ACYCLIC FRAME 12 TRANSMITTED
+
+[2026/03/06 13:13:59]
+ Step 13: set signal [WRITE_CLOSE_10_FILE_NAME] to [50 52 4F 56 41]
+
+[2026/03/06 13:13:59]
+ Step 14: set signal [WRITE_CLOSE_10_FILE_EXT] to [44 41 54]
+
+[2026/03/06 13:13:59]
+ Step 15: set signal [WRITE_CLOSE_10_DE] to [00]
+
+[2026/03/06 13:14:00]
+ Step 16: set signal [WRITE_CLOSE_10_RO] to [00]
+
+[2026/03/06 13:14:00]
+ Step 17: set signal [WRITE_CLOSE_10_FILE_SIZE] to [FF FF]
+
+[2026/03/06 13:14:00]
+ Step 18: set signal [WRITE_CLOSE_10_TIME] to [62 6A 5C 44]
+
+[2026/03/06 13:14:00]
+ Step 19: set signal [FILE_WRITE_CLOSE_10_TRN_FLAG] to [1]
+
+[2026/03/06 13:14:00]
+ Step 20: set signal [ACYCF_FILE_WRITE_CLOSE_10_WORDS_FLAG] to [1]
+
+TX [File Write Close (10 Words)] : 5052 4F56 4100 0000 4441 5400 FFFF 0000 626A 5C44
+[2026/03/06 13:14:00]
+ If1553Manager_Thread - ACYCLIC FRAME 14 TRANSMITTED
+
+[2026/03/06 13:14:01]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+[2026/03/06 13:14:01]
+ 
+============================================================
+TEST [T02] Append data to a file, ITERATION 1
+============================================================
+
+[2026/03/06 13:14:01]
+ Step 01: set signal [WRITE_OPEN_10_FILE_NAME] to [50 52 4F 56 41]
+
+[2026/03/06 13:14:01]
+ Step 02: set signal [WRITE_OPEN_10_FILE_EXT] to [44 41 54]
+
+[2026/03/06 13:14:01]
+ Step 03: set signal [WRITE_OPEN_10_DE] to [00]
+
+[2026/03/06 13:14:01]
+ Step 04: set signal [WRITE_OPEN_10_RO] to [00]
+
+[2026/03/06 13:14:02]
+ Step 05: set signal [WRITE_OPEN_10_AP] to [01]
+
+[2026/03/06 13:14:02]
+ Step 06: set signal [WRITE_OPEN_10_FILE_SIZE] to [FF FF]
+
+[2026/03/06 13:14:02]
+ Step 07: set signal [WRITE_OPEN_10_TIME] to [62 6A 5C 44]
+
+[2026/03/06 13:14:02]
+ Step 08: set signal [FILE_WRITE_OPEN_10_TRN_FLAG] to [1]
+
+[2026/03/06 13:14:02]
+ Step 09: set signal [ACYCF_FILE_WRITE_OPEN_10_WORDS_FLAG] to [1]
+
+TX [File Write Open (10 Words)] : 5052 4F56 4100 0000 4441 5440 FFFF 0000 626A 5C44
+[2026/03/06 13:14:02]
+ If1553Manager_Thread - ACYCLIC FRAME 11 TRANSMITTED
+
+[2026/03/06 13:14:03]
+ Step 10: set signal [WRITE_DATA_BUF] to [EE FF 00 11]
+
+[2026/03/06 13:14:03]
+ Step 11: set signal [FILE_WRITE_DATA_TRN_FLAG] to [1]
+
+[2026/03/06 13:14:03]
+ Step 12: set signal [ACYCF_FILE_WRITE_DATA_FLAG] to [1]
+
+TX [File Write Data] : EEFF 0011 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000
+[2026/03/06 13:14:03]
+ If1553Manager_Thread - ACYCLIC FRAME 12 TRANSMITTED
+
+[2026/03/06 13:14:04]
+ Step 13: set signal [WRITE_CLOSE_10_FILE_NAME] to [50 52 4F 56 41]
+
+[2026/03/06 13:14:04]
+ Step 14: set signal [WRITE_CLOSE_10_FILE_EXT] to [44 41 54]
+
+[2026/03/06 13:14:04]
+ Step 15: set signal [WRITE_CLOSE_10_DE] to [00]
+
+[2026/03/06 13:14:05]
+ Step 16: set signal [WRITE_CLOSE_10_RO] to [00]
+
+[2026/03/06 13:14:05]
+ Step 17: set signal [WRITE_CLOSE_10_FILE_SIZE] to [FF FF]
+
+[2026/03/06 13:14:05]
+ Step 18: set signal [WRITE_CLOSE_10_TIME] to [62 6A 5C 44]
+
+[2026/03/06 13:14:05]
+ Step 19: set signal [FILE_WRITE_CLOSE_10_TRN_FLAG] to [1]
+
+[2026/03/06 13:14:05]
+ Step 20: set signal [ACYCF_FILE_WRITE_CLOSE_10_WORDS_FLAG] to [1]
+
+TX [File Write Close (10 Words)] : 5052 4F56 4100 0000 4441 5400 FFFF 0000 626A 5C44
+[2026/03/06 13:14:05]
+ If1553Manager_Thread - ACYCLIC FRAME 14 TRANSMITTED
+
+[2026/03/06 13:14:06]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+[2026/03/06 13:14:06]
+ 
+============================================================
+TEST [T03] Open a file for reading, ITERATION 1
+============================================================
+
+[2026/03/06 13:14:06]
+ Step 01: set signal [READ_OPEN_8_FILE_NAME] to [50 52 4F 56 41]
+
+[2026/03/06 13:14:06]
+ Step 02: set signal [READ_OPEN_8_FILE_EXT] to [44 41 54]
+
+[2026/03/06 13:14:06]
+ Step 03: set signal [READ_OPEN_8_DE] to [00]
+
+[2026/03/06 13:14:06]
+ Step 04: set signal [READ_OPEN_8_RO] to [00]
+
+[2026/03/06 13:14:07]
+ Step 05: set signal [READ_OPEN_8_FILE_POINTER] to [00]
+
+[2026/03/06 13:14:07]
+ Step 06: set signal [FILE_READ_OPEN_8_TRN_FLAG] to [1]
+
+[2026/03/06 13:14:07]
+ Step 07: set signal [ACYCF_FILE_READ_OPEN_8_WORDS_FLAG] to [1]
+
+TX [File Read Open (8 Words)] : 5052 4F56 4100 0000 4441 5400 0000 0000
+[2026/03/06 13:14:07]
+ If1553Manager_Thread - ACYCLIC FRAME 1 TRANSMITTED
+
+[2026/03/06 13:14:08]
+ Step 08: set signal [ACYCF_FILE_READ_DATA_FLAG] to [1]
+
+[2026/03/06 13:14:08]
+ If1553Manager_Thread - ACYCLIC FRAME 2 TRANSMITTED
+
+RX [File Read Data] : AABB CCDD 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000
+[2026/03/06 13:14:09]
+ Step 09: check signal [READ_DATA_BUF] data
+  Expected: [AA BB CC DD 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00]
+  Acquired: [AA BB CC DD 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00]
+  Tolerance [0]
+
+[2026/03/06 13:14:09]
+ Step 10: set signal [ACYCF_FILE_READ_DATA_FLAG] to [1]
+
+[2026/03/06 13:14:09]
+ If1553Manager_Thread - ACYCLIC FRAME 2 TRANSMITTED
+
+RX [File Read Data] : EEFF 0011 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000
+[2026/03/06 13:14:10]
+ Step 11: check signal [READ_DATA_BUF] data
+  Expected: [EE FF 00 11 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00]
+  Acquired: [EE FF 00 11 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00]
+  Tolerance [0]
+
+[2026/03/06 13:14:10]
+ Step 12: set signal [DEVICE_STATUS_TRN_FLAG] to [1]
+
+[2026/03/06 13:14:10]
+ Step 13: set signal [ACYCF_DEVICE_STATUS_FLAG] to [1]
+
+[2026/03/06 13:14:10]
+ If1553Manager_Thread - ACYCLIC FRAME 8 TRANSMITTED
+
+RX [Device Status] : 5052 4F56 4120 2020 4441 5420 4000 0000 4000 0000 0000 2120 0000 0000 0000 0000 5052 4F56 4120 2020 4441 5420 4000 0000 4000 0000 0000 0000 0000 0000 0000 0000
+[2026/03/06 13:14:11]
+ Step 14: set signal [DEVICE_STATUS_TRN_FLAG] to [1]
+
+[2026/03/06 13:14:11]
+ Step 15: check signal [READ_FILE_NAME] data
+  Expected: [50 52 4F 56 41 20 20 20]
+  Acquired: [50 52 4F 56 41 20 20 20]
+  Tolerance [0]
+
+[2026/03/06 13:14:11]
+ Step 16: check signal [READ_FILE_EXTENSION] data
+  Expected: [44 41 54]
+  Acquired: [44 41 54]
+  Tolerance [0]
+
+[2026/03/06 13:14:12]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+[2026/03/06 13:14:12]
+ 
+============================================================
+TEST [T04] Read File Directory, ITERATION 1
+============================================================
+
+[2026/03/06 13:14:12]
+ Step 01: set signal [READ_FILE_DIRECTORY_FILE_NAME] to [2A 2A 2A 2A 2A 2A 2A 2A]
+
+[2026/03/06 13:14:12]
+ Step 02: set signal [READ_FILE_DIRECTORY_FILE_EXTENSION] to [2A 2A 2A]
+
+[2026/03/06 13:14:12]
+ Step 03: set signal [READ_FILE_DIRECTORY_RO] to [00]
+
+[2026/03/06 13:14:12]
+ Step 04: set signal [READ_FILE_DIRECTORY_DEVICE] to [00]
+
+[2026/03/06 13:14:12]
+ Step 05: set signal [READ_FILE_DIRECTORY_TRN_FLAG] to [1]
+
+[2026/03/06 13:14:12]
+ Step 06: set signal [ACYCF_READ_FILE_DIR_FLAG] to [1]
+
+TX [Read File Directory] : 2A2A 2A2A 2A2A 2A2A 2A2A 2A00
+[2026/03/06 13:14:12]
+ If1553Manager_Thread - ACYCLIC FRAME 5 TRANSMITTED
+
+[2026/03/06 13:14:13]
+ Step 07: set signal [ACYCF_READ_FILE_DIR_DATA_16_WORDS_FLAG] to [1]
+
+[2026/03/06 13:14:14]
+ If1553Manager_Thread - ACYCLIC FRAME 7 TRANSMITTED
+
+RX [Read File Directory Data (16 Words)] : 2000 0A00 00DF E701 0050 E701 AD80 3200 0500 0000 2A2A 2A2A 2A2A 2A2A 2A2A 2A00
+[2026/03/06 13:14:14]
+ Step 08: set signal [ACYCF_READ_FILE_DIR_DATA_16_WORDS_FLAG] to [1]
+
+[2026/03/06 13:14:15]
+ If1553Manager_Thread - ACYCLIC FRAME 7 TRANSMITTED
+
+RX [Read File Directory Data (16 Words)] : 5445 5354 2020 2020 5458 5420 626A 5C44 0000 0000 2A2A 2A2A 2A2A 2A2A 2A2A 2A00
+[2026/03/06 13:14:15]
+ Step 09: set signal [ACYCF_READ_FILE_DIR_DATA_16_WORDS_FLAG] to [1]
+
+[2026/03/06 13:14:16]
+ If1553Manager_Thread - ACYCLIC FRAME 7 TRANSMITTED
+
+RX [Read File Directory Data (16 Words)] : 5052 4F56 4120 2020 4441 5420 626A 5C44 4000 0000 2A2A 2A2A 2A2A 2A2A 2A2A 2A00
+[2026/03/06 13:14:16]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+[2026/03/06 13:14:16]
+ 
+============================================================
+TEST [T05] Rename an existent file, ITERATION 1
+============================================================
+
+[2026/03/06 13:14:16]
+ Step 01: set signal [RENAME_FILE_NAME] to [50 52 4F 56 41]
+
+[2026/03/06 13:14:16]
+ Step 02: set signal [RENAME_FILE_EXT] to [44 41 54]
+
+[2026/03/06 13:14:17]
+ Step 03: set signal [RENAME_RO] to [00]
+
+[2026/03/06 13:14:17]
+ Step 04: set signal [RENAME_DE] to [00]
+
+[2026/03/06 13:14:17]
+ Step 05: set signal [RENAME_FILE_NAME_NEW] to [54 45 53 54]
+
+[2026/03/06 13:14:17]
+ Step 06: set signal [RENAME_FILE_EXT_NEW] to [54 58 54]
+
+[2026/03/06 13:14:17]
+ Step 07: set signal [FILE_RENAME_TRN_FLAG] to [1]
+
+TX [File Rename] : 5052 4F56 4100 0000 4441 5400 5445 5354 0000 0000 5458 5400
+[2026/03/06 13:14:17]
+ Step 08: set signal [ACYCF_FILE_RENAME_FLAG] to [1]
+
+[2026/03/06 13:14:17]
+ If1553Manager_Thread - ACYCLIC FRAME 17 TRANSMITTED
+
+[2026/03/06 13:14:18]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+[2026/03/06 13:14:18]
+ 
+============================================================
+TEST [T10] System Reset, ITERATION 1
+============================================================
+
+[2026/03/06 13:14:18]
+ Step 01: set signal [READ_OPEN_8_FILE_NAME] to [54 45 53 54]
+
+[2026/03/06 13:14:18]
+ Step 02: set signal [READ_OPEN_8_FILE_EXT] to [54 58 54]
+
+[2026/03/06 13:14:18]
+ Step 03: set signal [READ_OPEN_8_DE] to [00]
+
+[2026/03/06 13:14:19]
+ Step 04: set signal [READ_OPEN_8_RO] to [00]
+
+[2026/03/06 13:14:19]
+ Step 05: set signal [READ_OPEN_8_FILE_POINTER] to [00]
+
+[2026/03/06 13:14:19]
+ Step 06: set signal [FILE_READ_OPEN_8_TRN_FLAG] to [1]
+
+[2026/03/06 13:14:19]
+ Step 07: set signal [ACYCF_FILE_READ_OPEN_8_WORDS_FLAG] to [1]
+
+TX [File Read Open (8 Words)] : 5445 5354 0000 0000 5458 5400 0000 0000
+[2026/03/06 13:14:19]
+ If1553Manager_Thread - ACYCLIC FRAME 1 TRANSMITTED
+
+[2026/03/06 13:14:20]
+ Step 08: set signal [ACYCF_DEVICE_STATUS_FLAG] to [1]
+
+[2026/03/06 13:14:20]
+ If1553Manager_Thread - ACYCLIC FRAME 8 TRANSMITTED
+
+RX [Device Status] : 5052 4F56 4120 2020 4441 5420 4000 0000 4000 0000 0000 2120 0000 0000 0000 0000 5445 5354 2020 2020 5458 5460 4000 0000 0000 0000 0000 0000 0000 0000 0000 0000
+[2026/03/06 13:14:21]
+ Step 09: check signal [READ_FILE_NAME] data
+  Expected: [54 45 53 54 20 20 20 20]
+  Acquired: [54 45 53 54 20 20 20 20]
+  Tolerance [0]
+
+[2026/03/06 13:14:21]
+ Step 10: check signal [READ_FILE_EXTENSION] data
+  Expected: [54 58 54]
+  Acquired: [54 58 54]
+  Tolerance [0]
+
+[2026/03/06 13:14:21]
+ Step 11: check signal [READ_FILE_AC] data
+  Expected: [01]
+  Acquired: [01]
+  Tolerance [0]
+
+[2026/03/06 13:14:21]
+ Step 12: set signal [RESET_WORD_BUF] to [01]
+
+[2026/03/06 13:14:21]
+ Step 13: set signal [RESET_TRN_FLAG] to [1]
+
+[2026/03/06 13:14:21]
+ Step 14: set signal [ACYCF_RESET_FLAG] to [1]
+
+TX [Reset] : 0100
+[2026/03/06 13:14:21]
+ If1553Manager_Thread - ACYCLIC FRAME 0 TRANSMITTED
+
+[2026/03/06 13:14:22]
+ Step 15: check signal [OPERATION_SUCCESS] data
+  Expected: [1]
+  Acquired: [1]
+  Tolerance [0]
+
+[2026/03/06 13:14:22]
+ Step 16: check signal [OPERATION_FAILURE] data
+  Expected: [0]
+  Acquired: [0]
+  Tolerance [0]
+
+[2026/03/06 13:14:23]
+ Step 17: check signal [OPERATION_EXECUTE] data
+  Expected: [1]
+  Acquired: [1]
+  Tolerance [0]
+
+[2026/03/06 13:14:25]
+ Step 18: set signal [ACYCF_DEVICE_STATUS_FLAG] to [1]
+
+[2026/03/06 13:14:25]
+ If1553Manager_Thread - ACYCLIC FRAME 8 TRANSMITTED
+
+RX [Device Status] : 5052 4F56 4120 2020 4441 5420 4000 0000 4000 0000 0000 2120 0000 0000 0000 0000 5445 5354 2020 2020 5458 5460 4000 0000 0000 0000 0000 0000 0000 0000 0000 0000
+[2026/03/06 13:14:27]
+ Step 19: check signal [READ_FILE_NAME] data
+  Expected: [54 45 53 54 20 20 20 20]
+  Acquired: [54 45 53 54 20 20 20 20]
+  Tolerance [0]
+
+[2026/03/06 13:14:27]
+ Step 20: check signal [READ_FILE_EXTENSION] data
+  Expected: [54 58 54]
+  Acquired: [54 58 54]
+  Tolerance [0]
+
+[2026/03/06 13:14:27]
+ Step 21: check signal [READ_FILE_AC] data
+  Expected: [00]
+  Acquired: [01]
+  Tolerance [0]
+
+[2026/03/06 13:14:27]
+ Step 21 Result: FAIL
+
+[2026/03/06 13:14:27]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+[2026/03/06 13:15:35]
+ 
+****************************************************************
+[2026/03/06 13:15:35]
+ LoadTestScript: c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML\1553\Test\Test_Sequence_RESET_FILE_AC.xml 
+[2026/03/06 13:15:35]
+ ****************************************************************
+
+[2026/03/06 13:15:35]
+    ATP TESTS     P/N [1234]     S/N [5678]     Operator [LP]
+

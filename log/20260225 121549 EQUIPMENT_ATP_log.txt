@@ -1,0 +1,31 @@
+[2026/02/25 12:15:49]
+ WARNING: no outOfRangeAddress found, out of range values check will be disabled for this execution
+
+[2026/02/25 12:15:49]
+ 
+============================================================
+TEST [ACYCF.02] Reset SD 0 - Acyclic Frame, ITERATION 1
+============================================================
+
+[2026/02/25 12:15:49]
+ Step 01: set signal [RESET_WORD_BUF] to [00 01]
+
+[2026/02/25 12:15:49]
+ Step 02: set signal [RESET_TRN_FLAG] to [1]
+
+TX [Reset] out_wa: 0100
+[2026/02/25 12:15:49]
+ Step 03: set signal [ACYCF_RESET_FLAG] to [1]
+
+[2026/02/25 12:15:50]
+ If1553Manager_Thread - ACYCLIC FRAME 0 TRANSMITTED
+
+[2026/02/25 12:15:50]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+

@@ -1,0 +1,666 @@
+[2026/03/12 11:10:34]
+ 
+****************************************************************
+[2026/03/12 11:10:34]
+ LoadTestScript: ..\ESEMPI_XML\1553\Test\Test_Sequence.xml 
+[2026/03/12 11:10:34]
+ ****************************************************************
+
+[2026/03/12 11:10:35]
+    ATP TESTS     P/N [1234]     S/N [5678]     Operator [LP]
+
+[2026/03/12 11:10:35]
+ 
+Loading XML file [..\ESEMPI_XML\1553\Test\IF_1553.xml]...
+
+[2026/03/12 11:10:35]
+ 
+------------------------------------
+[2026/03/12 11:10:35]
+ Reading IF_ETHERNET configuration...
+[2026/03/12 11:10:35]
+ - Number of sockets: 0
+[2026/03/12 11:10:35]
+ Done!
+[2026/03/12 11:10:35]
+ 
+------------------------------------
+[2026/03/12 11:10:35]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/03/12 11:10:35]
+ - Number of 1553 channels: 1
+[2026/03/12 11:10:36]
+ Done!/n
+[2026/03/12 11:10:36]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/03/12 11:10:37]
+ ERROR MS1553_SetupDiscrete: Init_Module_DISCR failure [No such error -3288
+]
+[2026/03/12 11:10:37]
+ ERROR MS1553_Init: discrete module setup error
+[2026/03/12 11:10:37]
+ IF_MIL_STD_1553 BC manager thread terminated
+[2026/03/12 11:10:52]
+ 
+Loading XML file [c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML\Ethernet\IF_Ethernet.xml]...
+
+[2026/03/12 11:10:52]
+ 
+------------------------------------
+[2026/03/12 11:10:52]
+ Reading IF_ETHERNET configuration...
+[2026/03/12 11:10:52]
+ - Number of sockets: 1
+[2026/03/12 11:10:52]
+ Done!
+[2026/03/12 11:10:52]
+ 
+------------------------------------
+[2026/03/12 11:10:52]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/03/12 11:10:52]
+ - Number of 1553 channels: 0
+[2026/03/12 11:10:52]
+ WARNING Xml_LoadIf1553: missing IF_MIL_STD_1553 channels
+[2026/03/12 11:10:52]
+ Done!/n
+[2026/03/12 11:10:55]
+ 
+****************************************************************
+[2026/03/12 11:10:55]
+ LoadTestScript: c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML\Ethernet\TestSequence_Ethernet.xml 
+[2026/03/12 11:10:55]
+ ****************************************************************
+
+[2026/03/12 11:10:55]
+    MICS HW_ATP     P/N [TBD]     S/N [TBD]     Operator [TBD]
+
+[2026/03/12 11:10:57]
+ IF_ETHERNET manager thread started
+[2026/03/12 11:11:10]
+ IfEthManager_Init: Socket [TestLocalHost_UDP] OK
+[2026/03/12 11:11:10]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:10]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:10]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:10]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:10]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:10]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:10]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:10]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:10]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:10]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:10]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:10]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:10]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:10]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:10]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:10]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:10]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:10]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:10]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:10]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:10]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:10]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:10]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:10]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:10]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:10]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:10]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:10]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:11]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:11]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:11]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:11]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:11]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:11]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:11]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:11]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:11]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:11]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:11]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:11]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:11]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:11]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:11]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:11]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:11]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:11]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:11]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:11]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:11]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:11]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:11]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:11]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:11]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:11]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:11]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:11]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:11]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:11]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:11]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:11]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:11]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:11]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:12]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:12]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:12]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:12]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:12]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:12]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:12]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:12]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:12]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:12]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:12]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:12]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:12]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:12]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:12]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:12]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:12]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:12]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:12]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:12]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:12]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:12]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:12]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:12]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:12]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:12]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:12]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:12]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:12]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:12]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:12]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:12]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:12]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:12]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:12]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:12]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:13]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:13]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:13]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:13]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:13]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:13]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:13]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:13]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:13]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:13]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:13]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:13]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:13]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:13]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:13]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:13]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:13]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:13]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:13]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:13]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:13]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:13]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:13]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:13]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:13]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:13]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:13]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:13]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:13]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:13]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:13]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:13]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:13]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:13]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:13]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:13]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:14]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:14]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:14]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:14]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:14]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:14]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:14]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:14]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:14]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:14]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:14]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:14]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:14]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:14]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:14]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:14]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:14]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:14]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:14]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:14]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:14]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:14]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:14]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:14]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:14]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:14]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:14]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:14]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:14]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:14]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:14]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:14]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:14]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:14]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:14]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:14]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:14]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:14]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:15]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:15]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:15]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:15]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:15]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:15]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:15]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:15]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:15]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:15]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:15]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:15]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:15]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:15]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:15]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:15]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:15]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:15]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:15]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:15]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:15]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 11:11:15]
+ [a0][50][0a][05][00][00][a0][41][ec][6e]
+
+[2026/03/12 11:11:15]
+ IF_ETHERNET manager thread terminated

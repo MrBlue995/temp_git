@@ -1,0 +1,109 @@
+[2026/03/12 09:25:49]
+ 
+============================================================
+TEST [TCXXXX] Ethernet Pattern, ITERATION 1
+============================================================
+
+[2026/03/12 09:25:49]
+ Step 01: set signal [Interface_ID] to [3]
+
+[2026/03/12 09:25:49]
+ Step 02: set signal [Interface_Time] to [01]
+
+[2026/03/12 09:25:49]
+ IF_ETHERNET manager thread started
+[2026/03/12 09:25:54]
+ Step 03: set signal [Udp_FlagTx] to [0]
+
+[2026/03/12 09:26:07]
+ IfEthManager_Init: Socket [TestLocalHost_UDP] OK
+[2026/03/12 09:26:08]
+ Step 04: set signal [Udp_FlagRx] to [0]
+
+[2026/03/12 09:26:41]
+ Step 05: set signal [Udp_TX_Data] to [0]
+
+[2026/03/12 09:26:42]
+ Step 06: set signal [Udp_RX_Data] to [0]
+
+[2026/03/12 09:26:42]
+ Step 07: set signal [Udp_Periodic_TX_Data1] to [10]
+
+[2026/03/12 09:26:47]
+ Step 08: set signal [Udp_TX_Data] to [-3.00]
+
+[2026/03/12 09:28:28]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 09:28:28]
+ Step 09: set signal [Udp_FlagTx] to [1]
+
+[2026/03/12 09:28:28]
+ [a0][50][0a][05][00][00][20][41][2c][0f]
+
+[2026/03/12 09:28:40]
+ Step 10: check signal [Udp_FlagRx] data
+  Expected: [1]
+  Acquired: [0]
+  Tolerance [0]
+
+[2026/03/12 09:29:25]
+ SCK TestLocalHost_UDP - TX Message Send Test Pattern TX len 10
+
+[2026/03/12 09:29:26]
+ Step 10 Result: FAIL
+
+[2026/03/12 09:29:26]
+ [aa][55][aa][55][00][00][40][c0][9f][ea]
+
+[2026/03/12 09:29:27]
+ Step 11: check signal [Udp_RX_Data] data
+  Expected: [-3.05]
+  Acquired: [0.000000]
+  Tolerance [0]
+
+[2026/03/12 09:29:48]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 09:29:48]
+ Step 11 Result: FAIL
+
+[2026/03/12 09:29:48]
+ [a0][50][0a][05][00][00][20][41][2c][0f]
+
+[2026/03/12 09:29:50]
+ Step 12: set signal [Udp_FlagTx] to [0]
+
+[2026/03/12 09:30:41]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 09:30:41]
+ Step 13: set signal [Udp_FlagRx] to [0]
+
+[2026/03/12 09:30:41]
+ [a0][50][0a][05][00][00][20][41][2c][0f]
+
+[2026/03/12 09:30:43]
+ Step 14: set signal [Udp_TX_Data] to [0]
+
+[2026/03/12 09:37:21]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 09:37:21]
+ Step 15: set signal [Udp_RX_Data] to [0]
+
+[2026/03/12 09:37:21]
+ [a0][50][0a][05][00][00][20][41][2c][0f]
+
+[2026/03/12 09:37:22]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+
+[2026/03/12 09:37:22]
+ [a0][50][0a][05][00][00][20][41][2c][0f]
+
+[2026/03/12 09:37:24]
+ Step 16: set signal [Interface_ID] to [3]
+
+[2026/03/12 09:37:24]
+ SCK TestLocalHost_UDP - TX Message Send Periodic Test len 10
+

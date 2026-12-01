@@ -1,0 +1,88 @@
+[2026/08/05 10:53:38]
+ 
+============================================================
+TEST [T01] Set Propeller Speed = 250 , ITERATION 1
+============================================================
+
+[2026/08/05 10:53:38]
+ Step 01: set signal [PROPELLER_SPEED] to [00 00 00 FA]
+[2026/08/05 10:53:38]
+ Step 02: set signal [SUBADDRESS_18_FLAG] to [1]
+TX [MC-NIU SubAddress 18] : 0FA0 0000 0000 0000 0000 0000 0000 0000 0000 0000
+[2026/08/05 10:53:39]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+[2026/08/05 10:53:39]
+ 
+============================================================
+TEST [T01] Set Propeller Speed = 750, ITERATION 1
+============================================================
+
+[2026/08/05 10:53:39]
+ Step 01: set signal [PROPELLER_SPEED] to [00 00 02 EE]
+[2026/08/05 10:53:39]
+ Step 02: set signal [SUBADDRESS_18_FLAG] to [1]
+TX [MC-NIU SubAddress 18] : 2EE0 0000 0000 0000 0000 0000 0000 0000 0000 0000
+[2026/08/05 10:53:40]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+[2026/08/05 10:53:40]
+ 
+============================================================
+TEST [T01] Set Propeller Speed from 250 to 1250, ITERATION 1
+============================================================
+
+[2026/08/05 10:53:41]
+ Step 01: set signal [PROPELLER_SPEED] to [00 00 00 FA]
+[2026/08/05 10:53:41]
+ Step 02: set signal [SUBADDRESS_18_FLAG] to [1]
+[2026/08/05 10:53:41]
+ Step 03: set signal [PROPELLER_SPEED] to [00 00 00 FA]
+TX [MC-NIU SubAddress 18] : 0FA0 0000 0000 0000 0000 0000 0000 0000 0000 0000
+[2026/08/05 10:53:41]
+ Step 04: set signal [SUBADDRESS_18_FLAG] to [1]
+TX [MC-NIU SubAddress 18] : 0FA0 0000 0000 0000 0000 0000 0000 0000 0000 0000
+[2026/08/05 10:53:41]
+ Step 05: set signal [PROPELLER_SPEED] to [00 00 01 F4]
+[2026/08/05 10:53:41]
+ Step 06: set signal [SUBADDRESS_18_FLAG] to [1]
+[2026/08/05 10:53:41]
+ Step 07: set signal [PROPELLER_SPEED] to [00 00 02 EE]
+TX [MC-NIU SubAddress 18] : 2EE0 0000 0000 0000 0000 0000 0000 0000 0000 0000
+[2026/08/05 10:53:41]
+ Step 08: set signal [SUBADDRESS_18_FLAG] to [1]
+TX [MC-NIU SubAddress 18] : 2EE0 0000 0000 0000 0000 0000 0000 0000 0000 0000
+[2026/08/05 10:53:41]
+ Step 09: set signal [PROPELLER_SPEED] to [00 00 03 E8]
+[2026/08/05 10:53:41]
+ Step 10: set signal [SUBADDRESS_18_FLAG] to [1]
+[2026/08/05 10:53:42]
+ Step 11: set signal [PROPELLER_SPEED] to [00 00 04 E2]
+[2026/08/05 10:53:42]
+ Step 12: set signal [SUBADDRESS_18_FLAG] to [1]
+TX [MC-NIU SubAddress 18] : 4E20 0000 0000 0000 0000 0000 0000 0000 0000 0000
+[2026/08/05 10:53:42]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+[2026/08/05 10:53:44]
+ IF_ETHERNET manager thread started
+[2026/08/05 10:53:45]
+ IF_ETHERNET manager thread terminated

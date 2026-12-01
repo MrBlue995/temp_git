@@ -1,0 +1,49 @@
+[2026/04/10 15:08:59]
+ 
+============================================================
+TEST [T03] Test Status, ITERATION 1
+============================================================
+
+[2026/04/10 15:08:59]
+ Step 01: set signal [TEST_STATUS_TRN_FLAG] to [1]
+
+[2026/04/10 15:08:59]
+ Step 02: set signal [ACYCF_TEST_STATUS_FLAG] to [1]
+
+[2026/04/10 15:08:59]
+ If1553Manager_Thread - ACYCLIC FRAME 0 TRANSMITTED
+
+[2026/04/10 15:09:00]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+RX [Status_VSM] : 00FF 509E 0011 0044 0000
+RX [Status_VSM] : 00FF 50A2 0011 0048 0000
+RX [Status_VSM] : 00FF 50A5 0011 004B 0000
+RX [Status_VSM] : 00FF 50A9 0011 004F 0000
+RX [Status_VSM] : 00FF 50AE 0011 0054 0000
+RX [Status_VSM] : 00FF 50B2 0011 0058 0000
+RX [Status_VSM] : 00FF 50B5 0011 005B 0000
+RX [Status_VSM] : 00FF 50BA 0011 0060 0000
+RX [Status_VSM] : 00FF 50BE 0011 0064 0000
+RX [Status_VSM] : 00FF 50C1 0011 0067 0000
+RX [Status_VSM] : 00FF 50C6 0011 006C 0000
+RX [Status_VSM] : 00FF 50CA 0011 0070 0000
+RX [Status_VSM] : 00FF 50CE 0011 0074 0000
+RX [Status_VSM] : 00FF 50D2 0011 0078 0000
+RX [Status_VSM] : 00FF 50D6 0011 007C 0000
+RX [Status_VSM] : 00FF 50DA 0011 0080 0000
+RX [Status_VSM] : 00FF 50DE 0011 0084 0000
+RX [Status_VSM] : 00FF 50E2 0011 0088 0000
+RX [Status_VSM] : 00FF 50E6 0011 008C 0000
+RX [Status_VSM] : 00FF 50EA 0011 0090 0000
+RX [Status_VSM] : 00FF 50EE 0011 0094 0000
+RX [Status_VSM] : 00FF 50F2 0011 0098 0000
+RX [Status_VSM] : 00FF 50F6 0011 009C 0000
+RX [Status_VSM] : 00FF 50FA 0011 00A0 0000
+RX [Status_VSM] : 00FF 50FE 0011 00A4 0000

@@ -1,0 +1,52 @@
+[2026/10/14 12:13:49]
+ 
+============================================================
+TEST [T01] Check RX, ITERATION 1
+============================================================
+
+[2026/10/14 12:13:49]
+ Step 01: check signal [RX_FLAG] data
+  Expected: [0x70]
+  Acquired: [0]
+  Tolerance [0]
+[2026/10/14 12:13:49]
+ OVERALL TEST ITERATION RESULT: PASS
+
+[2026/10/14 12:14:02]
+ IF_RSCOM manager thread terminated
+[2026/10/14 12:27:39]
+ IF_RSCOM manager thread started
+[2026/10/14 12:27:39]
+ IfRsComManager_Init: RsCom 10 OK
+[2026/10/14 12:27:42]
+ COM10 - Message not found (NumReadBytes: 3)
+[2026/10/14 12:27:42]
+ 000:[70][p] 
+[2026/10/14 12:27:42]
+ 001:[70][p] 
+[2026/10/14 12:27:42]
+ 002:[70][p] 
+[2026/10/14 12:27:44]
+ COM10 - Message not found (NumReadBytes: 2)
+[2026/10/14 12:27:44]
+ 000:[70][p] 
+[2026/10/14 12:27:44]
+ 001:[70][p] 
+[2026/10/14 12:27:46]
+ COM10 - Message not found (NumReadBytes: 2)
+[2026/10/14 12:27:46]
+ 000:[70][p] 
+[2026/10/14 12:27:46]
+ 001:[70][p] 
+[2026/10/14 12:27:48]
+ COM10 - Message not found (NumReadBytes: 2)
+[2026/10/14 12:27:48]
+ 000:[70][p] 
+[2026/10/14 12:27:48]
+ 001:[70][p] 
+[2026/10/14 12:27:50]
+ COM10 - Message not found (NumReadBytes: 2)
+[2026/10/14 12:27:50]
+ 000:[70][p] 
+[2026/10/14 12:27:50]
+ 001:[70][p] 

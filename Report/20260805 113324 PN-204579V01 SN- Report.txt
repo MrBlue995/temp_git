@@ -1,0 +1,17 @@
+(Date Time: 08-05-2026 11:33:24) 
+****************************************************************
+LoadTestScript: ..\ESEMPI_XML - NIU\Test_Sequence.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 08-05-2026 11:33:34) 
+============================================================
+TEST [T01] Download last EMS Data, ITERATION 1
+============================================================
+
+(Date Time: 08-05-2026 11:33:35) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 08-05-2026 11:33:35) Test execution completed!
+
+
+

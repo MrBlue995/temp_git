@@ -1,0 +1,79 @@
+[2026/02/27 10:16:07]
+ 
+****************************************************************
+[2026/02/27 10:16:07]
+ LoadTestScript: ..\ESEMPI_XML\1553\Test\Test_Sequence.xml 
+[2026/02/27 10:16:07]
+ ****************************************************************
+
+[2026/02/27 10:16:07]
+    ATP TESTS     P/N [1234]     S/N [5678]     Operator [LP]
+
+[2026/02/27 10:16:07]
+ 
+Loading XML file [..\ESEMPI_XML\1553\Test\IF_1553.xml]...
+
+[2026/02/27 10:16:07]
+ 
+------------------------------------
+[2026/02/27 10:16:07]
+ Reading IF_ETHERNET configuration...
+[2026/02/27 10:16:07]
+ - Number of sockets: 0
+[2026/02/27 10:16:07]
+ Done!
+[2026/02/27 10:16:07]
+ 
+------------------------------------
+[2026/02/27 10:16:07]
+ Reading IF_ARINC_429 configuration...
+[2026/02/27 10:16:07]
+ - Number of TX channels: 0
+[2026/02/27 10:16:07]
+ WARNING Xml_LoadIfArinc429: missing IF_ARINC_429 TX channels
+[2026/02/27 10:16:07]
+ - Number of RX channels: 0
+[2026/02/27 10:16:07]
+ WARNING Xml_LoadIfArinc429: missing IF_ARINC_429 RX channels
+[2026/02/27 10:16:07]
+ Done!
+[2026/02/27 10:16:07]
+ 
+------------------------------------
+[2026/02/27 10:16:07]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/02/27 10:16:07]
+ - Number of 1553 channels: 1
+[2026/02/27 10:16:08]
+ Done!/n
+[2026/02/27 10:16:08]
+ 
+--------------------
+WARNING: INTERFACEIDADDRESS not found, application won't be able to toggles interfaces with signals
+--------------------
+
+[2026/02/27 10:16:08]
+ 
+--------------------
+WARNING: OUTRANGEADDRSTART not found, application won't be able to send out of range signals
+--------------------
+
+[2026/02/27 10:16:08]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/02/27 10:16:09]
+ Board status is:
+- Self Test Ok
+- Ram Ok
+- Timers Ok
+- Board READY
+[2026/02/27 10:16:09]
+ Board Id = E
+[2026/02/27 10:16:09]
+ Board correctly configured as Bus Controller concurrent RT(s)
+[2026/02/27 10:16:09]
+ Board revision level: 9.5
+[2026/02/27 10:16:09]
+ 1553 card started
+[2026/02/27 10:18:19]
+ IF_MIL_STD_1553 BC manager thread terminated

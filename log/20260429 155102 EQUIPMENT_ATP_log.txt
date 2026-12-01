@@ -1,0 +1,55 @@
+[2026/04/29 15:51:02]
+ 
+****************************************************************
+[2026/04/29 15:51:02]
+ LoadTestScript: ..\ESEMPI_XML - VSM\AIM_1553\Test_Sequence.xml 
+[2026/04/29 15:51:02]
+ ****************************************************************
+
+[2026/04/29 15:51:02]
+    ATP TESTS     P/N [1234]     S/N [5678]     Operator [LP]
+
+[2026/04/29 15:51:02]
+ 
+Loading XML file [..\ESEMPI_XML - VSM\AIM_1553\IF_1553.xml]...
+
+[2026/04/29 15:51:02]
+ 
+------------------------------------
+[2026/04/29 15:51:02]
+ Reading IF_ETHERNET configuration...
+[2026/04/29 15:51:02]
+ - Number of sockets: 0
+[2026/04/29 15:51:02]
+ Done!
+[2026/04/29 15:51:02]
+ 
+------------------------------------
+[2026/04/29 15:51:02]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/04/29 15:51:02]
+ - Number of 1553 channels: 1
+[2026/04/29 15:51:06]
+ Done!/n
+[2026/04/29 15:51:06]
+ 
+IF_MIL_STD_1553 BC manager thread started
+RX [Status_VSM] : 00FF E84F 001B 1C2E 0000
+RX [Test Status] : 0000 0000 8040 0079 0000 0000 8040 0079 0000 251F 2400 0000 0080
+RX [Status_VSM] : 00FF E853 001B 1C32 0000
+RX [Status_VSM] : 00FF E857 001B 1C36 0000
+RX [Status_VSM] : 00FF E85B 001B 1C3A 0000
+RX [Status_VSM] : 00FF E85F 001B 1C3E 0000
+RX [Status_VSM] : 00FF E863 001B 1C42 0000
+RX [Status_VSM] : 00FF E867 001B 1C46 0000
+RX [Status_VSM] : 00FF E86B 001B 1C4A 0000
+RX [Status_VSM] : 00FF E86F 001B 1C4E 0000
+RX [Status_VSM] : 00FF E873 001B 1C52 0000
+RX [Status_VSM] : 00FF E877 001B 1C56 0000
+RX [Status_VSM] : 00FF E87B 001B 1C5A 0000
+RX [Status_VSM] : 00FF E87F 001B 1C5E 0000
+RX [Status_VSM] : 00FF E883 001B 1C62 0000
+RX [Status_VSM] : 00FF E887 001B 1C66 0000
+RX [Status_VSM] : 00FF E88B 001B 1C6A 0000
+[2026/04/29 15:51:22]
+ IF_MIL_STD_1553 BC manager thread terminated

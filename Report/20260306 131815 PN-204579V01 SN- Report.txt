@@ -1,0 +1,219 @@
+(Date Time: 03-06-2026 13:18:15) 
+****************************************************************
+LoadTestScript: ..\ESEMPI_XML\1553\Test\Test_Sequence.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 03-06-2026 13:18:38) 
+****************************************************************
+LoadTestScript: c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML\1553\Test\Test_Sequence_RESET_FILE_AC.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 03-06-2026 13:18:42) 
+============================================================
+TEST [T01] Create a New File and Write Data, ITERATION 1
+============================================================
+
+(Date Time: 03-06-2026 13:18:45) CHECK - SignalName WRITE_FILE_NAME  Expected: [54 45 53 54 20 20 20 20]  Acquired: [54 45 53 54 20 20 20 20] Result:  PASS
+(Date Time: 03-06-2026 13:18:45) CHECK - SignalName WRITE_FILE_EXTENSION  Expected: [54 58 54]  Acquired: [54 58 54] Result:  PASS
+(Date Time: 03-06-2026 13:18:45) CHECK - SignalName WRITE_FILE_AC  Expected: [01]  Acquired: [01] Result:  PASS
+(Date Time: 03-06-2026 13:18:48) CHECK - SignalName WRITE_FILE_NAME  Expected: [54 45 53 54 20 20 20 20]  Acquired: [54 45 53 54 20 20 20 20] Result:  PASS
+(Date Time: 03-06-2026 13:18:48) CHECK - SignalName WRITE_FILE_EXTENSION  Expected: [54 58 54]  Acquired: [54 58 54] Result:  PASS
+(Date Time: 03-06-2026 13:18:48) CHECK - SignalName WRITE_FILE_AC  Expected: [00]  Acquired: [00] Result:  PASS
+(Date Time: 03-06-2026 13:18:49) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+(Date Time: 03-06-2026 13:18:49) 
+============================================================
+TEST [T10] System Reset - Step 1, ITERATION 1
+============================================================
+
+(Date Time: 03-06-2026 13:18:51) CHECK - SignalName READ_FILE_NAME  Expected: [54 45 53 54 20 20 20 20]  Acquired: [54 45 53 54 20 20 20 20] Result:  PASS
+(Date Time: 03-06-2026 13:18:51) CHECK - SignalName READ_FILE_EXTENSION  Expected: [54 58 54]  Acquired: [54 58 54] Result:  PASS
+(Date Time: 03-06-2026 13:18:52) CHECK - SignalName READ_FILE_AC  Expected: [01]  Acquired: [00] Result:  FAIL
+(Date Time: 03-06-2026 13:18:52) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+(Date Time: 03-06-2026 13:18:52) Test execution completed!
+
+
+
+(Date Time: 03-06-2026 13:19:38) 
+****************************************************************
+LoadTestScript: c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML\1553\Test\Test_Sequence_RESET_FILE_AC.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 03-06-2026 13:19:41) 
+============================================================
+TEST [T01] Create a New File and Write Data, ITERATION 1
+============================================================
+
+(Date Time: 03-06-2026 13:19:44) CHECK - SignalName WRITE_FILE_NAME  Expected: [54 45 53 54 20 20 20 20]  Acquired: [54 45 53 54 20 20 20 20] Result:  PASS
+(Date Time: 03-06-2026 13:19:44) CHECK - SignalName WRITE_FILE_EXTENSION  Expected: [54 58 54]  Acquired: [54 58 54] Result:  PASS
+(Date Time: 03-06-2026 13:19:44) CHECK - SignalName WRITE_FILE_AC  Expected: [01]  Acquired: [01] Result:  PASS
+(Date Time: 03-06-2026 13:19:47) CHECK - SignalName WRITE_FILE_NAME  Expected: [54 45 53 54 20 20 20 20]  Acquired: [54 45 53 54 20 20 20 20] Result:  PASS
+(Date Time: 03-06-2026 13:19:47) CHECK - SignalName WRITE_FILE_EXTENSION  Expected: [54 58 54]  Acquired: [54 58 54] Result:  PASS
+(Date Time: 03-06-2026 13:19:47) CHECK - SignalName WRITE_FILE_AC  Expected: [00]  Acquired: [00] Result:  PASS
+(Date Time: 03-06-2026 13:19:48) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+(Date Time: 03-06-2026 13:19:48) 
+============================================================
+TEST [T10] System Reset - Step 1, ITERATION 1
+============================================================
+
+(Date Time: 03-06-2026 13:19:50) CHECK - SignalName READ_FILE_NAME  Expected: [54 45 53 54 20 20 20 20]  Acquired: [54 45 53 54 20 20 20 20] Result:  PASS
+(Date Time: 03-06-2026 13:19:50) CHECK - SignalName READ_FILE_EXTENSION  Expected: [54 58 54]  Acquired: [54 58 54] Result:  PASS
+(Date Time: 03-06-2026 13:19:51) CHECK - SignalName READ_FILE_AC  Expected: [01]  Acquired: [00] Result:  FAIL
+(Date Time: 03-06-2026 13:19:51) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+(Date Time: 03-06-2026 13:19:51) Test execution completed!
+
+
+
+(Date Time: 03-06-2026 13:20:24) 
+============================================================
+TEST [T01] Create a New File and Write Data, ITERATION 1
+============================================================
+
+(Date Time: 03-06-2026 13:20:27) CHECK - SignalName WRITE_FILE_NAME  Expected: [54 45 53 54 20 20 20 20]  Acquired: [54 45 53 54 20 20 20 20] Result:  PASS
+(Date Time: 03-06-2026 13:20:27) CHECK - SignalName WRITE_FILE_EXTENSION  Expected: [54 58 54]  Acquired: [54 58 54] Result:  PASS
+(Date Time: 03-06-2026 13:20:27) CHECK - SignalName WRITE_FILE_AC  Expected: [01]  Acquired: [01] Result:  PASS
+(Date Time: 03-06-2026 13:20:30) CHECK - SignalName WRITE_FILE_NAME  Expected: [54 45 53 54 20 20 20 20]  Acquired: [54 45 53 54 20 20 20 20] Result:  PASS
+(Date Time: 03-06-2026 13:20:30) CHECK - SignalName WRITE_FILE_EXTENSION  Expected: [54 58 54]  Acquired: [54 58 54] Result:  PASS
+(Date Time: 03-06-2026 13:20:30) CHECK - SignalName WRITE_FILE_AC  Expected: [00]  Acquired: [00] Result:  PASS
+(Date Time: 03-06-2026 13:20:30) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+(Date Time: 03-06-2026 13:20:30) 
+============================================================
+TEST [T10] System Reset - Step 1, ITERATION 1
+============================================================
+
+(Date Time: 03-06-2026 13:20:33) CHECK - SignalName READ_FILE_NAME  Expected: [54 45 53 54 20 20 20 20]  Acquired: [54 45 53 54 20 20 20 20] Result:  PASS
+(Date Time: 03-06-2026 13:20:33) CHECK - SignalName READ_FILE_EXTENSION  Expected: [54 58 54]  Acquired: [54 58 54] Result:  PASS
+(Date Time: 03-06-2026 13:20:33) CHECK - SignalName READ_FILE_AC  Expected: [01]  Acquired: [00] Result:  FAIL
+(Date Time: 03-06-2026 13:20:33) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+(Date Time: 03-06-2026 13:20:33) Test execution completed!
+
+
+
+(Date Time: 03-06-2026 13:21:48) 
+****************************************************************
+LoadTestScript: c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML\1553\Test\Test_Sequence_RESET_FILE_AC.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 03-06-2026 13:21:51) 
+============================================================
+TEST [T01] Create a New File and Write Data, ITERATION 1
+============================================================
+
+(Date Time: 03-06-2026 13:21:54) CHECK - SignalName WRITE_FILE_NAME  Expected: [54 45 53 54 20 20 20 20]  Acquired: [54 45 53 54 20 20 20 20] Result:  PASS
+(Date Time: 03-06-2026 13:21:54) CHECK - SignalName WRITE_FILE_EXTENSION  Expected: [54 58 54]  Acquired: [54 58 54] Result:  PASS
+(Date Time: 03-06-2026 13:21:54) CHECK - SignalName WRITE_FILE_AC  Expected: [01]  Acquired: [01] Result:  PASS
+(Date Time: 03-06-2026 13:21:57) CHECK - SignalName WRITE_FILE_NAME  Expected: [54 45 53 54 20 20 20 20]  Acquired: [54 45 53 54 20 20 20 20] Result:  PASS
+(Date Time: 03-06-2026 13:21:57) CHECK - SignalName WRITE_FILE_EXTENSION  Expected: [54 58 54]  Acquired: [54 58 54] Result:  PASS
+(Date Time: 03-06-2026 13:21:57) CHECK - SignalName WRITE_FILE_AC  Expected: [00]  Acquired: [00] Result:  PASS
+(Date Time: 03-06-2026 13:21:57) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+(Date Time: 03-06-2026 13:21:57) 
+============================================================
+TEST [T10] System Reset - Step 1, ITERATION 1
+============================================================
+
+(Date Time: 03-06-2026 13:22:00) CHECK - SignalName READ_FILE_NAME  Expected: [54 45 53 54 20 20 20 20]  Acquired: [54 45 53 54 20 20 20 20] Result:  PASS
+(Date Time: 03-06-2026 13:22:00) CHECK - SignalName READ_FILE_EXTENSION  Expected: [54 58 54]  Acquired: [54 58 54] Result:  PASS
+(Date Time: 03-06-2026 13:22:00) CHECK - SignalName READ_FILE_AC  Expected: [01]  Acquired: [00] Result:  FAIL
+(Date Time: 03-06-2026 13:22:00) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+(Date Time: 03-06-2026 13:22:00) Test execution completed!
+
+
+
+(Date Time: 03-06-2026 13:22:12) 
+============================================================
+TEST [T01] Create a New File and Write Data, ITERATION 1
+============================================================
+
+(Date Time: 03-06-2026 13:22:15) CHECK - SignalName WRITE_FILE_NAME  Expected: [54 45 53 54 20 20 20 20]  Acquired: [54 45 53 54 20 20 20 20] Result:  PASS
+(Date Time: 03-06-2026 13:22:15) CHECK - SignalName WRITE_FILE_EXTENSION  Expected: [54 58 54]  Acquired: [54 58 54] Result:  PASS
+(Date Time: 03-06-2026 13:22:15) CHECK - SignalName WRITE_FILE_AC  Expected: [01]  Acquired: [01] Result:  PASS
+(Date Time: 03-06-2026 13:22:18) CHECK - SignalName WRITE_FILE_NAME  Expected: [54 45 53 54 20 20 20 20]  Acquired: [54 45 53 54 20 20 20 20] Result:  PASS
+(Date Time: 03-06-2026 13:22:18) CHECK - SignalName WRITE_FILE_EXTENSION  Expected: [54 58 54]  Acquired: [54 58 54] Result:  PASS
+(Date Time: 03-06-2026 13:22:18) CHECK - SignalName WRITE_FILE_AC  Expected: [00]  Acquired: [00] Result:  PASS
+(Date Time: 03-06-2026 13:22:18) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+(Date Time: 03-06-2026 13:22:18) 
+============================================================
+TEST [T10] System Reset - Step 1, ITERATION 1
+============================================================
+
+(Date Time: 03-06-2026 13:22:21) CHECK - SignalName READ_FILE_NAME  Expected: [54 45 53 54 20 20 20 20]  Acquired: [54 45 53 54 20 20 20 20] Result:  PASS
+(Date Time: 03-06-2026 13:22:21) CHECK - SignalName READ_FILE_EXTENSION  Expected: [54 58 54]  Acquired: [54 58 54] Result:  PASS
+(Date Time: 03-06-2026 13:22:21) CHECK - SignalName READ_FILE_AC  Expected: [01]  Acquired: [00] Result:  FAIL
+(Date Time: 03-06-2026 13:22:21) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+(Date Time: 03-06-2026 13:22:21) Test execution completed!
+
+
+

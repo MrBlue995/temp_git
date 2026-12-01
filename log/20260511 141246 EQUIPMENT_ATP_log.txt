@@ -1,0 +1,80 @@
+[2026/05/11 14:12:46]
+ 
+****************************************************************
+[2026/05/11 14:12:46]
+ LoadTestScript: ..\ESEMPI_XML - VSM\AIM_1553\Test_Sequence.xml 
+[2026/05/11 14:12:46]
+ ****************************************************************
+
+[2026/05/11 14:12:46]
+    ATP TESTS     P/N [1234]     S/N [5678]     Operator [LP]
+
+[2026/05/11 14:12:46]
+ 
+Loading XML file [..\ESEMPI_XML - VSM\AIM_1553\IF_1553.xml]...
+
+[2026/05/11 14:12:46]
+ 
+------------------------------------
+[2026/05/11 14:12:46]
+ Reading IF_ETHERNET configuration...
+[2026/05/11 14:12:46]
+ - Number of sockets: 0
+[2026/05/11 14:12:46]
+ Done!
+[2026/05/11 14:12:46]
+ 
+------------------------------------
+[2026/05/11 14:12:46]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/05/11 14:12:47]
+ - Number of 1553 channels: 1
+[2026/05/11 14:12:47]
+ Done!/n
+[2026/05/11 14:12:47]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/05/11 14:12:47]
+ Error on 3910 card: Error in connecting to socket
+
+[2026/05/11 14:12:47]
+ Error on 3910 card: No device extension could be found for the specified module handle
+
+[2026/05/11 14:12:47]
+ Error on 3910 card: Failed to get module extension
+
+[2026/05/11 14:12:47]
+ IF_MIL_STD_1553 BC manager thread terminated
+[2026/05/11 14:13:28]
+ 
+****************************************************************
+[2026/05/11 14:13:28]
+ LoadTestScript: c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML\1553\AIM_Driver_Testing\Test_Sequence.xml 
+[2026/05/11 14:13:28]
+ ****************************************************************
+
+[2026/05/11 14:13:28]
+    ATP TESTS     P/N [1234]     S/N [5678]     Operator [LP]
+
+[2026/05/11 14:13:35]
+ 
+****************************************************************
+[2026/05/11 14:13:35]
+ LoadTestScript: c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML\1553\Test\IF_1553.xml 
+[2026/05/11 14:13:35]
+ ****************************************************************
+
+[2026/05/11 14:13:35]
+         P/N []     S/N []     Operator []
+
+[2026/05/11 14:14:05]
+ 
+****************************************************************
+[2026/05/11 14:14:05]
+ LoadTestScript: c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML\1553\Test\Test_Sequence.xml 
+[2026/05/11 14:14:05]
+ ****************************************************************
+
+[2026/05/11 14:14:06]
+    ATP TESTS     P/N [1234]     S/N [5678]     Operator [GC]
+

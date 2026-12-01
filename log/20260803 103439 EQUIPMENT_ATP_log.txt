@@ -1,0 +1,27 @@
+[2026/08/03 10:34:39]
+ 
+============================================================
+TEST [T02] Get Vibration Data, ITERATION 1
+============================================================
+
+[2026/08/03 10:34:39]
+ Step 01: set signal [ACYCF_FLAG_4] to [1]
+
+[2026/08/03 10:34:39]
+ If1553Manager_Thread - ACYCLIC FRAME 0 TRANSMITTED
+
+RX [NIU SubAddress 4] : FEFE FEFE FEFE FEFE FEFE FEFE FEFE FEFE 0000 FEFE FEFE FEFE FEFE FEFE FEFE FEFE FEFE FEFE 0000 0000 0000
+[2026/08/03 10:34:40]
+ Step 02: set signal [SUBADDRESS_4_FLAG] to [1]
+
+[2026/08/03 10:34:40]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+[2026/08/03 10:34:45]
+ IF_MIL_STD_1553 BC manager thread terminated

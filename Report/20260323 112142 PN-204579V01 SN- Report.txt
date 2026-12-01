@@ -1,0 +1,84 @@
+(Date Time: 03-23-2026 11:21:42) 
+****************************************************************
+LoadTestScript: ..\ESEMPI_XML\1553\Test\Test_Sequence.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 03-23-2026 11:21:46) 
+****************************************************************
+LoadTestScript: c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML\1553\Test\Test_Sequence_3.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 03-23-2026 11:21:55) 
+============================================================
+TEST [T01] Create a New File and Write Data, ITERATION 1
+============================================================
+
+(Date Time: 03-23-2026 11:21:58) CHECK - SignalName WRITE_FILE_NAME  Expected: [50 52 4F 56 41 20 20 20]  Acquired: [00 00 00 00 00 00 00 00] Result:  FAIL
+(Date Time: 03-23-2026 11:21:58) CHECK - SignalName WRITE_FILE_EXTENSION  Expected: [44 41 54]  Acquired: [00 00 00] Result:  FAIL
+(Date Time: 03-23-2026 11:21:58) CHECK - SignalName WRITE_FILE_RO  Expected: [00]  Acquired: [00] Result:  PASS
+(Date Time: 03-23-2026 11:21:58) CHECK - SignalName WRITE_FILE_AC  Expected: [01]  Acquired: [00] Result:  FAIL
+(Date Time: 03-23-2026 11:21:58) CHECK - SignalName WRITE_FILE_DE  Expected: [00]  Acquired: [00] Result:  PASS
+(Date Time: 03-23-2026 11:21:58) CHECK - SignalName WRITE_FILE_POINTER  Expected: [00 00 00 00]  Acquired: [00 00 00 00] Result:  PASS
+(Date Time: 03-23-2026 11:21:58) CHECK - SignalName WRITE_FILE_SIZE  Expected: [00 00 00 00]  Acquired: [00 00 00 00] Result:  PASS
+(Date Time: 03-23-2026 11:22:01) CHECK - SignalName WRITE_FILE_NAME  Expected: [50 52 4F 56 41 20 20 20]  Acquired: [00 00 00 00 00 00 00 00] Result:  FAIL
+(Date Time: 03-23-2026 11:22:01) CHECK - SignalName WRITE_FILE_EXTENSION  Expected: [44 41 54]  Acquired: [00 00 00] Result:  FAIL
+(Date Time: 03-23-2026 11:22:01) CHECK - SignalName WRITE_FILE_RO  Expected: [00]  Acquired: [00] Result:  PASS
+(Date Time: 03-23-2026 11:22:01) CHECK - SignalName WRITE_FILE_AC  Expected: [01]  Acquired: [00] Result:  FAIL
+(Date Time: 03-23-2026 11:22:01) CHECK - SignalName WRITE_FILE_DE  Expected: [00]  Acquired: [00] Result:  PASS
+(Date Time: 03-23-2026 11:22:01) CHECK - SignalName WRITE_FILE_POINTER  Expected: [20 00 00 00]  Acquired: [00 00 00 00] Result:  FAIL
+(Date Time: 03-23-2026 11:22:01) CHECK - SignalName WRITE_FILE_SIZE  Expected: [20 00 00 00]  Acquired: [00 00 00 00] Result:  FAIL
+(Date Time: 03-23-2026 11:22:04) CHECK - SignalName WRITE_FILE_NAME  Expected: [50 52 4F 56 41 20 20 20]  Acquired: [00 00 00 00 00 00 00 00] Result:  FAIL
+(Date Time: 03-23-2026 11:22:04) CHECK - SignalName WRITE_FILE_EXTENSION  Expected: [44 41 54]  Acquired: [00 00 00] Result:  FAIL
+(Date Time: 03-23-2026 11:22:04) CHECK - SignalName WRITE_FILE_RO  Expected: [00]  Acquired: [00] Result:  PASS
+(Date Time: 03-23-2026 11:22:05) CHECK - SignalName WRITE_FILE_AC  Expected: [00]  Acquired: [00] Result:  PASS
+(Date Time: 03-23-2026 11:22:05) CHECK - SignalName WRITE_FILE_DE  Expected: [00]  Acquired: [00] Result:  PASS
+(Date Time: 03-23-2026 11:22:05) CHECK - SignalName WRITE_FILE_POINTER  Expected: [20 00 00 00]  Acquired: [00 00 00 00] Result:  FAIL
+(Date Time: 03-23-2026 11:22:05) CHECK - SignalName WRITE_FILE_SIZE  Expected: [20 00 00 00]  Acquired: [00 00 00 00] Result:  FAIL
+(Date Time: 03-23-2026 11:22:05) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+(Date Time: 03-23-2026 11:22:05) 
+============================================================
+TEST [T02] Append data to a file, ITERATION 1
+============================================================
+
+(Date Time: 03-23-2026 11:22:08) CHECK - SignalName WRITE_FILE_NAME  Expected: [50 52 4F 56 41 20 20 20]  Acquired: [00 00 00 00 00 00 00 00] Result:  FAIL
+(Date Time: 03-23-2026 11:22:08) CHECK - SignalName WRITE_FILE_EXTENSION  Expected: [44 41 54]  Acquired: [00 00 00] Result:  FAIL
+(Date Time: 03-23-2026 11:22:08) CHECK - SignalName WRITE_FILE_RO  Expected: [00]  Acquired: [00] Result:  PASS
+(Date Time: 03-23-2026 11:22:08) CHECK - SignalName WRITE_FILE_AC  Expected: [01]  Acquired: [00] Result:  FAIL
+(Date Time: 03-23-2026 11:22:08) CHECK - SignalName WRITE_FILE_DE  Expected: [00]  Acquired: [00] Result:  PASS
+(Date Time: 03-23-2026 11:22:08) CHECK - SignalName WRITE_FILE_POINTER  Expected: [20 00 00 00]  Acquired: [00 00 00 00] Result:  FAIL
+(Date Time: 03-23-2026 11:22:08) CHECK - SignalName WRITE_FILE_SIZE  Expected: [20 00 00 00]  Acquired: [00 00 00 00] Result:  FAIL
+(Date Time: 03-23-2026 11:22:08) CHECK - SignalName WRITE_FILE_NAME  Expected: [50 52 4F 56 41 20 20 20]  Acquired: [00 00 00 00 00 00 00 00] Result:  FAIL
+(Date Time: 03-23-2026 11:22:08) CHECK - SignalName WRITE_FILE_EXTENSION  Expected: [44 41 54]  Acquired: [00 00 00] Result:  FAIL
+(Date Time: 03-23-2026 11:22:08) CHECK - SignalName WRITE_FILE_RO  Expected: [00]  Acquired: [00] Result:  PASS
+(Date Time: 03-23-2026 11:22:08) CHECK - SignalName WRITE_FILE_AC  Expected: [01]  Acquired: [00] Result:  FAIL
+(Date Time: 03-23-2026 11:22:08) CHECK - SignalName WRITE_FILE_DE  Expected: [00]  Acquired: [00] Result:  PASS
+(Date Time: 03-23-2026 11:22:09) CHECK - SignalName WRITE_FILE_POINTER  Expected: [40 00 00 00]  Acquired: [00 00 00 00] Result:  FAIL
+(Date Time: 03-23-2026 11:22:09) CHECK - SignalName WRITE_FILE_SIZE  Expected: [40 00 00 00]  Acquired: [00 00 00 00] Result:  FAIL
+(Date Time: 03-23-2026 11:22:09) CHECK - SignalName WRITE_FILE_NAME  Expected: [50 52 4F 56 41 20 20 20]  Acquired: [00 00 00 00 00 00 00 00] Result:  FAIL
+(Date Time: 03-23-2026 11:22:09) CHECK - SignalName WRITE_FILE_EXTENSION  Expected: [44 41 54]  Acquired: [00 00 00] Result:  FAIL
+(Date Time: 03-23-2026 11:22:09) CHECK - SignalName WRITE_FILE_RO  Expected: [00]  Acquired: [00] Result:  PASS
+(Date Time: 03-23-2026 11:22:09) CHECK - SignalName WRITE_FILE_AC  Expected: [00]  Acquired: [00] Result:  PASS
+(Date Time: 03-23-2026 11:22:09) CHECK - SignalName WRITE_FILE_DE  Expected: [00]  Acquired: [00] Result:  PASS
+(Date Time: 03-23-2026 11:22:09) CHECK - SignalName WRITE_FILE_POINTER  Expected: [40 00 00 00]  Acquired: [00 00 00 00] Result:  FAIL
+(Date Time: 03-23-2026 11:22:09) CHECK - SignalName WRITE_FILE_SIZE  Expected: [40 00 00 00]  Acquired: [00 00 00 00] Result:  FAIL
+(Date Time: 03-23-2026 11:22:09) 
+
+============================================================
+OVERALL TEST ITERATION RESULT: FAIL
+============================================================
+
+
+
+(Date Time: 03-23-2026 11:22:09) Test execution completed!
+
+
+

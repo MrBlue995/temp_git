@@ -1,0 +1,307 @@
+(Date Time: 09-10-2026 15:11:09) 
+****************************************************************
+LoadTestScript: ..\ESEMPI_XML - NIU\Test_Sequence.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 09-10-2026 15:11:12) 
+============================================================
+TEST [T01] Prova subaddress 17, ITERATION 1
+============================================================
+
+(Date Time: 09-10-2026 15:11:13) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 09-10-2026 15:11:13) Test execution completed!
+
+
+
+(Date Time: 09-10-2026 15:11:17) 
+============================================================
+TEST [T01] Delete All EMS DATA, ITERATION 1
+============================================================
+
+(Date Time: 09-10-2026 15:11:18) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 09-10-2026 15:11:18) 
+============================================================
+TEST [T01] NIU Fault Reset, ITERATION 1
+============================================================
+
+(Date Time: 09-10-2026 15:11:19) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 09-10-2026 15:11:19) 
+============================================================
+TEST [T01] Prova subaddress 17, ITERATION 1
+============================================================
+
+(Date Time: 09-10-2026 15:11:20) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 09-10-2026 15:11:20) Test execution completed!
+
+
+
+(Date Time: 09-10-2026 15:11:23) 
+============================================================
+TEST [T01] Set Propeller Speed = 250 , ITERATION 1
+============================================================
+
+(Date Time: 09-10-2026 15:11:24) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 09-10-2026 15:11:24) 
+============================================================
+TEST [T01] Delete All EMS DATA, ITERATION 1
+============================================================
+
+(Date Time: 09-10-2026 15:11:25) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 09-10-2026 15:11:25) 
+============================================================
+TEST [T01] NIU Fault Reset, ITERATION 1
+============================================================
+
+(Date Time: 09-10-2026 15:11:26) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 09-10-2026 15:11:27) 
+============================================================
+TEST [T01] Prova subaddress 17, ITERATION 1
+============================================================
+
+(Date Time: 09-10-2026 15:11:28) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 09-10-2026 15:11:28) Test execution completed!
+
+
+
+(Date Time: 09-10-2026 15:16:17) 
+============================================================
+TEST [T01] Set Propeller Speed = 250 , ITERATION 1
+============================================================
+
+(Date Time: 09-10-2026 15:16:18) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 09-10-2026 15:16:18) 
+============================================================
+TEST [T01] Delete All EMS DATA, ITERATION 1
+============================================================
+
+(Date Time: 09-10-2026 15:16:19) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 09-10-2026 15:16:19) 
+============================================================
+TEST [T01] NIU Fault Reset, ITERATION 1
+============================================================
+
+(Date Time: 09-10-2026 15:16:20) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 09-10-2026 15:16:20) 
+============================================================
+TEST [T01] Prova subaddress 17, ITERATION 1
+============================================================
+
+(Date Time: 09-10-2026 15:16:21) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 09-10-2026 15:16:21) Test execution completed!
+
+
+
+(Date Time: 09-10-2026 15:17:04) 
+============================================================
+TEST [T01] Prova subaddress 17, ITERATION 1
+============================================================
+
+(Date Time: 09-10-2026 15:17:06) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 09-10-2026 15:17:06) Test execution completed!
+
+
+
+(Date Time: 09-10-2026 15:17:07) 
+============================================================
+TEST [T01] Prova subaddress 17, ITERATION 1
+============================================================
+
+(Date Time: 09-10-2026 15:17:08) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 09-10-2026 15:17:08) Test execution completed!
+
+
+
+(Date Time: 09-10-2026 15:17:11) 
+============================================================
+TEST [T01] Prova subaddress 17, ITERATION 1
+============================================================
+
+(Date Time: 09-10-2026 15:17:13) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 09-10-2026 15:17:13) Test execution completed!
+
+
+
+(Date Time: 09-10-2026 15:17:16) 
+============================================================
+TEST [T01] Set Propeller Speed = 250 , ITERATION 1
+============================================================
+
+(Date Time: 09-10-2026 15:17:17) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 09-10-2026 15:17:17) Test execution completed!
+
+
+
+(Date Time: 09-10-2026 15:17:21) 
+============================================================
+TEST [T01] Set Propeller Speed = 750, ITERATION 1
+============================================================
+
+(Date Time: 09-10-2026 15:17:22) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 09-10-2026 15:17:22) Test execution completed!
+
+
+
+(Date Time: 09-10-2026 15:18:12) 
+============================================================
+TEST [T01] Prova subaddress 17, ITERATION 1
+============================================================
+
+(Date Time: 09-10-2026 15:18:13) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 09-10-2026 15:18:13) Test execution completed!
+
+
+
+(Date Time: 09-10-2026 15:20:27) 
+============================================================
+TEST [T01] Prova subaddress 17, ITERATION 1
+============================================================
+
+(Date Time: 09-10-2026 15:20:29) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 09-10-2026 15:20:29) Test execution completed!
+
+
+
+(Date Time: 09-10-2026 15:21:54) 
+============================================================
+TEST [T01] Prova subaddress 17, ITERATION 1
+============================================================
+
+(Date Time: 09-10-2026 15:21:55) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 09-10-2026 15:21:55) Test execution completed!
+
+
+
+(Date Time: 09-10-2026 15:23:22) 
+============================================================
+TEST [T01] Prova subaddress 17, ITERATION 1
+============================================================
+
+(Date Time: 09-10-2026 15:23:23) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 09-10-2026 15:23:23) Test execution completed!
+
+
+
+(Date Time: 09-10-2026 15:23:23) 
+============================================================
+TEST [T01] Prova subaddress 17, ITERATION 1
+============================================================
+
+(Date Time: 09-10-2026 15:23:25) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 09-10-2026 15:23:25) Test execution completed!
+
+
+
+(Date Time: 09-10-2026 15:23:48) 
+============================================================
+TEST [T01] Set Propeller Speed = 250 , ITERATION 1
+============================================================
+
+(Date Time: 09-10-2026 15:23:49) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 09-10-2026 15:23:49) 
+============================================================
+TEST [T01] Prova subaddress 17, ITERATION 1
+============================================================
+
+(Date Time: 09-10-2026 15:23:51) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 09-10-2026 15:23:51) Test execution completed!
+
+
+
+(Date Time: 09-10-2026 15:26:34) 
+============================================================
+TEST [T01] Prova subaddress 17, ITERATION 1
+============================================================
+
+(Date Time: 09-10-2026 15:26:36) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 09-10-2026 15:26:36) Test execution completed!
+
+
+
+(Date Time: 09-10-2026 15:26:36) 
+============================================================
+TEST [T01] Prova subaddress 17, ITERATION 1
+============================================================
+
+(Date Time: 09-10-2026 15:26:38) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 09-10-2026 15:26:38) Test execution completed!
+
+
+
+(Date Time: 09-10-2026 15:26:40) 
+============================================================
+TEST [T01] Prova subaddress 17, ITERATION 1
+============================================================
+
+(Date Time: 09-10-2026 15:26:41) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 09-10-2026 15:26:41) Test execution completed!
+
+
+
+(Date Time: 09-10-2026 15:44:51) 
+============================================================
+TEST [T01] NIU Fault Reset, ITERATION 1
+============================================================
+
+(Date Time: 09-10-2026 15:44:52) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 09-10-2026 15:44:52) Test execution completed!
+
+
+
+(Date Time: 09-10-2026 15:44:55) 
+============================================================
+TEST [T01] NIU Fault Reset, ITERATION 1
+============================================================
+
+(Date Time: 09-10-2026 15:44:57) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 09-10-2026 15:44:57) Test execution completed!
+
+
+
+(Date Time: 09-10-2026 15:44:59) 
+============================================================
+TEST [T01] Delete All EMS DATA, ITERATION 1
+============================================================
+
+(Date Time: 09-10-2026 15:45:00) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 09-10-2026 15:45:00) 
+============================================================
+TEST [T01] NIU Fault Reset, ITERATION 1
+============================================================
+
+(Date Time: 09-10-2026 15:45:02) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 09-10-2026 15:45:02) Test execution completed!
+
+
+

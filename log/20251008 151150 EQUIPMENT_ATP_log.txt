@@ -1,0 +1,56 @@
+[2025/10/08 15:11:50]
+ WARNING: no outOfRangeAddress found, out of range values check will be disabled for this execution
+
+[2025/10/08 15:11:50]
+ 
+============================================================
+TEST [ACYCF.06] Interface ID Address Test, ITERATION 1
+============================================================
+
+[2025/10/08 15:12:40]
+ Step 01: set signal [INTERFACE_ID] to [00 04]
+
+[2025/10/08 15:12:40]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+[2025/10/08 15:12:45]
+ 
+****************************************************************
+[2025/10/08 15:12:45]
+ LoadTestScript: c:\Users\user\Desktop\Giorgio\4_Final_Project\ESEMPI_XML\1553\Test_Sequence.xml 
+[2025/10/08 15:12:45]
+ ****************************************************************
+
+[2025/10/08 15:12:45]
+    Acyclic Frame Send     P/N [204579V01]     S/N [123]     Operator [GC]
+
+[2025/10/08 15:13:10]
+ 
+****************************************************************
+[2025/10/08 15:13:10]
+ LoadTestScript: c:\Users\user\Desktop\Giorgio\4_Final_Project\ESEMPI_XML\1553\IF_1553.xml 
+[2025/10/08 15:13:10]
+ ****************************************************************
+
+[2025/10/08 15:13:10]
+ WARNING Xml_LoadTestSteps: no steps found for test id 
+[2025/10/08 15:13:10]
+         P/N [204579V01]     S/N [123]     Operator [GC]
+
+[2025/10/08 15:13:12]
+ 
+****************************************************************
+[2025/10/08 15:13:12]
+ LoadTestScript: c:\Users\user\Desktop\Giorgio\4_Final_Project\ESEMPI_XML\1553\Test_Sequence.xml 
+[2025/10/08 15:13:12]
+ ****************************************************************
+
+[2025/10/08 15:13:13]
+    Acyclic Frame Send     P/N [204579V01]     S/N [123]     Operator [GC]
+

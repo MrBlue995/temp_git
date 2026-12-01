@@ -1,0 +1,138 @@
+[2026/09/28 14:19:36]
+ 
+****************************************************************
+[2026/09/28 14:19:36]
+ LoadTestScript: ..\ESEMPI_XML - NIU\Test_Sequence.xml 
+[2026/09/28 14:19:36]
+ ****************************************************************
+
+[2026/09/28 14:19:36]
+    ATP TESTS     P/N [1234]     S/N [5678]     Operator [GC]
+
+[2026/09/28 14:19:37]
+ 
+Loading XML file [..\ESEMPI_XML - NIU\IF_1553.xml]...
+
+[2026/09/28 14:19:37]
+ 
+------------------------------------
+[2026/09/28 14:19:37]
+ Reading IF_RSCOM configuration...
+[2026/09/28 14:19:37]
+ - Number of COM ports: 0
+[2026/09/28 14:19:37]
+ Done!
+[2026/09/28 14:19:37]
+ 
+------------------------------------
+[2026/09/28 14:19:37]
+ Reading IF_ETHERNET configuration...
+[2026/09/28 14:19:37]
+ - Number of sockets: 0
+[2026/09/28 14:19:37]
+ Done!
+[2026/09/28 14:19:37]
+ 
+------------------------------------
+[2026/09/28 14:19:37]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/09/28 14:19:37]
+ - Number of 1553 channels: 1
+[2026/09/28 14:19:39]
+ Done!/n
+[2026/09/28 14:19:39]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/09/28 14:19:39]
+ Board status is:
+- Self Test Ok
+- Ram Ok
+- Timers Ok
+- Board READY
+[2026/09/28 14:19:39]
+ Board Id = E
+[2026/09/28 14:19:39]
+ Board correctly configured as Bus Controller concurrent RT(s)
+[2026/09/28 14:19:39]
+ Board revision level: 9.5
+[2026/09/28 14:19:39]
+ EXC_SetupMajorMinorFrames: too many transfers for one frame
+[2026/09/28 14:19:39]
+ EXC SetupBusController failed for channel 1
+[2026/09/28 14:19:40]
+ IF_MIL_STD_1553 BC manager thread terminated
+[2026/09/28 14:19:40]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/09/28 14:19:41]
+ Board status is:
+- Self Test Ok
+- Ram Ok
+- Timers Ok
+- Board READY
+[2026/09/28 14:19:41]
+ Board Id = E
+[2026/09/28 14:19:41]
+ Board correctly configured as Bus Controller concurrent RT(s)
+[2026/09/28 14:19:41]
+ Board revision level: 9.5
+[2026/09/28 14:19:41]
+ EXC_SetupMajorMinorFrames: too many transfers for one frame
+[2026/09/28 14:19:41]
+ EXC SetupBusController failed for channel 1
+[2026/09/28 14:19:42]
+ IF_MIL_STD_1553 BC manager thread terminated
+[2026/09/28 14:20:00]
+ 
+Loading XML file [c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML - DTS\1553\EXCALIBUR\IF_1553.xml]...
+
+[2026/09/28 14:20:00]
+ 
+------------------------------------
+[2026/09/28 14:20:00]
+ Reading IF_RSCOM configuration...
+[2026/09/28 14:20:00]
+ - Number of COM ports: 0
+[2026/09/28 14:20:00]
+ Done!
+[2026/09/28 14:20:01]
+ 
+------------------------------------
+[2026/09/28 14:20:01]
+ Reading IF_ETHERNET configuration...
+[2026/09/28 14:20:01]
+ - Number of sockets: 0
+[2026/09/28 14:20:01]
+ Done!
+[2026/09/28 14:20:01]
+ 
+------------------------------------
+[2026/09/28 14:20:01]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/09/28 14:20:01]
+ - Number of 1553 channels: 1
+[2026/09/28 14:20:02]
+ Done!/n
+[2026/09/28 14:20:03]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2026/09/28 14:20:04]
+ Board status is:
+- Self Test Ok
+- Ram Ok
+- Timers Ok
+- Board READY
+[2026/09/28 14:20:04]
+ Board Id = E
+[2026/09/28 14:20:04]
+ Board correctly configured as Bus Controller concurrent RT(s)
+[2026/09/28 14:20:04]
+ Board revision level: 9.5
+[2026/09/28 14:20:04]
+ 1553 card started
+RX [Status] : CC00 0000 0000 0000 F800 0000 0000 0000 DF00 01E7 7000 01E7 DF00 01E7 8000 01E7 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000
+RX [Status] : CC00 0000 0000 0000 F852 0004 0000 0000 DF00 01E7 7000 01E7 DF00 01E7 8000 01E7 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 EF12 0000 0034 0000
+RX [Status] : CC00 0000 0000 0000 F852 0004 0000 0000 DF00 01E7 7000 01E7 DF00 01E7 8000 01E7 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 EF13 0000 0035 0000
+RX [Status] : CC00 0000 0000 0000 F852 0004 0000 0000 DF00 01E7 7000 01E7 DF00 01E7 8000 01E7 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 EF14 0000 0036 0000
+[2026/09/28 14:20:09]
+ IF_MIL_STD_1553 BC manager thread terminated

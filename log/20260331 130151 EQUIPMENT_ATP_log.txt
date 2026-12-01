@@ -1,0 +1,44 @@
+[2026/03/31 13:01:51]
+ 
+============================================================
+TEST [T03] Test Status, ITERATION 1
+============================================================
+
+[2026/03/31 13:01:51]
+ Step 01: set signal [ACYCF_TEST_STATUS_FLAG] to [1]
+
+[2026/03/31 13:01:51]
+ If1553Manager_Thread - ACYCLIC FRAME 0 TRANSMITTED
+
+RX [Status_VSM] : 0000 0000 8040 0079 0000
+[2026/03/31 13:01:52]
+ 
+
+============================================================
+OVERALL TEST ITERATION RESULT: PASS
+============================================================
+
+
+
+RX [Status_VSM] : 00FF 1D38 000C 04FA 0000
+RX [Status_VSM] : 00FF 1D3C 000C 04FE 0000
+RX [Status_VSM] : 00FF 1D40 000C 0502 0000
+RX [Status_VSM] : 00FF 1D44 000C 0506 0000
+RX [Status_VSM] : 00FF 1D48 000C 050A 0000
+[2026/03/31 13:01:57]
+ IF_MIL_STD_1553 BC manager thread terminated
+[2026/03/31 13:03:29]
+ 
+IF_MIL_STD_1553 BC manager thread started
+RX [Status_VSM] : 00FF 1D4C 000C 050E 0000
+RX [Status_VSM] : 00FF 1EC0 000C 0682 0000
+RX [Status_VSM] : 00FF 1EC4 000C 0686 0000
+RX [Status_VSM] : 00FF 1EC8 000C 068A 0000
+RX [Status_VSM] : 00FF 1ECC 000C 068E 0000
+RX [Status_VSM] : 00FF 1ED0 000C 0692 0000
+RX [Status_VSM] : 00FF 1ED4 000C 0696 0000
+RX [Status_VSM] : 0000 0000 0000 0000 0000
+RX [Status_VSM] : 00FF 1F4D 000C 0002 0000
+RX [Status_VSM] : 00FF 1F50 000C 0005 0000
+RX [Status_VSM] : 00FF 1F55 000C 000A 0000
+RX [Status_VSM] : 00FF 1F59 000C 000E 0000

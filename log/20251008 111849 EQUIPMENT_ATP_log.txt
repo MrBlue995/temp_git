@@ -1,0 +1,70 @@
+[2025/10/08 11:18:49]
+ 
+****************************************************************
+[2025/10/08 11:18:49]
+ LoadTestScript: ..\ESEMPI_XML\1553\Test_Sequence.xml 
+[2025/10/08 11:18:49]
+ ****************************************************************
+
+[2025/10/08 11:18:50]
+    Acyclic Frame Send     P/N [204579V01]     S/N [123]     Operator [GC]
+
+[2025/10/08 11:18:50]
+ 
+Loading XML file [..\ESEMPI_XML\1553\IF_1553.xml]...
+
+[2025/10/08 11:18:50]
+ 
+------------------------------------
+[2025/10/08 11:18:50]
+ Reading IF_ETHERNET configuration...
+[2025/10/08 11:18:50]
+ - Number of sockets: 0
+[2025/10/08 11:18:50]
+ Done!
+[2025/10/08 11:18:50]
+ 
+------------------------------------
+[2025/10/08 11:18:50]
+ Reading IF_ARINC_429 configuration...
+[2025/10/08 11:18:50]
+ - Number of TX channels: 0
+[2025/10/08 11:18:50]
+ WARNING Xml_LoadIfArinc429: missing IF_ARINC_429 TX channels
+[2025/10/08 11:18:50]
+ - Number of RX channels: 0
+[2025/10/08 11:18:50]
+ WARNING Xml_LoadIfArinc429: missing IF_ARINC_429 RX channels
+[2025/10/08 11:18:50]
+ Done!
+[2025/10/08 11:18:50]
+ 
+------------------------------------
+[2025/10/08 11:18:50]
+ Reading IF_MIL_STD_1553 configuration...
+[2025/10/08 11:18:50]
+ - Number of 1553 channels: 1
+[2025/10/08 11:18:54]
+ Done!/n
+[2025/10/08 11:18:54]
+ 
+--------------------
+WARNING: INTERFACEIDADDRESS not found, application won't be able to toggles interfaces with signals
+--------------------
+
+[2025/10/08 11:18:54]
+ 
+--------------------
+WARNING: OUTRANGEADDRSTART not found, application won't be able to send out of range signals
+--------------------
+
+[2025/10/08 11:19:05]
+ 
+IF_MIL_STD_1553 BC manager thread started
+[2025/10/08 11:19:06]
+ ERROR MS1553_SetupDiscrete: Init_Module_DISCR failure [No such error -3288
+]
+[2025/10/08 11:19:06]
+ ERROR MS1553_Init: discrete module setup error
+[2025/10/08 11:19:06]
+ IF_MIL_STD_1553 BC manager thread terminated

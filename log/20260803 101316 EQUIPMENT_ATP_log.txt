@@ -1,0 +1,62 @@
+[2026/08/03 10:13:16]
+ 
+****************************************************************
+[2026/08/03 10:13:16]
+ LoadTestScript: ..\ESEMPI_XML - NIU\Test_Sequence.xml 
+[2026/08/03 10:13:16]
+ ****************************************************************
+
+[2026/08/03 10:13:16]
+    ATP TESTS     P/N [1234]     S/N [5678]     Operator [GC]
+
+[2026/08/03 10:13:16]
+ 
+Loading XML file [..\ESEMPI_XML - NIU\IF_1553.xml]...
+
+[2026/08/03 10:13:16]
+ 
+------------------------------------
+[2026/08/03 10:13:16]
+ Reading IF_RSCOM configuration...
+[2026/08/03 10:13:16]
+ - Number of COM ports: 0
+[2026/08/03 10:13:16]
+ Done!
+[2026/08/03 10:13:16]
+ 
+------------------------------------
+[2026/08/03 10:13:16]
+ Reading IF_ETHERNET configuration...
+[2026/08/03 10:13:16]
+ - Number of sockets: 0
+[2026/08/03 10:13:16]
+ Done!
+[2026/08/03 10:13:17]
+ 
+------------------------------------
+[2026/08/03 10:13:17]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/08/03 10:13:17]
+ - Number of 1553 channels: 1
+[2026/08/03 10:13:21]
+ Done!/n
+[2026/08/03 10:13:21]
+ 
+IF_MIL_STD_1553 BC manager thread started
+RX [NIU SubAddress 1] : FEFE FEFE FEFE FEFE FEFE FEFE FEFE FEFE 0000 0000 FEFE FEFE 0000 FEFE FEFE 0000
+RX [NIU SubAddress 2] : 0000 0000 0000 0000 0000 0000 0000 0001 FEFE FEFE FEFE FEFE FEFE FEFE 0000 0000 0000 0000 0000 FEFE FEFE 0000 0000 FEFE FEFE
+RX [NIU SubAddress 2] : 0000 0000 0000 0000 0000 0000 0000 0002 FEFE FEFE FEFE FEFE FEFE FEFE 0000 0000 0000 0000 0000 FEFE FEFE 0000 0000 FEFE FEFE
+RX [NIU SubAddress 2] : 0000 0000 0000 0000 0000 0000 0000 0003 FEFE FEFE FEFE FEFE FEFE FEFE 0000 0000 0000 0000 0000 FEFE FEFE 0000 0000 FEFE FEFE
+RX [NIU SubAddress 1] : 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000
+RX [NIU SubAddress 2] : 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000
+[2026/08/03 10:30:42]
+ 
+****************************************************************
+[2026/08/03 10:30:42]
+ LoadTestScript: c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML - NIU\Test_Sequence.xml 
+[2026/08/03 10:30:42]
+ ****************************************************************
+
+[2026/08/03 10:30:42]
+    ATP TESTS     P/N [1234]     S/N [5678]     Operator [GC]
+

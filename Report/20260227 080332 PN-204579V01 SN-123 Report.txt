@@ -1,0 +1,12 @@
+(Date Time: 02-27-2026 08:03:32) 
+****************************************************************
+LoadTestScript: ..\ESEMPI_XML\1553\Test\Test_Sequence.xml 
+P/N [204579V01]     S/N [123]     Operator [123]
+****************************************************************
+
+(Date Time: 02-27-2026 08:04:37) 
+****************************************************************
+LoadTestScript: c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML\1553\Test_Sequence_Lisa.xml 
+P/N [204579V01]     S/N [123]     Operator [123]
+****************************************************************
+

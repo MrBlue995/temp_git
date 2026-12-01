@@ -1,0 +1,73 @@
+[2026/11/06 09:48:49]
+ 
+============================================================
+TEST [D01] OUT1 = IN1, ITERATION 1
+============================================================
+
+[2026/11/06 09:48:49]
+ Step 01: set signal [CMD_DVI_O1] to [1]
+[2026/11/06 09:48:49]
+ Step 02: set signal [CONTROL_TRN_FLAG] to [1]
+[2026/11/06 09:48:49]
+ Step 03: set signal [ACYCF_CONTROL_FLAG] to [1]
+TX [Control] : 0000
+[2026/11/06 09:48:49]
+ If1553Manager_Thread - ACYCLIC FRAME 1 TRANSMITTED
+
+[2026/11/06 09:48:52]
+ Step 04: manual action
+[0]
+
+[2026/11/06 09:48:52]
+ Step 04 Result: FAIL
+
+[2026/11/06 09:48:52]
+ Step 05: unexpected
+           port     [SHMEM]
+           cmd      [GUI]
+           code     [-1]
+
+[2026/11/06 09:48:52]
+ Step 05 Result: NOT EXECUTED
+
+[2026/11/06 09:48:52]
+ OVERALL TEST ITERATION RESULT: FAIL
+
+[2026/11/06 09:50:28]
+ IF_MIL_STD_1553 BC manager thread terminated
+[2026/11/06 09:50:37]
+ 
+Loading XML file [c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML - VSM\AIM_1553\Test_Sequence_DVI_Crosspoint.xml]...
+
+[2026/11/06 09:50:37]
+ 
+------------------------------------
+[2026/11/06 09:50:37]
+ Reading IF_RSCOM configuration...
+[2026/11/06 09:50:37]
+ - Number of COM ports: 0
+[2026/11/06 09:50:37]
+ Done!
+[2026/11/06 09:50:37]
+ 
+------------------------------------
+[2026/11/06 09:50:37]
+ Reading IF_ETHERNET configuration...
+[2026/11/06 09:50:37]
+ - Number of sockets: 0
+[2026/11/06 09:50:37]
+ Done!
+[2026/11/06 09:50:37]
+ 
+------------------------------------
+[2026/11/06 09:50:37]
+ Reading IF_MIL_STD_1553 configuration...
+[2026/11/06 09:50:37]
+ - Number of 1553 channels: 0
+[2026/11/06 09:50:37]
+ WARNING Xml_LoadIf1553: missing IF_MIL_STD_1553 channels
+[2026/11/06 09:50:37]
+ Done!/n
+[2026/11/06 09:50:52]
+ 
+IF_MIL_STD_1553 BC manager thread started

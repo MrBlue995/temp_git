@@ -1,0 +1,61 @@
+Galahad Software Tools for EXC-1553UNET for Windows 32-bit
+
+Version 1.9  ---  26 Jan 2015
+
+- Fixed DMA bug in call from function Get_Next_Mon_Message_Px.
+- Fixed memory access bug in Get_BC_Msgentry_Px.
+- Added several optimizations to combine multiple reads into single multi-word reads.
+- Compiled with version 1.3 of the Unet4000 library.
+- Compiled with version 2.4 of the ExcUnetMs library.
+
+Version 1.8  ---  29 Sep 2014
+
+- Bug Fix - Added initialization of DMA buffer-related-parameters.
+- Compiled with version 2.3 of the ExcUnetMs library.
+
+Version 1.7  ---  4 Aug 2014
+
+- Added an optimization to read (and mark as read) multiple monitor (and concurrent monitor) messages in a single UNet request.
+- Added support for UNet devices to the function Wait_For_Multiple_Interrupts_Px.
+- Compiled with version 2.2 of the ExcUnetMs library.
+
+Version 1.6  ---  13 May 2014
+
+- Removed error code emsgoverwritten -69; reverted to previously defined error codes eoverrunEOMflag & eoverrunTtag & enomsg as appropriate.
+- Improved performance of the Get-Message functions by checking for End-Of-Message bit/flag before taking the time to do the "verify" read.
+
+Version 1.5  ---  27 April 2014
+
+- Added UNet support for functions Request_Interrupt_Notification_Px() and Cancel_Interrupt_Notification_Px().
+- Recompiled with version 2.1 of the ExcUnetMs library.
+- Fixed an initialization bug in five "Get-Message" functions.
+
+Version 1.4  19-March-2014
+
+- Fixed 2 bugs in Get_Next_RT_Message_Px() (rtset.c)
+- Incorporated change to Clear_Timetag_Sync_Px() from PCI[e] Software Tools (MMSI in LINK mode the RT will now always return a status with RT address = 0)
+- Built on the new ExcUnetMs library (using ExcUnetMs.dll), instead of the earlier Host2Dpr library
+
+Version 1.3  9-February-2014
+
+- Fixed a bug in Get_Next_RT_Message_Px that caused a return of emsgoverwritten instead of ertbusy.
+- Fixed a bug in Set_Var_Amp_Px that caused an improper return of emode.
+- Incorporated the latest version of the UNet Host2Dpr Library.
+
+Version 1.2  22-January-2014
+
+- Fixed a initialization bug in Run_RT_Px().
+- Fixed a mode check bug in Set_Mode_Addr_Px().
+- Optimized more board-configuration reads.
+
+Version 1.1  16-January-2014
+
+- Fixed a bug in both the BC and RT concurrent monitor Get-Message functions.
+- Fixed a bug in the DMA-reads, in all of the monitor Get-Message functions.
+- Integrated the UNet error handling into the 1553Px error handling.
+- Eliminated the temporary error numbers used during the early UNet Software Tools developmental stage; replaced those errors with standard error numbers and messages.
+- Optimized a number of board-configuration reads.
+
+Version 1.0  2-December-2013
+
+Initial release based on Galahad Software Tools for Exc1553Px Family for Windows

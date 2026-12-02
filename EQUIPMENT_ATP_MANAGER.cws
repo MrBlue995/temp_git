@@ -1,0 +1,813 @@
+[Workspace Header]
+Version = 2000
+Pathname Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Pathname Line0002 = "R_SOURCE/EQUIPMENT_ATP_MANAGER.cws"
+CVI Dir = "/c/program files (x86)/national instruments/cvi2020"
+CVI Shared Dir = "/C/Program Files (x86)/National Instruments/Shared/CVI"
+CVI Pub Local Dir = "/C/ProgramData/National Instruments/CVI2020"
+CVI Pub Global Dir = "/C/ProgramData/National Instruments/CVI"
+IVI Standard Root Dir = "/C/Program Files (x86)/IVI Foundation/IVI"
+IVI Standard Root 64-bit Dir = "/C/Program Files/IVI Foundation/IVI"
+VXIplug&play Framework Dir = "/C/Program Files (x86)/IVI Foundation/VISA/winnt"
+VXIplug&play Framework 64-bit Dir = "/C/Program Files/IVI Foundation/VISA/win64"
+Number of Projects = 1
+Active Project = 1
+Project 0001 = "EQUIPMENT_ATP_MANAGER.prj"
+Drag Bar Left = 219
+Window Top = 242
+Window Left = 672
+Window Bottom = 711
+Window Right = 1446
+Maximized = False
+Maximized Children = True
+Max32 Number Of Errors = 20
+Track Include File Dependencies = True
+Prompt For Missing Includes = True
+Stop On First Error File = False
+Bring Up Err Win At Start = True
+Bring Up Err Win For Errors = False
+Save Changes Before Running = "Always"
+Save Changes Before Compiling = "Always"
+Hide Windows = False
+Break At First Statement = False
+Sort Type = "File Name"
+Number of Opened Files = 7
+Window Confinement Region Enabled = True
+MainColumnWidth = 202
+FileDateColumnWidth = 70
+FileSizeColumnWidth = 70
+
+[Project Header 0001]
+Version = 2000
+Don't Update DistKit = False
+Platform Code = 4
+Build Configuration = "Debug"
+Warn User If Debugging Release = 1
+Batch Build Release = False
+Batch Build Debug = False
+
+[File 0001]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/res/cvixml/cvixml.fp"
+File Type = "Function Panel"
+Disk Date = 3837132792
+In Projects = "1,"
+
+[File 0002]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/src/manager/IfManager_MS1553.c"
+File Type = "CSource"
+Disk Date = 3879047551
+In Projects = "1,"
+Source Window State = "1,739,739,739,16,16,16,0,0,0,0,0,0,0,0,0,729,0,739,16,401,777,1,0,"
+Window Top = 95
+Window Left = 42
+Window Z-Order = 4
+
+[File 0003]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/src/driver/drv_SharedMemory.c"
+File Type = "CSource"
+Disk Date = 3879046616
+In Projects = "1,"
+Source Window State = "1,104,104,104,4,4,4,0,0,0,0,0,0,0,0,0,94,0,104,4,281,777,1,0,"
+Window Top = 33
+Window Left = 10
+Window Z-Order = 2
+
+[File 0004]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/src/main.c"
+File Type = "CSource"
+Disk Date = 3879046616
+In Projects = "1,"
+Source Window State = "1,284,284,284,31,31,31,0,0,0,0,0,0,0,0,0,277,0,284,31,296,777,1,0,"
+Window Top = 126
+Window Left = 58
+Window Z-Order = 7
+
+[File 0005]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/src/driver/IfMng_RsCom.c"
+File Type = "CSource"
+Disk Date = 3879046616
+In Projects = "1,"
+Source Window State = "1,1217,1217,1217,27,27,27,0,0,0,0,0,0,0,0,0,1210,0,1217,27,311,602,1,0,"
+Breakpoint 0001 = "1005,0,enabled,"
+Tracepoint 0001 = "0,0,1006,1,"
+Window Top = 157
+Window Left = 74
+
+[File 0006]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/src/manager/mng_TestProc.c"
+File Type = "CSource"
+Disk Date = 3879050717
+In Projects = "1,"
+Source Window State = "1,1121,1121,1121,13,13,13,0,0,0,0,0,0,0,0,0,1108,0,1121,13,401,777,1,0,"
+Breakpoint 0001 = "417,0,enabled,"
+Tracepoint 0001 = "0,0,418,1,"
+Window Top = 64
+Window Left = 26
+Window Z-Order = 1
+
+[File 0007]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/src/manager/drv_SerialToSpi.c"
+File Type = "CSource"
+Disk Date = 3879047435
+In Projects = "1,"
+Source Window State = "1,201,201,201,8,17,8,0,3,0,0,0,0,0,0,0,194,0,201,17,221,462,1,0,"
+Window Top = 33
+Window Left = 10
+
+[File 0008]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/src/glob_def.h"
+File Type = "Include"
+Disk Date = 3879044595
+In Projects = "1,"
+Source Window State = "1,214,214,214,0,4,0,0,3,0,0,0,0,0,0,0,207,0,214,4,281,777,1,0,"
+Window Top = 157
+Window Left = 74
+
+[File 0009]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/src/log.c"
+File Type = "CSource"
+Disk Date = 3879049978
+In Projects = "1,"
+Source Window State = "1,246,246,246,54,54,54,0,0,0,0,0,0,0,0,0,231,0,246,54,400,600,1,0,"
+Window Top = 31
+Window Z-Order = 3
+
+[File 0010]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/src/utils.c"
+File Type = "CSource"
+Disk Date = 3837132792
+In Projects = "1,"
+Source Window State = "1,71,71,71,28,32,28,0,3,0,0,0,0,0,0,0,58,0,71,32,400,600,1,0,"
+Window Top = 31
+
+[File 0011]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/src/GUI.h"
+File Type = "Include"
+Disk Date = 3874803361
+In Projects = "1,"
+Source Window State = "1,115,115,115,28,28,28,0,0,0,0,0,0,0,0,0,101,0,115,28,401,686,1,0,"
+Window Top = 126
+Window Left = 58
+Window Z-Order = 6
+
+[File 0012]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/src/GUI.uir"
+File Type = "User Interface Resource"
+Disk Date = 3874803361
+In Projects = "1,"
+Window Top = 33
+Window Left = 10
+Window Height = 281
+Window Width = 777
+
+[File 0013]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/src/GUI_Backup.h"
+File Type = "Include"
+Disk Date = 3842059224
+In Projects = "1,"
+Source Window State = "1,15,15,15,72,85,72,0,3,0,0,0,0,0,0,0,3,0,15,85,221,602,1,0,"
+Window Top = 95
+Window Left = 42
+
+[File 0014]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/src/PNL_MAIN.c"
+File Type = "CSource"
+Disk Date = 3879049046
+In Projects = "1,"
+Source Window State = "1,133,133,133,18,18,18,0,0,0,0,0,0,0,0,0,121,0,133,18,281,777,1,0,"
+Window Top = 95
+Window Left = 42
+Window Z-Order = 5
+
+[File 0015]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/src/driver/drv_Oscilloscope.c"
+File Type = "CSource"
+Disk Date = 3879047558
+In Projects = "1,"
+Source Window State = "1,627,627,627,31,31,31,0,0,0,0,0,0,0,0,0,617,0,627,31,400,600,1,0,"
+Window Top = 31
+
+[File 0016]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/src/driver/drv_Oscilloscope.h"
+File Type = "Include"
+Disk Date = 3842327075
+In Projects = "1,"
+Source Window State = "1,121,121,121,0,0,0,0,0,0,0,0,0,0,0,0,112,0,121,0,401,777,1,0,"
+Window Top = 219
+Window Left = 106
+
+[File 0017]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/src/driver/drv_SharedMemory.h"
+File Type = "Include"
+Disk Date = 3837132792
+In Projects = "1,"
+Source Window State = "0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"
+
+[File 0018]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/src/manager/drv_SerialToSpi.h"
+File Type = "Include"
+Disk Date = 3878978070
+In Projects = "1,"
+Source Window State = "1,6,6,6,6,6,6,0,0,0,0,0,0,0,0,0,0,0,6,6,221,462,1,0,"
+Window Top = 33
+Window Left = 10
+
+[File 0019]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/src/manager/mng_SharedMemory.c"
+File Type = "CSource"
+Disk Date = 3879046616
+In Projects = "1,"
+Source Window State = "1,556,556,556,31,31,31,0,0,0,0,0,0,0,0,0,549,0,556,31,281,777,1,0,"
+Window Top = 64
+Window Left = 26
+
+[File 0020]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/src/manager/mng_SharedMemory.h"
+File Type = "Include"
+Disk Date = 3841374824
+In Projects = "1,"
+Source Window State = "1,10,10,10,35,35,35,0,0,0,0,0,0,0,0,0,8,0,10,35,236,602,1,0,"
+Window Top = 64
+Window Left = 26
+
+[File 0021]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/src/manager/mng_TestProc.h"
+File Type = "Include"
+Disk Date = 3878978234
+In Projects = "1,"
+Source Window State = "1,2,2,2,4,4,4,0,0,0,0,0,0,0,0,0,0,0,2,4,400,600,1,0,"
+Window Top = 31
+
+[File 0022]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/src/manager/mng_TestProc_Matr_Rel.c"
+File Type = "CSource"
+Disk Date = 3879047435
+In Projects = "1,"
+Source Window State = "1,163,163,163,23,23,23,0,0,0,0,0,0,0,0,0,156,0,163,23,400,600,1,0,"
+Window Top = 31
+
+[File 0023]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/src/manager/mng_TestProc_OSC.c"
+File Type = "CSource"
+Disk Date = 3879047435
+In Projects = "1,"
+Source Window State = "1,230,230,230,23,23,23,0,0,0,0,0,0,0,0,0,220,0,230,23,326,602,1,0,"
+Window Top = 33
+Window Left = 10
+
+[File 0024]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/src/manager/mng_TestProc_PSU.c"
+File Type = "CSource"
+Disk Date = 3879047435
+In Projects = "1,"
+Source Window State = "1,396,396,396,23,23,23,0,0,0,0,0,0,0,0,0,389,0,396,23,221,602,1,0,"
+Window Top = 64
+Window Left = 26
+
+[File 0025]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/src/manager/mng_TestProc_ShMem.c"
+File Type = "CSource"
+Disk Date = 3879047435
+In Projects = "1,"
+Source Window State = "1,183,183,183,27,27,27,0,0,0,0,0,0,0,0,0,0,0,183,27,341,602,1,0,"
+Window Top = 33
+Window Left = 10
+
+[File 0026]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/src/manager/mng_Xml.c"
+File Type = "CSource"
+Disk Date = 3879047559
+In Projects = "1,"
+Source Window State = "1,1045,1045,1045,27,27,27,0,0,0,0,0,0,0,0,0,1035,0,1045,27,281,777,1,0,"
+Window Top = 95
+Window Left = 42
+
+[File 0027]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/src/manager/mng_Xml.h"
+File Type = "Include"
+Disk Date = 3840864910
+In Projects = "1,"
+Source Window State = "1,134,134,134,10,22,10,0,3,0,0,0,0,0,0,0,110,0,134,22,341,602,1,0,"
+Window Top = 157
+Window Left = 74
+
+[File 0028]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/src/manager/types.h"
+File Type = "Include"
+Disk Date = 3837132792
+In Projects = "1,"
+Source Window State = "1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,400,600,0,0,"
+
+[File 0029]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/src/Data_Manager.c"
+File Type = "CSource"
+Disk Date = 3842340842
+In Projects = "1,"
+Source Window State = "1,42,42,42,20,29,20,0,3,0,0,0,0,0,0,0,28,0,42,29,400,600,1,0,"
+Window Top = 31
+
+[File 0030]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/src/Data_Manager.h"
+File Type = "Include"
+Disk Date = 3867397047
+In Projects = "1,"
+Source Window State = "1,23,23,23,28,28,28,0,0,0,0,0,0,0,0,0,14,0,23,28,401,777,1,0,"
+Window Top = 95
+Window Left = 42
+
+[File 0031]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/src/manager/IfManager_MS1553.h"
+File Type = "Include"
+Disk Date = 3840933222
+In Projects = "1,"
+Source Window State = "1,241,241,241,27,42,27,0,3,0,0,0,0,0,0,0,221,0,241,42,281,602,1,0,"
+Window Top = 95
+Window Left = 42
+
+[File 0032]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/src/IfMng_Arinc429.c"
+File Type = "CSource"
+Disk Date = 3879048016
+In Projects = "1,"
+Source Window State = "1,1404,1404,1404,23,23,23,0,0,0,0,0,0,0,0,0,1394,0,1404,23,400,600,1,0,"
+Window Top = 31
+
+[File 0033]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/src/IfMng_Arinc429.h"
+File Type = "Include"
+Disk Date = 3839124633
+In Projects = "1,"
+Source Window State = "1,77,77,77,27,41,27,0,3,0,0,0,0,0,0,0,66,0,77,41,400,600,1,0,"
+Window Top = 31
+
+[File 0034]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/src/manager/IfMng_Checksum.c"
+File Type = "CSource"
+Disk Date = 3839142279
+In Projects = "1,"
+Source Window State = "0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"
+
+[File 0035]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/src/manager/IfMng_Checksum.h"
+File Type = "Include"
+Disk Date = 3839122353
+In Projects = "1,"
+Source Window State = "0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"
+
+[File 0036]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/src/manager/IfMng_Ethernet.c"
+File Type = "CSource"
+Disk Date = 3879048170
+In Projects = "1,"
+Source Window State = "1,1234,1234,1234,23,23,23,0,0,0,0,0,0,0,0,0,1264,0,1234,23,401,777,1,0,"
+Window Top = 64
+Window Left = 26
+
+[File 0037]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/src/manager/IfMng_Ethernet.h"
+File Type = "Include"
+Disk Date = 3839133767
+In Projects = "1,"
+Source Window State = "1,184,184,184,16,16,16,0,0,0,0,0,0,0,0,0,166,0,184,16,311,602,1,0,"
+Window Top = 126
+Window Left = 58
+
+[File 0038]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/src/driver/IfMng_RsCom.h"
+File Type = "Include"
+Disk Date = 3862115864
+In Projects = "1,"
+Source Window State = "1,214,214,214,0,8,0,0,3,0,0,0,0,0,0,0,187,0,214,8,311,602,1,0,"
+Window Top = 188
+Window Left = 90
+
+[File 0039]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/src/mng_Ms1553.h"
+File Type = "Include"
+Disk Date = 3842323467
+In Projects = "1,"
+Source Window State = "1,154,154,154,19,40,19,0,3,0,0,0,0,0,0,0,143,0,154,40,281,602,1,0,"
+Window Top = 64
+Window Left = 26
+
+[File 0040]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/src/manager/IfDrv_Arinc429.c"
+File Type = "CSource"
+Disk Date = 3879047887
+In Projects = "1,"
+Source Window State = "1,295,295,295,21,22,22,0,3,0,0,0,0,0,0,0,328,0,295,21,311,602,1,0,"
+Window Top = 126
+Window Left = 58
+
+[File 0041]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/src/manager/IfDrv_Arinc429.h"
+File Type = "Include"
+Disk Date = 3839124975
+In Projects = "1,"
+Source Window State = "0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"
+
+[File 0042]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/src/manager/IfDrv_Ethernet.c"
+File Type = "CSource"
+Disk Date = 3879047887
+In Projects = "1,"
+Source Window State = "1,363,363,363,27,27,27,0,0,0,0,0,0,0,0,0,394,0,363,27,326,602,1,0,"
+Window Top = 157
+Window Left = 74
+
+[File 0043]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/src/manager/IfDrv_Ethernet.h"
+File Type = "Include"
+Disk Date = 3839133025
+In Projects = "1,"
+Source Window State = "1,24,24,24,10,25,10,0,3,0,0,0,0,0,0,0,0,0,24,25,400,600,0,0,"
+
+[File 0044]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/src/manager/IfDrv_Excalibur1553.c"
+File Type = "CSource"
+Disk Date = 3879048162
+In Projects = "1,"
+Source Window State = "1,795,795,795,27,27,27,0,0,0,0,0,0,0,0,0,785,0,795,27,401,777,1,0,"
+Window Top = 33
+Window Left = 10
+
+[File 0045]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/src/manager/IfDrv_Excalibur1553.h"
+File Type = "Include"
+Disk Date = 3857275608
+In Projects = "1,"
+Source Window State = "1,62,62,62,0,0,0,0,0,0,0,0,0,0,0,0,72,0,62,0,401,777,1,0,"
+Window Top = 312
+Window Left = 154
+
+[File 0046]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/src/driver/IfDrv_RsCom.c"
+File Type = "CSource"
+Disk Date = 3879046616
+In Projects = "1,"
+Source Window State = "1,541,541,541,28,28,28,0,0,0,0,0,0,0,0,0,534,0,541,28,311,602,1,0,"
+Window Top = 64
+Window Left = 26
+
+[File 0047]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/src/driver/IfDrv_RsCom.h"
+File Type = "Include"
+Disk Date = 3862116082
+In Projects = "1,"
+Source Window State = "1,10,10,10,10,25,10,0,3,0,0,0,0,0,0,0,0,0,10,25,311,602,1,0,"
+Window Top = 95
+Window Left = 42
+
+[File 0048]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/src/manager/IfDrv_Stanag3910.c"
+File Type = "CSource"
+Disk Date = 3879047823
+In Projects = "1,"
+Source Window State = "1,879,879,879,27,27,27,0,0,0,0,0,0,0,0,0,1183,0,879,27,221,602,1,0,"
+Window Top = 33
+Window Left = 10
+
+[File 0049]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/src/manager/IfDrv_Stanag3910.h"
+File Type = "Include"
+Disk Date = 3842252412
+In Projects = "1,"
+Source Window State = "1,29,29,29,10,24,10,0,3,0,0,0,0,0,0,0,16,0,29,24,281,777,1,0,"
+Window Top = 33
+Window Left = 10
+
+[File 0050]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/src/manager/xml_MS1553.c"
+File Type = "CSource"
+Disk Date = 3879047619
+In Projects = "1,"
+Source Window State = "1,740,740,740,28,28,28,0,0,0,0,0,0,0,0,0,730,0,740,28,281,602,1,0,"
+Window Top = 126
+Window Left = 58
+
+[File 0051]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/src/manager/XmlMng_IfArinc429.c"
+File Type = "CSource"
+Disk Date = 3879047435
+In Projects = "1,"
+Source Window State = "1,482,482,482,0,0,0,0,0,0,0,0,0,0,0,0,467,0,482,0,400,600,1,0,"
+Window Top = 31
+
+[File 0052]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/src/manager/XmlMng_IfEthernet.c"
+File Type = "CSource"
+Disk Date = 3879047680
+In Projects = "1,"
+Source Window State = "1,540,540,540,27,27,27,0,0,0,0,0,0,0,0,0,606,0,540,27,401,602,1,0,"
+Window Top = 33
+Window Left = 10
+
+[File 0053]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/src/manager/XmlMng_IfRsCom.c"
+File Type = "CSource"
+Disk Date = 3879047433
+In Projects = "1,"
+Source Window State = "1,550,550,550,30,30,30,0,0,0,0,0,0,0,0,0,547,0,550,30,311,602,1,0,"
+Window Top = 64
+Window Left = 26
+
+[File 0054]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/src/manager/XmlMng_IfStanag3910.c"
+File Type = "CSource"
+Disk Date = 3879047823
+In Projects = "1,"
+Source Window State = "1,621,621,621,27,27,27,0,0,0,0,0,0,0,0,0,669,0,621,27,281,777,1,0,"
+Window Top = 126
+Window Left = 58
+
+[File 0055]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/res/cvixml/cvixml.c"
+File Type = "CSource"
+Disk Date = 3837132792
+In Projects = "1,"
+Source Window State = "1,1320,1320,1320,21,49,21,0,3,0,0,0,0,0,0,0,1320,0,1320,49,401,777,0,0,"
+Window Top = 219
+Window Left = 106
+
+[File 0056]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/res/cvixml/cvixml.h"
+File Type = "Include"
+Disk Date = 3837132792
+In Projects = "1,"
+Source Window State = "0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"
+
+[File 0057]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/res/Excalibur/lib/excMSVisual/Release/Exc1553PxMs.lib"
+File Type = "Library"
+Disk Date = 3836880300
+In Projects = "1,"
+
+[File 0058]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/res/Excalibur/lib/excMSVisual/Release/ExcDiscrMs.lib"
+File Type = "Library"
+Disk Date = 3836880300
+In Projects = "1,"
+
+[File 0059]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/MFSharedMem/dll srcs"
+Path Line0002 = "/MFSharedMem.h"
+File Type = "Include"
+Disk Date = 3837132788
+In Projects = "1,"
+Source Window State = "1,172,172,172,32,43,32,0,3,0,0,0,0,0,0,0,106,0,172,43,400,600,1,0,"
+Window Top = 31
+
+[File 0060]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/MFSharedMem/dll srcs"
+Path Line0002 = "/MFSharedMem.lib"
+File Type = "Library"
+Disk Date = 3837132788
+In Projects = "1,"
+
+[File 0061]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/res/api_civ.9.lib"
+File Type = "Library"
+Disk Date = 3837132792
+In Projects = "1,"
+
+[File 0062]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/res/api_mil.24.lib"
+File Type = "Library"
+Disk Date = 3837132792
+In Projects = "1,"
+
+[File 0063]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/res/arinc429Lib/arinc429IF.c"
+File Type = "CSource"
+Disk Date = 3842340027
+In Projects = "1,"
+Source Window State = "1,32,32,32,136,144,136,0,3,0,0,0,0,0,0,0,32,0,32,144,400,600,0,0,"
+
+[File 0064]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/res/arinc429Lib/arinc429IF.h"
+File Type = "Include"
+Disk Date = 3837132792
+In Projects = "1,"
+Source Window State = "0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"
+
+[File 0065]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/res/Excalibur/lib/excMSVisual/Release/Exc4000Ms.dll"
+File Type = "DLL"
+Disk Date = 3836880300
+In Projects = "1,"
+
+[File 0066]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/res/Excalibur/lib/excMSVisual/Release/Exc4000Ms.lib"
+File Type = "Library"
+Disk Date = 3836880300
+In Projects = "1,"
+
+[File 0067]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/res/Excalibur/lib/excMSVisual/Release/ExcUnetMs.dll"
+File Type = "DLL"
+Disk Date = 3836880300
+In Projects = "1,"
+
+[File 0068]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/ftd2xx.dll"
+File Type = "DLL"
+Disk Date = 3836880300
+In Projects = "1,"
+
+[File 0069]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/res/Pickering/Pilpxi.lib"
+File Type = "Library"
+Disk Date = 3837132792
+In Projects = "1,"
+
+[File 0070]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/src/manager/WS2_32.Lib"
+File Type = "Library"
+Disk Date = 3837132792
+In Projects = "1,"
+
+[File 0071]
+Path Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Path Line0002 = "R_SOURCE/EQUIPMENT_ATP_MANAGER.cfg"
+File Type = "Unknown"
+Disk Date = 3878980138
+In Projects = "1,"
+
+[Tab Order]
+Tab 0001 Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Tab 0001 Line0002 = "R_SOURCE/src/main.c"
+Tab 0002 Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Tab 0002 Line0002 = "R_SOURCE/src/manager/IfManager_MS1553.c"
+Tab 0003 Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Tab 0003 Line0002 = "R_SOURCE/src/manager/mng_TestProc.c"
+Tab 0004 Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Tab 0004 Line0002 = "R_SOURCE/src/GUI.h"
+Tab 0005 Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Tab 0005 Line0002 = "R_SOURCE/src/PNL_MAIN.c"
+Tab 0006 Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Tab 0006 Line0002 = "R_SOURCE/src/driver/drv_SharedMemory.c"
+Tab 0007 Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+Tab 0007 Line0002 = "R_SOURCE/src/log.c"
+
+[Default Build Config 0001 Debug]
+Generate Browse Info = True
+Enable Uninitialized Locals Runtime Warning = True
+Batch Build = False
+Profile = "Disabled"
+Debugging Level = "Standard"
+Execution Trace = "Disabled"
+Command Line Args = ""
+Working Directory = ""
+Environment Options = ""
+External Process Path = ""
+
+[Default Build Config 0001 Release]
+Generate Browse Info = True
+Enable Uninitialized Locals Runtime Warning = True
+Batch Build = False
+Profile = "Disabled"
+Debugging Level = "Standard"
+Execution Trace = "Disabled"
+Command Line Args = ""
+Working Directory = ""
+Environment Options = ""
+External Process Path = ""
+
+[Default Build Config 0001 Debug64]
+Generate Browse Info = True
+Enable Uninitialized Locals Runtime Warning = True
+Batch Build = False
+Profile = "Disabled"
+Debugging Level = "Standard"
+Execution Trace = "Disabled"
+Command Line Args = ""
+Working Directory = ""
+Environment Options = ""
+External Process Path = ""
+
+[Default Build Config 0001 Release64]
+Generate Browse Info = True
+Enable Uninitialized Locals Runtime Warning = True
+Batch Build = False
+Profile = "Disabled"
+Debugging Level = "Standard"
+Execution Trace = "Disabled"
+Command Line Args = ""
+Working Directory = ""
+Environment Options = ""
+External Process Path = ""
+
+[Build Dependencies 0001]
+Number of Dependencies = 0
+
+[Build Options 0001]
+Generate Browse Info = True
+Enable Uninitialized Locals Runtime Warning = True
+Execution Trace = "Disabled"
+Profile = "Disabled"
+Debugging Level = "Standard"
+Break On Library Errors = True
+Break On First Chance Exceptions = False
+
+[Execution Target 0001]
+Execution Target Address = "Local desktop computer"
+Execution Target Port = 0
+Execution Target Type = 0
+
+[SCC Options 0001]
+Use global settings = True
+SCC Provider = ""
+SCC Project = ""
+Local Path = ""
+Auxiliary Path = ""
+Perform Same Action For .h File As For .uir File = "Ask"
+Perform Same Action For .cds File As For .prj File = "Ask"
+Username = ""
+Comment = ""
+Use Default Username = False
+Use Default Comment = False
+Suppress CVI Error Messages = False
+Always show confirmation dialog = True
+
+[DLL Debugging Support 0001]
+External Process Path = ""
+
+[Command Line Args 0001]
+Command Line Args = ""
+Working Directory = ""
+Environment Options = ""
+
+[Distributions]
+Active Index = 1
+AbsCDSPath 0001 Line0001 = "/c/Users/user/Desktop/EQUIPMENT_ATP_MANAGER/4_Final_Project/EQUIPMENT_ATP_MANAGE"
+AbsCDSPath 0001 Line0002 = "R_SOURCE/EQUIPMENT_ATP_Manager_2.cds"
+RelCDSPath 0001 = "EQUIPMENT_ATP_Manager_2.cds"
+

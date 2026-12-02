@@ -1,0 +1,29 @@
+[2026/12/02 11:04:43.586] ****************************************************************
+[2026/12/02 11:04:43.586] LoadTestScript: ..\ESEMPI_XML - VSM\AIM_1553\Test_Sequence_DVI_Crosspoint.xml 
+[2026/12/02 11:04:43.595] ****************************************************************
+[2026/12/02 11:04:43.645]    DVI CROSSPOINT COMMAND     P/N [1234]     S/N [5678]     Operator [LP]
+[2026/12/02 11:04:43.965] Loading XML file [..\ESEMPI_XML - VSM\AIM_1553\IF_1553.xml]...
+[2026/12/02 11:04:43.975] ------------------------------------
+[2026/12/02 11:04:43.975] Reading IF_RSCOM configuration...
+[2026/12/02 11:04:43.986] - Number of COM ports: 0
+[2026/12/02 11:04:43.986] Done!
+[2026/12/02 11:04:43.986] ------------------------------------
+[2026/12/02 11:04:43.995] Reading IF_ETHERNET configuration...
+[2026/12/02 11:04:44.005] - Number of sockets: 0
+[2026/12/02 11:04:44.026] Done!
+[2026/12/02 11:04:44.035] ------------------------------------
+[2026/12/02 11:04:44.055] Reading IF_MIL_STD_1553 configuration...
+[2026/12/02 11:04:44.075] - Number of 1553 channels: 1
+[2026/12/02 11:04:47.235] Done!/n
+[2026/12/02 11:04:47.245] IF_MIL_STD_1553 BC manager thread started
+[2026/12/02 11:04:48.945] ============================================================
+TEST [D01] Test 1, ITERATION 1
+============================================================
+[2026/12/02 11:04:51.326] Step 01: set signal [CMD_DVI_O1] to [01]
+[2026/12/02 11:04:51.335] Step 02: set signal [CONTROL_TRN_FLAG] to [1]
+[2026/12/02 11:04:51.445] Step 03: set signal [ACYCF_CONTROL_FLAG] to [1]
+[2026/12/02 11:04:51.605] TX [Control] : 0001
+[2026/12/02 11:04:51.615] If1553Manager_Thread - ACYCLIC FRAME 1 TRANSMITTED
+[2026/12/02 11:04:56.795] Step 04: manual action[Are Screen 2 and 3 powered on?]
+[2026/12/02 11:04:56.855] OVERALL TEST ITERATION RESULT: PASS
+[2026/12/02 11:05:26.045] IF_MIL_STD_1553 BC manager thread terminated

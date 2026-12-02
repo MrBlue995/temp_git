@@ -1,0 +1,5 @@
+Excalibur Software Tools for Exc-DiscreteUNET for Windows 32-bit
+
+Version 1.0  30-September-2014
+
+Initial release based on Excalibur Software Tools for M4kDiscrete on EXC-4000PCI for Windows

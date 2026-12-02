@@ -1,0 +1,21 @@
+Excalibur Software Tools for UNet/PCI[e] EXC-4000 series for Windows
+
+Version 1.3  ---  25-December-2014
+
+- Bug fixes for unaligned DMA reads.
+- Recompiled with version 2.4 of the ExcUnetMs library.
+
+Version 1.2  ---  5-June-2014
+
+- Recompiled with version 2.2 of the ExcUnetMs library.
+
+Version 1.1  ---  27-April-2014
+
+- Added an error return in case the user calls StartTimer_4000() on a UNet device, with the interrupt_flag set to TIMER_INTERRUPT
+- Optimized board access (by eliminating unnecessary opens and closes; ie now just uses a single open at the beginning of memory access, and a single close at the very end).
+- Recompiled with version 2.1 of the ExcUnetMs library.
+
+Version 1.0  ---  18-March-2014
+
+- Initial release, based on the Excalibur Software Tools for EXC-4000PCI for Windows
+

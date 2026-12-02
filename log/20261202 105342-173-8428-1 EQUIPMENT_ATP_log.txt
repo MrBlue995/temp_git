@@ -1,0 +1,47 @@
+[2026/12/02 10:53:42.173] ****************************************************************
+[2026/12/02 10:53:42.183] LoadTestScript: ..\ESEMPI_XML - VSM\AIM_1553\Test_Sequence_DVI_Crosspoint.xml 
+[2026/12/02 10:53:42.183] ****************************************************************
+[2026/12/02 10:53:42.243]    DVI CROSSPOINT COMMAND     P/N [1234]     S/N [5678]     Operator [LP]
+[2026/12/02 10:53:42.563] Loading XML file [..\ESEMPI_XML - VSM\AIM_1553\IF_1553.xml]...
+[2026/12/02 10:53:42.573] ------------------------------------
+[2026/12/02 10:53:42.583] Reading IF_RSCOM configuration...
+[2026/12/02 10:53:42.583] - Number of COM ports: 0
+[2026/12/02 10:53:42.593] Done!
+[2026/12/02 10:53:42.593] ------------------------------------
+[2026/12/02 10:53:42.603] Reading IF_ETHERNET configuration...
+[2026/12/02 10:53:42.613] - Number of sockets: 0
+[2026/12/02 10:53:42.623] Done!
+[2026/12/02 10:53:42.643] ------------------------------------
+[2026/12/02 10:53:42.663] Reading IF_MIL_STD_1553 configuration...
+[2026/12/02 10:53:42.683] - Number of 1553 channels: 1
+[2026/12/02 10:53:46.073] Done!/n
+[2026/12/02 10:53:46.103] IF_MIL_STD_1553 BC manager thread started
+[2026/12/02 10:53:54.483] ============================================================
+TEST [D01] Test 1, ITERATION 1
+============================================================
+[2026/12/02 10:53:54.503] Step 01: set signal [CMD_DVI_O1] to [01]
+[2026/12/02 10:53:54.603] Step 02: set signal [CONTROL_TRN_FLAG] to [1]
+[2026/12/02 10:53:54.703] Step 03: set signal [ACYCF_CONTROL_FLAG] to [1]
+[2026/12/02 10:53:54.833] TX [Control] : 0001
+[2026/12/02 10:53:54.843] If1553Manager_Thread - ACYCLIC FRAME 1 TRANSMITTED
+[2026/12/02 10:54:01.813] Step 04: manual action
+[Are Screen 2 and 3 powered on?]
+[2026/12/02 10:54:01.833] OVERALL TEST ITERATION RESULT: PASS
+[2026/12/02 10:56:42.043] ============================================================
+TEST [D01] Test 1, ITERATION 1
+============================================================
+[2026/12/02 10:56:42.053] Step 01: set signal [CMD_DVI_O1] to [01]
+[2026/12/02 10:56:42.163] Step 02: set signal [CONTROL_TRN_FLAG] to [1]
+[2026/12/02 10:56:42.263] Step 03: set signal [ACYCF_CONTROL_FLAG] to [1]
+[2026/12/02 10:56:42.343] TX [Control] : 0001
+[2026/12/02 10:56:42.353] If1553Manager_Thread - ACYCLIC FRAME 1 TRANSMITTED
+[2026/12/02 10:56:44.833] Step 04: manual action
+[Are Screen 2 and 3 powered on?]
+[2026/12/02 10:56:44.843] OVERALL TEST ITERATION RESULT: PASS
+[2026/12/02 10:58:57.199] ============================================================
+TEST [D01] Test 1, ITERATION 1
+============================================================
+[2026/12/02 10:58:57.209] Step 01: set signal [CMD_DVI_O1] to [01]
+[2026/12/02 10:58:57.319] Step 02: set signal [CONTROL_TRN_FLAG] to [1]
+[2026/12/02 10:58:57.429] Step 03: set signal [ACYCF_CONTROL_FLAG] to [1]
+[2026/12/02 10:58:57.429] TX [Control] : 0001

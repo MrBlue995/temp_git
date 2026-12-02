@@ -1,0 +1,150 @@
+(Date Time: 12/02/2026 13:27:20) 
+****************************************************************
+LoadTestScript: ..\ESEMPI_XML - VSM\AIM_1553\Test_Sequence_DVI_Crosspoint.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 12/02/2026 13:27:27) 
+============================================================
+TEST [GPIO-03] SET GPIOA7 LOW, ITERATION 1
+============================================================
+
+(Date Time: 12/02/2026 13:27:27) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/02/2026 13:27:27) Test execution completed!
+
+
+
+(Date Time: 12/02/2026 13:27:30) 
+============================================================
+TEST [GPIO-02] SET GPIOA7 HIGH, ITERATION 1
+============================================================
+
+(Date Time: 12/02/2026 13:27:30) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/02/2026 13:27:30) Test execution completed!
+
+
+
+(Date Time: 12/02/2026 13:27:32) 
+============================================================
+TEST [GPIO-01] SET GPIOA7 HIGH and LOW, ITERATION 1
+============================================================
+
+(Date Time: 12/02/2026 13:27:33) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/02/2026 13:27:33) Test execution completed!
+
+
+
+(Date Time: 12/02/2026 13:27:54) 
+============================================================
+TEST [GPIO-01] SET GPIOA7 HIGH and LOW, ITERATION 1
+============================================================
+
+(Date Time: 12/02/2026 13:27:55) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/02/2026 13:27:55) Test execution completed!
+
+
+
+(Date Time: 12/02/2026 13:54:22) 
+============================================================
+TEST [GPIO-01] SET GPIOA7 HIGH and LOW, ITERATION 1
+============================================================
+
+(Date Time: 12/02/2026 13:54:23) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/02/2026 13:54:23) Test execution completed!
+
+
+
+(Date Time: 12/02/2026 13:54:26) 
+============================================================
+TEST [GPIO-02] SET GPIOA7 HIGH, ITERATION 1
+============================================================
+
+(Date Time: 12/02/2026 13:54:26) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/02/2026 13:54:26) Test execution completed!
+
+
+
+(Date Time: 12/02/2026 13:54:33) 
+============================================================
+TEST [GPIO-03] SET GPIOA7 LOW, ITERATION 1
+============================================================
+
+(Date Time: 12/02/2026 13:54:33) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/02/2026 13:54:33) Test execution completed!
+
+
+
+(Date Time: 12/02/2026 13:54:44) 
+============================================================
+TEST [GPIO-01] SET GPIOA7 HIGH and LOW, ITERATION 1
+============================================================
+
+(Date Time: 12/02/2026 13:54:45) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/02/2026 13:54:45) Test execution completed!
+
+
+
+(Date Time: 12/02/2026 14:27:09) 
+****************************************************************
+LoadTestScript: c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML - VSM\AIM_1553\Test_Sequence_DVI_Crosspoint.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 12/02/2026 14:27:16) 
+============================================================
+TEST [GPIO-03] SET GPIOA7 HIGH CS2, ITERATION 1
+============================================================
+
+(Date Time: 12/02/2026 14:27:16) OVERALL TEST ITERATION RESULT: FAIL
+
+(Date Time: 12/02/2026 14:27:16) Test execution completed!
+
+
+
+(Date Time: 12/02/2026 14:28:00) 
+****************************************************************
+LoadTestScript: c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML - VSM\AIM_1553\Test_Sequence_DVI_Crosspoint.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 12/02/2026 14:28:02) 
+============================================================
+TEST [GPIO-03] SET GPIOA7 HIGH CS2, ITERATION 1
+============================================================
+
+(Date Time: 12/02/2026 14:28:02) OVERALL TEST ITERATION RESULT: FAIL
+
+(Date Time: 12/02/2026 14:28:03) Test execution completed!
+
+
+
+(Date Time: 12/02/2026 14:28:25) 
+============================================================
+TEST [GPIO-02] SET GPIOA7 HIGH, ITERATION 1
+============================================================
+
+(Date Time: 12/02/2026 14:28:26) OVERALL TEST ITERATION RESULT: FAIL
+
+(Date Time: 12/02/2026 14:28:26) Test execution completed!
+
+
+
+(Date Time: 12/02/2026 14:28:27) 
+============================================================
+TEST [GPIO-02] SET GPIOA7 HIGH, ITERATION 1
+============================================================
+
+(Date Time: 12/02/2026 14:28:27) OVERALL TEST ITERATION RESULT: FAIL
+
+(Date Time: 12/02/2026 14:28:27) Test execution completed!
+
+
+

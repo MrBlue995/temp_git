@@ -1,0 +1,37 @@
+[2026/12/02 14:29:43.429] ****************************************************************
+[2026/12/02 14:29:43.429] LoadTestScript: ..\ESEMPI_XML - VSM\AIM_1553\Test_Sequence_DVI_Crosspoint.xml 
+[2026/12/02 14:29:43.439] ****************************************************************
+[2026/12/02 14:29:43.509]    DVI CROSSPOINT COMMAND     P/N [1234]     S/N [5678]     Operator [LP]
+[2026/12/02 14:29:43.809] Loading XML file [..\ESEMPI_XML - VSM\AIM_1553\IF_1553.xml]...
+[2026/12/02 14:29:43.819] ------------------------------------
+[2026/12/02 14:29:43.829] Reading IF_RSCOM configuration...
+[2026/12/02 14:29:43.829] - Number of COM ports: 0
+[2026/12/02 14:29:43.829] Done!
+[2026/12/02 14:29:43.829] ------------------------------------
+[2026/12/02 14:29:43.839] Reading IF_ETHERNET configuration...
+[2026/12/02 14:29:43.849] - Number of sockets: 0
+[2026/12/02 14:29:43.849] Done!
+[2026/12/02 14:29:43.859] ------------------------------------
+[2026/12/02 14:29:43.869] Reading IF_MIL_STD_1553 configuration...
+[2026/12/02 14:29:43.869] - Number of 1553 channels: 1
+[2026/12/02 14:29:47.409] Done!/n
+[2026/12/02 14:29:47.429] IF_MIL_STD_1553 BC manager thread started
+[2026/12/02 14:29:49.369] ============================================================
+TEST [GPIO-03] SET GPIOA7 HIGH CS2, ITERATION 1
+============================================================
+[2026/12/02 14:29:49.569] SERIAL_TO_SPI: MCP23S17 probe failed at address 0 on CS2
+[2026/12/02 14:29:49.589] Step 01 Result: FAIL
+[2026/12/02 14:29:49.629] OVERALL TEST ITERATION RESULT: FAIL
+[2026/12/02 14:30:06.989] ============================================================
+TEST [GPIO-02] SET GPIOA7 HIGH, ITERATION 1
+============================================================
+[2026/12/02 14:30:07.189] SERIAL_TO_SPI: MCP23S17 probe failed at address 0 on CS0
+[2026/12/02 14:30:07.209] Step 01 Result: FAIL
+[2026/12/02 14:30:07.249] OVERALL TEST ITERATION RESULT: FAIL
+[2026/12/02 14:30:08.389] ============================================================
+TEST [GPIO-02] SET GPIOA7 HIGH, ITERATION 1
+============================================================
+[2026/12/02 14:30:08.589] SERIAL_TO_SPI: MCP23S17 probe failed at address 0 on CS0
+[2026/12/02 14:30:08.589] Step 01 Result: FAIL
+[2026/12/02 14:30:08.629] OVERALL TEST ITERATION RESULT: FAIL
+[2026/12/02 14:30:11.949] IF_MIL_STD_1553 BC manager thread terminated

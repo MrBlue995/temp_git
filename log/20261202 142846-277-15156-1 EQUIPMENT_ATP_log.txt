@@ -1,0 +1,61 @@
+[2026/12/02 14:28:46.277] ****************************************************************
+[2026/12/02 14:28:46.286] LoadTestScript: ..\ESEMPI_XML - VSM\AIM_1553\Test_Sequence_DVI_Crosspoint.xml 
+[2026/12/02 14:28:46.286] ****************************************************************
+[2026/12/02 14:28:46.376]    DVI CROSSPOINT COMMAND     P/N [1234]     S/N [5678]     Operator [LP]
+[2026/12/02 14:28:46.736] Loading XML file [..\ESEMPI_XML - VSM\AIM_1553\IF_1553.xml]...
+[2026/12/02 14:28:46.746] ------------------------------------
+[2026/12/02 14:28:46.746] Reading IF_RSCOM configuration...
+[2026/12/02 14:28:46.756] - Number of COM ports: 0
+[2026/12/02 14:28:46.756] Done!
+[2026/12/02 14:28:46.756] ------------------------------------
+[2026/12/02 14:28:46.767] Reading IF_ETHERNET configuration...
+[2026/12/02 14:28:46.786] - Number of sockets: 0
+[2026/12/02 14:28:46.806] Done!
+[2026/12/02 14:28:46.816] ------------------------------------
+[2026/12/02 14:28:46.826] Reading IF_MIL_STD_1553 configuration...
+[2026/12/02 14:28:46.836] - Number of 1553 channels: 1
+[2026/12/02 14:28:50.386] Done!/n
+[2026/12/02 14:28:50.406] IF_MIL_STD_1553 BC manager thread started
+[2026/12/02 14:28:52.156] ============================================================
+TEST [GPIO-02] SET GPIOA7 HIGH, ITERATION 1
+============================================================
+[2026/12/02 14:28:52.396] OVERALL TEST ITERATION RESULT: PASS
+[2026/12/02 14:28:56.566] ============================================================
+TEST [GPIO-03] SET GPIOA7 LOW, ITERATION 1
+============================================================
+[2026/12/02 14:28:56.806] OVERALL TEST ITERATION RESULT: PASS
+[2026/12/02 14:29:11.916] ============================================================
+TEST [GPIO-02] SET GPIOA7 HIGH, ITERATION 1
+============================================================
+[2026/12/02 14:29:12.096] SERIAL_TO_SPI: MCP23S17 probe failed at address 0 on CS0
+[2026/12/02 14:29:12.096] Step 01 Result: FAIL
+[2026/12/02 14:29:12.136] OVERALL TEST ITERATION RESULT: FAIL
+[2026/12/02 14:29:15.086] ============================================================
+TEST [GPIO-03] SET GPIOA7 HIGH CS2, ITERATION 1
+============================================================
+[2026/12/02 14:29:15.286] SERIAL_TO_SPI: MCP23S17 probe failed at address 0 on CS1
+[2026/12/02 14:29:15.286] Step 01 Result: FAIL
+[2026/12/02 14:29:15.327] OVERALL TEST ITERATION RESULT: FAIL
+[2026/12/02 14:29:17.176] ============================================================
+TEST [GPIO-03] SET GPIOA7 HIGH CS2, ITERATION 1
+============================================================
+[2026/12/02 14:29:17.377] SERIAL_TO_SPI: MCP23S17 probe failed at address 0 on CS1
+[2026/12/02 14:29:17.396] Step 01 Result: FAIL
+[2026/12/02 14:29:17.436] OVERALL TEST ITERATION RESULT: FAIL
+[2026/12/02 14:29:18.886] ============================================================
+TEST [GPIO-03] SET GPIOA7 HIGH CS2, ITERATION 1
+============================================================
+[2026/12/02 14:29:19.086] SERIAL_TO_SPI: MCP23S17 probe failed at address 0 on CS1
+[2026/12/02 14:29:19.106] Step 01 Result: FAIL
+[2026/12/02 14:29:19.146] OVERALL TEST ITERATION RESULT: FAIL
+[2026/12/02 14:29:31.104] ****************************************************************
+[2026/12/02 14:29:31.114] LoadTestScript: c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML - VSM\AIM_1553\Test_Sequence_DVI_Crosspoint.xml 
+[2026/12/02 14:29:31.124] ****************************************************************
+[2026/12/02 14:29:31.164]    DVI CROSSPOINT COMMAND     P/N [1234]     S/N [5678]     Operator [LP]
+[2026/12/02 14:29:34.004] ============================================================
+TEST [GPIO-03] SET GPIOA7 HIGH CS2, ITERATION 1
+============================================================
+[2026/12/02 14:29:34.204] SERIAL_TO_SPI: MCP23S17 probe failed at address 0 on CS2
+[2026/12/02 14:29:34.229] Step 01 Result: FAIL
+[2026/12/02 14:29:34.269] OVERALL TEST ITERATION RESULT: FAIL
+[2026/12/02 14:29:36.309] IF_MIL_STD_1553 BC manager thread terminated

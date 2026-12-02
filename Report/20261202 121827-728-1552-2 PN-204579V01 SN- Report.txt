@@ -1,0 +1,58 @@
+(Date Time: 12/02/2026 12:18:27) 
+****************************************************************
+LoadTestScript: ..\ESEMPI_XML - VSM\AIM_1553\Test_Sequence_DVI_Crosspoint.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 12/02/2026 12:18:38) 
+============================================================
+TEST [GPIO-03] SET GPIOA7 LOW, ITERATION 1
+============================================================
+
+(Date Time: 12/02/2026 12:18:38) OVERALL TEST ITERATION RESULT: FAIL
+
+(Date Time: 12/02/2026 12:18:38) Test execution completed!
+
+
+
+(Date Time: 12/02/2026 12:18:44) 
+============================================================
+TEST [GPIO-01] SET GPIOA7 HIGH and LOW, ITERATION 1
+============================================================
+
+(Date Time: 12/02/2026 12:18:47) OVERALL TEST ITERATION RESULT: FAIL
+
+(Date Time: 12/02/2026 12:18:47) Test execution completed!
+
+
+
+(Date Time: 12/02/2026 12:19:55) 
+****************************************************************
+LoadTestScript: c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML - VSM\AIM_1553\Test_Sequence_DVI_Crosspoint.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 12/02/2026 12:20:02) 
+============================================================
+TEST [GPIO-03] SET GPIOA7 LOW, ITERATION 1
+============================================================
+
+(Date Time: 12/02/2026 12:20:02) OVERALL TEST ITERATION RESULT: FAIL
+
+(Date Time: 12/02/2026 12:20:02) Test execution completed!
+
+
+
+(Date Time: 12/02/2026 12:20:06) 
+============================================================
+TEST [GPIO-02] SET GPIOA7 HIGH, ITERATION 1
+============================================================
+
+(Date Time: 12/02/2026 12:20:06) OVERALL TEST ITERATION RESULT: FAIL
+
+(Date Time: 12/02/2026 12:20:06) Test execution completed!
+
+
+
+(Date Time: 12/02/2026 12:20:08) 
+=========================================

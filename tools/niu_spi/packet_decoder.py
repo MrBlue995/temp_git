@@ -54,10 +54,11 @@ def decode_frame(raw, payload_words=SOURCE_PAYLOAD_WORDS, allow_recovery=False):
         raise PacketError(f"Transfer length {len(raw)} B, expected {expected_size} B")
 
     frame = raw
-    recovered = raw.startswith(b"\x2d\x2d")
+    recovered = raw.startswith((b"\x2d\x2d", b"\xad\x2d"))
     if recovered:
-        # A leading zero was sampled and the final bit fell outside the transfer.
-        frame = (int.from_bytes(raw, "big") << 1).to_bytes(len(raw), "big")
+        # Drop the extra leading sample (0 or 1). The final bit was not captured.
+        shifted = int.from_bytes(raw, "big") << 1
+        frame = shifted.to_bytes(len(raw) + 1, "big")[1:]
 
     magic, version, kind, direction, words, seq_high, seq_low = HEADER.unpack_from(frame)
     if magic != 0x5A5A:

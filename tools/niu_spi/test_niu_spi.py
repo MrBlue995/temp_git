@@ -69,6 +69,19 @@ class DecoderTests(unittest.TestCase):
         with self.assertRaisesRegex(PacketError, "CRC mismatch"):
             decode_frame(broken)
 
+    def test_119_word_recovery_accepts_either_leading_sample(self):
+        raw = build_frame(119, sequence=223)
+        shifted = bytearray((int.from_bytes(raw, "big") >> 1).to_bytes(len(raw), "big"))
+        for leading_byte in (0x2D, 0xAD):
+            with self.subTest(leading_byte=leading_byte):
+                shifted[0] = leading_byte
+                with self.assertRaisesRegex(PacketError, "1-bit shift"):
+                    decode_frame(shifted, 119)
+                packet = decode_frame(shifted, 119, allow_recovery=True)
+                self.assertEqual(packet.sequence, 223)
+                self.assertTrue(packet.recovered)
+                self.assertIsNone(packet.values)
+
 
 class TransportTests(unittest.TestCase):
     def test_mpsse_command_keeps_existing_sequence_for_both_frame_sizes(self):

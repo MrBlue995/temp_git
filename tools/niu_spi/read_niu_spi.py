@@ -1,4 +1,4 @@
-"""Print one raw MibSPI2 sensor frame from PrivateNIU via FTDI D2XX.
+"""Print raw MibSPI2 sensor frames from PrivateNIU via FTDI D2XX.
 
 Use on a bench with the FTDI as the sole SPI master. The NIU sees zeros
 on MOSI during capture and rejects them as an invalid control frame.
@@ -6,6 +6,7 @@ on MOSI during capture and rejects them as an invalid control frame.
 
 import argparse
 import ctypes
+import math
 import sys
 import time
 from ctypes import wintypes
@@ -102,7 +103,13 @@ def main():
                         help="FTDI D2XX LocationId, in decimal or 0x-prefixed hex")
     parser.add_argument("--cs", required=True, type=int, choices=range(5),
                         help="FTDI chip select wired to NIU nCS (CS0=D3 through CS4=D7)")
+    parser.add_argument("--continuous", action="store_true",
+                        help="read frames until Ctrl+C")
+    parser.add_argument("--interval", type=float, default=0.1,
+                        help="seconds between continuous reads (default: 0.1)")
     args = parser.parse_args()
+    if not math.isfinite(args.interval) or args.interval < 0:
+        parser.error("--interval must be a finite, nonnegative number")
     if not 0 < args.location <= 0xFFFFFFFF:
         parser.error("--location must be a nonzero 32-bit LocationId")
     if sys.platform != "win32":
@@ -112,14 +119,20 @@ def main():
         ftdi = D2xx()
         try:
             ftdi.open(args.location)
-            frame = read_frame(ftdi, args.cs)
+            while True:
+                frame = read_frame(ftdi, args.cs)
+                print(frame.hex(" ").upper(), flush=True)
+                if not args.continuous:
+                    break
+                time.sleep(args.interval)
         finally:
             ftdi.close()
+    except KeyboardInterrupt:
+        return 0
     except (OSError, AttributeError) as error:
         print(f"NIU SPI capture failed: {error}", file=sys.stderr)
         return 1
 
-    print(frame.hex(" ").upper())
     return 0
 
 

@@ -4,16 +4,17 @@ import tkinter as tk
 from tkinter import ttk
 
 from gpio_expander import Device, GpioError, Request
-from workbench_theme import ACCENT, GREEN, MUTED, RED, STRIPE
+from workbench_theme import ACCENT, GREEN, MUTED, RED, SELECTED, STRIPE
 
 
 class PinToggle(ttk.Frame):
     """Show the last verified readback; a click requests the opposite level."""
 
-    def __init__(self, parent, pin_name, toggle):
+    def __init__(self, parent, pin_name, toggle, change_direction):
         super().__init__(parent, padding=(5, 10), style="GpioPin.TFrame")
         self.last = None
         self.toggle = toggle
+        self.change_direction = change_direction
         ttk.Label(self, text=pin_name, style="GpioPin.TLabel").pack()
         self.switch = tk.Canvas(self, width=52, height=28, background=STRIPE, borderwidth=0,
                                 highlightthickness=1, highlightbackground=STRIPE,
@@ -22,7 +23,8 @@ class PinToggle(ttk.Frame):
         self.switch.bind("<Button-1>", self.activate)
         self.switch.bind("<space>", self.activate)
         self.switch.bind("<Return>", self.activate)
-        self.direction = ttk.Label(self, style="GpioPinMuted.TLabel", anchor="center")
+        self.direction = ttk.Button(self, style="GpioDirection.TButton", width=4,
+                                    command=self.activate_direction)
         self.direction.pack()
         self.update_readback(None, None, False)
 
@@ -32,6 +34,11 @@ class PinToggle(ttk.Frame):
             self.switch.focus_set()
             self.toggle(1 - high)
         return "break"
+
+    def activate_direction(self):
+        _, is_input, enabled = self.last
+        if enabled:
+            self.change_direction(not is_input)
 
     def update_readback(self, high, is_input, enabled):
         current = (high, is_input, enabled)
@@ -50,7 +57,8 @@ class PinToggle(ttk.Frame):
         center = 39 if high else 13
         self.switch.create_oval(center - 6, 8, center + 6, 20, fill="#ffffff", outline="")
         direction = "—" if high is None else "IN" if is_input else "OUT"
-        self.direction.configure(text=direction)
+        self.direction.configure(text=direction, state="normal" if enabled else "disabled",
+                                 cursor="hand2" if enabled else "")
 
 
 class GpioPanel(ttk.Frame):
@@ -71,7 +79,8 @@ class GpioPanel(ttk.Frame):
         style = ttk.Style(self)
         style.configure("GpioPin.TFrame", background=STRIPE)
         style.configure("GpioPin.TLabel", background=STRIPE, anchor="center")
-        style.configure("GpioPinMuted.TLabel", background=STRIPE, foreground=MUTED)
+        style.configure("GpioDirection.TButton", background=STRIPE, foreground=MUTED, padding=(2, 1))
+        style.map("GpioDirection.TButton", background=[("active", SELECTED)])
 
         body = ttk.Frame(self, style="Card.TFrame", padding=(15, 11))
         body.pack(fill="both", expand=True)
@@ -94,8 +103,11 @@ class GpioPanel(ttk.Frame):
             bank = ttk.Frame(body)
             bank.pack(fill="x", pady=(0, 8))
             for pin in range(8):
-                card = PinToggle(bank, f"GP{'AB'[port]}{pin}",
-                                 lambda level, p=port, i=pin: self.issue("set", p, i, level))
+                card = PinToggle(
+                    bank, f"GP{'AB'[port]}{pin}",
+                    lambda level, p=port, i=pin: self.issue("set", p, i, level),
+                    lambda is_input, p=port, i=pin: self.issue("direction", p, i, input_enabled=is_input),
+                )
                 card.grid(row=0, column=pin, sticky="ew", padx=(0, 5 if pin < 7 else 0))
                 bank.columnconfigure(pin, uniform="gpio", weight=1)
                 self.rows.append(card)
@@ -106,18 +118,19 @@ class GpioPanel(ttk.Frame):
         self.status_label.pack(side="left")
         ttk.Label(footer, text="● HIGH", foreground=GREEN, style="Muted.TLabel").pack(side="right", padx=(8, 0))
         ttk.Label(footer, text="● LOW", foreground="#627888", style="Muted.TLabel").pack(side="right")
-        ttk.Label(body, text="Toggling a pin drives it as an output.", style="Muted.TLabel").pack(anchor="w")
+        ttk.Label(body, text="Click IN or OUT to change direction. The level toggle drives the pin as an output.",
+                  style="Muted.TLabel").pack(anchor="w")
 
     def on_device_change(self, _event=None):
         self.message = ""
         for card in self.rows:
             card.update_readback(None, None, False)
 
-    def issue(self, action, port=0, pin=0, level=0):
+    def issue(self, action, port=0, pin=0, level=0, *, input_enabled=True):
         if self.frozen or self.automation_active() or self.pending is not None:
             return
         try:
-            request = Request(self.device(), action, port, pin, level)
+            request = Request(self.device(), action, port, pin, level, input_enabled)
             self.pending = self.acquisition.submit_gpio(request)
             self.message = "Waiting for GPIO readback"
         except (GpioError, OSError) as exc:

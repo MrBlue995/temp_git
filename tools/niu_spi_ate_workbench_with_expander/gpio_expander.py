@@ -37,6 +37,7 @@ class Request:
     port: int = 0
     pin: int = 0
     level: int = 0
+    input_enabled: bool = True
 
 
 @dataclass(frozen=True)
@@ -94,14 +95,28 @@ class Mcp23s17:
                 self.initialized_cs.add(device.cs)
             self._probe(register, device)
             self.verified.add(device)
+        mask = 1 << request.pin
+        expected_level = None
         if request.action == "set":
-            self._set(register, request)
+            expected_level = request.level
+            self._change_bit(register, OLAT + request.port, mask, expected_level, device)
+            self._change_bit(register, IODIR + request.port, mask, False, device)
+        elif request.action == "direction":
+            if not request.input_enabled:
+                # Sample the input and preload its latch before enabling the output.
+                expected_level = int(bool(register(GPIO + request.port) & mask))
+                self._change_bit(register, OLAT + request.port, mask, expected_level, device)
+            self._change_bit(register, IODIR + request.port, mask, request.input_enabled, device)
         readback = Readback((register(IODIR), register(IODIR + 1)),
                             (register(GPIO), register(GPIO + 1)))
-        if request.action == "set":
-            actual = (readback.levels[request.port] >> request.pin) & 1
-            if actual != request.level:
-                raise GpioError(f"{request.device}: expected {request.level}, read {actual}", actual)
+        if request.action in {"set", "direction"}:
+            is_input = bool(readback.inputs[request.port] & mask)
+            if is_input != (request.action == "direction" and request.input_enabled):
+                raise GpioError(f"{device}: pin direction readback did not match")
+        if expected_level is not None:
+            actual = int(bool(readback.levels[request.port] & mask))
+            if actual != expected_level:
+                raise GpioError(f"{device}: expected {expected_level}, read {actual}", actual)
         return readback
 
     @staticmethod
@@ -119,13 +134,10 @@ class Mcp23s17:
             raise GpioError(f"{device}: IOCON challenge or restore failed")
 
     @staticmethod
-    def _set(register, request):
-        mask = 1 << request.pin
-        for base, high in ((OLAT, request.level), (IODIR, 0)):
-            reg = base + request.port
-            before = register(reg)
-            wanted = (before | mask) if high else (before & ~mask)
-            if wanted != before:
-                register(reg, wanted)
-            if register(reg) != wanted:
-                raise GpioError(f"{request.device}: register 0x{reg:02X} verification failed")
+    def _change_bit(register, reg, mask, high, device):
+        before = register(reg)
+        wanted = (before | mask) if high else (before & ~mask)
+        if wanted != before:
+            register(reg, wanted)
+        if register(reg) != wanted:
+            raise GpioError(f"{device}: register 0x{reg:02X} verification failed")

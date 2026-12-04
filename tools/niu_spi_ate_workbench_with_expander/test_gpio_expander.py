@@ -16,6 +16,7 @@ class Registers:
         self.data = {0: 0xFF, 1: 0xFF, 0x0A: 0, 0x14: 0x02, 0x15: 0}
         self.writes = []
         self.force_low = False
+        self.external_levels = (0, 0)
 
     def transfer(self, cs, data):
         assert cs == 2
@@ -29,13 +30,36 @@ class Registers:
             self.data[reg] = value
             self.writes.append((reg, value))
         if reg in (0x12, 0x13):
-            value = (self.data[reg + 2] & ~self.data[reg - 0x12]) if not self.force_low else 0
+            port = reg - 0x12
+            direction = self.data[port]
+            value = (self.data[reg + 2] & ~direction) | (self.external_levels[port] & direction)
+            if self.force_low:
+                value = 0
         else:
             value = self.data.get(reg, 0)
         return bytes((0, 0, value))
 
 
 class GpioTests(unittest.TestCase):
+    def test_direction_release_preserves_latch_and_output_preloads_input_level(self):
+        registers = Registers()
+        driver = Mcp23s17()
+        device = Device(0, 2)
+        driver.execute(registers.transfer, parse_set("ADD0CS2GPIOA7", "0"))
+        registers.writes.clear()
+        readback = driver.execute(
+            registers.transfer, Request(device, "direction", pin=7, input_enabled=True)
+        )
+        self.assertEqual(registers.writes, [(0, 0xFF)])
+        self.assertEqual(readback.inputs[0], 0xFF)
+        registers.external_levels = (0x80, 0)
+        registers.writes.clear()
+        readback = driver.execute(
+            registers.transfer, Request(device, "direction", pin=7, input_enabled=False)
+        )
+        self.assertEqual(registers.writes, [(0x14, 0x82), (0, 0x7F)])
+        self.assertEqual((readback.inputs[0], readback.levels[0]), (0x7F, 0x80))
+
     def test_initialization_and_set_preserve_neighbors(self):
         registers = Registers()
         driver = Mcp23s17()

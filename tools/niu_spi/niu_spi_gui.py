@@ -25,6 +25,7 @@ POLL_MS = 100
 CONSOLE_LINES = 500
 BENCH_CLOCK_KHZ = 1000
 BENCH_GAP_MS = 200
+BENCH_TX_HZ = 5
 
 
 def timestamp(when):
@@ -245,14 +246,15 @@ class Monitor:
             self.settings_error = f"Enter a whole-number SCLK from 1 to {MAX_CLOCK_KHZ} kHz."
             return
         try:
-            cycle = self.tx_panel.cyclic_settings() if self.payload_words == BENCH_PAYLOAD_WORDS else None
+            cycle = None
+            if self.payload_words == BENCH_PAYLOAD_WORDS:
+                cycle = (self.tx_panel.payload(), 1 / BENCH_TX_HZ)
             self.acq.start(Settings(location, int(self.cs.get()), self.gap_ms / 1000,
                                     self.payload_words, self.allow_recovery, clock_khz), cycle=cycle)
         except (OSError, RuntimeError, ValueError) as exc:
             self.settings_error = str(exc)
             return
-        if cycle is not None:
-            self.tx_panel.status.set(f"Cyclic TX active · {1 / cycle[1]:g} Hz · edits apply live")
+        self.tx_panel.status.set("")
         self.settings_error = ""
         self.sclk.set(f"SCLK {actual_khz:g} kHz")
         self.shown_packet = None
@@ -337,7 +339,6 @@ class Monitor:
             f"  |  TX {snapshot.transmitted:,}  |  TX errors {snapshot.tx_errors:,}"
             f"  |  Drops {snapshot.console_dropped:,}"
         )
-        self.tx_panel.refresh(snapshot.last_tx, snapshot.state == "Acquiring")
         if self.settings_error:
             self.error.set(self.settings_error)
         elif snapshot.error or snapshot.last_rejection:

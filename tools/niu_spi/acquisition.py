@@ -32,7 +32,6 @@ class Snapshot:
     transmitted: int = 0
     tx_errors: int = 0
     rx_errors: int = 0
-    last_tx: bytes | None = None
     console_dropped: int = 0
     latest: Packet | None = None
     latest_time: datetime | None = None
@@ -51,7 +50,6 @@ class Acquisition:
         self._console = deque(maxlen=128)
         self._console_enabled = True
         self._settings = None
-        self._pending = None
         self._cycle = None
         self._tx_sequence = 0
 
@@ -67,7 +65,6 @@ class Acquisition:
             self._snapshot = Snapshot(state="Connecting")
             self._console.clear()
             self._settings = settings
-            self._pending = None
             self._cycle = cycle
         self._thread = Thread(target=self._run, args=(settings,), name="NIU SPI")
         self._thread.start()
@@ -78,22 +75,10 @@ class Acquisition:
 
     def stop(self):
         self._stop.set()
-        self.stop_tx()
         with self._lock:
+            self._cycle = None
             if self._snapshot.state in {"Connecting", "Acquiring"}:
                 self._snapshot = replace(self._snapshot, state="Stopping")
-
-    def submit_tx(self, payload, *, period=None):
-        with self._lock:
-            if self._snapshot.state != "Acquiring" or self._stop.is_set():
-                raise ValueError("Start communication before sending")
-            self._validate_payload(self._settings, payload)
-            if self._pending is not None or self._cycle is not None:
-                raise ValueError("A frame is already queued or cyclic TX is active")
-            if period is None:
-                self._pending = payload
-            else:
-                self._cycle = (payload, period)
 
     @staticmethod
     def _validate_payload(settings, payload):
@@ -112,10 +97,6 @@ class Acquisition:
             if self._cycle is not None and not self._stop.is_set():
                 self._validate_payload(self._settings, payload)
                 self._cycle = (payload, self._cycle[1])
-
-    def stop_tx(self):
-        with self._lock:
-            self._pending = self._cycle = None
 
     def enable_console(self, enabled):
         with self._lock:
@@ -144,7 +125,6 @@ class Acquisition:
                 snapshot,
                 received=snapshot.received + 1,
                 transmitted=snapshot.transmitted + int(sent_control),
-                last_tx=tx if sent_control else snapshot.last_tx,
                 rejected=snapshot.rejected + int(packet is None),
                 recovered=snapshot.recovered + int(packet is not None and packet.recovered),
                 accepted=snapshot.accepted + int(packet is not None),
@@ -175,7 +155,7 @@ class Acquisition:
             error = str(exc) or type(exc).__name__
         finally:
             with self._lock:
-                self._pending = self._cycle = None
+                self._cycle = None
                 self._snapshot = replace(
                     self._snapshot, state="Error" if error else "Disconnected", error=error
                 )
@@ -186,8 +166,7 @@ class Acquisition:
         while not self._stop.is_set():
             started = time.monotonic()
             with self._lock:
-                payload, period = self._cycle or (self._pending, settings.interval_s)
-                self._pending = None
+                payload, period = self._cycle or (None, settings.interval_s)
             control = payload is not None
             try:
                 if control:

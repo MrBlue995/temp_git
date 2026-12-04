@@ -66,9 +66,9 @@ Firmware references:
 
 ### Bidirectional bench operation
 
-Open **Processing → Signal (TX)** to edit or preview the outgoing values. On the 119-word profile, **Start** begins full-duplex cyclic TX at 5 Hz by default, using the current editor values. Valid edits take effect on the next transfer. Incomplete or invalid input leaves the last valid payload active. To change the rate, click **Stop TX**, edit the Hz field, then click **Start cyclic**. **Stop TX** also enables **Send once** and returns to ordinary sensor polling. While there is no queued or cyclic command, the reader clocks sensor frames with zero MOSI bytes.
+Open **Processing → Signal (TX)** to edit outgoing values. On the 119-word profile, **Start** begins full-duplex cyclic TX at 5 Hz. Valid edits take effect on the next transfer. Incomplete or invalid input leaves the last valid payload active. The main **Stop** button stops both directions. Enable **TX** in the raw console to inspect encoded MOSI frames.
 
-The TX editor uses numeric inputs because this source snapshot declares numeric types and supplies no corresponding enums, Boolean definitions, engineering units, or application ranges for these fields. Integers accept decimal or `0x` hex. Values must fit unsigned 16-bit, unsigned 32-bit, or finite IEEE-754 binary32 as applicable. **Restore zeros** resets the editor only.
+The TX editor uses numeric inputs because this source snapshot declares numeric types and supplies no corresponding enums, Boolean definitions, engineering units, or application ranges for these fields. Integers accept decimal or `0x` hex. Values must fit unsigned 16-bit, unsigned 32-bit, or finite IEEE-754 binary32 as applicable.
 
 | Payload offset | Reference member | Type |
 | --- | --- | --- |
@@ -85,12 +85,12 @@ The TX editor uses numeric inputs because this source snapshot declares numeric 
 
 The NIU checks hardware error flags, header, version, type, direction, payload length, sequence, and CRC. Nearby duplicate or backward sequence numbers are rejected by the reference's 16-count window, with a special case for sequence zero. The sender advances its counter after each locally completed control exchange. The reference copies RX bytes into `gOutputSense.rawData` even on validation failure. Only accepted frames update the last-valid frame, increment `validFrameCount`, and call `setProcessingDataInput` to populate `provaInput`. The available source shows this storage step and does not establish command effects or an acknowledgment in the sensor packet.
 
-The checked-in frame constants specify 100 payload words, but `setProcessingDataInput` copies 119 words from the frame's payload pointer. This can read 36 bytes past the 100-word receive buffer on accepted frames. The 100-word GUI profile therefore supports sensor polling and offline TX preview. Live TX uses the 119-word bench profile. A 119-word sensor capture establishes the frame size for reception; acceptance of 119-word control frames remains a hardware check.
+The checked-in frame constants specify 100 payload words, but `setProcessingDataInput` copies 119 words from the frame's payload pointer. This can read 36 bytes past the 100-word receive buffer on accepted frames. The 100-word GUI profile therefore supports sensor polling. Live TX uses the 119-word bench profile. A 119-word sensor capture establishes the frame size for reception; acceptance of 119-word control frames remains a hardware check.
 
 ### Verify on the bench
 
 1. Use an isolated bench with the FTDI as the sole master. Confirm normal 119-word sensor reception.
-2. Leave command fields at zero. Put a distinctive test value such as `0x1234` in `spare1[0]`. To test one frame, click **Stop TX** before editing and use **Send once**. On a logic analyzer, inspect nCS, SCLK, MOSI and MISO. The MOSI frame should be 254 bytes, with `12 34` at frame bytes 18–19 (zero-based). The GUI **Last sent** view shows the bytes of the locally completed exchange.
+2. Leave command fields at zero. Put a distinctive test value such as `0x1234` in `spare1[0]` and enable the raw console’s **TX** filter. Inspect nCS, SCLK, MOSI and MISO. The MOSI frame should be 254 bytes, with `12 34` at frame bytes 18–19 (zero-based).
 3. Use your existing NIU debugger or diagnostic instrumentation to inspect `senseDataManagerGetDiagnostics` and `senseDataManagerCopyLastRxFrame`. The last-valid frame should contain the test value and the sent sequence, and `validFrameCount` should increase. Normal zero-MOSI polling may replace `lastRxStatus` and `gOutputSense.rawData` before you inspect them. The last-valid frame and `provaInput.rawData[2]` are better evidence of acceptance. In cyclic mode, verify the accepted count and sequence advance at your selected cadence.
 
 The console's RX and TX filters affect display only. **TX ctrl** is an encoded control frame and **TX poll** is ordinary zero-MOSI clocking. The TX counters and rates count control exchanges and failures as observed by the PC. They do not indicate NIU acceptance. Invalid RX frames and RX I/O errors are tracked separately.

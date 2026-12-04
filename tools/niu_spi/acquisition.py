@@ -7,7 +7,7 @@ from threading import Event, Lock, Thread
 import sys
 
 from packet_decoder import Packet, PacketError, decode_frame, frame_size
-from read_niu_spi import D2xx, read_frame
+from read_niu_spi import DEFAULT_CLOCK_KHZ, D2xx, read_frame
 
 
 @dataclass(frozen=True)
@@ -17,6 +17,7 @@ class Settings:
     interval_s: float
     payload_words: int
     allow_recovery: bool
+    clock_khz: int = DEFAULT_CLOCK_KHZ
 
 
 @dataclass(frozen=True)
@@ -106,7 +107,7 @@ class Acquisition:
         try:
             ftdi = D2xx()
             try:
-                ftdi.open(settings.location)
+                ftdi.open(settings.location, settings.clock_khz)
                 with self._lock:
                     if not self._stop.is_set():
                         self._snapshot = replace(self._snapshot, state="Acquiring")

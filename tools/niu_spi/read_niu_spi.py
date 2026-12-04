@@ -13,8 +13,17 @@ from ctypes import wintypes
 
 
 FRAME_BYTES = 216  # 108 16-bit words: header, sensor payload and CRC.
+DEFAULT_CLOCK_KHZ = 100
+MAX_CLOCK_KHZ = 30_000  # FTDI H-series MPSSE with divide-by-five disabled.
 CS_IDLE = 0xF8
 OUTPUT_MASK = 0xFB  # D0=SCLK, D1=MOSI, D2=MISO, D3..D7=CS0..CS4.
+
+
+def clock_divisor(clock_khz):
+    if not 1 <= clock_khz <= MAX_CLOCK_KHZ:
+        raise ValueError(f"SCLK must be between 1 and {MAX_CLOCK_KHZ} kHz")
+    # SCLK = 60 MHz / (2 * (divisor + 1)). Round down the resulting clock.
+    return (MAX_CLOCK_KHZ + clock_khz - 1) // clock_khz - 1
 
 
 class D2xx:
@@ -60,7 +69,8 @@ class D2xx:
             raise OSError(f"FT_Read returned {received.value} of {size} bytes")
         return buffer.raw
 
-    def open(self, location):
+    def open(self, location, clock_khz=DEFAULT_CLOCK_KHZ):
+        divisor = clock_divisor(clock_khz)
         self.call("OpenEx", ctypes.c_void_p(location), 4, ctypes.byref(self.handle))
         self.call("SetTimeouts", self.handle, 2000, 2000)
         self.call("SetLatencyTimer", self.handle, 2)
@@ -74,8 +84,8 @@ class D2xx:
         self.write(b"\xaa\x87")
         if self.read(2) != b"\xfa\xaa":
             raise OSError("MPSSE synchronization failed")
-        # Same SPI mode 0, MSB first, 100 kHz setup as drv_SerialToSpi.c.
-        self.write(bytes((0x8A, 0x97, 0x8D, 0x86, 0x2B, 0x01,
+        # SPI mode 0, MSB first. MPSSE expects the divisor low byte first.
+        self.write(bytes((0x8A, 0x97, 0x8D, 0x86, divisor & 0xFF, divisor >> 8,
                           0x80, CS_IDLE, OUTPUT_MASK, 0x85)))
 
     def close(self):
@@ -107,7 +117,13 @@ def main():
                         help="read frames until Ctrl+C")
     parser.add_argument("--interval", type=float, default=0.1,
                         help="seconds between continuous reads (default: 0.1)")
+    parser.add_argument("--clock-khz", type=int, default=DEFAULT_CLOCK_KHZ,
+                        help="requested FTDI SPI clock in kHz (default: 100)")
     args = parser.parse_args()
+    try:
+        clock_divisor(args.clock_khz)
+    except ValueError as exc:
+        parser.error(str(exc))
     if not math.isfinite(args.interval) or args.interval < 0:
         parser.error("--interval must be a finite, nonnegative number")
     if not 0 < args.location <= 0xFFFFFFFF:
@@ -118,7 +134,7 @@ def main():
     try:
         ftdi = D2xx()
         try:
-            ftdi.open(args.location)
+            ftdi.open(args.location, args.clock_khz)
             while True:
                 frame = read_frame(ftdi, args.cs)
                 print(frame.hex(" ").upper(), flush=True)

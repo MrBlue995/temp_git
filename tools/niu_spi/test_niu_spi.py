@@ -1,10 +1,11 @@
 import struct
 import unittest
+from ctypes import wintypes
 from unittest.mock import Mock, patch
 
 from acquisition import Acquisition, Settings
 from packet_decoder import PacketError, crc16, decode_frame, frame_size
-from read_niu_spi import read_frame
+from read_niu_spi import D2xx, clock_divisor, read_frame
 from sensor_layout import FIELDS
 
 
@@ -84,6 +85,21 @@ class DecoderTests(unittest.TestCase):
 
 
 class TransportTests(unittest.TestCase):
+    def test_sclk_divisor_and_mpsse_command(self):
+        adapter = object.__new__(D2xx)
+        adapter.handle = wintypes.HANDLE()
+        adapter.call = Mock()
+        adapter.write = Mock()
+        adapter.read = Mock(return_value=b"\xfa\xaa")
+        for requested, divisor in ((100, 299), (500, 59), (1000, 29), (8000, 3)):
+            with self.subTest(requested=requested), patch("read_niu_spi.time.sleep"):
+                self.assertEqual(clock_divisor(requested), divisor)
+                adapter.open(0x131, requested)
+                self.assertEqual(adapter.write.call_args.args[0][:6],
+                                 b"\x8a\x97\x8d\x86" + divisor.to_bytes(2, "little"))
+        with self.assertRaises(ValueError):
+            clock_divisor(30_001)
+
     def test_mpsse_command_keeps_existing_sequence_for_both_frame_sizes(self):
         for size in (frame_size(100), frame_size(119)):
             adapter = Mock()
@@ -101,8 +117,9 @@ class TransportTests(unittest.TestCase):
         frames = [build_frame(), bytes(216), OSError("test read error")]
         with patch("acquisition.D2xx", return_value=adapter), patch(
                 "acquisition.read_frame", side_effect=frames):
-            acquisition._run(Settings(0x131, 0, 0, 100, False))
+            acquisition._run(Settings(0x131, 0, 0, 100, False, 500))
         snapshot, console = acquisition.poll()
+        adapter.open.assert_called_once_with(0x131, 500)
         adapter.close.assert_called_once()
         self.assertEqual(console, ())
         self.assertEqual((snapshot.received, snapshot.accepted, snapshot.rejected), (2, 1, 1))

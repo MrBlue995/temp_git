@@ -7,6 +7,7 @@ from tkinter import font, ttk
 
 from acquisition import Acquisition, Settings
 from packet_decoder import BENCH_PAYLOAD_WORDS, SOURCE_PAYLOAD_WORDS
+from read_niu_spi import DEFAULT_CLOCK_KHZ, MAX_CLOCK_KHZ, clock_divisor
 from sensor_layout import FIELDS
 
 
@@ -78,6 +79,8 @@ class Monitor:
         self.location = tk.StringVar(value=location)
         self.cs = tk.StringVar(value=str(cs))
         self.interval = tk.StringVar(value="100")
+        self.clock_khz = tk.StringVar(value=str(DEFAULT_CLOCK_KHZ))
+        self.sclk = tk.StringVar(value=f"SCLK {DEFAULT_CLOCK_KHZ} kHz")
         self.profile = tk.StringVar(value=SOURCE_PROFILE)
         self.allow_recovery = tk.BooleanVar(value=False)
         self.counter = tk.StringVar()
@@ -114,20 +117,21 @@ class Monitor:
         self.add_setting(controls, "FTDI Location ID", ttk.Entry(controls, textvariable=self.location, width=12))
         self.add_setting(controls, "Chip select", ttk.Combobox(
             controls, textvariable=self.cs, values=("0", "1", "2", "3", "4"), width=5, state="readonly"))
-        self.add_setting(controls, "Pause between transfers (ms)", ttk.Entry(
+        self.add_setting(controls, "Transfer gap (ms)", ttk.Entry(
             controls, textvariable=self.interval, width=8))
+        self.add_setting(controls, "SCLK (kHz)", ttk.Entry(controls, textvariable=self.clock_khz, width=8))
         self.add_setting(controls, "Frame profile", ttk.Combobox(
             controls, textvariable=self.profile, values=(SOURCE_PROFILE, BENCH_PROFILE),
             width=24, state="readonly"))
         recover = ttk.Checkbutton(controls, text="Allow 1-bit recovery", variable=self.allow_recovery)
-        recover.grid(row=1, column=4, sticky="w", padx=(0, 12))
+        recover.grid(row=1, column=len(self.setting_widgets), sticky="w", padx=(0, 12))
         self.setting_widgets.append((recover, "normal"))
 
         diagnostics = ttk.Frame(content)
         diagnostics.pack(fill="x", pady=(0, 8))
         ttk.Label(diagnostics, textvariable=self.counter).pack(side="left")
         ttk.Label(diagnostics, textvariable=self.frequency, style="Muted.TLabel").pack(side="right")
-        ttk.Label(diagnostics, text="100 kHz SCLK", style="Muted.TLabel").pack(side="right", padx=12)
+        ttk.Label(diagnostics, textvariable=self.sclk, style="Muted.TLabel").pack(side="right", padx=12)
 
         split = ttk.Panedwindow(content, orient="vertical")
         split.pack(fill="both", expand=True)
@@ -233,14 +237,21 @@ class Monitor:
         except ValueError:
             self.settings_error = "Enter a nonzero 32-bit Location ID and a pause from 0 to 60000 ms."
             return
+        try:
+            clock_khz = int(self.clock_khz.get())
+            actual_khz = MAX_CLOCK_KHZ / (clock_divisor(clock_khz) + 1)
+        except ValueError:
+            self.settings_error = f"Enter a whole-number SCLK from 1 to {MAX_CLOCK_KHZ} kHz."
+            return
         payload = BENCH_PAYLOAD_WORDS if self.profile.get() == BENCH_PROFILE else SOURCE_PAYLOAD_WORDS
         try:
             self.acq.start(Settings(location, int(self.cs.get()), interval / 1000, payload,
-                                    self.allow_recovery.get()))
+                                    self.allow_recovery.get(), clock_khz))
         except (OSError, RuntimeError) as exc:
             self.settings_error = str(exc)
             return
         self.settings_error = ""
+        self.sclk.set(f"SCLK {actual_khz:g} kHz")
         self.shown_packet = None
         self.shown_values = None
         self.shown_count = 0

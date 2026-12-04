@@ -7,6 +7,7 @@ from acquisition import Acquisition, Settings
 from packet_decoder import PacketError, crc16, decode_frame, frame_size
 from read_niu_spi import D2xx, clock_divisor, read_frame
 from sensor_layout import FIELDS
+from tx_encoder import TX_FIELDS, encode_control_frame, encode_payload
 
 
 def build_frame(words=100, sequence=0x12345678):
@@ -131,6 +132,50 @@ class TransportTests(unittest.TestCase):
         self.assertEqual((snapshot.received, snapshot.accepted, snapshot.rejected), (2, 1, 1))
         self.assertEqual(snapshot.latest.sequence, 0x12345678)
         self.assertEqual((snapshot.state, snapshot.error), ("Error", "test read error"))
+
+
+class ControlTests(unittest.TestCase):
+    def test_control_layout_and_crc(self):
+        entries = dict.fromkeys((f.name for f in TX_FIELDS), "0")
+        entries.update({"eti": "0x1234", "ibitCommand": "7", "np": "-1.5",
+                        "ng": "2.5", "spare2[9]": "4294967295", "command5": "42"})
+        payload = encode_payload(entries, 119)
+        self.assertEqual(payload[:20].hex(), "123400000000000000070000bfc0000040200000")
+        self.assertEqual(payload[56:60], b"\xff" * 4)
+        self.assertEqual(payload[68:72], b"\x00\x2a\x00\x00")
+        frame = encode_control_frame(payload, 0x12345678)
+        self.assertEqual(frame[:14].hex(), "5a5a000100020002007712345678")
+        self.assertEqual(len(frame), 254)
+        self.assertEqual(int.from_bytes(frame[-2:], "big"), crc16(frame[:-2]))
+        for field, value in (("engineMode", "65536"), ("np", "NaN"), ("ng", "1e100")):
+            with self.subTest(field=field), self.assertRaisesRegex(ValueError, field):
+                encode_payload({**entries, field: value}, 119)
+
+    def test_manual_and_cycle_preserve_full_duplex_rx(self):
+        for period in (None, 0):
+            with self.subTest(period=period):
+                acq = Acquisition()
+                settings = Settings(0x131, 0, 0, 119, True)
+                acq._settings = settings
+                acq._snapshot = type(acq._snapshot)(state="Acquiring")
+                payload = bytes(238)
+                acq.submit_tx(payload, period=period)
+                written = []
+
+                def transfer(ftdi, cs, size, *, tx=None):
+                    written.append(tx)
+                    if len(written) == 2:
+                        acq.stop()
+                    return build_frame(119)
+
+                with patch("acquisition.read_frame", side_effect=transfer):
+                    acq._capture(Mock(), settings)
+                snapshot, console = acq.poll()
+                self.assertEqual(snapshot.received, 2)
+                self.assertEqual(written[0], encode_control_frame(payload, 0))
+                self.assertEqual(written[1], None if period is None else encode_control_frame(payload, 1))
+                self.assertEqual(snapshot.transmitted, 1 if period is None else 2)
+                self.assertEqual(console[0][2], written[0])
 
 
 if __name__ == "__main__":

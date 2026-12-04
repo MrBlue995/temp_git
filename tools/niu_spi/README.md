@@ -64,12 +64,51 @@ Firmware references:
 
 ## Source and tests
 
+### Bidirectional bench operation
+
+Start acquisition and open **Processing → Signal (TX)**. Edit the values, then use **Preview**, **Send once**, or **Start cyclic**. Cyclic mode uses a snapshot of the editor and sets the full-duplex transaction cadence. Stop and restart cyclic TX to apply edits. **Stop TX** returns to the ordinary sensor polling cadence. Manual TX replaces the MOSI bytes of the next scheduled poll. While there is no queued or cyclic command, the reader still clocks sensor frames with zero MOSI bytes. The GUI starts with sensor polling only.
+
+The TX editor uses numeric inputs because this source snapshot declares numeric types and supplies no corresponding enums, Boolean definitions, engineering units, or application ranges for these fields. Integers accept decimal or `0x` hex. Values must fit unsigned 16-bit, unsigned 32-bit, or finite IEEE-754 binary32 as applicable. **Restore zeros** resets the editor only.
+
+| Payload offset | Reference member | Type |
+| --- | --- | --- |
+| 0, 2 | `eti`, `engineMode` | `uint16_t` |
+| 4, 6 | `spare1[2]` | `uint16_t[2]` |
+| 8 | `ibitCommand` | `uint16_t` |
+| 10–11 | Alignment padding | Zero |
+| 12, 16 | `np`, `ng` | `float32_t` |
+| 20–59 | `spare2[10]` | `uint32_t[10]` |
+| 60–69 | `command1` through `command5` | `uint16_t` |
+| 70 onward | Structure tail padding and unused overlay | Zero |
+
+`outputSense_t` is a union of that anonymous struct and `uint16_t rawData[119]`. A local C layout probe checks the offsets and alignment against the reference declarations. The Processing master sends header words `5A5A 0001 0002 0002`, payload word count, and a 32-bit sequence number as high and low words. Big-endian payload bytes follow. The final CRC-16 uses seed `0xFFFF` and reflected polynomial `0xA001` over the header and payload. The FTDI holds nCS for the complete transfer and preserves the existing nCS-to-clock settling step. Sensor reception and its optional one-bit correction run on the same exchange. Outgoing control words are sent in their original encoded bit positions.
+
+The NIU checks hardware error flags, header, version, type, direction, payload length, sequence, and CRC. Nearby duplicate or backward sequence numbers are rejected by the reference's 16-count window, with a special case for sequence zero. The sender advances its counter after each locally completed control exchange. The reference copies RX bytes into `gOutputSense.rawData` even on validation failure. Only accepted frames update the last-valid frame, increment `validFrameCount`, and call `setProcessingDataInput` to populate `provaInput`. The available source shows this storage step and does not establish command effects or an acknowledgment in the sensor packet.
+
+The checked-in frame constants specify 100 payload words, but `setProcessingDataInput` copies 119 words from the frame's payload pointer. This can read 36 bytes past the 100-word receive buffer on accepted frames. The 100-word GUI profile therefore supports sensor polling and offline TX preview. Live TX uses the 119-word bench profile. A 119-word sensor capture establishes the frame size for reception; acceptance of 119-word control frames remains a hardware check.
+
+### Verify on the bench
+
+1. Use an isolated bench with the FTDI as the sole master. Confirm normal 119-word sensor reception.
+2. Leave command fields at zero. Put a distinctive test value such as `0x1234` in `spare1[0]` and choose **Preview**, then **Send once**. On a logic analyzer, inspect nCS, SCLK, MOSI and MISO. The MOSI frame should be 254 bytes, with `12 34` at frame bytes 18–19 (zero-based). The GUI **Last sent** view shows the bytes of the locally completed exchange.
+3. Use your existing NIU debugger or diagnostic instrumentation to inspect `senseDataManagerGetDiagnostics` and `senseDataManagerCopyLastRxFrame`. The last-valid frame should contain the test value and the sent sequence, and `validFrameCount` should increase. Normal zero-MOSI polling may replace `lastRxStatus` and `gOutputSense.rawData` before you inspect them. The last-valid frame and `provaInput.rawData[2]` are better evidence of acceptance. In cyclic mode, verify the accepted count and sequence advance at your selected cadence.
+
+The console's RX and TX filters affect display only. **TX ctrl** is an encoded control frame and **TX poll** is ordinary zero-MOSI clocking. The TX counters and rates count control exchanges and failures as observed by the PC. They do not indicate NIU acceptance. Invalid RX frames and RX I/O errors are tracked separately.
+
+- [Control overlay](https://github.com/MrBlue995/PrivateNIU/blob/3b3a4cc7f3d6798499d0ab6a99a8db966dd5b758/Source/Devices/EMSData/InputCCASenseBoard.h#L17-L37)
+- [Processing-side frame composition](https://github.com/MrBlue995/PrivateNIU/blob/3b3a4cc7f3d6798499d0ab6a99a8db966dd5b758/Source/Devices/CCASignalManagmentBoardDevice/CommunicationDevice.c#L83-L134)
+- [NIU validation and receive storage](https://github.com/MrBlue995/PrivateNIU/blob/3b3a4cc7f3d6798499d0ab6a99a8db966dd5b758/Source/Managers/dmaOperation/SenseDataManager.c#L115-L181)
+
+### Python modules
+
 | File | Role |
 | --- | --- |
 | `read_niu_spi.py` | Existing D2XX/MPSSE transport and CLI. An optional frame-size argument keeps the original 216-byte CLI behavior. |
 | `acquisition.py` | Owns the FTDI handle on a worker thread and shares bounded capture state with the UI. |
 | `packet_decoder.py` | Frame validation, optional one-bit correction and payload decoding. |
 | `sensor_layout.py` | Schema for the verified firmware revision. Update field declarations, offsets and scaling here. |
+| `tx_encoder.py` | Reference control layout, numeric validation and frame serialization. |
+| `tx_panel.py` | TX editor, controls and packet display. |
 | `niu_spi_gui.py` | Tkinter/ttk interface. |
 | `test_niu_spi.py` | Offline decoder and mock transport tests. |
 

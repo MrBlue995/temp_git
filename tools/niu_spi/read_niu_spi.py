@@ -96,14 +96,18 @@ class D2xx:
                 self.call("Close", self.handle)
 
 
-def read_frame(ftdi, cs, frame_bytes=FRAME_BYTES):
+def read_frame(ftdi, cs, frame_bytes=FRAME_BYTES, *, tx=None):
+    if tx is None:
+        tx = bytes(frame_bytes)
+    elif len(tx) != frame_bytes:
+        raise ValueError("MOSI frame length must match the SPI transfer size")
     select = bytes((0x80, CS_IDLE & ~(1 << (3 + cs)), OUTPUT_MASK))
     # Flush a GPIO read to ensure nCS has settled before the first clock.
     ftdi.write(select + b"\x81\x87")
     ftdi.read(1)
     transfer = b"\x31" + (frame_bytes - 1).to_bytes(2, "little")
     deselect = bytes((0x80, CS_IDLE, OUTPUT_MASK, 0x87))
-    ftdi.write(transfer + bytes(frame_bytes) + deselect)
+    ftdi.write(transfer + tx + deselect)
     return ftdi.read(frame_bytes)
 
 

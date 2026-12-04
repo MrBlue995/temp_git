@@ -9,6 +9,7 @@ from acquisition import Acquisition, Settings
 from packet_decoder import BENCH_PAYLOAD_WORDS, SOURCE_PAYLOAD_WORDS
 from read_niu_spi import MAX_CLOCK_KHZ, clock_divisor
 from sensor_layout import FIELDS
+from tx_panel import TxPanel
 
 
 BG = "#101824"
@@ -68,7 +69,7 @@ class Monitor:
         self.shown_packet = None
         self.shown_values = None
         self.shown_count = 0
-        self.rate_mark = time.monotonic(), 0, 0
+        self.rate_mark = time.monotonic(), 0, 0, 0
         self.console_lines = 0
         self.settings_error = ""
         self.rows = {}
@@ -82,7 +83,9 @@ class Monitor:
         self.clock_khz = tk.StringVar(value=str(BENCH_CLOCK_KHZ))
         self.sclk = tk.StringVar(value=f"SCLK {BENCH_CLOCK_KHZ} kHz")
         self.counter = tk.StringVar()
-        self.frequency = tk.StringVar(value="SPI  — Hz     /     Signal refresh  — Hz")
+        self.frequency = tk.StringVar(value="RX — Hz  /  TX — Hz  /  Refresh — Hz")
+        self.log_rx = tk.BooleanVar(value=True)
+        self.log_tx = tk.BooleanVar(value=False)
         self.summary = tk.StringVar(value="Waiting for a validated sensor frame")
         self.error = tk.StringVar(value="Diagnostics will appear here during capture.")
 
@@ -132,7 +135,13 @@ class Monitor:
         raw = ttk.Frame(split, padding=(0, 7, 0, 0))
         split.add(values, weight=3)
         split.add(raw, weight=2)
-        self.build_signals(values)
+        directions = ttk.Notebook(values)
+        directions.pack(fill="both", expand=True)
+        sensors = ttk.Frame(directions, padding=5)
+        directions.add(sensors, text="Signal → Processing (RX)")
+        self.tx_panel = TxPanel(directions, self.acq, self.payload_words)
+        directions.add(self.tx_panel, text="Processing → Signal (TX)")
+        self.build_signals(sensors)
         self.build_console(raw)
         message = ttk.Label(content, textvariable=self.error, style="Muted.TLabel")
         message.pack(fill="x", pady=(8, 0))
@@ -204,8 +213,8 @@ class Monitor:
         ttk.Button(heading, text="Clear", command=self.clear_console).pack(side="right")
         self.pause_button = ttk.Button(heading, text="Pause console", command=self.toggle_console)
         self.pause_button.pack(side="right", padx=(0, 6))
-        ttk.Label(heading, text="Timestamp  /  Bytes  /  Hex", style="Muted.TLabel").pack(
-            side="left", padx=12)
+        ttk.Checkbutton(heading, text="RX", variable=self.log_rx).pack(side="left", padx=(12, 4))
+        ttk.Checkbutton(heading, text="TX", variable=self.log_tx).pack(side="left")
         panel = ttk.Frame(parent)
         panel.pack(fill="both", expand=True)
         self.console = tk.Text(panel, background="#000000", foreground="#b7e6ff",
@@ -246,8 +255,8 @@ class Monitor:
         self.shown_packet = None
         self.shown_values = None
         self.shown_count = 0
-        self.rate_mark = time.monotonic(), 0, 0
-        self.frequency.set("SPI  — Hz     /     Signal refresh  — Hz")
+        self.rate_mark = time.monotonic(), 0, 0, 0
+        self.frequency.set("RX — Hz  /  TX — Hz  /  Refresh — Hz")
         self.summary.set("Waiting for a validated sensor frame")
         for tree, row in self.rows.values():
             tree.set(row, "raw", "—")
@@ -268,11 +277,20 @@ class Monitor:
 
     def append_console(self, frames):
         tailing = self.console.yview()[1] >= 0.999
-        text = "".join(f"{timestamp(when)}  |  {len(raw):3} B  |  {raw.hex(' ').upper()}\n"
-                       for when, raw in frames)
+        lines = []
+        log_rx, log_tx = self.log_rx.get(), self.log_tx.get()
+        for when, rx, tx, control in frames:
+            stamp = timestamp(when)
+            if log_tx:
+                direction = "TX ctrl" if control else "TX poll"
+                lines.append(f"{stamp}  |  {direction}  |  {len(tx):3} B  |  {tx.hex(' ').upper()}\n")
+            if log_rx:
+                lines.append(f"{stamp}  |  RX       |  {len(rx):3} B  |  {rx.hex(' ').upper()}\n")
+        if not lines:
+            return
         self.console.configure(state="normal")
-        self.console.insert("end", text)
-        self.console_lines += len(frames)
+        self.console.insert("end", "".join(lines))
+        self.console_lines += len(lines)
         overflow = self.console_lines - CONSOLE_LINES
         if overflow > 0:
             self.console.delete("1.0", f"{overflow + 1}.0")
@@ -311,9 +329,12 @@ class Monitor:
         for widget, enabled_state in self.setting_widgets:
             widget.configure(state="disabled" if running else enabled_state)
         self.counter.set(
-            f"Received {snapshot.received:,}     /     Invalid {snapshot.rejected:,}"
-            f"     /     Recovered {snapshot.recovered:,}     /     Console drops {snapshot.console_dropped:,}"
+            f"RX {snapshot.received:,}  |  Invalid {snapshot.rejected:,}"
+            f"  |  Recovered {snapshot.recovered:,}  |  RX I/O errors {snapshot.rx_errors:,}"
+            f"  |  TX {snapshot.transmitted:,}  |  TX errors {snapshot.tx_errors:,}"
+            f"  |  Drops {snapshot.console_dropped:,}"
         )
+        self.tx_panel.refresh(snapshot.last_tx, snapshot.state == "Acquiring")
         if self.settings_error:
             self.error.set(self.settings_error)
         elif snapshot.error or snapshot.last_rejection:
@@ -327,13 +348,14 @@ class Monitor:
             self.show_packet(snapshot.latest, snapshot.latest_time)
 
         now = time.monotonic()
-        t0, received0, shown0 = self.rate_mark
+        t0, received0, transmitted0, shown0 = self.rate_mark
         elapsed = now - t0
         if elapsed >= 1:
             spi_hz = (snapshot.received - received0) / elapsed
+            tx_hz = (snapshot.transmitted - transmitted0) / elapsed
             refresh_hz = (self.shown_count - shown0) / elapsed
-            self.frequency.set(f"SPI  {spi_hz:.1f} Hz     /     Signal refresh  {refresh_hz:.1f} Hz")
-            self.rate_mark = now, snapshot.received, self.shown_count
+            self.frequency.set(f"RX {spi_hz:.1f} Hz  /  TX {tx_hz:.1f} Hz  /  Refresh {refresh_hz:.1f} Hz")
+            self.rate_mark = now, snapshot.received, snapshot.transmitted, self.shown_count
         if self.closing and not running:
             self.root.destroy()
         else:

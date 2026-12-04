@@ -1,4 +1,4 @@
-# NIU SPI Monitor
+# NIU Signal Board ATE
 
 The monitor acquires raw SPI replies from the NIU over FTDI D2XX/MPSSE and displays the named firmware signals from verified PrivateNIU frames.
 
@@ -14,6 +14,17 @@ py niu_spi_gui.py --location 0x131 --cs 0
 ```
 
 The first command opens Python's Tk test window. Close it before launching the monitor. Use **Start** to begin communication and **Stop** before changing the capture settings. The FTDI must be the sole SPI master on the bench. As with the original reader, the outgoing SPI bytes are zero, which the NIU sees as an invalid control frame. Closing the monitor waits for the current D2XX call to finish and releases the adapter.
+
+## Automated Testing
+
+The application opens on **Automated Testing**. Start SPI communication, load one or more UTF-8 XML files, select the test cases, and click **Run Selected Tests**. Each filename is a test case. Expand a case to inspect its step results. **Stop Execution** aborts the active run while SPI continues. **Stop on Failure** ends the run at its first failing step. Remaining cases stay pending.
+
+The examples in `examples/` show a SET followed by a CHECK and a standalone raw discrete CHECK. Their expected values describe example bench conditions and may need to change for your setup.
+
+- `Port="FT2232"` uses the active adapter. `SET` requires the 119-word bidirectional profile. It uses the same native numeric values as the TX editor.
+- `CHECK` compares exactly against the latest valid, eligible RX frame. It defaults to engineering values where a scale is defined and to raw values otherwise. Add `ValueMode="raw"` to check the wire integer. If a name is ambiguous, use its full path, for example `inputAnalog.Trbn_Vibr_Sensor.Ampl_NG_Speed`.
+- After `SET`, the worker waits for the exchange that actually includes that TX update. A following `CHECK` then requires a valid frame from a strictly later exchange. `PostDelayMs` runs after each step. An exchange wait times out after three seconds.
+- A SET pass confirms that the updated frame completed a local SPI exchange. The protocol provides no NIU command acknowledgment. Manual TX editing is locked during a test run so it cannot overwrite XML changes. The TX tab mirrors updates as they are queued.
 
 ## Monitor
 

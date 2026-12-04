@@ -5,6 +5,7 @@ import tkinter as tk
 from tkinter import font, ttk
 
 from acquisition import Acquisition, Settings, TRANSFER_HZ
+from ate_panel import AtePanel
 from packet_decoder import BENCH_PAYLOAD_WORDS, SOURCE_PAYLOAD_WORDS
 from read_niu_spi import MAX_CLOCK_KHZ, clock_divisor
 from sensor_layout import FIELDS
@@ -22,6 +23,7 @@ AMBER = "#ffca77"
 RED = "#ff9292"
 POLL_MS = 100
 CONSOLE_LINES = 500
+APP_NAME = "NIU Signal Board ATE"
 BENCH_CLOCK_KHZ = 1000
 
 
@@ -82,7 +84,7 @@ class Monitor:
         self.summary = tk.StringVar(value="Waiting for a validated sensor frame")
         self.error = tk.StringVar(value="Diagnostics will appear here during capture.")
 
-        root.title("NIU SPI Monitor")
+        root.title(APP_NAME)
         width = min(1220, max(910, root.winfo_screenwidth() - 48))
         height = min(820, max(630, root.winfo_screenheight() - 82))
         root.geometry(f"{width}x{height}")
@@ -98,7 +100,7 @@ class Monitor:
         content.pack(fill="both", expand=True)
         header = ttk.Frame(content)
         header.pack(fill="x", pady=(0, 8))
-        ttk.Label(header, text="NIU SPI Monitor", style="Title.TLabel").pack(side="left")
+        ttk.Label(header, text=APP_NAME, style="Title.TLabel").pack(side="left")
         self.stop_button = ttk.Button(header, text="Stop", command=self.acq.stop)
         self.stop_button.pack(side="right")
         self.start_button = ttk.Button(header, text="Start", command=self.start, style="Start.TButton")
@@ -130,8 +132,10 @@ class Monitor:
         directions = ttk.Notebook(values)
         directions.pack(fill="both", expand=True)
         sensors = ttk.Frame(directions, padding=5)
-        directions.add(sensors, text="Signal → Processing (RX)")
         self.tx_panel = TxPanel(directions, self.acq, self.payload_words)
+        self.ate = AtePanel(directions, self.acq, self.tx_panel)
+        directions.add(self.ate, text="Automated Testing")
+        directions.add(sensors, text="Signal → Processing (RX)")
         directions.add(self.tx_panel, text="Processing → Signal (TX)")
         self.build_signals(sensors)
         self.build_console(raw)
@@ -312,6 +316,7 @@ class Monitor:
         self.shown_values = packet.values
 
     def poll(self):
+        self.ate.poll()
         snapshot, raw = self.acq.poll()
         running = self.acq.running
         colors = {"Connecting": AMBER, "Acquiring": GREEN, "Stopping": AMBER, "Error": RED}
@@ -343,6 +348,7 @@ class Monitor:
 
     def close(self):
         self.closing = True
+        self.ate.runner.stop()
         self.acq.stop()
 
 

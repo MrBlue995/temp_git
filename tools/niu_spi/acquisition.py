@@ -3,7 +3,7 @@
 from collections import deque
 from dataclasses import dataclass, replace
 from datetime import datetime
-from threading import Event, Lock, Thread
+from threading import Condition, Event, Lock, Thread
 import sys
 import time
 
@@ -26,6 +26,7 @@ class Settings:
 
 @dataclass(frozen=True)
 class Snapshot:
+    session: int = 0
     state: str = "Disconnected"
     received: int = 0
     rejected: int = 0
@@ -34,6 +35,7 @@ class Snapshot:
     tx_errors: int = 0
     latest: Packet | None = None
     latest_time: datetime | None = None
+    latest_exchange: int = 0
     last_rejection: str = ""
     error: str = ""
 
@@ -43,6 +45,7 @@ class Acquisition:
 
     def __init__(self):
         self._lock = Lock()
+        self._changed = Condition(self._lock)
         self._stop = Event()
         self._thread = None
         self._snapshot = Snapshot()
@@ -51,6 +54,9 @@ class Acquisition:
         self._settings = None
         self._cycle = None
         self._tx_sequence = 0
+        self._tx_revision = 0
+        self._completed_revision = 0
+        self._revision_exchange = 0
 
     def start(self, settings, *, tx_payload=None):
         if self.running:
@@ -61,10 +67,12 @@ class Acquisition:
             self._validate_payload(settings, tx_payload)
         self._stop.clear()
         with self._lock:
-            self._snapshot = Snapshot(state="Connecting")
+            self._snapshot = Snapshot(session=self._snapshot.session + 1, state="Connecting")
             self._console.clear()
             self._settings = settings
             self._cycle = tx_payload
+            self._tx_revision = self._completed_revision = self._revision_exchange = 0
+            self._changed.notify_all()
         self._thread = Thread(target=self._run, args=(settings,), name="NIU SPI")
         self._thread.start()
 
@@ -78,6 +86,7 @@ class Acquisition:
             self._cycle = None
             if self._snapshot.state in {"Connecting", "Acquiring"}:
                 self._snapshot = replace(self._snapshot, state="Stopping")
+            self._changed.notify_all()
 
     @staticmethod
     def _validate_payload(settings, payload):
@@ -96,6 +105,42 @@ class Acquisition:
             if self._cycle is not None and not self._stop.is_set():
                 self._validate_payload(self._settings, payload)
                 self._cycle = payload
+                self._tx_revision += 1
+
+    def snapshot(self):
+        with self._lock:
+            return self._snapshot
+
+    def patch_tx(self, session, offset, data):
+        with self._lock:
+            self._require_session(session)
+            if self._cycle is None:
+                raise ValueError("SET requires the 119-word control profile")
+            self._cycle = self._cycle[:offset] + data + self._cycle[offset + len(data):]
+            self._tx_revision += 1
+            return self._tx_revision
+
+    def _require_session(self, session):
+        if self._snapshot.session != session or self._snapshot.state != "Acquiring":
+            raise OSError(self._snapshot.error or "SPI acquisition is not running")
+
+    def wait_for_exchange(self, session, cancel, timeout, *, revision=None, after=None):
+        deadline = time.monotonic() + timeout
+        with self._changed:
+            while True:
+                if cancel.is_set():
+                    raise InterruptedError("Test execution stopped")
+                self._require_session(session)
+                if revision is not None and self._completed_revision >= revision:
+                    return self._revision_exchange
+                if revision is None and self._snapshot.latest is not None:
+                    if after is None or self._snapshot.latest_exchange > after:
+                        return self._snapshot.latest
+                remaining = deadline - time.monotonic()
+                if remaining <= 0:
+                    raise TimeoutError("Timed out waiting for a control transfer" if revision is not None
+                                       else "Timed out waiting for a fresh valid sensor frame")
+                self._changed.wait(min(remaining, 0.1))
 
     def enable_console(self, enabled):
         with self._lock:
@@ -112,22 +157,28 @@ class Acquisition:
             self._console.clear()
             return self._snapshot, raw
 
-    def _publish(self, when, raw, tx, sent_control, packet, rejection):
+    def _publish(self, when, raw, tx, sent_control, packet, rejection, revision):
         with self._lock:
             snapshot = self._snapshot
+            exchange = snapshot.received + 1
+            if sent_control and revision > self._completed_revision:
+                self._completed_revision = revision
+                self._revision_exchange = exchange
             if self._console_enabled:
                 self._console.append((when, raw, tx, sent_control))
 
             self._snapshot = replace(
                 snapshot,
-                received=snapshot.received + 1,
+                received=exchange,
                 transmitted=snapshot.transmitted + int(sent_control),
                 rejected=snapshot.rejected + int(packet is None),
                 accepted=snapshot.accepted + int(packet is not None),
                 latest=snapshot.latest if packet is None else packet,
                 latest_time=snapshot.latest_time if packet is None else when,
+                latest_exchange=snapshot.latest_exchange if packet is None else exchange,
                 last_rejection=rejection or snapshot.last_rejection,
             )
+            self._changed.notify_all()
 
     def _run(self, settings):
         error = ""
@@ -154,6 +205,7 @@ class Acquisition:
                 self._snapshot = replace(
                     self._snapshot, state="Error" if error else "Disconnected", error=error
                 )
+                self._changed.notify_all()
 
     def _capture(self, ftdi, settings):
         size = frame_size(settings.payload_words)
@@ -162,6 +214,7 @@ class Acquisition:
             started = time.monotonic()
             with self._lock:
                 payload = self._cycle
+                revision = self._tx_revision
             control = payload is not None
             try:
                 if control:
@@ -184,5 +237,5 @@ class Acquisition:
                 packet, rejection = None, str(exc)
             else:
                 rejection = ""
-            self._publish(when, raw, tx, control, packet, rejection)
+            self._publish(when, raw, tx, control, packet, rejection, revision)
             self._stop.wait(max(0, 1 / TRANSFER_HZ - (time.monotonic() - started)))

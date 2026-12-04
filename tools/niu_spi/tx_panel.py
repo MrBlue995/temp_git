@@ -15,6 +15,8 @@ class TxPanel(ttk.Frame):
         self.entries = {field.name: tk.StringVar(value="0") for field in TX_FIELDS}
         self.status = tk.StringVar()
         self.edit_job = None
+        self.locked = False
+        self.inputs = []
         for entry in self.entries.values():
             entry.trace_add("write", self.queue_edit)
 
@@ -31,8 +33,9 @@ class TxPanel(ttk.Frame):
             column = col * 2
             ttk.Label(page, text=f"{field.name}  ·  {field.type_name}").grid(
                 row=row, column=column, sticky="w", padx=(0, 5), pady=2)
-            ttk.Entry(page, width=11, textvariable=self.entries[field.name]).grid(
-                row=row, column=column + 1, sticky="w", padx=(0, 12))
+            entry = ttk.Entry(page, width=11, textvariable=self.entries[field.name])
+            entry.grid(row=row, column=column + 1, sticky="w", padx=(0, 12))
+            self.inputs.append(entry)
             pages[field.group] = page, index + 1
 
         ttk.Label(self, textvariable=self.status, style="Muted.TLabel").pack(fill="x")
@@ -41,7 +44,7 @@ class TxPanel(ttk.Frame):
         return encode_payload({name: entry.get() for name, entry in self.entries.items()}, self.words)
 
     def queue_edit(self, *_):
-        if self.edit_job is None and self.acquisition.cyclic:
+        if not self.locked and self.edit_job is None and self.acquisition.cyclic:
             self.edit_job = self.after_idle(self.apply_edit)
 
     def apply_edit(self):
@@ -54,3 +57,22 @@ class TxPanel(ttk.Frame):
             self.status.set(f"{exc}. Sending the last valid values.")
         else:
             self.status.set("")
+
+    def lock_for_test(self):
+        if self.acquisition.cyclic:
+            data = self.payload()
+            if self.edit_job is not None:
+                self.after_cancel(self.edit_job)
+                self.edit_job = None
+                self.acquisition.update_cyclic_payload(data)
+        self.locked = True
+        for entry in self.inputs:
+            entry.configure(state="readonly")
+
+    def unlock_after_test(self):
+        self.locked = False
+        for entry in self.inputs:
+            entry.configure(state="normal")
+
+    def show_test_value(self, name, value):
+        self.entries[name].set(value)

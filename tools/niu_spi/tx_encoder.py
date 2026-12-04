@@ -32,22 +32,27 @@ TX_FIELDS = (
 )
 
 
+def encode_field(field, text):
+    try:
+        text = text.strip()
+        if field.code == "f":
+            value = float(text)
+            if not math.isfinite(value):
+                raise ValueError
+        else:
+            value = int(text, 16 if text.lower().startswith("0x") else 10)
+        return struct.pack(">" + field.code, value)
+    except (ValueError, OverflowError, struct.error) as error:
+        raise ValueError(f"{field.name}: enter a valid {field.type_name} value") from error
+
+
 def encode_payload(entries, words):
     if words not in (SOURCE_PAYLOAD_WORDS, BENCH_PAYLOAD_WORDS):
         raise ValueError(f"Unsupported payload size: {words} words")
     payload = bytearray(words * 2)
     for field in TX_FIELDS:
-        try:
-            text = entries[field.name].strip()
-            if field.code == "f":
-                value = float(text)
-                if not math.isfinite(value):
-                    raise ValueError
-            else:
-                value = int(text, 16 if text.lower().startswith("0x") else 10)
-            struct.pack_into(">" + field.code, payload, field.offset, value)
-        except (ValueError, OverflowError, struct.error) as error:
-            raise ValueError(f"{field.name}: enter a valid {field.type_name} value") from error
+        data = encode_field(field, entries[field.name])
+        payload[field.offset:field.offset + len(data)] = data
     return bytes(payload)
 
 

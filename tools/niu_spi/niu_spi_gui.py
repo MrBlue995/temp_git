@@ -7,7 +7,7 @@ from tkinter import font, ttk
 
 from acquisition import Acquisition, Settings
 from packet_decoder import BENCH_PAYLOAD_WORDS, SOURCE_PAYLOAD_WORDS
-from read_niu_spi import DEFAULT_CLOCK_KHZ, MAX_CLOCK_KHZ, clock_divisor
+from read_niu_spi import MAX_CLOCK_KHZ, clock_divisor
 from sensor_layout import FIELDS
 
 
@@ -22,8 +22,8 @@ AMBER = "#ffca77"
 RED = "#ff9292"
 POLL_MS = 100
 CONSOLE_LINES = 500
-SOURCE_PROFILE = "100 words · PrivateNIU"
-BENCH_PROFILE = "119 words · Bench NIU"
+BENCH_CLOCK_KHZ = 1000
+BENCH_GAP_MS = 200
 
 
 def timestamp(when):
@@ -47,9 +47,6 @@ def configure_theme(root):
     style.configure("TCombobox", fieldbackground=PANEL, selectbackground=PANEL, selectforeground=FG,
                     background=PANEL, arrowcolor=FG, padding=4)
     style.map("TCombobox", fieldbackground=[("readonly", PANEL)], foreground=[("readonly", FG)])
-    style.configure("TCheckbutton", indicatorbackground=PANEL, indicatorforeground=FG)
-    style.map("TCheckbutton", background=[("disabled", BG), ("active", BG)],
-              foreground=[("disabled", MUTED)], indicatorbackground=[("disabled", PANEL)])
     style.configure("TNotebook", borderwidth=0, tabmargins=(0, 0, 0, 3))
     style.configure("TNotebook.Tab", padding=(13, 6), background=PANEL, foreground=MUTED)
     style.map("TNotebook.Tab", background=[("selected", EDGE)], foreground=[("selected", FG)])
@@ -62,7 +59,8 @@ def configure_theme(root):
 
 
 class Monitor:
-    def __init__(self, root, location, cs):
+    def __init__(self, root, location, cs, *, gap_ms=BENCH_GAP_MS,
+                 payload_words=BENCH_PAYLOAD_WORDS, allow_recovery=True):
         self.root = root
         self.acq = Acquisition()
         self.paused = False
@@ -75,14 +73,14 @@ class Monitor:
         self.settings_error = ""
         self.rows = {}
         self.setting_widgets = []
+        self.gap_ms = gap_ms
+        self.payload_words = payload_words
+        self.allow_recovery = allow_recovery
 
         self.location = tk.StringVar(value=location)
         self.cs = tk.StringVar(value=str(cs))
-        self.interval = tk.StringVar(value="100")
-        self.clock_khz = tk.StringVar(value=str(DEFAULT_CLOCK_KHZ))
-        self.sclk = tk.StringVar(value=f"SCLK {DEFAULT_CLOCK_KHZ} kHz")
-        self.profile = tk.StringVar(value=SOURCE_PROFILE)
-        self.allow_recovery = tk.BooleanVar(value=False)
+        self.clock_khz = tk.StringVar(value=str(BENCH_CLOCK_KHZ))
+        self.sclk = tk.StringVar(value=f"SCLK {BENCH_CLOCK_KHZ} kHz")
         self.counter = tk.StringVar()
         self.frequency = tk.StringVar(value="SPI  — Hz     /     Signal refresh  — Hz")
         self.summary = tk.StringVar(value="Waiting for a validated sensor frame")
@@ -117,15 +115,10 @@ class Monitor:
         self.add_setting(controls, "FTDI Location ID", ttk.Entry(controls, textvariable=self.location, width=12))
         self.add_setting(controls, "Chip select", ttk.Combobox(
             controls, textvariable=self.cs, values=("0", "1", "2", "3", "4"), width=5, state="readonly"))
-        self.add_setting(controls, "Transfer gap (ms)", ttk.Entry(
-            controls, textvariable=self.interval, width=8))
         self.add_setting(controls, "SCLK (kHz)", ttk.Entry(controls, textvariable=self.clock_khz, width=8))
-        self.add_setting(controls, "Frame profile", ttk.Combobox(
-            controls, textvariable=self.profile, values=(SOURCE_PROFILE, BENCH_PROFILE),
-            width=24, state="readonly"))
-        recover = ttk.Checkbutton(controls, text="Allow 1-bit recovery", variable=self.allow_recovery)
-        recover.grid(row=1, column=len(self.setting_widgets), sticky="w", padx=(0, 12))
-        self.setting_widgets.append((recover, "normal"))
+        recovery_state = "1-bit recovery on" if self.allow_recovery else "Strict CRC"
+        ttk.Label(controls, text=f"{self.payload_words} words  /  {self.gap_ms} ms gap  /  {recovery_state}",
+                  style="Muted.TLabel").grid(row=1, column=len(self.setting_widgets), sticky="w")
 
         diagnostics = ttk.Frame(content)
         diagnostics.pack(fill="x", pady=(0, 8))
@@ -231,11 +224,10 @@ class Monitor:
     def start(self):
         try:
             location = int(self.location.get(), 0)
-            interval = int(self.interval.get())
-            if not (1 <= location <= 0xFFFFFFFF and 0 <= interval <= 60000):
+            if not 1 <= location <= 0xFFFFFFFF:
                 raise ValueError
         except ValueError:
-            self.settings_error = "Enter a nonzero 32-bit Location ID and a pause from 0 to 60000 ms."
+            self.settings_error = "Enter a nonzero 32-bit Location ID."
             return
         try:
             clock_khz = int(self.clock_khz.get())
@@ -243,10 +235,9 @@ class Monitor:
         except ValueError:
             self.settings_error = f"Enter a whole-number SCLK from 1 to {MAX_CLOCK_KHZ} kHz."
             return
-        payload = BENCH_PAYLOAD_WORDS if self.profile.get() == BENCH_PROFILE else SOURCE_PAYLOAD_WORDS
         try:
-            self.acq.start(Settings(location, int(self.cs.get()), interval / 1000, payload,
-                                    self.allow_recovery.get(), clock_khz))
+            self.acq.start(Settings(location, int(self.cs.get()), self.gap_ms / 1000,
+                                    self.payload_words, self.allow_recovery, clock_khz))
         except (OSError, RuntimeError) as exc:
             self.settings_error = str(exc)
             return
@@ -357,9 +348,18 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--location", default="", help="prefill the FTDI Location ID")
     parser.add_argument("--cs", type=int, choices=range(5), default=0, help="prefill chip select")
+    parser.add_argument("--gap-ms", type=int, default=BENCH_GAP_MS,
+                        help="milliseconds to wait after each transfer (default: 200)")
+    parser.add_argument("--payload-words", type=int, choices=(SOURCE_PAYLOAD_WORDS, BENCH_PAYLOAD_WORDS),
+                        default=BENCH_PAYLOAD_WORDS, help="sensor payload size (default: 119 words)")
+    parser.add_argument("--no-bit-recovery", action="store_true",
+                        help="require an unshifted frame and a full 16-bit CRC match")
     args = parser.parse_args()
+    if not 0 <= args.gap_ms <= 60000:
+        parser.error("--gap-ms must be between 0 and 60000")
     root = tk.Tk()
-    Monitor(root, args.location, args.cs)
+    Monitor(root, args.location, args.cs, gap_ms=args.gap_ms, payload_words=args.payload_words,
+            allow_recovery=not args.no_bit_recovery)
     root.mainloop()
 
 

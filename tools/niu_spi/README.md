@@ -20,14 +20,18 @@ The first command opens Python's Tk test window. Close it before launching the m
 - **Raw SPI Console** shows the local receipt timestamp with milliseconds, byte count and literal hex bytes for each displayed transfer. Pause freezes the console alone. Resume starts showing new transfers and Clear removes the visible history and pending console entries.
 - **Decoded sensor data** updates from the latest accepted packet. The Analog Inputs tab includes nested vibration sensors and velocimeter fields. Separate tabs cover Discrete Inputs, Built-In Test and Peripheral Faults. Values reflect the last accepted frame, identified by sequence and time. **Byte / bit** refers to the offset within the SPI payload and the bit index within its C storage word.
 - **Received** counts full transfers returned by D2XX, **Invalid** counts frames rejected by the decoder, and **Recovered** separately counts frames accepted with a partial CRC after a one-bit correction. **SPI Hz** measures completed transfers per second. **Signal refresh Hz** measures how often the GUI displays a newly decoded signal set. Both are measured over the most recent display interval of about one second.
-- **SCLK (kHz)** controls the FTDI bit clock and defaults to 100. Stop acquisition before entering a new value. The monitor shows the clock produced by the divisor, rounded down to the nearest supported frequency. For example, 500 and 1000 kHz are exact, while a request for 8000 kHz produces 7500 kHz. The transfer gap is independent of SCLK. The original CLI also accepts `--clock-khz 500`.
+- **SCLK (kHz)** controls the FTDI bit clock and defaults to 1000 in the monitor. Stop acquisition before entering a new value. The monitor shows the clock produced by the divisor, rounded down to the nearest supported frequency. For example, 500 and 1000 kHz are exact, while a request for 8000 kHz produces 7500 kHz. The transfer gap defaults to 200 ms. The raw reader CLI also accepts `--clock-khz 500`.
 - The raw display retains 500 lines. An acquisition queue holds up to 128 pending console frames. **Console drops** counts frames overwritten in that queue. Pausing discards console entries without affecting acquisition, validation or the signal table.
 
 ## Frame profiles and the bench capture
 
-**100 words · PrivateNIU** clocks 216 bytes and enables the source-verified field mapping. The default allows only a matching full 16-bit CRC. When a frame starts with `2D 2D` or `AD 2D`, the decoder inspects the header after discarding the extra leading sample. **Allow 1-bit recovery** permits accepting that shifted frame only when all header fields match the chosen profile and the 15 captured CRC bits match. The final CRC bit was outside the capture. The raw console always displays the original bytes.
+The monitor defaults to **119 payload words** (254 bytes) with **1-bit recovery enabled**. When a frame starts with `2D 2D` or `AD 2D`, the decoder inspects the header after discarding the extra leading sample. A shifted frame is accepted only when all header fields and the 15 captured CRC bits match. The final CRC bit is outside the capture. The raw console always displays the original bytes.
 
-The supplied bench sample starts with `2D 2D 00 00 80 00 80 00 80 3B 80`. Reversing the shift yields the expected magic, protocol version, message type and direction, followed by `00 77`, or 119 payload words. Select **119 words · Bench NIU** for this envelope. It clocks 254 bytes, validates the whole payload and displays the named fields from the reference `inputSensor_t` layout. Extra raw words remain visible in the hex console.
+The bench capture advertises 119 payload words. The monitor displays the named fields from the reference `inputSensor_t` layout, with extra raw words visible in the hex console. To test the 216-byte reference frame, change the pause, or require an unshifted frame with a full CRC, use the launch flags individually or together:
+
+```cmd
+py niu_spi_gui.py --location 0x131 --cs 0 --payload-words 100 --gap-ms 100 --no-bit-recovery
+```
 
 ## Verified mapping
 

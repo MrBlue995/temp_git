@@ -245,11 +245,14 @@ class Monitor:
             self.settings_error = f"Enter a whole-number SCLK from 1 to {MAX_CLOCK_KHZ} kHz."
             return
         try:
+            cycle = self.tx_panel.cyclic_settings() if self.payload_words == BENCH_PAYLOAD_WORDS else None
             self.acq.start(Settings(location, int(self.cs.get()), self.gap_ms / 1000,
-                                    self.payload_words, self.allow_recovery, clock_khz))
-        except (OSError, RuntimeError) as exc:
+                                    self.payload_words, self.allow_recovery, clock_khz), cycle=cycle)
+        except (OSError, RuntimeError, ValueError) as exc:
             self.settings_error = str(exc)
             return
+        if cycle is not None:
+            self.tx_panel.status.set(f"Cyclic TX active · {1 / cycle[1]:g} Hz · edits apply live")
         self.settings_error = ""
         self.sclk.set(f"SCLK {actual_khz:g} kHz")
         self.shown_packet = None

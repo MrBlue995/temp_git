@@ -55,17 +55,20 @@ class Acquisition:
         self._cycle = None
         self._tx_sequence = 0
 
-    def start(self, settings):
+    def start(self, settings, *, cycle=None):
         if self.running:
             raise RuntimeError("Wait for the current capture to stop")
         if sys.platform != "win32":
             raise OSError("FTDI capture requires Windows and the D2XX driver")
+        if cycle is not None:
+            self._validate_payload(settings, cycle[0])
         self._stop.clear()
         with self._lock:
             self._snapshot = Snapshot(state="Connecting")
             self._console.clear()
             self._settings = settings
-            self._pending = self._cycle = None
+            self._pending = None
+            self._cycle = cycle
         self._thread = Thread(target=self._run, args=(settings,), name="NIU SPI")
         self._thread.start()
 
@@ -84,16 +87,31 @@ class Acquisition:
         with self._lock:
             if self._snapshot.state != "Acquiring" or self._stop.is_set():
                 raise ValueError("Start communication before sending")
-            if self._settings.payload_words != BENCH_PAYLOAD_WORDS:
-                raise ValueError("Live TX is available with the 119-word bench profile")
-            if len(payload) != self._settings.payload_words * 2:
-                raise ValueError("TX payload length doesn't match the active profile")
+            self._validate_payload(self._settings, payload)
             if self._pending is not None or self._cycle is not None:
                 raise ValueError("A frame is already queued or cyclic TX is active")
             if period is None:
                 self._pending = payload
             else:
                 self._cycle = (payload, period)
+
+    @staticmethod
+    def _validate_payload(settings, payload):
+        if settings.payload_words != BENCH_PAYLOAD_WORDS:
+            raise ValueError("Live TX is available with the 119-word bench profile")
+        if len(payload) != settings.payload_words * 2:
+            raise ValueError("TX payload length doesn't match the active profile")
+
+    @property
+    def cyclic(self):
+        with self._lock:
+            return self._cycle is not None
+
+    def update_cyclic_payload(self, payload):
+        with self._lock:
+            if self._cycle is not None and not self._stop.is_set():
+                self._validate_payload(self._settings, payload)
+                self._cycle = (payload, self._cycle[1])
 
     def stop_tx(self):
         with self._lock:
@@ -157,6 +175,7 @@ class Acquisition:
             error = str(exc) or type(exc).__name__
         finally:
             with self._lock:
+                self._pending = self._cycle = None
                 self._snapshot = replace(
                     self._snapshot, state="Error" if error else "Disconnected", error=error
                 )

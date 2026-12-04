@@ -1,6 +1,7 @@
 import struct
 import unittest
 from ctypes import wintypes
+from types import SimpleNamespace
 from unittest.mock import Mock, patch
 
 from acquisition import Acquisition, Settings
@@ -135,6 +136,36 @@ class TransportTests(unittest.TestCase):
 
 
 class ControlTests(unittest.TestCase):
+    def test_running_cycle_picks_up_valid_edits_and_skips_incomplete_input(self):
+        from tx_panel import TxPanel
+
+        acq = Acquisition()
+        settings = Settings(0x131, 0, 0, 119, True)
+        acq._settings = settings
+        acq._snapshot = type(acq._snapshot)(state="Acquiring")
+        entries = {f.name: Mock(get=Mock(return_value="0")) for f in TX_FIELDS}
+        panel = SimpleNamespace(acquisition=acq, entries=entries, words=119, status=Mock())
+        panel.payload = lambda: TxPanel.payload(panel)
+        acq.submit_tx(panel.payload(), period=0)
+        written = []
+
+        def transfer(ftdi, cs, size, *, tx=None):
+            written.append(tx)
+            if len(written) == 1:
+                entries["np"].get.return_value = "-"
+                TxPanel.apply_edit(panel)
+            elif len(written) == 2:
+                entries["np"].get.return_value = "10"
+                TxPanel.apply_edit(panel)
+            else:
+                acq.stop()
+            return build_frame(119)
+
+        with patch("acquisition.read_frame", side_effect=transfer):
+            acq._capture(Mock(), settings)
+        self.assertEqual([struct.unpack_from(">f", frame, 26)[0] for frame in written], [0, 0, 10])
+        self.assertEqual([struct.unpack_from(">I", frame, 10)[0] for frame in written], [0, 1, 2])
+
     def test_control_layout_and_crc(self):
         entries = dict.fromkeys((f.name for f in TX_FIELDS), "0")
         entries.update({"eti": "0x1234", "ibitCommand": "7", "np": "-1.5",

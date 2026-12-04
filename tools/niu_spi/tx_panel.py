@@ -17,11 +17,14 @@ class TxPanel(ttk.Frame):
         self.entries = {field.name: tk.StringVar(value="0") for field in TX_FIELDS}
         self.rate = tk.StringVar(value="5")
         self.status = tk.StringVar(value=(
-            "Start communication, then send once or start cyclic TX."
+            "Start communication to begin cyclic TX at 5 Hz."
             if words == BENCH_PAYLOAD_WORDS else "100-word profile: offline packet preview only."
         ))
         self.hex_label = tk.StringVar(value="Encoded MOSI packet")
         self.last_packet = None
+        self.edit_job = None
+        for entry in self.entries.values():
+            entry.trace_add("write", self.queue_edit)
 
         groups = ttk.Notebook(self)
         groups.pack(fill="x")
@@ -61,25 +64,47 @@ class TxPanel(ttk.Frame):
     def reset(self):
         for value in self.entries.values():
             value.set("0")
-        self.status.set("Editor reset to zero. A running cycle keeps its original values.")
+        if not self.acquisition.cyclic:
+            self.status.set("Editor reset to zero.")
+
+    def payload(self):
+        return encode_payload({name: entry.get() for name, entry in self.entries.items()}, self.words)
+
+    def cyclic_settings(self):
+        hz = float(self.rate.get())
+        if not math.isfinite(hz) or not 0.1 <= hz <= 100:
+            raise ValueError("Enter a cyclic rate from 0.1 to 100 Hz")
+        return self.payload(), 1 / hz
+
+    def queue_edit(self, *_):
+        if self.edit_job is None and self.acquisition.cyclic:
+            self.edit_job = self.after_idle(self.apply_edit)
+
+    def apply_edit(self):
+        self.edit_job = None
+        if not self.acquisition.cyclic:
+            return
+        try:
+            self.acquisition.update_cyclic_payload(self.payload())
+        except ValueError as exc:
+            self.status.set(f"{exc}. Sending the last valid values.")
+        else:
+            self.status.set("Cyclic TX active · editor values updated")
 
     def submit(self, mode):
         try:
-            payload = encode_payload({name: entry.get() for name, entry in self.entries.items()}, self.words)
+            payload = self.payload()
             if mode == "preview":
                 self.show_hex(encode_control_frame(payload, 0), "Preview · sequence 0")
                 return
             period = None
             if mode == "cycle":
-                hz = float(self.rate.get())
-                if not math.isfinite(hz) or not 0.1 <= hz <= 100:
-                    raise ValueError("Enter a cyclic rate from 0.1 to 100 Hz")
-                period = 1 / hz
+                payload, period = self.cyclic_settings()
             self.acquisition.submit_tx(payload, period=period)
         except ValueError as exc:
             self.status.set(str(exc))
         else:
-            self.status.set("Control frame queued" if period is None else "Cyclic TX active · values latched")
+            self.status.set("Control frame queued" if period is None else "Cyclic TX active · edits apply live")
 
     def stop(self):
         self.acquisition.stop_tx()
@@ -93,7 +118,7 @@ class TxPanel(ttk.Frame):
         self.hex.configure(state="disabled")
 
     def refresh(self, packet, acquiring):
-        enabled = acquiring and self.words == BENCH_PAYLOAD_WORDS
+        enabled = acquiring and self.words == BENCH_PAYLOAD_WORDS and not self.acquisition.cyclic
         for button in (self.send, self.cycle):
             button.configure(state="normal" if enabled else "disabled")
         if packet is not None and packet != self.last_packet:

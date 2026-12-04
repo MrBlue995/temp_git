@@ -86,15 +86,15 @@ class D2xx:
                 self.call("Close", self.handle)
 
 
-def read_frame(ftdi, cs):
+def read_frame(ftdi, cs, frame_bytes=FRAME_BYTES):
     select = bytes((0x80, CS_IDLE & ~(1 << (3 + cs)), OUTPUT_MASK))
     # Flush a GPIO read to ensure nCS has settled before the first clock.
     ftdi.write(select + b"\x81\x87")
     ftdi.read(1)
-    transfer = b"\x31" + (FRAME_BYTES - 1).to_bytes(2, "little")
+    transfer = b"\x31" + (frame_bytes - 1).to_bytes(2, "little")
     deselect = bytes((0x80, CS_IDLE, OUTPUT_MASK, 0x87))
-    ftdi.write(transfer + bytes(FRAME_BYTES) + deselect)
-    return ftdi.read(FRAME_BYTES)
+    ftdi.write(transfer + bytes(frame_bytes) + deselect)
+    return ftdi.read(frame_bytes)
 
 
 def main():

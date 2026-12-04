@@ -1,11 +1,10 @@
 """Automated test selection, step results, and execution log."""
 from datetime import datetime
-from pathlib import Path
 from queue import Empty
 import tkinter as tk
 from tkinter import filedialog, ttk
 
-from ate_sequence import TestRunner, load_test
+from ate_sequence import TestRunner, load_tests
 
 
 COLORS = {"Pending": "#a9bed1", "Running": "#67baff", "Passed": "#62ddab",
@@ -96,22 +95,26 @@ class AtePanel(ttk.Frame):
         self.log.configure(state="disabled")
 
     def load(self):
-        for name in filedialog.askopenfilenames(parent=self, filetypes=[("XML tests", "*.xml")]):
+        for name in filedialog.askopenfilenames(
+            parent=self, filetypes=[("XML tests", "*.xml"), ("All files", "*.*")]
+        ):
             try:
-                case = load_test(name)
+                cases = load_tests(name)
             except ValueError as exc:
                 self.write_log(str(exc))
                 continue
-            if case.path in self.cases:
-                self.write_log(f"Already loaded: {Path(name).name}")
-                continue
-            self.cases[case.path] = case
-            row = self.tree.insert("", "end", text=case.name)
-            self.rows[case.path] = row
-            self.paths[row] = case.path
-            self.selected.add(case.path)
-            self.set_status(case.path, "Pending")
-            self.write_log(f"Loaded {case.name} · {len(case.steps)} steps")
+            for case in cases:
+                key = case.key
+                if key in self.cases:
+                    self.write_log(f"Already loaded: {case.name} ({case.path.name})")
+                    continue
+                self.cases[key] = case
+                row = self.tree.insert("", "end", text=case.name)
+                self.rows[key] = row
+                self.paths[row] = key
+                self.selected.add(key)
+                self.set_status(key, "Pending")
+                self.write_log(f"Loaded {case.name} · {len(case.steps)} steps × {case.iterations}")
         self.update_summary()
 
     def set_status(self, path, status):
@@ -187,7 +190,7 @@ class AtePanel(ttk.Frame):
             self.write_log(str(exc))
             return
         self.active = True
-        self.run_paths = {case.path for case in cases}
+        self.run_paths = {case.key for case in cases}
         for path in self.run_paths:
             self.clear_case(path)
         self.progress.configure(maximum=len(cases), value=0)

@@ -17,7 +17,7 @@ The first command opens Python's Tk test window. Close it before launching the m
 
 ## Automated Testing
 
-The application opens on **Automated Testing**. Start SPI communication, load one or more UTF-8 XML files, select the test cases, and click **Run Selected Tests**. Each filename is a test case. Expand a case to inspect its step results. **Stop Execution** aborts the active run while SPI continues. **Stop on Failure** ends the run at its first failing step. Remaining cases stay pending.
+The application opens on **Automated Testing**. Start SPI communication, load one or more UTF-8 XML files, select the test cases, and click **Run Selected Tests**. A flat `TestSession` with direct `Step` children loads as one case named after the file. A grouped session loads each `<Test Id="…" Name="…" NumIterations="1" FatalError="0">` as its own selectable case in file order. Repeated IDs are allowed. `NumIterations` repeats that case’s steps (`1` by default), and `FatalError="1"` stops the run on the first failure in that case. Expand a case to inspect its step results. **Stop Execution** aborts the active run while SPI continues. **Stop on Failure** ends the run at its first failing step. Remaining cases stay pending.
 
 The examples in `examples/` show a SET followed by a CHECK and a standalone raw discrete CHECK. Their expected values describe example bench conditions and may need to change for your setup.
 

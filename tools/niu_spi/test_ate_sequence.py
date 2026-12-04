@@ -5,7 +5,7 @@ from threading import Event, Thread
 import unittest
 
 from acquisition import Acquisition, Settings, Snapshot
-from ate_sequence import SpiPort, Step, TestCase as Sequence, TestRunner, load_test, rx_field
+from ate_sequence import SpiPort, Step, TestCase as Sequence, TestRunner, load_tests as parse_xml_cases, rx_field
 from test_niu_spi import build_frame
 from tx_encoder import encode_control_frame
 from packet_decoder import decode_frame
@@ -20,16 +20,40 @@ class AteTests(unittest.TestCase):
         return acq
 
     def test_examples_and_invalid_xml(self):
-        self.assertEqual(len(load_test("examples/SignalBoardDemo.xml").steps), 2)
-        case = load_test("examples/RawDiscreteCheck.xml")
+        self.assertEqual(len(parse_xml_cases("examples/SignalBoardDemo.xml")[0].steps), 2)
+        case, = parse_xml_cases("examples/RawDiscreteCheck.xml")
         self.assertEqual(case.steps[0].mode, "raw")
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory) / "bad.xml"
             path.write_text("<TestSession><Step /></TestSession>", encoding="utf-8")
             with self.assertRaisesRegex(ValueError, "step 1"):
-                load_test(path)
+                parse_xml_cases(path)
         with self.assertRaisesRegex(ValueError, "Ambiguous"):
             rx_field("phase_angle")
+
+    def test_grouped_file_preserves_order_and_repeated_ids(self):
+        step = '<Step Port="FT2232" Cmd="CHECK" SignalName="Spark_Rate_A" Data="0" PostDelayMs="0"/>'
+        xml = f"""<TestSession>
+            <Test Id="T01" Name=" First " NumIterations="2" FatalError="0">{step}</Test>
+            <Test Id="T01" Name="Second" NumIterations="1" FatalError="1">{step}</Test>
+        </TestSession>"""
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "grouped.xml"
+            path.write_text(xml, encoding="utf-8")
+            cases = parse_xml_cases(path)
+        self.assertEqual([case.name for case in cases], ["First", "Second"])
+        self.assertEqual([case.test_id for case in cases], ["T01", "T01"])
+        self.assertNotEqual(cases[0].key, cases[1].key)
+        self.assertEqual([case.iterations for case in cases], [2, 1])
+        self.assertTrue(cases[1].fatal_error)
+        acq = self.make_acquisition()
+        raw = build_frame(119)
+        acq._publish(None, raw, bytes(254), False, decode_frame(raw, 119), "", 0)
+        runner = TestRunner(acq)
+        runner.start(cases, False)
+        runner.thread.join(1)
+        events = [event for event in runner.events.queue if event[0] == "step"]
+        self.assertEqual([event[1] for event in events], [cases[0].key, cases[0].key, cases[1].key])
 
     def test_set_barrier_excludes_same_exchange_and_invalid_later_reply(self):
         acq = self.make_acquisition()
@@ -74,4 +98,4 @@ class AteTests(unittest.TestCase):
             runner.thread.join(1)
             events = list(runner.events.queue)
             self.assertEqual([event[2].status for event in events if event[0] == "step"], expected)
-            self.assertIn(("case", case.path, "Failed"), events)
+            self.assertIn(("case", case.key, "Failed"), events)

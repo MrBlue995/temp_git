@@ -29,10 +29,19 @@ class Step:
 class TestCase:
     path: Path
     steps: tuple[Step, ...]
+    index: int = 0
+    title: str = ""
+    test_id: str = ""
+    iterations: int = 1
+    fatal_error: bool = False
 
     @property
     def name(self):
-        return self.path.stem
+        return self.title or self.test_id or self.path.stem
+
+    @property
+    def key(self):
+        return self.path, self.index
 
 
 @dataclass(frozen=True)
@@ -47,7 +56,7 @@ class StepResult:
     error: str
 
 
-def load_test(path):
+def load_tests(path):
     path = Path(path).resolve()
     try:
         with path.open("rb") as source:
@@ -61,10 +70,37 @@ def load_test(path):
     except (OSError, UnicodeError, ElementTree.ParseError, ValueError) as error:
         raise ValueError(f"{path.name}: {error}") from error
     if root.tag != "TestSession" or not len(root):
-        raise ValueError(f"{path.name}: expected TestSession with at least one Step")
+        raise ValueError(f"{path.name}: expected TestSession containing Step or Test elements")
+    if all(child.tag == "Step" for child in root):
+        return (TestCase(path, parse_steps(root, path.name)),)
+    if any(child.tag != "Test" for child in root):
+        raise ValueError(f"{path.name}: put all steps directly under TestSession or inside Test elements")
+    cases = []
+    for index, group in enumerate(root, 1):
+        title = group.get("Name", "").strip()
+        test_id = group.get("Id", "").strip()
+        name = f"{path.name}: test {index} ({title or test_id or 'unnamed'})"
+        try:
+            iterations = int(group.get("NumIterations", "1"))
+            if iterations < 1:
+                raise ValueError
+        except ValueError as error:
+            raise ValueError(f"{name}: NumIterations must be a positive integer") from error
+        fatal = group.get("FatalError", "0")
+        if fatal not in {"0", "1"}:
+            raise ValueError(f"{name}: FatalError must be 0 or 1")
+        steps = parse_steps(group, name)
+        cases.append(TestCase(path, steps, index, title or test_id or f"Test {index}",
+                              test_id, iterations, fatal == "1"))
+    return tuple(cases)
+
+
+def parse_steps(container, name):
+    if not len(container):
+        raise ValueError(f"{name}: expected at least one Step")
     steps = []
     required = {"Port", "Cmd", "SignalName", "Data", "PostDelayMs"}
-    for index, child in enumerate(root, 1):
+    for index, child in enumerate(container, 1):
         try:
             if child.tag != "Step" or len(child) or (child.text or "").strip():
                 raise ValueError("expected an empty Step element")
@@ -84,8 +120,8 @@ def load_test(path):
                 raise ValueError("ValueMode must be raw or engineering")
             steps.append(Step(attrs["Port"], attrs["Cmd"], attrs["SignalName"], attrs["Data"], delay, mode))
         except ValueError as error:
-            raise ValueError(f"{path.name}: step {index}: {error}") from error
-    return TestCase(path, tuple(steps))
+            raise ValueError(f"{name}: step {index}: {error}") from error
+    return tuple(steps)
 
 
 def rx_field(name):
@@ -169,9 +205,11 @@ class TestRunner:
             for case in cases:
                 if self.cancel.is_set():
                     break
-                self.events.put(("case", case.path, "Running"))
+                self.events.put(("case", case.key, "Running"))
                 failed = False
-                for index, step in enumerate(case.steps, 1):
+                abort_on_failure = stop_on_failure or case.fatal_error
+                steps = (step for _ in range(case.iterations) for step in case.steps)
+                for index, step in enumerate(steps, 1):
                     if self.cancel.is_set():
                         break
                     actual, error = "", ""
@@ -192,12 +230,12 @@ class TestRunner:
                     result = StepResult(index, step.command, step.signal, step.data, actual,
                                         datetime.now().astimezone().isoformat(timespec="milliseconds"),
                                         status, error)
-                    self.events.put(("step", case.path, result))
-                    if self.cancel.wait(step.delay_ms / 1000) or (failed and stop_on_failure):
+                    self.events.put(("step", case.key, result))
+                    if self.cancel.wait(step.delay_ms / 1000) or (failed and abort_on_failure):
                         break
                 status = "Aborted" if self.cancel.is_set() else "Failed" if failed else "Passed"
-                self.events.put(("case", case.path, status))
-                if failed and stop_on_failure:
+                self.events.put(("case", case.key, status))
+                if failed and abort_on_failure:
                     break
         finally:
             self.events.put(("done",))

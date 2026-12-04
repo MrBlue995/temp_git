@@ -93,6 +93,18 @@ class DecoderTests(unittest.TestCase):
 
 
 class TransportTests(unittest.TestCase):
+    def test_rx_only_and_control_exchanges_share_five_hz_start_to_start_cadence(self):
+        for tx in (None, bytes(238)):
+            with self.subTest(control=tx is not None):
+                capture = Acquisition()
+                capture._cycle = tx
+                capture._stop = Mock()
+                capture._stop.is_set.side_effect = [False, True]
+                with patch("acquisition.read_frame", return_value=build_frame(119)), patch(
+                        "acquisition.time.monotonic", side_effect=[10.0, 10.035]):
+                    capture._capture(Mock(), Settings(0x131, 0, 119, True))
+                self.assertAlmostEqual(capture._stop.wait.call_args.args[0], 0.165)
+
     def test_sclk_divisor_and_mpsse_command(self):
         adapter = object.__new__(D2xx)
         adapter.handle = wintypes.HANDLE()
@@ -125,7 +137,7 @@ class TransportTests(unittest.TestCase):
         frames = [build_frame(), bytes(216), OSError("test read error")]
         with patch("acquisition.D2xx", return_value=adapter), patch(
                 "acquisition.read_frame", side_effect=frames):
-            acquisition._run(Settings(0x131, 0, 0, 100, False, 500))
+            acquisition._run(Settings(0x131, 0, 100, False, 500))
         snapshot, console = acquisition.poll()
         adapter.open.assert_called_once_with(0x131, 500)
         adapter.close.assert_called_once()
@@ -140,13 +152,13 @@ class ControlTests(unittest.TestCase):
         from tx_panel import TxPanel
 
         acq = Acquisition()
-        settings = Settings(0x131, 0, 0, 119, True)
+        settings = Settings(0x131, 0, 119, True)
         acq._settings = settings
         acq._snapshot = type(acq._snapshot)(state="Acquiring")
         entries = {f.name: Mock(get=Mock(return_value="0")) for f in TX_FIELDS}
         panel = SimpleNamespace(acquisition=acq, entries=entries, words=119, status=Mock())
         panel.payload = lambda: TxPanel.payload(panel)
-        acq._cycle = (panel.payload(), 0)
+        acq._cycle = panel.payload()
         written = []
 
         def transfer(ftdi, cs, size, *, tx=None):

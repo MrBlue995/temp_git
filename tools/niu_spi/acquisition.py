@@ -12,11 +12,13 @@ from read_niu_spi import DEFAULT_CLOCK_KHZ, D2xx, read_frame
 from tx_encoder import encode_control_frame
 
 
+TRANSFER_HZ = 5
+
+
 @dataclass(frozen=True)
 class Settings:
     location: int
     cs: int
-    interval_s: float
     payload_words: int
     allow_recovery: bool
     clock_khz: int = DEFAULT_CLOCK_KHZ
@@ -27,12 +29,9 @@ class Snapshot:
     state: str = "Disconnected"
     received: int = 0
     rejected: int = 0
-    recovered: int = 0
     accepted: int = 0
     transmitted: int = 0
     tx_errors: int = 0
-    rx_errors: int = 0
-    console_dropped: int = 0
     latest: Packet | None = None
     latest_time: datetime | None = None
     last_rejection: str = ""
@@ -53,19 +52,19 @@ class Acquisition:
         self._cycle = None
         self._tx_sequence = 0
 
-    def start(self, settings, *, cycle=None):
+    def start(self, settings, *, tx_payload=None):
         if self.running:
             raise RuntimeError("Wait for the current capture to stop")
         if sys.platform != "win32":
             raise OSError("FTDI capture requires Windows and the D2XX driver")
-        if cycle is not None:
-            self._validate_payload(settings, cycle[0])
+        if tx_payload is not None:
+            self._validate_payload(settings, tx_payload)
         self._stop.clear()
         with self._lock:
             self._snapshot = Snapshot(state="Connecting")
             self._console.clear()
             self._settings = settings
-            self._cycle = cycle
+            self._cycle = tx_payload
         self._thread = Thread(target=self._run, args=(settings,), name="NIU SPI")
         self._thread.start()
 
@@ -96,7 +95,7 @@ class Acquisition:
         with self._lock:
             if self._cycle is not None and not self._stop.is_set():
                 self._validate_payload(self._settings, payload)
-                self._cycle = (payload, self._cycle[1])
+                self._cycle = payload
 
     def enable_console(self, enabled):
         with self._lock:
@@ -116,9 +115,7 @@ class Acquisition:
     def _publish(self, when, raw, tx, sent_control, packet, rejection):
         with self._lock:
             snapshot = self._snapshot
-            dropped = 0
             if self._console_enabled:
-                dropped = int(len(self._console) == self._console.maxlen)
                 self._console.append((when, raw, tx, sent_control))
 
             self._snapshot = replace(
@@ -126,9 +123,7 @@ class Acquisition:
                 received=snapshot.received + 1,
                 transmitted=snapshot.transmitted + int(sent_control),
                 rejected=snapshot.rejected + int(packet is None),
-                recovered=snapshot.recovered + int(packet is not None and packet.recovered),
                 accepted=snapshot.accepted + int(packet is not None),
-                console_dropped=snapshot.console_dropped + dropped,
                 latest=snapshot.latest if packet is None else packet,
                 latest_time=snapshot.latest_time if packet is None else when,
                 last_rejection=rejection or snapshot.last_rejection,
@@ -166,7 +161,7 @@ class Acquisition:
         while not self._stop.is_set():
             started = time.monotonic()
             with self._lock:
-                payload, period = self._cycle or (None, settings.interval_s)
+                payload = self._cycle
             control = payload is not None
             try:
                 if control:
@@ -179,8 +174,7 @@ class Acquisition:
             except Exception:
                 with self._lock:
                     self._snapshot = replace(
-                        self._snapshot, tx_errors=self._snapshot.tx_errors + int(control),
-                        rx_errors=self._snapshot.rx_errors + 1
+                        self._snapshot, tx_errors=self._snapshot.tx_errors + int(control)
                     )
                 raise
             when = datetime.now().astimezone()
@@ -191,4 +185,4 @@ class Acquisition:
             else:
                 rejection = ""
             self._publish(when, raw, tx, control, packet, rejection)
-            self._stop.wait(max(0, period - (time.monotonic() - started)) if control else period)
+            self._stop.wait(max(0, 1 / TRANSFER_HZ - (time.monotonic() - started)))

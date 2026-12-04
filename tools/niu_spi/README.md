@@ -19,18 +19,18 @@ The first command opens Python's Tk test window. Close it before launching the m
 
 - **Raw SPI Console** shows the local receipt timestamp with milliseconds, byte count and literal hex bytes for each displayed transfer. Pause freezes the console alone. Resume starts showing new transfers and Clear removes the visible history and pending console entries.
 - **Decoded sensor data** updates from the latest accepted packet. The Analog Inputs tab includes nested vibration sensors and velocimeter fields. Separate tabs cover Discrete Inputs, Built-In Test and Peripheral Faults. Values reflect the last accepted frame, identified by sequence and time. **Byte / bit** refers to the offset within the SPI payload and the bit index within its C storage word.
-- **Received** counts full transfers returned by D2XX, **Invalid** counts frames rejected by the decoder, and **Recovered** separately counts frames accepted with a partial CRC after a one-bit correction. **SPI Hz** measures completed transfers per second. **Signal refresh Hz** measures how often the GUI displays a newly decoded signal set. Both are measured over the most recent display interval of about one second.
-- **SCLK (kHz)** controls the FTDI bit clock and defaults to 1000 in the monitor. Stop acquisition before entering a new value. The monitor shows the clock produced by the divisor, rounded down to the nearest supported frequency. For example, 500 and 1000 kHz are exact, while a request for 8000 kHz produces 7500 kHz. The transfer gap defaults to 200 ms. The raw reader CLI also accepts `--clock-khz 500`.
-- The raw display retains 500 lines. An acquisition queue holds up to 128 pending console frames. **Console drops** counts frames overwritten in that queue. Pausing discards console entries without affecting acquisition, validation or the signal table.
+- **RX Count** counts full transfers returned by D2XX. **Valid** includes CRC-checked recovered frames, and **Invalid** counts frames rejected by the decoder. **TX Count** and **Errors** count completed and failed control exchanges as observed by the PC. Transport failures appear in the diagnostic message.
+- **SCLK (kHz)** controls the FTDI bit clock and defaults to 1000 in the monitor. Stop acquisition before entering a new value. The monitor shows the clock produced by the divisor, rounded down to the nearest supported frequency. For example, 500 and 1000 kHz are exact, while a request for 8000 kHz produces 7500 kHz. The monitor schedules both RX-only polling and full-duplex control exchanges at 5 Hz. The raw reader CLI also accepts `--clock-khz 500`.
+- The raw display retains 500 lines. An acquisition queue holds up to 128 pending console frames. Pausing discards console entries without affecting acquisition, validation or the signal table.
 
 ## Frame profiles and the bench capture
 
 The monitor defaults to **119 payload words** (254 bytes) with **1-bit recovery enabled**. When a frame starts with `2D 2D` or `AD 2D`, the decoder inspects the header after discarding the extra leading sample. A shifted frame is accepted only when all header fields and the 15 captured CRC bits match. The final CRC bit is outside the capture. The raw console always displays the original bytes.
 
-The bench capture advertises 119 payload words. The monitor displays the named fields from the reference `inputSensor_t` layout, with extra raw words visible in the hex console. To test the 216-byte reference frame, change the pause, or require an unshifted frame with a full CRC, use the launch flags individually or together:
+The bench capture advertises 119 payload words. The monitor displays the named fields from the reference `inputSensor_t` layout, with extra raw words visible in the hex console. To test the 216-byte reference frame, or require an unshifted frame with a full CRC, use the launch flags individually or together:
 
 ```cmd
-py niu_spi_gui.py --location 0x131 --cs 0 --payload-words 100 --gap-ms 100 --no-bit-recovery
+py niu_spi_gui.py --location 0x131 --cs 0 --payload-words 100 --no-bit-recovery
 ```
 
 ## Verified mapping
@@ -93,7 +93,7 @@ The checked-in frame constants specify 100 payload words, but `setProcessingData
 2. Leave command fields at zero. Put a distinctive test value such as `0x1234` in `spare1[0]` and enable the raw console’s **TX** filter. Inspect nCS, SCLK, MOSI and MISO. The MOSI frame should be 254 bytes, with `12 34` at frame bytes 18–19 (zero-based).
 3. Use your existing NIU debugger or diagnostic instrumentation to inspect `senseDataManagerGetDiagnostics` and `senseDataManagerCopyLastRxFrame`. The last-valid frame should contain the test value and the sent sequence, and `validFrameCount` should increase. Normal zero-MOSI polling may replace `lastRxStatus` and `gOutputSense.rawData` before you inspect them. The last-valid frame and `provaInput.rawData[2]` are better evidence of acceptance. In cyclic mode, verify the accepted count and sequence advance at your selected cadence.
 
-The console's RX and TX filters affect display only. **TX ctrl** is an encoded control frame and **TX poll** is ordinary zero-MOSI clocking. The TX counters and rates count control exchanges and failures as observed by the PC. They do not indicate NIU acceptance. Invalid RX frames and RX I/O errors are tracked separately.
+The console's RX and TX filters affect display only. **TX ctrl** is an encoded control frame and **TX poll** is ordinary zero-MOSI clocking. TX counters report only the PC-side result. Use the NIU diagnostics to confirm acceptance.
 
 - [Control overlay](https://github.com/MrBlue995/PrivateNIU/blob/3b3a4cc7f3d6798499d0ab6a99a8db966dd5b758/Source/Devices/EMSData/InputCCASenseBoard.h#L17-L37)
 - [Processing-side frame composition](https://github.com/MrBlue995/PrivateNIU/blob/3b3a4cc7f3d6798499d0ab6a99a8db966dd5b758/Source/Devices/CCASignalManagmentBoardDevice/CommunicationDevice.c#L83-L134)

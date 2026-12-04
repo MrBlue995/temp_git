@@ -1,11 +1,10 @@
 """Windows diagnostic UI for the NIU FTDI/MibSPI2 link."""
 
 import argparse
-import time
 import tkinter as tk
 from tkinter import font, ttk
 
-from acquisition import Acquisition, Settings
+from acquisition import Acquisition, Settings, TRANSFER_HZ
 from packet_decoder import BENCH_PAYLOAD_WORDS, SOURCE_PAYLOAD_WORDS
 from read_niu_spi import MAX_CLOCK_KHZ, clock_divisor
 from sensor_layout import FIELDS
@@ -24,8 +23,6 @@ RED = "#ff9292"
 POLL_MS = 100
 CONSOLE_LINES = 500
 BENCH_CLOCK_KHZ = 1000
-BENCH_GAP_MS = 200
-BENCH_TX_HZ = 5
 
 
 def timestamp(when):
@@ -61,21 +58,17 @@ def configure_theme(root):
 
 
 class Monitor:
-    def __init__(self, root, location, cs, *, gap_ms=BENCH_GAP_MS,
-                 payload_words=BENCH_PAYLOAD_WORDS, allow_recovery=True):
+    def __init__(self, root, location, cs, *, payload_words=BENCH_PAYLOAD_WORDS, allow_recovery=True):
         self.root = root
         self.acq = Acquisition()
         self.paused = False
         self.closing = False
         self.shown_packet = None
         self.shown_values = None
-        self.shown_count = 0
-        self.rate_mark = time.monotonic(), 0, 0, 0
         self.console_lines = 0
         self.settings_error = ""
         self.rows = {}
         self.setting_widgets = []
-        self.gap_ms = gap_ms
         self.payload_words = payload_words
         self.allow_recovery = allow_recovery
 
@@ -84,7 +77,6 @@ class Monitor:
         self.clock_khz = tk.StringVar(value=str(BENCH_CLOCK_KHZ))
         self.sclk = tk.StringVar(value=f"SCLK {BENCH_CLOCK_KHZ} kHz")
         self.counter = tk.StringVar()
-        self.frequency = tk.StringVar(value="RX — Hz  /  TX — Hz  /  Refresh — Hz")
         self.log_rx = tk.BooleanVar(value=True)
         self.log_tx = tk.BooleanVar(value=False)
         self.summary = tk.StringVar(value="Waiting for a validated sensor frame")
@@ -121,13 +113,12 @@ class Monitor:
             controls, textvariable=self.cs, values=("0", "1", "2", "3", "4"), width=5, state="readonly"))
         self.add_setting(controls, "SCLK (kHz)", ttk.Entry(controls, textvariable=self.clock_khz, width=8))
         recovery_state = "1-bit recovery on" if self.allow_recovery else "Strict CRC"
-        ttk.Label(controls, text=f"{self.payload_words} words  /  {self.gap_ms} ms gap  /  {recovery_state}",
+        ttk.Label(controls, text=f"{self.payload_words} words  /  {TRANSFER_HZ} Hz  /  {recovery_state}",
                   style="Muted.TLabel").grid(row=1, column=len(self.setting_widgets), sticky="w")
 
         diagnostics = ttk.Frame(content)
         diagnostics.pack(fill="x", pady=(0, 8))
         ttk.Label(diagnostics, textvariable=self.counter).pack(side="left")
-        ttk.Label(diagnostics, textvariable=self.frequency, style="Muted.TLabel").pack(side="right")
         ttk.Label(diagnostics, textvariable=self.sclk, style="Muted.TLabel").pack(side="right", padx=12)
 
         split = ttk.Panedwindow(content, orient="vertical")
@@ -246,11 +237,11 @@ class Monitor:
             self.settings_error = f"Enter a whole-number SCLK from 1 to {MAX_CLOCK_KHZ} kHz."
             return
         try:
-            cycle = None
+            payload = None
             if self.payload_words == BENCH_PAYLOAD_WORDS:
-                cycle = (self.tx_panel.payload(), 1 / BENCH_TX_HZ)
-            self.acq.start(Settings(location, int(self.cs.get()), self.gap_ms / 1000,
-                                    self.payload_words, self.allow_recovery, clock_khz), cycle=cycle)
+                payload = self.tx_panel.payload()
+            self.acq.start(Settings(location, int(self.cs.get()), self.payload_words,
+                                    self.allow_recovery, clock_khz), tx_payload=payload)
         except (OSError, RuntimeError, ValueError) as exc:
             self.settings_error = str(exc)
             return
@@ -259,9 +250,6 @@ class Monitor:
         self.sclk.set(f"SCLK {actual_khz:g} kHz")
         self.shown_packet = None
         self.shown_values = None
-        self.shown_count = 0
-        self.rate_mark = time.monotonic(), 0, 0, 0
-        self.frequency.set("RX — Hz  /  TX — Hz  /  Refresh — Hz")
         self.summary.set("Waiting for a validated sensor frame")
         for tree, row in self.rows.values():
             tree.set(row, "raw", "—")
@@ -322,7 +310,6 @@ class Monitor:
             fault = field.group in {"inputBit", "inputPeripheralFault"} and field.bit is not None
             tree.item(row, tags=("fault",) if fault and value else ())
         self.shown_values = packet.values
-        self.shown_count += 1
 
     def poll(self):
         snapshot, raw = self.acq.poll()
@@ -334,10 +321,8 @@ class Monitor:
         for widget, enabled_state in self.setting_widgets:
             widget.configure(state="disabled" if running else enabled_state)
         self.counter.set(
-            f"RX {snapshot.received:,}  |  Invalid {snapshot.rejected:,}"
-            f"  |  Recovered {snapshot.recovered:,}  |  RX I/O errors {snapshot.rx_errors:,}"
-            f"  |  TX {snapshot.transmitted:,}  |  TX errors {snapshot.tx_errors:,}"
-            f"  |  Drops {snapshot.console_dropped:,}"
+            f"RX  Count {snapshot.received:,}  ·  Valid {snapshot.accepted:,}  ·  Invalid {snapshot.rejected:,}"
+            f"      |      TX  Count {snapshot.transmitted:,}  ·  Errors {snapshot.tx_errors:,}"
         )
         if self.settings_error:
             self.error.set(self.settings_error)
@@ -351,15 +336,6 @@ class Monitor:
         if snapshot.latest is not None and snapshot.latest is not self.shown_packet:
             self.show_packet(snapshot.latest, snapshot.latest_time)
 
-        now = time.monotonic()
-        t0, received0, transmitted0, shown0 = self.rate_mark
-        elapsed = now - t0
-        if elapsed >= 1:
-            spi_hz = (snapshot.received - received0) / elapsed
-            tx_hz = (snapshot.transmitted - transmitted0) / elapsed
-            refresh_hz = (self.shown_count - shown0) / elapsed
-            self.frequency.set(f"RX {spi_hz:.1f} Hz  /  TX {tx_hz:.1f} Hz  /  Refresh {refresh_hz:.1f} Hz")
-            self.rate_mark = now, snapshot.received, snapshot.transmitted, self.shown_count
         if self.closing and not running:
             self.root.destroy()
         else:
@@ -374,17 +350,13 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--location", default="", help="prefill the FTDI Location ID")
     parser.add_argument("--cs", type=int, choices=range(5), default=0, help="prefill chip select")
-    parser.add_argument("--gap-ms", type=int, default=BENCH_GAP_MS,
-                        help="milliseconds to wait after each transfer (default: 200)")
     parser.add_argument("--payload-words", type=int, choices=(SOURCE_PAYLOAD_WORDS, BENCH_PAYLOAD_WORDS),
                         default=BENCH_PAYLOAD_WORDS, help="sensor payload size (default: 119 words)")
     parser.add_argument("--no-bit-recovery", action="store_true",
                         help="require an unshifted frame and a full 16-bit CRC match")
     args = parser.parse_args()
-    if not 0 <= args.gap_ms <= 60000:
-        parser.error("--gap-ms must be between 0 and 60000")
     root = tk.Tk()
-    Monitor(root, args.location, args.cs, gap_ms=args.gap_ms, payload_words=args.payload_words,
+    Monitor(root, args.location, args.cs, payload_words=args.payload_words,
             allow_recovery=not args.no_bit_recovery)
     root.mainloop()
 

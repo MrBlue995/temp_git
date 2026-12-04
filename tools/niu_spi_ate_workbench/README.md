@@ -4,7 +4,7 @@ The monitor acquires raw SPI replies from the NIU over FTDI D2XX/MPSSE and displ
 
 The workbench is a standalone light-theme variant of the ATE. Automated Testing has a session summary and a collapsible details panel. RX and TX use sidebar navigation and signal search. The RX Built-In Test and Peripheral Faults views also offer a fault filter. TX Active Value shows the bytes from the last completed local exchange. Valid edits still take effect on the next transfer.
 
-Use **Setup** in the header to reveal the SPI configuration on Automated Testing. The RX and TX tabs open that configuration automatically. **Export test report** writes a local CSV of the loaded tests and recorded step results.
+Use **SPI Setup** in the header to reveal or hide the configuration from any tab. Expand an executed test to read each step’s port, command, signal, and requested value. **Export test report** writes a local CSV of the loaded tests and recorded step results.
 
 ## Install and launch
 

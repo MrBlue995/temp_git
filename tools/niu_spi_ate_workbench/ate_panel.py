@@ -31,7 +31,6 @@ class AtePanel(ttk.Frame):
         self.run_paths = set()
         self.active = False
         self.stop_on_failure = tk.BooleanVar()
-        self.summary = tk.StringVar()
         rail = ttk.Frame(self, style="Card.TFrame", width=216, padding=12)
         rail.pack(side="left", fill="y", padx=(0, 10))
         rail.pack_propagate(False)
@@ -44,10 +43,8 @@ class AtePanel(ttk.Frame):
         ttk.Label(rail, text="Tests completed", style="Muted.TLabel").pack(pady=(0, 8))
         self.progress = ttk.Progressbar(rail, mode="determinate")
         self.progress.pack(fill="x")
-        ttk.Label(rail, textvariable=self.summary, style="Muted.TLabel", justify="left").pack(
-            anchor="w", pady=8)
         self.run_button = ttk.Button(rail, text="Run selected tests", command=self.run, style="Primary.TButton")
-        self.run_button.pack(fill="x", pady=(0, 5))
+        self.run_button.pack(fill="x", pady=(12, 5))
         self.stop_button = ttk.Button(rail, text="Stop execution", command=self.runner.stop, state="disabled")
         self.stop_button.pack(fill="x", pady=(0, 5))
         self.export_button = ttk.Button(rail, text="Export test report", command=self.export, state="disabled")
@@ -139,14 +136,14 @@ class AtePanel(ttk.Frame):
         try:
             with open(path, "w", encoding="utf-8-sig", newline="") as output:
                 writer = csv.writer(output)
-                writer.writerow(("File", "Test", "Test result", "Step", "Command", "Signal", "Requested",
+                writer.writerow(("File", "Test", "Test result", "Step", "Port", "Command", "Signal", "Requested",
                                  "Actual", "Timestamp", "Step result", "Error"))
                 for key, case in self.cases.items():
                     prefix = (case.path.name, case.name, self.statuses[key])
                     steps = self.step_results.get(key) or [None]
                     for step in steps:
                         details = () if step is None else (
-                            step.number, step.command, step.signal, step.requested, step.actual,
+                            step.number, step.port, step.command, step.signal, step.requested, step.actual,
                             step.timestamp, step.status, step.error)
                         writer.writerow(map(cell, (*prefix, *details)))
         except OSError as exc:
@@ -237,11 +234,6 @@ class AtePanel(ttk.Frame):
         self.update_summary()
 
     def update_summary(self):
-        counts = {status: list(self.statuses.values()).count(status) for status in COLORS}
-        self.summary.set(
-            f"Passed      {counts['Passed']}\nFailed        {counts['Failed']}\n"
-            f"Pending     {counts['Pending']}\nAborted     {counts['Aborted']}\nSelected    {len(self.selected)}"
-        )
         done = sum(self.statuses[key] in {"Passed", "Failed", "Aborted"} for key in self.run_paths)
         self.completed.set(f"{done} / {len(self.run_paths) or len(self.selected)}")
         self.progress["value"] = done
@@ -319,7 +311,8 @@ class AtePanel(ttk.Frame):
                 path, step = data
                 self.step_results.setdefault(path, []).append(step)
                 category = {"PASS": "Passed", "FAIL": "Failed", "ABORTED": "Aborted"}[step.status]
-                self.tree.insert(self.rows[path], "end", text=f"Step {step.number}", tags=(category,),
+                label = f"STEP{step.number}:  {step.port} {step.command} {step.signal} {step.requested}"
+                self.tree.insert(self.rows[path], "end", text=label, tags=(category,),
                                  values=("", step.status, step.command, step.signal, step.requested,
                                          step.actual, step.timestamp, step.error))
                 self.write_log(f"{self.cases[path].name} / {step.number} {step.command} "

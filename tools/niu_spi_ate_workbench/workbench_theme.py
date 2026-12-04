@@ -71,6 +71,17 @@ class SignalGroups:
         self.pages = {}
         self.current = None
 
+    @staticmethod
+    def heading(page, title, query):
+        heading = ttk.Frame(page)
+        heading.pack(fill="x", pady=(0, 9))
+        ttk.Label(heading, text=title, style="Section.TLabel").pack(side="left")
+        filters = ttk.Frame(heading)
+        filters.pack(side="right")
+        ttk.Label(filters, text="Search", style="Muted.TLabel").pack(side="left", padx=(0, 6))
+        ttk.Entry(filters, textvariable=query, width=18).pack(side="left", padx=(0, 6))
+        return filters
+
     def add(self, name):
         button = ttk.Button(self.rail, text=name, style="Rail.TButton", command=lambda: self.show(name))
         button.pack(fill="x", pady=2)

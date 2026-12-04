@@ -100,7 +100,8 @@ class Monitor:
         recovery = "1-bit recovery enabled" if self.allow_recovery else "Strict CRC"
         ttk.Label(self.setup, text=f"{self.payload_words} words  ·  {TRANSFER_HZ} Hz  ·  {recovery}",
                   style="Muted.TLabel").pack(anchor="w", pady=(5, 0))
-        self.settings_button = ttk.Button(header, text="Setup", command=self.toggle_setup, style="Header.TButton")
+        self.settings_button = ttk.Button(header, text="SPI Setup", command=self.toggle_setup,
+                                          style="Header.TButton")
         self.settings_button.pack(side="right", padx=(0, 8))
 
         self.split = ttk.Panedwindow(content, orient="vertical")
@@ -116,7 +117,6 @@ class Monitor:
         directions.add(self.ate, text="Automated Testing")
         directions.add(sensors, text="Signal → Processing (RX)")
         directions.add(self.tx_panel, text="Processing → Signal (TX)")
-        directions.bind("<<NotebookTabChanged>>", lambda _: self.show_setup(directions.index("current") != 0))
         self.build_signals(sensors)
         self.build_console(self.raw_pane)
         message = ttk.Label(content, textvariable=self.error, style="Muted.TLabel")
@@ -140,6 +140,7 @@ class Monitor:
 
     def build_signals(self, parent):
         view = SignalGroups(parent, "RX SIGNAL GROUPS")
+        self.rx_view = view
         names = {
             "inputAnalog": "Analog Inputs",
             "inputDiscrete": "Discrete Inputs",
@@ -151,13 +152,9 @@ class Monitor:
         self.faults_only = tk.BooleanVar()
         for key, name in names.items():
             page = view.add(name)
-            title = ttk.Frame(page)
-            title.pack(fill="x", pady=(0, 9))
-            ttk.Label(title, text=name, style="Section.TLabel").pack(side="left")
+            filters = SignalGroups.heading(page, name, self.rx_search)
             if key in {"inputBit", "inputPeripheralFault"}:
-                ttk.Checkbutton(title, text="Faults only", variable=self.faults_only).pack(side="right")
-            ttk.Entry(title, textvariable=self.rx_search, width=18).pack(side="right", padx=6)
-            ttk.Label(title, text="Search", style="Muted.TLabel").pack(side="right")
+                ttk.Checkbutton(filters, text="Faults only", variable=self.faults_only).pack(side="right")
             trees[key] = self.make_tree(page)
         self.rx_groups = {}
         self.rx_parents = {}

@@ -11,7 +11,7 @@ from workbench_theme import GREEN, MUTED, AMBER, STRIPE, SignalGroups
 
 class TxPanel(ttk.Frame):
     def __init__(self, parent, acquisition: Acquisition, words):
-        super().__init__(parent, padding=8)
+        super().__init__(parent, style="Workspace.TFrame")
         self.acquisition = acquisition
         self.words = words
         self.entries = {field.name: tk.StringVar(value="0") for field in TX_FIELDS}
@@ -27,19 +27,12 @@ class TxPanel(ttk.Frame):
         self.last_tx = None
         self.acquiring = False
         groups = SignalGroups(self, "TX SIGNAL GROUPS")
+        self.groups = groups
         pages = {}
         for field in TX_FIELDS:
             if field.group not in pages:
                 page = groups.add(field.group)
-                heading = ttk.Frame(page)
-                heading.pack(fill="x", pady=(0, 7))
-                title = ttk.Frame(heading)
-                title.pack(side="left")
-                ttk.Label(title, text=field.group, style="Section.TLabel").pack(anchor="w")
-                ttk.Label(title, text="Edit values transmitted to the Signal Board.",
-                          style="Muted.TLabel").pack(anchor="w")
-                ttk.Entry(heading, textvariable=self.query, width=18).pack(side="right")
-                ttk.Label(heading, text="Search", style="Muted.TLabel").pack(side="right", padx=5)
+                groups.heading(page, field.group, self.query)
                 table = ttk.Frame(page)
                 table.pack(fill="x")
                 for col, label in enumerate(("SIGNAL NAME", "DATA TYPE", "EDIT VALUE", "ACTIVE VALUE", "STATUS")):

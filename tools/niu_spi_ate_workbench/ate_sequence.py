@@ -47,6 +47,7 @@ class TestCase:
 @dataclass(frozen=True)
 class StepResult:
     number: int
+    port: str
     command: str
     signal: str
     requested: str
@@ -227,7 +228,7 @@ class TestRunner:
                     except (ValueError, OSError) as exc:
                         status, error = "FAIL", str(exc)
                     failed |= status == "FAIL"
-                    result = StepResult(index, step.command, step.signal, step.data, actual,
+                    result = StepResult(index, step.port, step.command, step.signal, step.data, actual,
                                         datetime.now().astimezone().isoformat(timespec="milliseconds"),
                                         status, error)
                     self.events.put(("step", case.key, result))

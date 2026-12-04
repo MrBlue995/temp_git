@@ -1,0 +1,4 @@
+<?xml version="1.0"?>
+<TestSession Scope="ATP TESTS" PN="1234" SN="5678" Operator="GC">
+    <Step Port="FT2232" Cmd="CHECK" SignalName="inputDiscrete.Low_Fuel_Pressure_Switch" Data="0" ValueMode="raw" PostDelayMs="0"></Step>
+</TestSession>

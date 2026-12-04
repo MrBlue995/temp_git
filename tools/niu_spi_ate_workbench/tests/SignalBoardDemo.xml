@@ -1,0 +1,5 @@
+<?xml version="1.0"?>
+<TestSession Scope="ATP TESTS" PN="1234" SN="5678" Operator="GC">
+    <Step Port="FT2232" Cmd="SET" SignalName="ng" Data="10" PostDelayMs="0"></Step>
+    <Step Port="FT2232" Cmd="CHECK" SignalName="Spark_Rate_A" Data="5" PostDelayMs="0"></Step>
+</TestSession>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestSession Scope="FT2232 bench examples" PN="DEMO" SN="DEMO" Operator="Bench">
+    <Test Id="T01" Name="Write and clear a spare word" NumIterations="1" FatalError="0">
+        <Step Port="FT2232" Cmd="SET" SignalName="spare1[0]" Data="0x1234" PostDelayMs="200"/>
+        <Step Port="FT2232" Cmd="SET" SignalName="spare1[0]" Data="0" PostDelayMs="0"/>
+    </Test>
+    <Test Id="T02" Name="Check low fuel pressure switch" NumIterations="1" FatalError="0">
+        <!-- Set Data to the expected switch state on your bench. -->
+        <Step Port="FT2232" Cmd="CHECK" SignalName="inputDiscrete.Low_Fuel_Pressure_Switch" Data="0" ValueMode="raw" PostDelayMs="0"/>
+    </Test>
+    <Test Id="T03" Name="Check Spark A at rest" NumIterations="1" FatalError="0">
+        <!-- Expected engineering value in Hz for an inactive input. -->
+        <Step Port="FT2232" Cmd="CHECK" SignalName="inputAnalog.Spark_Rate_A" Data="0" PostDelayMs="0"/>
+    </Test>
+</TestSession>

@@ -25,7 +25,7 @@ class PacketError(ValueError):
 class Packet:
     sequence: int
     recovered: bool
-    values: tuple[int, ...] | None
+    values: tuple[int, ...]
 
 
 def crc16(data):
@@ -49,6 +49,8 @@ def _read_values(payload):
 
 
 def decode_frame(raw, payload_words=SOURCE_PAYLOAD_WORDS, allow_recovery=False):
+    if payload_words not in (SOURCE_PAYLOAD_WORDS, BENCH_PAYLOAD_WORDS):
+        raise PacketError(f"Unsupported sensor payload size: {payload_words} words")
     expected_size = frame_size(payload_words)
     if len(raw) != expected_size:
         raise PacketError(f"Transfer length {len(raw)} B, expected {expected_size} B")
@@ -81,7 +83,7 @@ def decode_frame(raw, payload_words=SOURCE_PAYLOAD_WORDS, allow_recovery=False):
         raise PacketError(f"{prefix} mismatch (received 0x{wire_crc & mask:04X}, "
                           f"expected 0x{expected_crc & mask:04X})")
 
-    values = None
-    if payload_words == SOURCE_PAYLOAD_WORDS:
-        values = _read_values(frame[HEADER.size:-2])
+    # Both profiles start with the inputSensor_t overlay. Extra words are covered
+    # by the CRC, and only the named fields in the reference schema are decoded.
+    values = _read_values(frame[HEADER.size:-2])
     return Packet(seq_high << 16 | seq_low, recovered, values)

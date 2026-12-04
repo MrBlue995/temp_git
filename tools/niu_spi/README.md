@@ -27,7 +27,7 @@ The first command opens Python's Tk test window. Close it before launching the m
 
 **100 words · PrivateNIU** clocks 216 bytes and enables the source-verified field mapping. The default allows only a matching full 16-bit CRC. When a frame starts with `2D 2D` or `AD 2D`, the decoder inspects the header after discarding the extra leading sample. **Allow 1-bit recovery** permits accepting that shifted frame only when all header fields match the chosen profile and the 15 captured CRC bits match. The final CRC bit was outside the capture. The raw console always displays the original bytes.
 
-The supplied bench sample starts with `2D 2D 00 00 80 00 80 00 80 3B 80`. Reversing the candidate shift yields the expected magic, protocol version, message type and direction, followed by `00 77`, or 119 payload words. The 216-byte reader did not clock the full 254 bytes that this header indicates. **119 words · Framing only** is a diagnostic option for a bench image that uses this longer envelope. It clocks 254 bytes and checks the v1 envelope and CRC. Named values stay blank because the deployed image's field layout has not been established. If the bench is meant to run the checked-in 216-byte firmware, confirm the flashed build before selecting the longer profile.
+The supplied bench sample starts with `2D 2D 00 00 80 00 80 00 80 3B 80`. Reversing the shift yields the expected magic, protocol version, message type and direction, followed by `00 77`, or 119 payload words. Select **119 words · Bench NIU** for this envelope. It clocks 254 bytes, validates the whole payload and displays the named fields from the reference `inputSensor_t` layout. Extra raw words remain visible in the hex console.
 
 ## Verified mapping
 
@@ -46,7 +46,7 @@ The scheduler calls the Sense data manager with `&gInputSensor`. The transmit pa
 | 100–107 | `inputBit` | Two 32-bit words. The firmware writes flags with `31 - (position % 32)` |
 | 108–109 | `inputPeripheralFault.faultWord` | One 16-bit word. Implemented bits 1–10 |
 | 110–111 | Structure tail padding | Uninterpreted |
-| 112–199 | Remaining transmitted raw overlay | Uninterpreted |
+| 112–199 or 112–237 | Remaining transmitted raw overlay | Uninterpreted, covered by the frame CRC |
 
 The schema reads scalars in big-endian byte order. The offsets and representative bitfield bytes were cross-checked against the C declarations with a big-endian scalar-storage probe. The TI BIT writer independently specifies the MSB-first allocation rule. The analog display inverts `FloatToInt16` with `raw × MSB / 16384` where the firmware supplies a scale. This preserves the resolution of the transmitted integer. Firmware lookup tables are applied before encoding and are not applied again. The monitor leaves unverified units and inactive scales blank. It identifies the auxiliary fuel-temperature development increment and the ECAP tick-delta producer for `Fuel_Flow`.
 

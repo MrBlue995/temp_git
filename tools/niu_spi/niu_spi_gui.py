@@ -23,7 +23,7 @@ RED = "#ff9292"
 POLL_MS = 100
 CONSOLE_LINES = 500
 SOURCE_PROFILE = "100 words · PrivateNIU"
-BENCH_PROFILE = "119 words · Framing only"
+BENCH_PROFILE = "119 words · Bench NIU"
 
 
 def timestamp(when):
@@ -293,10 +293,7 @@ class Monitor:
     def show_packet(self, packet, when):
         self.shown_packet = packet
         crc = "Recovered · 15-bit CRC match" if packet.recovered else "CRC OK"
-        detail = " · layout unverified" if packet.values is None else ""
-        self.summary.set(f"Last accepted · Seq {packet.sequence}  /  {timestamp(when)}  /  {crc}{detail}")
-        if packet.values is None:
-            return
+        self.summary.set(f"Last accepted · Seq {packet.sequence}  /  {timestamp(when)}  /  {crc}")
         for index, (field, value) in enumerate(zip(FIELDS, packet.values)):
             if self.shown_values is not None and value == self.shown_values[index]:
                 continue

@@ -40,10 +40,16 @@ class DecoderTests(unittest.TestCase):
         self.assertEqual(actual["inputPeripheralFault", "faultWord"], 0x0402)
         self.assertEqual(actual["inputPeripheralFault", "INPUT_PERIPHERAL_FAULT_STRAIN_GAGE"], 1)
 
-    def test_119_word_profile_does_not_infer_a_sensor_layout(self):
-        raw = build_frame(119)
+    def test_119_word_profile_decodes_the_same_fields_and_checks_extra_words(self):
+        raw = bytearray(build_frame(119))
         self.assertEqual(len(raw), 254)
-        self.assertIsNone(decode_frame(raw, 119).values)
+        expected = decode_frame(build_frame()).values
+        self.assertEqual(decode_frame(raw, 119).values, expected)
+        raw[250:252] = b"\x12\x34"
+        with self.assertRaisesRegex(PacketError, "CRC mismatch"):
+            decode_frame(raw, 119)
+        raw[-2:] = struct.pack(">H", crc16(raw[:-2]))
+        self.assertEqual(decode_frame(raw, 119).values, expected)
         with self.assertRaisesRegex(PacketError, "advertises 119 words"):
             decode_frame(raw[:216])
 
@@ -81,7 +87,7 @@ class DecoderTests(unittest.TestCase):
                 packet = decode_frame(shifted, 119, allow_recovery=True)
                 self.assertEqual(packet.sequence, 223)
                 self.assertTrue(packet.recovered)
-                self.assertIsNone(packet.values)
+                self.assertEqual(packet.values, decode_frame(raw, 119).values)
 
 
 class TransportTests(unittest.TestCase):

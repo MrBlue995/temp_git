@@ -20,8 +20,8 @@ class AteTests(unittest.TestCase):
         return acq
 
     def test_examples_and_invalid_xml(self):
-        self.assertEqual(len(parse_xml_cases("examples/SignalBoardDemo.xml")[0].steps), 2)
-        case, = parse_xml_cases("examples/RawDiscreteCheck.xml")
+        self.assertEqual(len(parse_xml_cases("tests/SignalBoardDemo.xml")[0].steps), 2)
+        case, = parse_xml_cases("tests/RawDiscreteCheck.xml")
         self.assertEqual(case.steps[0].mode, "raw")
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory) / "bad.xml"

@@ -121,14 +121,16 @@ class Monitor:
         diagnostics = ttk.Frame(content)
         diagnostics.pack(fill="x", pady=(0, 8))
         ttk.Label(diagnostics, textvariable=self.counter).pack(side="left")
+        self.console_toggle = ttk.Button(diagnostics, text="▸ Raw SPI Console",
+                                         command=self.toggle_console_view)
+        self.console_toggle.pack(side="right")
         ttk.Label(diagnostics, textvariable=self.sclk, style="Muted.TLabel").pack(side="right", padx=12)
 
-        split = ttk.Panedwindow(content, orient="vertical")
-        split.pack(fill="both", expand=True)
-        values = ttk.Frame(split, padding=(0, 8, 0, 5))
-        raw = ttk.Frame(split, padding=(0, 7, 0, 0))
-        split.add(values, weight=3)
-        split.add(raw, weight=2)
+        self.split = ttk.Panedwindow(content, orient="vertical")
+        self.split.pack(fill="both", expand=True)
+        values = ttk.Frame(self.split, padding=(0, 8, 0, 5))
+        self.raw_pane = ttk.Frame(self.split, padding=(0, 7, 0, 0))
+        self.split.add(values, weight=3)
         directions = ttk.Notebook(values)
         directions.pack(fill="both", expand=True)
         sensors = ttk.Frame(directions, padding=5)
@@ -138,7 +140,7 @@ class Monitor:
         directions.add(sensors, text="Signal → Processing (RX)")
         directions.add(self.tx_panel, text="Processing → Signal (TX)")
         self.build_signals(sensors)
-        self.build_console(raw)
+        self.build_console(self.raw_pane)
         message = ttk.Label(content, textvariable=self.error, style="Muted.TLabel")
         message.pack(fill="x", pady=(8, 0))
         message.bind("<Configure>", lambda event: message.configure(wraplength=event.width))
@@ -264,6 +266,14 @@ class Monitor:
         self.paused = not self.paused
         self.acq.enable_console(not self.paused)
         self.pause_button.configure(text="Resume console" if self.paused else "Pause console")
+
+    def toggle_console_view(self):
+        if str(self.raw_pane) in self.split.panes():
+            self.split.forget(self.raw_pane)
+            self.console_toggle.configure(text="▸ Raw SPI Console")
+        else:
+            self.split.add(self.raw_pane, weight=2)
+            self.console_toggle.configure(text="▾ Raw SPI Console")
 
     def clear_console(self):
         self.acq.clear_console()

@@ -1,5 +1,6 @@
 """Automated test selection, step results, and execution log."""
 from datetime import datetime
+from pathlib import Path
 from queue import Empty
 import tkinter as tk
 from tkinter import filedialog, ttk
@@ -9,6 +10,7 @@ from ate_sequence import TestRunner, load_tests
 
 COLORS = {"Pending": "#a9bed1", "Running": "#67baff", "Passed": "#62ddab",
           "Failed": "#ff9292", "Aborted": "#ffca77"}
+TESTS_DIRECTORY = Path(__file__).with_name("tests")
 
 
 class AtePanel(ttk.Frame):
@@ -85,6 +87,7 @@ class AtePanel(ttk.Frame):
         self.log.configure(yscrollcommand=bar.set)
         self.log.pack(side="left", fill="both", expand=True)
         self.update_summary()
+        self.load_directory(TESTS_DIRECTORY)
 
     def write_log(self, message):
         self.log.configure(state="normal")
@@ -95,9 +98,25 @@ class AtePanel(ttk.Frame):
         self.log.configure(state="disabled")
 
     def load(self):
-        for name in filedialog.askopenfilenames(
+        self.load_files(filedialog.askopenfilenames(
             parent=self, filetypes=[("XML tests", "*.xml"), ("All files", "*.*")]
-        ):
+        ))
+
+    def load_directory(self, directory):
+        try:
+            files = sorted(
+                (path for path in directory.iterdir() if path.is_file() and path.suffix.lower() == ".xml"),
+                key=lambda path: (path.name.casefold(), path.name),
+            )
+        except FileNotFoundError:
+            return
+        except OSError as exc:
+            self.write_log(f"Cannot read startup tests folder: {exc}")
+            return
+        self.load_files(files)
+
+    def load_files(self, names):
+        for name in names:
             try:
                 cases = load_tests(name)
             except ValueError as exc:

@@ -554,7 +554,7 @@ int ShMem_SignalSet ( char* input_signame , char* input_data)
 	{
 		
 		sprintf  ( log_buffer , "ShMem_SignalSet: ATTENTION !!! The name of signal %s not found\n" , input_signame );
-		LogWrite ( log_buffer );		
+			LogWrite(LOG_EVENT, log_buffer );		
 		
 		// signal name not found in ShMem.SIGNAL
 		res = NOT_EXECUTED;		

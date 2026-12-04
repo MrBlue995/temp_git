@@ -88,7 +88,7 @@ int Xml_IfRsCom_BuildBaseBuffer ( tIfRsCom_TxMsg* tx_msg )
 		break;
 		
 		default:
-			LogWrite ( "ERROR Xml_IfRsCom_BuildBaseBuffer: invalid field type" );
+			LogWrite(LOG_EVENT, "ERROR Xml_IfRsCom_BuildBaseBuffer: invalid field type" );
 			return -1;
 		break;
 		}
@@ -232,7 +232,7 @@ int Xml_IfRsCom_LoadTxMsgFields ( CVIXMLElement parent , tIfRsCom_TxMsg* msg )
 			break;
 			
 			default:
-				LogWrite ( "ERROR Xml_LoadIfRsCom_TxMsgFields: invalid field type" );
+				LogWrite(LOG_EVENT, "ERROR Xml_LoadIfRsCom_TxMsgFields: invalid field type" );
 			break;
 			}
 		}
@@ -404,7 +404,7 @@ int Xml_IfRsCom_LoadRxMsgFields ( CVIXMLElement parent , tIfRsCom_RxMsg* msg )
 			break;
 
 			default:
-				LogWrite ( "ERROR Xml_LoadIfRsCom_RxMsgFields: invalid field type" );
+				LogWrite(LOG_EVENT, "ERROR Xml_LoadIfRsCom_RxMsgFields: invalid field type" );
 			break;
 			}
 		}
@@ -481,15 +481,15 @@ int Xml_LoadIfRsCom ( CVIXMLElement parent , tIfRsCom* out )
 	{
 		
 		// node IF_RSCOM is present ---> read IF configuration
-		LogWrite ( "\n------------------------------------" );
-		LogWrite ( "Reading IF_RSCOM configuration..." );
+		LogWrite(LOG_EVENT, "\n------------------------------------" );
+		LogWrite(LOG_EVENT, "Reading IF_RSCOM configuration..." );
 
 		
 		// read number of available COM ports and allocate resources
 		CVIXMLGetNumChildElements ( curr_if , &(out->NumComPorts) );
 
 		sprintf  ( log_buffer , "- Number of COM ports: %d" , out->NumComPorts );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT,log_buffer );
 	
 
 		if ( out->NumComPorts > 0 )
@@ -508,7 +508,7 @@ int Xml_LoadIfRsCom ( CVIXMLElement parent , tIfRsCom* out )
 				if ( IsValid != 1 )
 				{
 					sprintf  ( log_buffer , "ERROR Xml_LoadIfRsCom: invalid COM port name (%s)" , out->COM[i].name );
-					LogWrite ( log_buffer );
+					LogWrite(LOG_EVENT, log_buffer );
 				}
 
 				IF_Xml_GetChildElemValueByTag  ( com_i , LBL_DESCRIPTION       , out->COM[i].description   );
@@ -544,7 +544,7 @@ int Xml_LoadIfRsCom ( CVIXMLElement parent , tIfRsCom* out )
 				}
 				else
 				{
-					LogWrite ( "WARNING Xml_LoadIfRsCom: missing IF_RSCOM TX messages" );
+					LogWrite(LOG_EVENT, "WARNING Xml_LoadIfRsCom: missing IF_RSCOM TX messages" );
 				}
 
 				
@@ -555,17 +555,17 @@ int Xml_LoadIfRsCom ( CVIXMLElement parent , tIfRsCom* out )
 				}
 				else
 				{
-					LogWrite ( "WARNING Xml_LoadIfRsCom: missing IF_RSCOM RX messages" );
+					LogWrite(LOG_EVENT, "WARNING Xml_LoadIfRsCom: missing IF_RSCOM RX messages" );
 				}
 			}
 		}
 				
-		LogWrite ( "Done!" );
+		LogWrite(LOG_EVENT, "Done!" );
 
 	}
 	else
 	{
-		LogWrite ( "WARNING XmlLoader: missing IF_RSCOM configuration" );
+		LogWrite(LOG_EVENT, "WARNING XmlLoader: missing IF_RSCOM configuration" );
 	}
 
 	return 0;

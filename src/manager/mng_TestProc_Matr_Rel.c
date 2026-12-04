@@ -14,14 +14,14 @@ int openCards( ){
 	ret = PIL_CountFreeCards(&NumCards);
 	if (NumCards <= 0){
 		sprintf  ( log_buffer , "Matrix/Relay Cards not found\n" );
-		LogWrite(log_buffer);
+		LogWrite(LOG_EVENT,log_buffer);
 		return 1;
 	}
 	
 	ret = PIL_FindFreeCards(6, BusList, SlotList);
 	if (ret != 0){
 		sprintf  ( log_buffer , "Matrix/Relay Cards could not be freed\n" );
-		LogWrite(log_buffer);
+		LogWrite(LOG_EVENT,log_buffer);
 		return 1;
 	}
 	
@@ -33,7 +33,7 @@ int openCards( ){
 		ret += PIL_ClearCard(cardNum[cnt]);
 		if (ret != 0){
 			sprintf  ( log_buffer , "Matrix/Relay Cards not found at bus %d, slot %d\n",  BusList[cnt], SlotList[cnt]);
-			LogWrite(log_buffer);
+			LogWrite(LOG_EVENT,log_buffer);
 			res = 1;
 		}
 	}
@@ -59,7 +59,7 @@ void CmdMat_SET_ON	( tSingleTest* test , int step_i ){
 	if( cnt == 6 ){
 		test->STEP[step_i].Result = EXECUTED_FAULT;
 		sprintf  ( log_buffer , "Step %02d: Matrix switch on\n Could not find a Matrix device at bus %d, slot %d\n", (step_i+1), bus, slot );
-		LogWrite(log_buffer);
+		LogWrite(LOG_EVENT,log_buffer);
 		return ;
 	}
 	
@@ -68,7 +68,7 @@ void CmdMat_SET_ON	( tSingleTest* test , int step_i ){
 	
 	sscanf(test->STEP[step_i].data, "%d/%d/%d", &Rows, &Cols, &subUnit);
 	sprintf  ( log_buffer , "Step %02d: Matrix switch on\n Switching on slot:\n Row: %d\n Column: %d\n Subunit:%d\n", (step_i+1), Rows, Cols, subUnit );
-	LogWrite(log_buffer);
+	LogWrite(LOG_EVENT,log_buffer);
 	
 	ret = PIL_OpCrosspoint(cardNum[cnt], subUnit, Rows, Cols, 1);
 	if (ret != 0)
@@ -90,7 +90,7 @@ void CmdMat_SET_OFF	( tSingleTest* test , int step_i ){
 	if( cnt == (int)NumCards ){
 		test->STEP[step_i].Result = EXECUTED_FAULT;
 		sprintf  ( log_buffer , "Step %02d: Matrix switch off\n Could not find a Matrix device at bus %d, slot %d\n", (step_i+1), bus, slot );
-		LogWrite(log_buffer);
+		LogWrite(LOG_EVENT,log_buffer);
 		return ;
 	}
 	
@@ -99,7 +99,7 @@ void CmdMat_SET_OFF	( tSingleTest* test , int step_i ){
 	
 	sscanf(test->STEP[step_i].data, "%d/%d/%d", &Rows, &Cols, &subUnit);
 	sprintf  ( log_buffer , "Step %02d: Matrix switch off\n Switching off slot:\n Row: %d\n Column: %d\n Subunit:%d\n", (step_i+1), Rows, Cols, subUnit );
-	LogWrite(log_buffer);
+	LogWrite(LOG_EVENT,log_buffer);
 	
 	ret = PIL_OpCrosspoint(cardNum[cnt], subUnit, Rows, Cols, 0);
 	if (ret != 0)
@@ -121,7 +121,7 @@ void CmdRel_SET_ON	( tSingleTest* test , int step_i ){
 	if( cnt == (int)NumCards ){
 		test->STEP[step_i].Result = EXECUTED_FAULT;
 		sprintf  ( log_buffer , "Step %02d: Relay switch on\n Could not find a Relay device at bus %d, slot %d\n", (step_i+1), bus, slot );
-		LogWrite(log_buffer);
+		LogWrite(LOG_EVENT,log_buffer);
 		return ;
 	}
 	
@@ -130,7 +130,7 @@ void CmdRel_SET_ON	( tSingleTest* test , int step_i ){
 	
 	sscanf(test->STEP[step_i].data, "%d/%d", &Slot, &subUnit);
 	sprintf  ( log_buffer , "Step %02d: Relay switch on\n Switching on slot:\n Slot: %d\n Subunit:%d\n", (step_i+1), Slot, subUnit );
-	LogWrite(log_buffer);
+	LogWrite(LOG_EVENT,log_buffer);
 	
 	ret = PIL_OpBit(cardNum[cnt], subUnit, Slot, 1);
 	if (ret != 0)
@@ -152,7 +152,7 @@ void CmdRel_SET_OFF	( tSingleTest* test , int step_i ){
 	if( cnt == (int)NumCards ){
 		test->STEP[step_i].Result = EXECUTED_FAULT;
 		sprintf  ( log_buffer , "Step %02d: Relay switch off\n Could not find a Relay device at bus %d, slot %d\n", (step_i+1), bus, slot );
-		LogWrite(log_buffer);
+		LogWrite(LOG_EVENT,log_buffer);
 		return ;
 	}
 	
@@ -161,7 +161,7 @@ void CmdRel_SET_OFF	( tSingleTest* test , int step_i ){
 	
 	sscanf(test->STEP[step_i].data, "%d/%d", &Slot, &subUnit);
 	sprintf  ( log_buffer , "Step %02d: Relay switch off\n Switching off slot:\n Slot: %d\n Subunit:%d\n", (step_i+1), Slot, subUnit );
-	LogWrite(log_buffer);
+	LogWrite(LOG_EVENT,log_buffer);
 	
 	ret = PIL_OpBit(cardNum[cnt], subUnit, Slot, 0);
 	if (ret != 0)

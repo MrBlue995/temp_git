@@ -137,7 +137,7 @@ int	Arinc429_Init ( tIfArinc429* if429 ){
     if(retVal!=0)
     {
         sprintf(a429_log_buffer, "\nArinc429 ERROR during init: %s", getErrorStringArinc429(retVal));
-		IfLogWrite(a429_log_buffer);
+		LogWrite(LOG_EVENT, a429_log_buffer);
         return A429_DRV_ERROR;
     }
 	
@@ -158,7 +158,7 @@ int	Arinc429_Init ( tIfArinc429* if429 ){
 		if(retVal!=0)
     	{
 			sprintf(a429_log_buffer, "\nArinc429 ERROR during monitoring: %s", getErrorStringArinc429(retVal));
-			IfLogWrite(a429_log_buffer);
+			LogWrite(LOG_EVENT,a429_log_buffer);
 			closeArinc429(if429->boardHandle);
     	    return A429_DRV_ERROR;
     	}
@@ -169,7 +169,7 @@ int	Arinc429_Init ( tIfArinc429* if429 ){
     	if(retVal!=0)
     	{
     	    sprintf(a429_log_buffer, "\nArinc429 ERROR during scheduling: %s", getErrorStringArinc429(retVal));
-			IfLogWrite(a429_log_buffer);
+			LogWrite(LOG_EVENT,a429_log_buffer);
 			closeArinc429(if429->boardHandle);
     	    return A429_DRV_ERROR;
     	}
@@ -197,7 +197,7 @@ int	Arinc429_Close ( tIfArinc429* if429 )
     	if(retVal!=0)
     	{
     	    sprintf(a429_log_buffer, "\nArinc429 ERROR: %s", getErrorStringArinc429(retVal));
-			IfLogWrite(a429_log_buffer);
+			LogWrite(LOG_EVENT, a429_log_buffer);
 			closeArinc429(if429->boardHandle);
     	    return A429_DRV_ERROR;
     	}
@@ -208,7 +208,7 @@ int	Arinc429_Close ( tIfArinc429* if429 )
     	if(retVal!=0)
     	{
     	    sprintf(a429_log_buffer, "\nArinc429 ERROR: %s", getErrorStringArinc429(retVal));
-			IfLogWrite(a429_log_buffer);
+			LogWrite(LOG_EVENT,a429_log_buffer);
 			closeArinc429(if429->boardHandle);
     	    return A429_DRV_ERROR;
     	}
@@ -218,7 +218,7 @@ int	Arinc429_Close ( tIfArinc429* if429 )
     if(retVal!=0)
     {
         sprintf(a429_log_buffer, "\nArinc429 ERROR: %s", getErrorStringArinc429(retVal));
-		IfLogWrite(a429_log_buffer);
+		LogWrite(LOG_EVENT,a429_log_buffer);
         return A429_DRV_ERROR;
     }
 #endif
@@ -274,7 +274,7 @@ int A429_WriteData ( tIfArinc429* if429, int ch_i, tIfArinc429TxChannel* tx_ch ,
 		if(res!=0)
     	{
     	    sprintf(a429_log_buffer, "\nArinc429 ERROR updating label %d: %s", tx_ch->LABEL[lbl_idx].label_dec_num, getErrorStringArinc429(res));
-			IfLogWrite(a429_log_buffer);
+			LogWrite(LOG_EVENT,a429_log_buffer);
     	    return A429_DRV_ERROR;
     	}
 	}
@@ -293,7 +293,7 @@ int A429_WriteData ( tIfArinc429* if429, int ch_i, tIfArinc429TxChannel* tx_ch ,
 		if(res!=0)
     	{
     	    sprintf(a429_log_buffer, "\nArinc429 ERROR sending label: %s", getErrorStringArinc429(res));
-			IfLogWrite(a429_log_buffer);
+			LogWrite(LOG_EVENT,a429_log_buffer);
     	    return A429_DRV_ERROR;
     	}
 	}

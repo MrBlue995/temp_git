@@ -1216,7 +1216,7 @@ void RxDatawordCb(unsigned char channelId, unsigned int dataWord){
 	{
 		// index not found
 		sprintf  ( a429_log_buffer , "ERROR IfA429Manager_Thread: invalid RX label (%d) on ch %d\n" , out_data.label_dec, channelId);
-		IfLogWrite ( a429_log_buffer );
+		LogWrite(LOG_EVENT, a429_log_buffer );
 	}
 	else
 	{
@@ -1224,7 +1224,7 @@ void RxDatawordCb(unsigned char channelId, unsigned int dataWord){
 			intToBinaryString(out_data.u23bit_data);
 			sprintf  ( a429_log_buffer , "Received Label %d, on RX channel %d\nSDI %d\nData %X\nSSM %d\n" , out_data.label_dec,  IfArinc429.RX_CH[ch_i].ch_num,
 									   CurrDataWord & 0x3, (CurrDataWord >> 2) & 0x7FFFF, (CurrDataWord >> 21) & 0x3);
-			IfLogWrite ( a429_log_buffer );
+			LogWrite(LOG_EVENT, a429_log_buffer );
 			
 			// get fields data and update shared memory
 			IfA429Manager_ExtractRxLabelData ( &(IfArinc429.RX_CH[ch_i].LABEL[lbl_idx]) ,
@@ -1302,7 +1302,7 @@ static int CVICALLBACK IfA429Manager_Thread (void *functionData)
 
 	IfA429Manager_Thread_Running = 1;
 
-	IfLogWrite ( "\nIF_ARINC_429 manager thread started" );
+	LogWrite(LOG_EVENT, "\nIF_ARINC_429 manager thread started" );
 
 	// ARINC 429 init operations
 	init_res = IfA429Manager_Init();
@@ -1352,13 +1352,13 @@ static int CVICALLBACK IfA429Manager_Thread (void *functionData)
 					if (ShMemFlagByte == 1){
 						sprintf  ( a429_log_buffer , "Updated async Label %d, on TX channel %d\nSDI %d\nData %X\nSSM %d\n%X\n" , IfArinc429.TX_CH[ch_i].LABEL[lbl_j].label_dec_num,  IfArinc429.TX_CH[ch_i].ch_num,
 									   dataWord & 0x3, (dataWord >> 2) & 0x7FFFF, (dataWord >> 21) & 0x3, CurrDataWord);
-						IfLogWrite ( a429_log_buffer );
+						LogWrite(LOG_EVENT, a429_log_buffer );
 					}
 					else{
 						sprintf  ( a429_log_buffer , "Updated periodic Label %d, on TX channel %d, time between transmissions %d\nSDI %d\nData %X\nSSM %d\n%X\n" , IfArinc429.TX_CH[ch_i].LABEL[lbl_j].label_dec_num, 
 								   IfArinc429.TX_CH[ch_i].ch_num, IfArinc429.TX_CH[ch_i].LABEL[lbl_j].transfer_period_msec,
 									dataWord & 0x3, (dataWord >> 2) & 0x7FFFF, (dataWord >> 21) & 0x3, CurrDataWord);
-						IfLogWrite ( a429_log_buffer );
+						LogWrite(LOG_EVENT, a429_log_buffer );
 					}
 						
 					//	update ARINC word for this label
@@ -1402,7 +1402,7 @@ static int CVICALLBACK IfA429Manager_Thread (void *functionData)
 
 	IfA429Manager_Thread_Running = 0;
 
-	IfLogWrite ( "IF_ARINC_429 manager thread terminated" );
+	LogWrite(LOG_EVENT, "IF_ARINC_429 manager thread terminated" );
 	
 	SetCtrlVal(mainHandle, PNL_MAIN_BINARYSWITCH_ARINC429, 0);
 

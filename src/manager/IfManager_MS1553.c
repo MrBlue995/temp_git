@@ -476,7 +476,7 @@ int MS1553Manager_BuildTxDataWordArray ( tIfMS3910Transfer* trn , uint16_t out_w
 
         if (offset > 1800)
         {
-            IfLogWrite_TEMP(m3910_log_buffer);
+            LogWrite(LOG_TRAFFIC,m3910_log_buffer);
             offset = 0;
             offset += sprintf(p + offset,
                               "TX [%s] cont:",
@@ -484,7 +484,7 @@ int MS1553Manager_BuildTxDataWordArray ( tIfMS3910Transfer* trn , uint16_t out_w
         }
     }
 
-    IfLogWrite_TEMP(m3910_log_buffer);
+    LogWrite(LOG_TRAFFIC,m3910_log_buffer);
 }
 	return 0;
 }
@@ -902,7 +902,7 @@ static int CVICALLBACK MS1553Manager_BCThread (void *functionData)
 	MS1553Manager_Thread_Running = 1;
 
 	// Log the start of the thread
-	IfLogWrite("\nIF_MIL_STD_1553 BC manager thread started");
+		LogWrite(LOG_EVENT,"\nIF_MIL_STD_1553 BC manager thread started");
 
 	// Initialize MIL-STD-1553 operations
 	init_res = MS1553Manager_BCInit();
@@ -1144,7 +1144,7 @@ static int CVICALLBACK MS1553Manager_BCThread (void *functionData)
 					
 					// Log the transmission
 					sprintf( m3910_log_buffer, "If1553Manager_Thread - ACYCLIC FRAME %d TRANSMITTED\n", frm_j );
-					IfLogWrite( m3910_log_buffer );
+					LogWrite(LOG_EVENT, m3910_log_buffer );
 				}
 			}
 		}
@@ -1278,7 +1278,7 @@ static int CVICALLBACK MS1553Manager_BCThread (void *functionData)
 								    offset += sprintf(p + offset, " %04X", data[w]);
 								}
 								
-								IfLogWrite_TEMP(m3910_log_buffer);
+								LogWrite(LOG_TRAFFIC,m3910_log_buffer);
 							}
 							
 							
@@ -1410,7 +1410,7 @@ static int CVICALLBACK MS1553Manager_BCThread (void *functionData)
 	MS1553Manager_Thread_Running = 0;
 
 	// Log the termination of the thread
-	IfLogWrite ( "IF_MIL_STD_1553 BC manager thread terminated" );
+	LogWrite(LOG_EVENT, "IF_MIL_STD_1553 BC manager thread terminated" );
 	
 	
 	SetCtrlVal(mainHandle, PNL_MAIN_BINARYSWITCH_MS1553, 0); 

@@ -1,5 +1,0 @@
-[2026/03/25 17:35:17]
- IF_MIL_STD_1553 BC manager thread terminated
-[2026/03/25 17:35:18]
- 
-IF_MIL_STD_1553 BC manager thread started

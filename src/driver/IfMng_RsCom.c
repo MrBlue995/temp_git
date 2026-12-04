@@ -149,7 +149,7 @@ int IfRsComManager_Init ( void )
 			// SetTableCellVal       ( p , tbl , MakePoint(3,(i+1)) , "FAIL" );	
 
 			sprintf  ( RsCom_log_buffer , "IfRsComManager_Init: RsCom %02d FAULT" , IfRsCom.COM[i].number );
-			LogWrite ( RsCom_log_buffer );
+				LogWrite(LOG_EVENT, RsCom_log_buffer );
 			
 			glob_res = RSCOM_STATUS_FAULT;
 		}
@@ -162,7 +162,7 @@ int IfRsComManager_Init ( void )
 			// SetTableCellVal ( p , tbl , MakePoint(3,(i+1)) , "OK" );	
 
 			sprintf  ( RsCom_log_buffer , "IfRsComManager_Init: RsCom %02d OK"    , IfRsCom.COM[i].number );
-			LogWrite ( RsCom_log_buffer );
+				LogWrite(LOG_EVENT, RsCom_log_buffer );
 		}
 	}	
 	
@@ -578,7 +578,7 @@ void	IfRsComManager_CheckTxSmValue(tIfRsCom_TxMsgField FIELD, unsigned char *cur
 	
 	if (ifRsComManager_TxValidityCheck(shMemType, FIELD)){
 		sprintf(RsCom_log_buffer, "\n****ERROR: signal at address 0x%X size does not match with its type****\n", FIELD.shmem_address);
-		LogWrite(RsCom_log_buffer);
+			LogWrite(LOG_EVENT,RsCom_log_buffer);
 		IfRsComManager_Thread_Exit = 1;
 		return ;
 	}
@@ -859,7 +859,7 @@ int IfRsComManager_AnalyzeRxBuffer ( tIfRsCom_Port* com , unsigned char* inBuf ,
 								{
 									*isChecksumOk = 0;
 									sprintf (RsCom_log_buffer,"Wrong checksum; received: 0x%x computed: 0x%x", buffer_CHK_conv, computed_CHK);
-									LogWrite(RsCom_log_buffer);
+										LogWrite(LOG_EVENT,RsCom_log_buffer);
 								}
 								
 								index = index + 4;
@@ -883,7 +883,7 @@ int IfRsComManager_AnalyzeRxBuffer ( tIfRsCom_Port* com , unsigned char* inBuf ,
 								{
 									*isChecksumOk = 0;
 									sprintf (RsCom_log_buffer,"Wrong checksum; received: 0x%x computed: 0x%x", buffer_CHK_conv, computed_CHK);
-									LogWrite(RsCom_log_buffer);
+										LogWrite(LOG_EVENT,RsCom_log_buffer);
 								}
 								
 								index = index + 2;
@@ -905,7 +905,7 @@ int IfRsComManager_AnalyzeRxBuffer ( tIfRsCom_Port* com , unsigned char* inBuf ,
 								{
 									*isChecksumOk = 0;
 									sprintf (RsCom_log_buffer,"Wrong checksum; received: 0x%x computed: 0x%x", buffer_CHK, computed_CHK);
-									LogWrite(RsCom_log_buffer);
+										LogWrite(LOG_EVENT,RsCom_log_buffer);
 								}
 								
 								index = index + 1;
@@ -1002,7 +1002,7 @@ static int CVICALLBACK IfRsComManager_Thread (void *functionData)
 		                                                                          
 	IfRsComManager_Thread_Running = 1;
   	
-  	LogWrite ( "IF_RSCOM manager thread started" );
+  		LogWrite(LOG_EVENT, "IF_RSCOM manager thread started" );
   	
 	// COM init operations
 	init_res = IfRsComManager_Init();	
@@ -1066,7 +1066,7 @@ static int CVICALLBACK IfRsComManager_Thread (void *functionData)
 						if (buf_idx == 0)
 						{
 							sprintf (RsCom_log_buffer,"COM%02d - Message not found (NumReadBytes: %d)", IfRsCom.COM[com_i].number, NumReadBytes);
-							LogWrite(RsCom_log_buffer);
+								LogWrite(LOG_EVENT,RsCom_log_buffer);
 						}
 						//sprintf (RsCom_log_buffer,"COM%02d - Message not found (buf_idx: %d)", IfRsCom.COM[com_i].number, buf_idx);
 						//LogWrite(RsCom_log_buffer);
@@ -1079,7 +1079,7 @@ static int CVICALLBACK IfRsComManager_Thread (void *functionData)
 						{
 							sprintf (RsCom_log_buffer,"%03d:[%02x] "    , buf_idx, DataBuffer[buf_idx] );
 						}
-						LogWrite(RsCom_log_buffer);
+							LogWrite(LOG_EVENT,RsCom_log_buffer);
 						//--------------------------------------------------------------------------------------------------------
 
 						// message not found: discard first byte and restart search from next byte
@@ -1095,7 +1095,7 @@ static int CVICALLBACK IfRsComManager_Thread (void *functionData)
 							//--------------------------------------------------------------------------------------------------------
 							sprintf (RsCom_log_buffer,"COM%02d - RX Message %s with WRONG CHECKSUM (buf_idx: %d)(RX msg_idx: %d)\n",
 																		IfRsCom.COM[com_i].number, IfRsCom.COM[com_i].RX_MSG[msg_idx].description, buf_idx, msg_idx);
-							LogWrite(RsCom_log_buffer);
+								LogWrite(LOG_EVENT,RsCom_log_buffer);
 							LogHexBuffer(&(DataBuffer[buf_idx]),IfRsCom.COM[com_i].RX_MSG[msg_idx].msg_len);
 							if ( IfRsCom.COM[com_i].RX_MSG[msg_idx].nackAddress != 0 )
 							{
@@ -1106,7 +1106,7 @@ static int CVICALLBACK IfRsComManager_Thread (void *functionData)
 						{
 							sprintf (RsCom_log_buffer,"COM%02d - RX Message %s (buf_idx: %d)(RX msg_idx: %d)",
 																		IfRsCom.COM[com_i].number, IfRsCom.COM[com_i].RX_MSG[msg_idx].description, buf_idx, msg_idx);
-							LogWrite(RsCom_log_buffer);
+								LogWrite(LOG_EVENT,RsCom_log_buffer);
 							LogHexBuffer(&(DataBuffer[buf_idx]),IfRsCom.COM[com_i].RX_MSG[msg_idx].msg_len);
 							//--------------------------------------------------------------------------------------------------------
 						
@@ -1174,7 +1174,7 @@ static int CVICALLBACK IfRsComManager_Thread (void *functionData)
 						sprintf(RsCom_log_buffer,"COM%02d - TX Message %s len %d", IfRsCom.COM[com_i].number                   ,
                                                        						   IfRsCom.COM[com_i].TX_MSG[msg_j].description,
                                                        						   IfRsCom.COM[com_i].TX_MSG[msg_j].msg_len    );
-						LogWrite(RsCom_log_buffer);
+							LogWrite(LOG_EVENT,RsCom_log_buffer);
 						LogHexBuffer(IfRsCom.COM[com_i].TX_MSG[msg_j].curr_buffer,
              																   IfRsCom.COM[com_i].TX_MSG[msg_j].msg_len    );
 						//----------------------------------------------------------------------------------------						
@@ -1215,7 +1215,7 @@ static int CVICALLBACK IfRsComManager_Thread (void *functionData)
   	
   	IfRsComManager_Thread_Running = 0;
 
-  	LogWrite ( "IF_RSCOM manager thread terminated" );
+  		LogWrite(LOG_EVENT, "IF_RSCOM manager thread terminated" );
 	
   	SetIfLedStatus ( ID_IF_RS_COM , IF_LED_OFF );
 	

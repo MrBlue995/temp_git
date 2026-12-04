@@ -12,7 +12,7 @@ IVI Standard Root Dir = "/C/Program Files (x86)/IVI Foundation/IVI"
 VXIplug&play Framework Dir = "/C/Program Files (x86)/IVI Foundation/VISA/winnt"
 IVI Standard Root 64-bit Dir = "/C/Program Files/IVI Foundation/IVI"
 VXIplug&play Framework 64-bit Dir = "/C/Program Files/IVI Foundation/VISA/win64"
-Number of Files = 72
+Number of Files = 71
 Target Type = "Executable"
 Flags = 16
 Copied From Locked InstrDrv Directory = False
@@ -820,21 +820,8 @@ Folder = "Resources"
 Folder Id = 8
 
 [File 0058]
-File Type = "Library"
-Res Id = 58
-Path Is Rel = True
-Path Rel To = "Project"
-Path Rel Path = "../../../../Downloads/CDM-v2.12.36.20-WHQL-Certified (1)/Static/i386/ftd2xx.lib"
-Path Line0001 = "/c/Users/user/Downloads/CDM-v2.12.36.20-WHQL-Certified (1)/Static/i386/ftd2xx.li"
-Path Line0002 = "b"
-Exclude = False
-Project Flags = 0
-Folder = "Resources"
-Folder Id = 8
-
-[File 0059]
 File Type = "Include"
-Res Id = 59
+Res Id = 58
 Path Is Rel = True
 Path Rel To = "Project"
 Path Rel Path = "../MFSharedMem/dll srcs/MFSharedMem.h"
@@ -845,9 +832,9 @@ Project Flags = 0
 Folder = "Resources"
 Folder Id = 8
 
-[File 0060]
+[File 0059]
 File Type = "Library"
-Res Id = 60
+Res Id = 59
 Path Is Rel = True
 Path Rel To = "Project"
 Path Rel Path = "../MFSharedMem/dll srcs/MFSharedMem.lib"
@@ -858,9 +845,9 @@ Project Flags = 1048576
 Folder = "Resources"
 Folder Id = 8
 
-[File 0061]
+[File 0060]
 File Type = "Function Panel"
-Res Id = 61
+Res Id = 60
 Path Is Rel = True
 Path Rel To = "Project"
 Path Rel Path = "res/cvixml/cvixml.fp"
@@ -871,9 +858,9 @@ Project Flags = 0
 Folder = "Instrument Files"
 Folder Id = 9
 
-[File 0062]
+[File 0061]
 File Type = "Library"
-Res Id = 62
+Res Id = 61
 Path Is Rel = True
 Path Rel To = "Project"
 Path Rel Path = "res/api_civ.9.lib"
@@ -884,9 +871,9 @@ Project Flags = 1048576
 Folder = "Library Files"
 Folder Id = 10
 
-[File 0063]
+[File 0062]
 File Type = "Library"
-Res Id = 63
+Res Id = 62
 Path Is Rel = True
 Path Rel To = "Project"
 Path Rel Path = "res/api_mil.24.lib"
@@ -897,9 +884,9 @@ Project Flags = 1048576
 Folder = "Library Files"
 Folder Id = 10
 
-[File 0064]
+[File 0063]
 File Type = "CSource"
-Res Id = 64
+Res Id = 63
 Path Is Rel = True
 Path Rel To = "Project"
 Path Rel Path = "res/arinc429Lib/arinc429IF.c"
@@ -911,9 +898,9 @@ Project Flags = 0
 Folder = "Library Files"
 Folder Id = 10
 
-[File 0065]
+[File 0064]
 File Type = "Include"
-Res Id = 65
+Res Id = 64
 Path Is Rel = True
 Path Rel To = "Project"
 Path Rel Path = "res/arinc429Lib/arinc429IF.h"
@@ -924,9 +911,9 @@ Project Flags = 0
 Folder = "Library Files"
 Folder Id = 10
 
-[File 0066]
+[File 0065]
 File Type = "DLL"
-Res Id = 66
+Res Id = 65
 Path Is Rel = True
 Path Rel To = "Project"
 Path Rel Path = "res/Excalibur/lib/excMSVisual/Release/Exc4000Ms.dll"
@@ -937,9 +924,9 @@ Project Flags = 0
 Folder = "Library Files"
 Folder Id = 10
 
-[File 0067]
+[File 0066]
 File Type = "Library"
-Res Id = 67
+Res Id = 66
 Path Is Rel = True
 Path Rel To = "Project"
 Path Rel Path = "res/Excalibur/lib/excMSVisual/Release/Exc4000Ms.lib"
@@ -950,9 +937,9 @@ Project Flags = 0
 Folder = "Library Files"
 Folder Id = 10
 
-[File 0068]
+[File 0067]
 File Type = "DLL"
-Res Id = 68
+Res Id = 67
 Path Is Rel = True
 Path Rel To = "Project"
 Path Rel Path = "res/Excalibur/lib/excMSVisual/Release/ExcUnetMs.dll"
@@ -963,9 +950,9 @@ Project Flags = 0
 Folder = "Library Files"
 Folder Id = 10
 
-[File 0069]
+[File 0068]
 File Type = "DLL"
-Res Id = 69
+Res Id = 68
 Path Is Rel = True
 Path Rel To = "Project"
 Path Rel Path = "ftd2xx.dll"
@@ -976,9 +963,9 @@ Project Flags = 0
 Folder = "Library Files"
 Folder Id = 10
 
-[File 0070]
+[File 0069]
 File Type = "Library"
-Res Id = 70
+Res Id = 69
 Path Is Rel = True
 Path Rel To = "Project"
 Path Rel Path = "res/Pickering/Pilpxi.lib"
@@ -989,9 +976,9 @@ Project Flags = 1048576
 Folder = "Library Files"
 Folder Id = 10
 
-[File 0071]
+[File 0070]
 File Type = "Library"
-Res Id = 71
+Res Id = 70
 Path Is Rel = True
 Path Rel To = "Project"
 Path Rel Path = "src/manager/WS2_32.Lib"
@@ -1002,9 +989,9 @@ Project Flags = 1048576
 Folder = "Library Files"
 Folder Id = 10
 
-[File 0072]
+[File 0071]
 File Type = "Unknown"
-Res Id = 72
+Res Id = 71
 Path Is Rel = True
 Path Rel To = "Project"
 Path Rel Path = "EQUIPMENT_ATP_MANAGER.cfg"

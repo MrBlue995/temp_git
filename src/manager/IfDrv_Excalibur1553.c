@@ -47,7 +47,7 @@ int BC1553_Setup ( void )
 		Get_Error_String_Px ( status , errstr );
 		
 		sprintf  ( log_buffer , "ERROR BC1553_Setup: Init_Module_Px failure (%s)" , errstr );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT,  log_buffer );
 		
 		return MS1553_DRV_ERROR;
 	}
@@ -66,12 +66,12 @@ int BC1553_Setup ( void )
 	if ( status & TIMERS_OK    )   { strcat ( log_buffer , "\n- Timers Ok"       ); }
 	if ( status & BOARD_READY  )   { strcat ( log_buffer , "\n- Board READY"     ); }
 	else                           { strcat ( log_buffer , "\n- Board NOT READY" ); }
-	LogWrite ( log_buffer );
+	LogWrite(LOG_EVENT,  log_buffer );
 
 	
 	// get the board id: ('E' if the board is present)
 	sprintf  ( log_buffer , "Board Id = %c" , Get_Id_Px(handle) );
-	LogWrite ( log_buffer );
+	LogWrite(LOG_EVENT,  log_buffer );
 
 
 	// set Bus Controller mode
@@ -79,7 +79,7 @@ int BC1553_Setup ( void )
    	if ( status < 0 )
 	{
 		sprintf  ( log_buffer , "Set_Mode_Px returned error: %s" , Print_Error_Px(status) );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT,  log_buffer );
 		
 		Release_Module_Px ( handle );
 
@@ -93,7 +93,7 @@ int BC1553_Setup ( void )
 	if ( status == BC_RT_MODE )
 	{
 		sprintf  ( log_buffer , "Board correctly configured as Bus Controller concurrent RT(s)" );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT,  log_buffer );
 	}
 	else
 	{
@@ -106,7 +106,7 @@ int BC1553_Setup ( void )
 		default:           sprintf ( log_buffer , "ERROR BC1553_Setup: bad configuration = 0x%x" , status );                  break;
 		}
 		
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT,  log_buffer );
 
 		Release_Module_Px ( handle );
 		
@@ -117,7 +117,7 @@ int BC1553_Setup ( void )
 	// get the board revision level
 	status = Get_Rev_Level_Px ( handle );
 	sprintf  ( log_buffer , "Board revision level: %d.%d" , (status/16) , (status%16) );
-	LogWrite ( log_buffer );
+	LogWrite(LOG_EVENT,  log_buffer );
 #endif
 
 	return MS1553_DRV_OK;
@@ -160,13 +160,13 @@ int EXC1553_SetupTransfers(tIfMS3910Channel* ch)
                 break;
             default:
                 sprintf(m3910_log_buffer, "EXC_SetupTransfers: invalid transfer_type for %s", tr->name);
-                IfLogWrite(m3910_log_buffer);
+                LogWrite(LOG_EVENT, m3910_log_buffer);
                 return MS1553_DRV_ERROR;
         }
 
         if (rc != 0) {
             sprintf(m3910_log_buffer, "Create_1553_Message_Px failed (%d) for transfer %s", rc, tr->name);
-            IfLogWrite(m3910_log_buffer);
+            LogWrite(LOG_EVENT,m3910_log_buffer);
             return MS1553_DRV_ERROR;
         }
 
@@ -200,7 +200,7 @@ static int EXC1553_SetupMajorMinorFrames_TEST(tIfMS3910Channel* ch)
         }
         if (minor_idx < 0) {
             sprintf(m3910_log_buffer, "EXC_SetupMajorMinorFrames: minor '%s' not found", minor_name);
-            IfLogWrite(m3910_log_buffer);
+            LogWrite(LOG_EVENT,m3910_log_buffer);
             return MS1553_DRV_ERROR;
         }
 
@@ -214,7 +214,7 @@ static int EXC1553_SetupMajorMinorFrames_TEST(tIfMS3910Channel* ch)
             }
             if (tr_k < 0) {
                 sprintf(m3910_log_buffer, "EXC_SetupMajorMinorFrames: transfer '%s' not found", tr_name);
-                IfLogWrite(m3910_log_buffer);
+                LogWrite(LOG_EVENT,m3910_log_buffer);
                 return MS1553_DRV_ERROR;
             }
 
@@ -225,7 +225,7 @@ static int EXC1553_SetupMajorMinorFrames_TEST(tIfMS3910Channel* ch)
 
             // Avoid overflow; reserve 1 slot for terminator
             if (fr_i >= (int)(sizeof(framestruct)/sizeof(framestruct[0])) - 1) {
-                IfLogWrite("EXC_SetupMajorMinorFrames: too many transfers for one frame");
+                LogWrite(LOG_EVENT,"EXC_SetupMajorMinorFrames: too many transfers for one frame");
                 return MS1553_DRV_ERROR;
             }
         }
@@ -240,7 +240,7 @@ static int EXC1553_SetupMajorMinorFrames_TEST(tIfMS3910Channel* ch)
     int major_frame_id = Create_Frame_Px(handle, &framestruct[0]);
     if (major_frame_id < 0) {
         sprintf(m3910_log_buffer, "Create_Frame_Px failed for MAJOR (rc=%d)", major_frame_id);
-        IfLogWrite(m3910_log_buffer);
+        LogWrite(LOG_EVENT,m3910_log_buffer);
         return MS1553_DRV_ERROR;
     }
 
@@ -248,7 +248,7 @@ static int EXC1553_SetupMajorMinorFrames_TEST(tIfMS3910Channel* ch)
     int rc = Start_Frame_Px(handle, major_frame_id, FULLFRAME);
     if (rc != 0) {
         sprintf(m3910_log_buffer, "Start_Frame_Px failed for MAJOR (id=%d, rc=%d)", major_frame_id, rc);
-        IfLogWrite(m3910_log_buffer);
+        LogWrite(LOG_EVENT,m3910_log_buffer);
         return MS1553_DRV_ERROR;
     }
 
@@ -286,7 +286,7 @@ static int EXC1553_SetupMajorMinorFrames(tIfMS3910Channel* ch)
         }
         if (minor_idx < 0) {
             sprintf(m3910_log_buffer, "EXC_SetupMajorMinorFrames: minor '%s' not found", minor_name);
-            IfLogWrite(m3910_log_buffer);
+            LogWrite(LOG_EVENT,m3910_log_buffer);
             return MS1553_DRV_ERROR;
         }
 
@@ -307,7 +307,7 @@ static int EXC1553_SetupMajorMinorFrames(tIfMS3910Channel* ch)
             }
             if (tr_k < 0) {
                 sprintf(m3910_log_buffer, "EXC_SetupMajorMinorFrames: transfer '%s' not found", tr_name);
-                IfLogWrite(m3910_log_buffer);
+                LogWrite(LOG_EVENT,m3910_log_buffer);
                 return MS1553_DRV_ERROR;
             }
 
@@ -318,7 +318,7 @@ static int EXC1553_SetupMajorMinorFrames(tIfMS3910Channel* ch)
 
             // Protezione overflow
             if (fr_i >= (int)(sizeof(framestruct) / sizeof(framestruct[0])) - 1) {
-                IfLogWrite("EXC_SetupMajorMinorFrames: too many transfers for one frame");
+                LogWrite(LOG_EVENT,"EXC_SetupMajorMinorFrames: too many transfers for one frame");
                 return MS1553_DRV_ERROR;
             }
         }
@@ -331,7 +331,7 @@ static int EXC1553_SetupMajorMinorFrames(tIfMS3910Channel* ch)
         int frame_id = Create_Frame_Px(handle, &framestruct[0]);
         if (frame_id < 0) {
             sprintf(m3910_log_buffer, "Create_Frame_Px failed for minor '%s' (rc=%d)", minor_name, frame_id);
-            IfLogWrite(m3910_log_buffer);
+            LogWrite(LOG_EVENT,m3910_log_buffer);
             return MS1553_DRV_ERROR;
         }
 
@@ -342,7 +342,7 @@ static int EXC1553_SetupMajorMinorFrames(tIfMS3910Channel* ch)
         int rc = Start_Frame_Px(handle, frame_id, FULLFRAME);
         if (rc != 0) {
             sprintf(m3910_log_buffer, "Start_Frame_Px failed for minor '%s' (id=%d, rc=%d)", minor_name, frame_id, rc);
-            IfLogWrite(m3910_log_buffer);
+            LogWrite(LOG_EVENT,m3910_log_buffer);
             return MS1553_DRV_ERROR;
         }
 
@@ -379,7 +379,7 @@ static int EXC1553_SetupAcyclicFrames(tIfMS3910Channel* ch)
             }
             if (tr_k < 0) {
                 sprintf(m3910_log_buffer, "EXC_SetupAcyclicFrames: transfer '%s' not found", tr_name);
-                IfLogWrite(m3910_log_buffer);
+                LogWrite(LOG_EVENT,m3910_log_buffer);
                 return MS1553_DRV_ERROR;
             }
 
@@ -388,7 +388,7 @@ static int EXC1553_SetupAcyclicFrames(tIfMS3910Channel* ch)
             fr_i++;
 
             if (fr_i >= (int)(sizeof(framestruct)/sizeof(framestruct[0])) - 1) {
-                IfLogWrite("EXC_SetupAcyclicFrames: too many transfers for one frame");
+                LogWrite(LOG_EVENT,"EXC_SetupAcyclicFrames: too many transfers for one frame");
                 return MS1553_DRV_ERROR;
             }
         }
@@ -400,7 +400,7 @@ static int EXC1553_SetupAcyclicFrames(tIfMS3910Channel* ch)
         int acyc_id = Create_Frame_Px(handle, framestruct);
         if (acyc_id < 0) {
             sprintf(m3910_log_buffer, "Create_Frame_Px failed for ACYCLIC[%d] (rc=%d)", i, acyc_id);
-            IfLogWrite(m3910_log_buffer);
+            LogWrite(LOG_EVENT,m3910_log_buffer);
             return MS1553_DRV_ERROR;
         }
 
@@ -432,12 +432,12 @@ int EXC1553_SetupBusController(tIfMS3910Channel* ch)
     int status = Run_BC_Px(handle, ch->BC.MAJOR_FRAME.num_executions);
     if (status != 0) {
         sprintf(log_buffer, "ERROR MS1553_Init: Run_BC_Px returned 0x%x", status);
-        LogWrite(log_buffer);
+        LogWrite(LOG_EVENT, log_buffer);
         Glob_Init_Status = INIT_1553_FAIL;
         return MS1553_DRV_ERROR;
     }
 	
-    LogWrite("1553 card started");
+    LogWrite(LOG_EVENT, "1553 card started");
 #endif
     return MS1553_DRV_OK;
 }
@@ -450,7 +450,7 @@ int EXC1553_SendAcyclicFrame(tIfMS3910AcyclicFrame* frame, tIfMS3910Channel* ch,
 
     if (acyc_id <= 0) {
         sprintf(m3910_log_buffer, "EXC_SendAcyclic: invalid acyclic frame_id (idx=%d)", frameIndex);
-        IfLogWrite(m3910_log_buffer);
+        LogWrite(LOG_EVENT,m3910_log_buffer);
         return MS1553_DRV_ERROR;
     }
 
@@ -458,7 +458,7 @@ int EXC1553_SendAcyclicFrame(tIfMS3910AcyclicFrame* frame, tIfMS3910Channel* ch,
     int rc = Select_Async_Frame_Px(handle, acyc_id, FULLFRAME);
     if (rc != 0) {
         sprintf(m3910_log_buffer, "Select_Async_Frame_Px failed (id=%d, rc=%d)", acyc_id, rc);
-        IfLogWrite(m3910_log_buffer);
+        LogWrite(LOG_EVENT,m3910_log_buffer);
         return MS1553_DRV_ERROR;
     }
 
@@ -466,7 +466,7 @@ int EXC1553_SendAcyclicFrame(tIfMS3910AcyclicFrame* frame, tIfMS3910Channel* ch,
     rc = Send_Async_Frame_Px(handle);
     if (rc != 0) {
         sprintf(m3910_log_buffer, "Send_Async_Frame_Px failed (id=%d, rc=%d)", acyc_id, rc);
-        IfLogWrite(m3910_log_buffer);
+        LogWrite(LOG_EVENT,m3910_log_buffer);
         return MS1553_DRV_ERROR;
     }
 
@@ -492,7 +492,7 @@ int MS1553_SetupDiscrete ( void )
 		Get_Error_String_DISCR ( status , 255 , errstr );
 		
 		sprintf  ( log_buffer , "ERROR MS1553_SetupDiscrete: Init_Module_DISCR failure [%s]" , errstr );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT,  log_buffer );
 
 		return MS1553_DRV_ERROR;
 	}
@@ -510,7 +510,7 @@ int MS1553_SetupDiscrete ( void )
 		Get_Error_String_DISCR ( status , 255 , errstr );
 		
 		sprintf  ( log_buffer , "ERROR MS1553_SetupDiscrete: Configure_Discrete_DISCR Output failure [%s]" , errstr );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT,  log_buffer );
 
 		Release_Module_DISCR ( handleDiscrete );
 
@@ -526,7 +526,7 @@ int MS1553_SetupDiscrete ( void )
 		Get_Error_String_DISCR ( status , 255 , errstr );
 		
 		sprintf  ( log_buffer , "ERROR MS1553_SetupDiscrete: Start_Discrete_DISCR failure [%s]" , errstr );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT,  log_buffer );
 
 		Release_Module_DISCR ( handleDiscrete );
 
@@ -549,7 +549,7 @@ int MS1553_Init(tIfMS3910* if_mil)
 #ifdef ENABLE_IF_1553
     
 	if (MS1553_SetupDiscrete() == MS1553_DRV_ERROR) {
-        IfLogWrite("ERROR MS1553_Init: discrete module setup error");
+        LogWrite(LOG_EVENT,"ERROR MS1553_Init: discrete module setup error");
         Glob_Init_Status = INIT_1553_FAIL;
         return MS1553_DRV_ERROR;
     }
@@ -569,7 +569,7 @@ int MS1553_Init(tIfMS3910* if_mil)
         int rc = EXC1553_SetupBusController(ch);
         if (rc != MS1553_DRV_OK) {
             sprintf(m3910_log_buffer, "EXC SetupBusController failed for channel %d", ch->ch_id);
-            IfLogWrite(m3910_log_buffer);
+            LogWrite(LOG_EVENT,m3910_log_buffer);
             Glob_Init_Status = INIT_1553_FAIL;
             return MS1553_DRV_ERROR;
         }
@@ -622,7 +622,7 @@ int MS1553_Start ( void )
 	
 	if ( status )
 	{
-		LogWrite ( "ERROR MS1553_Start: cannot start 1553 card" );
+		LogWrite(LOG_EVENT,  "ERROR MS1553_Start: cannot start 1553 card" );
 		
 		return MS1553_DRV_ERROR;
 	}
@@ -653,7 +653,7 @@ int MS1553_Stop ( void )
 int MS1553_UpdateData(tIfMS3910Transfer* trn, uint16_t CurrDataWord[2048])
 {
     if (!trn || trn->headerId == 0) {
-        IfLogWrite("UpdateData_TEST: invalid transfer/headerId");
+        LogWrite(LOG_EVENT,"UpdateData_TEST: invalid transfer/headerId");
         return MS1553_DRV_ERROR;
     }
 
@@ -672,7 +672,7 @@ int MS1553_UpdateData(tIfMS3910Transfer* trn, uint16_t CurrDataWord[2048])
         int rc = Read_Message_Px(handle, (short)trn->headerId, raw);
         if (rc < 0) {
             sprintf(m3910_log_buffer, "Read_Message_Px error %d (msg_id=%d)", rc, (int)trn->headerId);
-            IfLogWrite(m3910_log_buffer);
+            LogWrite(LOG_EVENT,m3910_log_buffer);
             return MS1553_DRV_ERROR;
         }
 		
@@ -700,7 +700,7 @@ int MS1553_UpdateData(tIfMS3910Transfer* trn, uint16_t CurrDataWord[2048])
 int MS1553_UpdateDataWithStatus(tIfMS3910Transfer* trn, uint16_t CurrDataWord[2048], uint16_t *StatusWord)
 {
     if (!trn || trn->headerId == 0) {
-        IfLogWrite("UpdateData_TEST: invalid transfer/headerId");
+        LogWrite(LOG_EVENT,"UpdateData_TEST: invalid transfer/headerId");
         return MS1553_DRV_ERROR;
     }
 
@@ -727,7 +727,7 @@ int MS1553_UpdateDataWithStatus(tIfMS3910Transfer* trn, uint16_t CurrDataWord[20
 		
         if (rc < 0) {
             sprintf(m3910_log_buffer, "Read_Message_Px error %d (msg_id=%d)", rc, (int)trn->headerId);
-            IfLogWrite(m3910_log_buffer);
+            LogWrite(LOG_EVENT,m3910_log_buffer);
             return MS1553_DRV_ERROR;
         }
         // Extract status word depending on transfer type
@@ -782,7 +782,7 @@ if (trn->name && strcmp(trn->name, "Status") != 0)
 int MS1553_WriteData(tIfMS3910Transfer* trn, uint16_t CurrDataWord[2048])
 {
     if (!trn || trn->headerId == 0) {
-        IfLogWrite("WriteData_TEST: invalid transfer/headerId");
+        LogWrite(LOG_EVENT,"WriteData_TEST: invalid transfer/headerId");
         return MS1553_DRV_ERROR;
     }
 
@@ -793,7 +793,7 @@ int MS1553_WriteData(tIfMS3910Transfer* trn, uint16_t CurrDataWord[2048])
     int rc = Alter_Message_Px(handle, msg_id, (usint*)CurrDataWord);
     if (rc != 0) {
         sprintf(m3910_log_buffer, "Alter_Message_Px failed (msg_id=%d, rc=%d)", msg_id, rc);
-        IfLogWrite(m3910_log_buffer);
+        LogWrite(LOG_EVENT,m3910_log_buffer);
         return MS1553_DRV_ERROR;
     }
 

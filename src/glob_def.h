@@ -126,8 +126,6 @@
 //=============================================================================
 extern int   OUTOFRANGENADDR;
 extern int   OUTOFRANGEFLAG;
-extern FILE* ptW;
-extern FILE* ptWNiuSA3;
 
 extern int (*IfStartFun[ID_IF_NUM])(void);
 extern int (*IfStopFun[ID_IF_NUM])(void);
@@ -207,11 +205,16 @@ char OperatorName[RESPONSE_SIZE+1];
 // FUNCTION DECLARATIONS
 //=============================================================================
 // Logging
-void LogWrite(char* input_string);
-void IfLogWrite(char* input_string);
-void IfLogWrite_TEMP(char* input_string);
-void IfLogWrite_NiuSubaddress3(char* input_string);
 
+typedef enum
+{
+    LOG_EVENT,
+    LOG_TRAFFIC
+} LogKind;
+
+void LogWrite(LogKind kind, const char *message);
+void LogStartNewTest(void);
+void IfLogWrite_NiuSubaddress3(char *message);
 
 void LogClose(void);
 void LogHexBuffer(unsigned char* buf, unsigned int buf_len);
@@ -220,16 +223,6 @@ void LogHexBuffer(unsigned char* buf, unsigned int buf_len);
 void ReportWrite(char* input_string);
 void ReportClose(void);
 #endif
-
-
-void Log1553Write     ( char* input_string );
-void Log1553Close     ( void );
-int  GetLog1553Status ( void );
-void Log1553Enable    ( void );
-void Log1553Disable   ( void );
-int  GetLogTempStatus ( void );
-void LogTempEnable    ( void );
-void LogTempDisable   ( void );
 
 // GUI utilities
 void SetLedStatus_POWER(int psu_num, int input_status);

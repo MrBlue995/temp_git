@@ -77,7 +77,7 @@ int	RsCom_Init ( unsigned int inputComNum        ,
 	if ( IsValid != 1 )
 	{
 		sprintf  ( RsCom_log_buffer , "ERROR RsCom_Init: invalid rate (%d)" , inputRate );
-		LogWrite ( RsCom_log_buffer );
+		LogWrite(LOG_EVENT,  RsCom_log_buffer );
 		
 		return RSCOM_DRV_ERROR;
 	}
@@ -93,7 +93,7 @@ int	RsCom_Init ( unsigned int inputComNum        ,
 	case C_PARITY_SPACE:   ComParity = 4;   break;
 	default:
 		sprintf  ( RsCom_log_buffer , "ERROR RsCom_Init: invalid parity (%d)" , inputParity );
-		LogWrite ( RsCom_log_buffer );
+		LogWrite(LOG_EVENT,  RsCom_log_buffer );
 		
 		return RSCOM_DRV_ERROR;
 	break;
@@ -109,7 +109,7 @@ int	RsCom_Init ( unsigned int inputComNum        ,
 	case C_DATA_BITS_8:   ComDataBits = 8;   break;
 	default:
 		sprintf  ( RsCom_log_buffer , "ERROR RsCom_Init: invalid data bits (%d)" , inputDataBits );
-		LogWrite ( RsCom_log_buffer );
+		LogWrite(LOG_EVENT,  RsCom_log_buffer );
 		
 		return RSCOM_DRV_ERROR;
 	break;
@@ -123,7 +123,7 @@ int	RsCom_Init ( unsigned int inputComNum        ,
 	case C_STOP_BITS_2:   ComStopBits = 2;   break;
 	default:
 		sprintf  ( RsCom_log_buffer , "ERROR RsCom_Init: invalid stop bits (%d)" , inputStopBits );
-		LogWrite ( RsCom_log_buffer );
+		LogWrite(LOG_EVENT,  RsCom_log_buffer );
 		
 		return RSCOM_DRV_ERROR;
 	break;
@@ -137,7 +137,7 @@ int	RsCom_Init ( unsigned int inputComNum        ,
 	if ( IsValid < 0 )
 	{
 		sprintf  ( RsCom_log_buffer , "ERROR RsCom_Init: OpenComConfig returned %d" , IsValid );
-		LogWrite ( RsCom_log_buffer );
+		LogWrite(LOG_EVENT,  RsCom_log_buffer );
 		
 		return RSCOM_DRV_ERROR;
 	}
@@ -163,7 +163,7 @@ int	RsCom_Init ( unsigned int inputComNum        ,
 	
 	default:
 		sprintf  ( RsCom_log_buffer , "ERROR RsCom_Init: invalid handshake (%d)" , inputHandshake );
-		LogWrite ( RsCom_log_buffer );
+		LogWrite(LOG_EVENT,  RsCom_log_buffer );
 		
 		return RSCOM_DRV_ERROR;
 	break;
@@ -172,7 +172,7 @@ int	RsCom_Init ( unsigned int inputComNum        ,
 	if ( IsValid  < 0 )
 	{
 		sprintf  ( RsCom_log_buffer , "ERROR RsCom_Init: SetXMode returned %d" , IsValid );
-		LogWrite ( RsCom_log_buffer );
+		LogWrite(LOG_EVENT,  RsCom_log_buffer );
 		
 		return RSCOM_DRV_ERROR;
 	}
@@ -180,7 +180,7 @@ int	RsCom_Init ( unsigned int inputComNum        ,
 	if ( IsValid2 < 0 )
 	{
 		sprintf  ( RsCom_log_buffer , "ERROR RsCom_Init: SetCTSMode returned %d" , IsValid2 );
-		LogWrite ( RsCom_log_buffer );
+		LogWrite(LOG_EVENT,  RsCom_log_buffer );
 		
 		return RSCOM_DRV_ERROR;
 	}
@@ -192,7 +192,7 @@ int	RsCom_Init ( unsigned int inputComNum        ,
 	if ( IsValid  < 0 )
 	{
 		sprintf  ( RsCom_log_buffer , "ERROR RsCom_Init: SetComTime returned %d" , IsValid );
-		LogWrite ( RsCom_log_buffer );
+		LogWrite(LOG_EVENT,  RsCom_log_buffer );
 		
 		return RSCOM_DRV_ERROR;
 	}
@@ -223,7 +223,7 @@ int RsCom_Close ( unsigned int inputComNum )
 	if ( IsValid  < 0 )
 	{
 		sprintf  ( RsCom_log_buffer , "ERROR RsCom_Close: CloseCom returned %d" , IsValid );
-		LogWrite ( RsCom_log_buffer );
+		LogWrite(LOG_EVENT,  RsCom_log_buffer );
 		
 		return RSCOM_DRV_ERROR;
 	}
@@ -250,7 +250,7 @@ int RsCom_ReadData ( unsigned int   inputComNum  ,
 	if ( *NumReadBytes  < 0 )
 	{
 		sprintf  ( RsCom_log_buffer , "ERROR RsCom_ReadData: ComRd returned %d" , NumReadBytes );
-		LogWrite ( RsCom_log_buffer );
+		LogWrite(LOG_EVENT,  RsCom_log_buffer );
 		
 		return RSCOM_DRV_ERROR;
 	}
@@ -530,7 +530,7 @@ int RsCom_WriteData ( unsigned int   inputComNum     ,
 	if ( NumBytesWritten  < 0 )
 	{
 		sprintf  ( RsCom_log_buffer , "ERROR RsCom_WriteData: ComWrt returned %d" , NumBytesWritten );
-		LogWrite ( RsCom_log_buffer );
+		LogWrite(LOG_EVENT,  RsCom_log_buffer );
 		
 		return RSCOM_DRV_ERROR;
 	}
@@ -539,7 +539,7 @@ int RsCom_WriteData ( unsigned int   inputComNum     ,
 	{
 		// timeout occurred
 		sprintf  ( RsCom_log_buffer , "TIMEOUT RsCom_WriteData: written %d bytes instead of %d" , NumBytesWritten , NumBytesToWrite );
-		LogWrite ( RsCom_log_buffer );
+		LogWrite(LOG_EVENT,  RsCom_log_buffer );
 		
 		return RSCOM_DRV_TIMEOUT;
 	

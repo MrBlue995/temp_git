@@ -1,4 +1,0 @@
-[2026/03/31 11:55:18]
- 
-IF_MIL_STD_1553 BC manager thread started
-RX [Status_VSM] : FFFF FFFF FFFF FFFF FFFF

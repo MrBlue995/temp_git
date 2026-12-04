@@ -41,7 +41,8 @@ int IfShMem_Init ( void )
     if ( res != 0 )
     {
     	sprintf  ( log_buffer , "ERROR IfShMem_Init: error code %d" , res );
-    	LogWrite ( log_buffer );
+    	LogWrite(LOG_EVENT,  log_buffer );
+		LogWrite(LOG_EVENT, log_buffer);
     }
 	
 #else
@@ -67,7 +68,7 @@ int IfShMem_Close ( void )
     if ( res != 0 )
     {
     	sprintf  ( log_buffer , "ERROR IfShMem_Close: error code %d" , res );
-    	LogWrite ( log_buffer );
+    	LogWrite(LOG_EVENT, log_buffer );
     }
 	
 	CloseHandle(shMemHandle);

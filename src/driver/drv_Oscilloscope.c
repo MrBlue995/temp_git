@@ -63,7 +63,7 @@ int getOscResponse( unsigned char *rxBuffer ){
 		numbytes = recv(listenSocket, &rxBuffer[res], sizeof(rxBuffer), 0);
 		if(numbytes <= 0){
 			sprintf  ( log_buffer , "OSCILLOSCOPE ERROR: Cannot receive oscilloscope response\n" );
-			LogWrite ( log_buffer );
+			LogWrite(LOG_EVENT, log_buffer );
 			
 			return EXECUTED_FAULT;
 		}
@@ -90,13 +90,13 @@ int OSC_Init ( void )
     WSADATA wsaData;
     wsastartup = WSAStartup(wVersionRequested, &wsaData);
     if (wsastartup != NO_ERROR){
-        LogWrite("OSCILLOSCOPE ERROR: Cannot initialize communication with Oscilloscope\n");
+        LogWrite(LOG_EVENT,"OSCILLOSCOPE ERROR: Cannot initialize communication with Oscilloscope\n");
 		return 1;
 	}
     /* Creazione della Socket che si porrà in ascolto di richieste del Client*/
     listenSocket = socket(AF_INET, SOCK_STREAM, 0);
     if (listenSocket < 0){
-        LogWrite("OSCILLOSCOPE ERROR: cannot create Socket.\n");
+        LogWrite(LOG_EVENT,"OSCILLOSCOPE ERROR: cannot create Socket.\n");
         WSACleanup();
 		return 1;
 	}
@@ -107,7 +107,7 @@ int OSC_Init ( void )
 
 	UDPbind = connect(listenSocket, (struct sockaddr *)&Client_addr, sizeof(Client_addr));
     if (UDPbind < 0){
-        LogWrite("OSCILLOSCOPE ERROR: Cannot connect to Oscilloscope.\n");
+        LogWrite(LOG_EVENT,"OSCILLOSCOPE ERROR: Cannot connect to Oscilloscope.\n");
     	closesocket(listenSocket);
         WSACleanup();
 		return 1;
@@ -147,7 +147,7 @@ int OSC_Config_Timebase ( char *input_time_sec )
 	res = send(listenSocket, Buffer, strlen(Buffer), 0);
 	if(res < 0){
 		sprintf  ( log_buffer , "ERROR OSC_Config_Timebase, cannot configurate timebase\n" );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 		
 		return EXECUTED_FAULT;
 	}
@@ -155,7 +155,7 @@ int OSC_Config_Timebase ( char *input_time_sec )
 	unsigned char	rxBuffer[1024] = {0};
 	if(getOscResponse(rxBuffer) == EXECUTED_FAULT){
 		sprintf  ( log_buffer , "ERROR OSC_Config_Timebase, cannot configurate timebase\n" );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 		
 		return EXECUTED_FAULT;
 	}
@@ -185,7 +185,7 @@ int OSC_Config_Channel ( tOscChannelConfig *CfgChannel )
 	else
 	{
 		sprintf  ( log_buffer , "ERROR OSC_Config_Channel: unexpected Channel value (%d)" , CfgChannel->Channel );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 		
 		return EXECUTED_FAULT;
     }
@@ -197,7 +197,7 @@ int OSC_Config_Channel ( tOscChannelConfig *CfgChannel )
 	case 1:   IsEnabled = '1';    break;
 	default:
 		sprintf  ( log_buffer , "ERROR OSC_Config_Channel: unexpected IsEnabled value (%d)" , CfgChannel->IsEnabled );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 		
 		return EXECUTED_FAULT;
 	break;
@@ -208,7 +208,7 @@ int OSC_Config_Channel ( tOscChannelConfig *CfgChannel )
 	res = send(listenSocket, Buffer, strlen(Buffer), 0);
 	if(res < 0){
 		sprintf  ( log_buffer , "ERROR OSC_Config_Channel, cannot configurate channel %s\n", InpChStr );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 		
 		return EXECUTED_FAULT;
 	}
@@ -216,7 +216,7 @@ int OSC_Config_Channel ( tOscChannelConfig *CfgChannel )
 	unsigned char	rxBuffer[1024] = {0};
 	if(getOscResponse(rxBuffer) == EXECUTED_FAULT){
 		sprintf  ( log_buffer , "ERROR OSC_Config_Timebase, cannot configurate timebase\n" );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 		
 		return EXECUTED_FAULT;
 	}
@@ -250,7 +250,7 @@ int OSC_Config_Trigger ( tOscTriggerConfig *CfgTrigger )
 	res = send(listenSocket, Buffer, strlen(Buffer), 0);
 	if(res < 0){
 		sprintf  ( log_buffer , "ERROR OSC_Config_Trigger, cannot configurate trigger at channel %d\n", CfgTrigger->Source );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 		
 		return EXECUTED_FAULT;
 	}
@@ -258,7 +258,7 @@ int OSC_Config_Trigger ( tOscTriggerConfig *CfgTrigger )
 	unsigned char	rxBuffer[1024] = {0};
 	if(getOscResponse(rxBuffer) == EXECUTED_FAULT){
 		sprintf  ( log_buffer , "ERROR OSC_Config_Trigger, cannot read response\n" );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 		
 		return EXECUTED_FAULT;
 	}
@@ -285,7 +285,7 @@ int OSC_Init_Acquisition ( int chId )
 	else
 	{
 		sprintf  ( log_buffer , "ERROR OSC_Config_Channel: unexpected Channel value (%d)" , chId );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 		
 		return EXECUTED_FAULT;
     }
@@ -295,7 +295,7 @@ int OSC_Init_Acquisition ( int chId )
 	res = send(listenSocket, Buffer, strlen(Buffer), 0);
 	if(res < 0){
 		sprintf  ( log_buffer , "ERROR OSC_Stop_Acquisition, cannot stop acquisition\n" );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 		
 		return EXECUTED_FAULT;
 	}
@@ -303,7 +303,7 @@ int OSC_Init_Acquisition ( int chId )
 	unsigned char	rxBuffer[1024] = {0};
 	if(getOscResponse(rxBuffer) == EXECUTED_FAULT){
 		sprintf  ( log_buffer , "ERROR OSC_Stop_Acquisition, cannot stop acquisition\n" );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 		
 		return EXECUTED_FAULT;
 	}
@@ -316,14 +316,14 @@ int OSC_Init_Acquisition ( int chId )
 	res = send(listenSocket, Buffer, strlen(Buffer), 0);
 	if(res < 0){
 		sprintf  ( log_buffer , "ERROR OSC_Init_Acquisition, cannot initialize acquisition\n" );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 		
 		return EXECUTED_FAULT;
 	}
 	
 	if(getOscResponse(rxBuffer) == EXECUTED_FAULT){
 		sprintf  ( log_buffer , "ERROR OSC_Init_Acquisition, cannot initialize acquisition\n" );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 		
 		return EXECUTED_FAULT;
 	}
@@ -351,7 +351,7 @@ int OSC_Stop_Acquisition ( int chId )
 	else
 	{
 		sprintf  ( log_buffer , "ERROR OSC_Config_Channel: unexpected Channel value (%d)" , chId );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 		
 		return EXECUTED_FAULT;
     }
@@ -361,7 +361,7 @@ int OSC_Stop_Acquisition ( int chId )
 	res = send(listenSocket, Buffer, strlen(Buffer), 0);
 	if(res < 0){
 		sprintf  ( log_buffer , "ERROR OSC_Stop_Acquisition, cannot stop acquisition\n" );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 		
 		return EXECUTED_FAULT;
 	}
@@ -369,7 +369,7 @@ int OSC_Stop_Acquisition ( int chId )
 	unsigned char	rxBuffer[1024] = {0};
 	if(getOscResponse(rxBuffer) == EXECUTED_FAULT){
 		sprintf  ( log_buffer , "ERROR OSC_Stop_Acquisition, cannot stop acquisition\n" );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 		
 		return EXECUTED_FAULT;
 	}
@@ -396,13 +396,13 @@ int OSC_Read_Acquisition ( unsigned int input_ch )
 	res = send(listenSocket, Buffer, strlen(Buffer), 0);
 	if(res < 0){
 		sprintf  ( log_buffer , "ERROR OSC_Read_Acquisition, cannot send request\n" );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 		
 		return EXECUTED_FAULT;
 	}
 	if(getOscResponse(rxBuffer) == EXECUTED_FAULT){
 		sprintf  ( log_buffer , "ERROR OSC_Read_Acquisition, cannot read amplitude\n" );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 		
 		return EXECUTED_FAULT;
 	}
@@ -414,13 +414,13 @@ int OSC_Read_Acquisition ( unsigned int input_ch )
 	res = send(listenSocket, Buffer, strlen(Buffer), 0);
 	if(res < 0){
 		sprintf  ( log_buffer , "ERROR OSC_Read_Acquisition, cannot send request\n" );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 		
 		return EXECUTED_FAULT;
 	}
 	if(getOscResponse(rxBuffer) == EXECUTED_FAULT){
 		sprintf  ( log_buffer , "ERROR OSC_Read_Acquisition, cannot read frequency\n" );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 		
 		return EXECUTED_FAULT;
 	}
@@ -432,13 +432,13 @@ int OSC_Read_Acquisition ( unsigned int input_ch )
 	res = send(listenSocket, Buffer, strlen(Buffer), 0);
 	if(res < 0){
 		sprintf  ( log_buffer , "ERROR OSC_Read_Acquisition, cannot send request\n" );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 		
 		return EXECUTED_FAULT;
 	}
 	if(getOscResponse(rxBuffer) == EXECUTED_FAULT){
 		sprintf  ( log_buffer , "ERROR OSC_Read_Acquisition, cannot read rise time\n" );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 		
 		return EXECUTED_FAULT;
 	}
@@ -450,13 +450,13 @@ int OSC_Read_Acquisition ( unsigned int input_ch )
 	res = send(listenSocket, Buffer, strlen(Buffer), 0);
 	if(res < 0){
 		sprintf  ( log_buffer , "ERROR OSC_Read_Acquisition, cannot send request\n" );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 		
 		return EXECUTED_FAULT;
 	}
 	if(getOscResponse(rxBuffer) == EXECUTED_FAULT){
 		sprintf  ( log_buffer , "ERROR OSC_Read_Acquisition, cannot read fall time\n" );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 		
 		return EXECUTED_FAULT;
 	}
@@ -468,13 +468,13 @@ int OSC_Read_Acquisition ( unsigned int input_ch )
 	res = send(listenSocket, Buffer, strlen(Buffer), 0);
 	if(res < 0){
 		sprintf  ( log_buffer , "ERROR OSC_Read_Acquisition, cannot send request\n" );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 		
 		return EXECUTED_FAULT;
 	}
 	if(getOscResponse(rxBuffer) == EXECUTED_FAULT){
 		sprintf  ( log_buffer , "ERROR OSC_Read_Acquisition, cannot read maximum voltage\n" );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 		
 		return EXECUTED_FAULT;
 	}
@@ -486,13 +486,13 @@ int OSC_Read_Acquisition ( unsigned int input_ch )
 	res = send(listenSocket, Buffer, strlen(Buffer), 0);
 	if(res < 0){
 		sprintf  ( log_buffer , "ERROR OSC_Read_Acquisition, cannot send request\n" );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 		
 		return EXECUTED_FAULT;
 	}
 	if(getOscResponse(rxBuffer) == EXECUTED_FAULT){
 		sprintf  ( log_buffer , "ERROR OSC_Read_Acquisition, cannot read minimum voltage\n" );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 		
 		return EXECUTED_FAULT;
 	}
@@ -503,13 +503,13 @@ int OSC_Read_Acquisition ( unsigned int input_ch )
 	res = send(listenSocket, Buffer, strlen(Buffer), 0);
 	if(res < 0){
 		sprintf  ( log_buffer , "ERROR OSC_Read_Acquisition, cannot send request\n" );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 		
 		return EXECUTED_FAULT;
 	}
 	if(getOscResponse(rxBuffer) == EXECUTED_FAULT){
 		sprintf  ( log_buffer , "ERROR OSC_Read_Acquisition, cannot read peak to peak\n" );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 		
 		return EXECUTED_FAULT;
 	}
@@ -521,13 +521,13 @@ int OSC_Read_Acquisition ( unsigned int input_ch )
 	res = send(listenSocket, Buffer, strlen(Buffer), 0);
 	if(res < 0){
 		sprintf  ( log_buffer , "ERROR OSC_Read_Acquisition, cannot send request\n" );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 		
 		return EXECUTED_FAULT;
 	}
 	if(getOscResponse(rxBuffer) == EXECUTED_FAULT){
 		sprintf  ( log_buffer , "ERROR OSC_Read_Acquisition, cannot read avarage voltage\n" );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 		
 		return EXECUTED_FAULT;
 	}
@@ -539,13 +539,13 @@ int OSC_Read_Acquisition ( unsigned int input_ch )
 	res = send(listenSocket, Buffer, strlen(Buffer), 0);
 	if(res < 0){
 		sprintf  ( log_buffer , "ERROR OSC_Read_Acquisition, cannot send request\n" );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 		
 		return EXECUTED_FAULT;
 	}
 	if(getOscResponse(rxBuffer) == EXECUTED_FAULT){
 		sprintf  ( log_buffer , "ERROR OSC_Read_Acquisition, cannot read voltage rms\n" );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 		
 		return EXECUTED_FAULT;
 	}
@@ -557,13 +557,13 @@ int OSC_Read_Acquisition ( unsigned int input_ch )
 	res = send(listenSocket, Buffer, strlen(Buffer), 0);
 	if(res < 0){
 		sprintf  ( log_buffer , "ERROR OSC_Read_Acquisition, cannot send request\n" );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 		
 		return EXECUTED_FAULT;
 	}
 	if(getOscResponse(rxBuffer) == EXECUTED_FAULT){
 		sprintf  ( log_buffer , "ERROR OSC_Read_Acquisition, cannot read Positive overshoot\n" );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 		
 		return EXECUTED_FAULT;
 	}
@@ -575,13 +575,13 @@ int OSC_Read_Acquisition ( unsigned int input_ch )
 	res = send(listenSocket, Buffer, strlen(Buffer), 0);
 	if(res < 0){
 		sprintf  ( log_buffer , "ERROR OSC_Read_Acquisition, cannot send request\n" );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 		
 		return EXECUTED_FAULT;
 	}
 	if(getOscResponse(rxBuffer) == EXECUTED_FAULT){
 		sprintf  ( log_buffer , "ERROR OSC_Read_Acquisition, cannot read Negative overshoot\n" );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT,  log_buffer );
 		
 		return EXECUTED_FAULT;
 	}
@@ -604,7 +604,7 @@ int OSC_Get_Measurement ( int MeasId , unsigned int InputCh , double *MeasValue 
     if ( InputCh >= OSC_NUM_CHANNELS )
     {
 		sprintf  ( log_buffer , "ERROR OSC_Get_Measurement: unexpected input channel (%d)" , InputCh );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 		
 		res = EXECUTED_FAULT;
     }
@@ -625,7 +625,7 @@ int OSC_Get_Measurement ( int MeasId , unsigned int InputCh , double *MeasValue 
 		case OSC_MEAS_NEG_OVERSHOOT_PC:   *MeasValue = GlobOscData[InputCh].negative_overshoot;   break;
 		default:
 			sprintf  ( log_buffer , "ERROR OSC_Get_Measurement: unexpected measurement type (%d)" , MeasId );
-			LogWrite ( log_buffer );
+			LogWrite(LOG_EVENT, log_buffer );
 			
 			res = EXECUTED_FAULT;
 		break;

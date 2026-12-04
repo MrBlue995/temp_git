@@ -78,7 +78,7 @@ int Xml_IfEth_BuildBaseBuffer ( tIfEth_TxMsg* tx_msg )
 		break;
 		
 		default:
-			IfLogWrite ( "ERROR Xml_IfEth_BuildBaseBuffer: invalid field type" );
+			LogWrite(LOG_EVENT, "ERROR Xml_IfEth_BuildBaseBuffer: invalid field type" );
 			return -1;
 		break;
 		}
@@ -217,7 +217,7 @@ int Xml_IfEth_LoadTxMsgFields ( CVIXMLElement parent , tIfEth_TxMsg* msg )
 			break;
 			
 			default:
-				IfLogWrite ( "ERROR Xml_LoadIfEth_TxMsgFields: invalid field type" );
+				LogWrite(LOG_EVENT, "ERROR Xml_LoadIfEth_TxMsgFields: invalid field type" );
 			break;
 			}
 		}
@@ -391,7 +391,7 @@ int Xml_IfEth_LoadRxMsgFields ( CVIXMLElement parent , tIfEth_RxMsg* msg )
 			break;
 			
 			default:
-				IfLogWrite ( "ERROR Xml_LoadIfEth_RxMsgFields: invalid field type" );
+				LogWrite(LOG_EVENT, "ERROR Xml_LoadIfEth_RxMsgFields: invalid field type" );
 			break;
 			}
 		}
@@ -467,15 +467,15 @@ int Xml_LoadIfEthernet ( CVIXMLElement parent , tIfEthernet* out )
 	{
 		
 		// node IF_ETHERNET is present ---> read IF configuration
-		IfLogWrite ( "\n------------------------------------" );
-		IfLogWrite ( "Reading IF_ETHERNET configuration..." );
+		LogWrite(LOG_EVENT, "\n------------------------------------" );
+		LogWrite(LOG_EVENT, "Reading IF_ETHERNET configuration..." );
 
 		
 		// read number of available sockets and allocate resources
 		CVIXMLGetNumChildElements ( curr_if , &(out->NumSockets) );
 
 		sprintf  ( log_buffer , "- Number of sockets: %d" , out->NumSockets );
-		IfLogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 	
 
 		if ( out->NumSockets > 0 )
@@ -516,7 +516,7 @@ int Xml_LoadIfEthernet ( CVIXMLElement parent , tIfEthernet* out )
 				}
 				else
 				{
-					IfLogWrite ( "WARNING Xml_LoadIfEthernet: missing IF_ETHERNET TX messages" );
+					LogWrite(LOG_EVENT, "WARNING Xml_LoadIfEthernet: missing IF_ETHERNET TX messages" );
 				}
 
 				
@@ -528,17 +528,17 @@ int Xml_LoadIfEthernet ( CVIXMLElement parent , tIfEthernet* out )
 				}
 				else
 				{
-					IfLogWrite ( "WARNING Xml_LoadIfEthenet: missing IF_ETHERNET RX messages" );
+					LogWrite(LOG_EVENT, "WARNING Xml_LoadIfEthenet: missing IF_ETHERNET RX messages" );
 				}
 			}
 		}
 				
-		IfLogWrite ( "Done!" );
+		LogWrite(LOG_EVENT, "Done!" );
 
 	}
 	else
 	{
-		IfLogWrite ( "WARNING XmlLoader: missing IF_ETHERNET configuration" );
+		LogWrite(LOG_EVENT, "WARNING XmlLoader: missing IF_ETHERNET configuration" );
 	}
 
 	return 0;

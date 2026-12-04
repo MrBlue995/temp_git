@@ -1,0 +1,207 @@
+(Date Time: 12/03/2026 10:25:28) 
+****************************************************************
+LoadTestScript: ..\ESEMPI_XML - VSM\AIM_1553\Test_Sequence_DVI_Crosspoint.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 12/03/2026 10:27:45) 
+****************************************************************
+LoadTestScript: c:\Users\user\Downloads\Test_Sequence_Full.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 12/03/2026 10:28:20) 
+****************************************************************
+LoadTestScript: c:\Users\user\Downloads\Test_Sequence_EngineMode_3.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 12/03/2026 10:29:58) 
+============================================================
+TEST [T00] Check SA17 word 10 bit order (ECS Bleed Air Selected), ITERATION 1
+============================================================
+
+(Date Time: 12/03/2026 10:30:02) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/03/2026 10:30:02) 
+============================================================
+TEST [T01] Pre_Start and Ground_Start - Ground_Idle - Ground_Conditional - Pre_Start, ITERATION 1
+============================================================
+
+(Date Time: 12/03/2026 10:30:41) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/03/2026 10:30:41) Test execution completed!
+
+
+
+(Date Time: 12/03/2026 10:33:07) 
+****************************************************************
+LoadTestScript: c:\Users\user\Downloads\Test_Sequence_Full_1.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 12/03/2026 10:35:27) 
+============================================================
+TEST [T01] Marker, SA17 bit order, date and time, ITERATION 1
+============================================================
+
+(Date Time: 12/03/2026 10:35:46) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/03/2026 10:35:46) 
+============================================================
+TEST [T02] Idle snapshot: Pre_Start, no exceedance, ITERATION 1
+============================================================
+
+(Date Time: 12/03/2026 10:35:56) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/03/2026 10:35:56) 
+============================================================
+TEST [T03] Ground start counter, ITERATION 1
+============================================================
+
+(Date Time: 12/03/2026 10:36:26) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/03/2026 10:36:26) 
+============================================================
+TEST [T05] Hot start (TID 1051), ITERATION 1
+============================================================
+
+(Date Time: 12/03/2026 10:36:45) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/03/2026 10:36:45) 
+============================================================
+TEST [T06] Ng limits (TID 1064, 1010, 1012), ITERATION 1
+============================================================
+
+(Date Time: 12/03/2026 10:37:28) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/03/2026 10:37:28) 
+============================================================
+TEST [T07] Np limits (TID 1065, 1013, 1015), ITERATION 1
+============================================================
+
+(Date Time: 12/03/2026 10:37:54) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/03/2026 10:37:54) 
+============================================================
+TEST [T08] MGT limits (TID 1016, 1018, 1056), ITERATION 1
+============================================================
+
+(Date Time: 12/03/2026 10:38:25) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/03/2026 10:38:25) 
+============================================================
+TEST [T10] FADEC overspeed and over limit discretes (TID 1011, 1014, 1017; 1058 Enhanced), ITERATION 1
+============================================================
+
+(Date Time: 12/03/2026 10:38:50) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/03/2026 10:38:50) 
+============================================================
+TEST [T11] Low oil pressure switches with the sensors not available (TID 1054, 1002), ITERATION 1
+============================================================
+
+(Date Time: 12/03/2026 10:39:14) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/03/2026 10:39:14) 
+============================================================
+TEST [T12] Engine normal shutdown (Ng below 3000 rpm), ITERATION 1
+============================================================
+
+(Date Time: 12/03/2026 10:39:32) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/03/2026 10:39:32) 
+============================================================
+TEST [T13] Oil Cooler Flap in AUTO, ITERATION 1
+============================================================
+
+(Date Time: 12/03/2026 10:39:50) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/03/2026 10:39:50) 
+============================================================
+TEST [T14] Valve commands (anti-ice, oil cooling augmentation, nacelle preheat), ITERATION 1
+============================================================
+
+(Date Time: 12/03/2026 10:40:14) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/03/2026 10:40:14) 
+============================================================
+TEST [T15] Initiated BIT (IBIT), ITERATION 1
+============================================================
+
+(Date Time: 12/03/2026 10:40:27) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/03/2026 10:40:27) 
+============================================================
+TEST [T16] Propeller balance command and aircraft ice (TID 653), ITERATION 1
+============================================================
+
+(Date Time: 12/03/2026 10:40:43) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/03/2026 10:40:43) Test execution completed!
+
+
+
+(Date Time: 12/03/2026 10:41:31) 
+============================================================
+TEST [T08] MGT limits (TID 1016, 1018, 1056), ITERATION 1
+============================================================
+
+(Date Time: 12/03/2026 10:42:01) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/03/2026 10:42:01) 
+============================================================
+TEST [T17] Flight, End_Of_Flight and flight number, ITERATION 1
+============================================================
+
+(Date Time: 12/03/2026 10:42:59) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/03/2026 10:43:00) 
+============================================================
+TEST [T18] Stable flight and Performance Trend record, ITERATION 1
+============================================================
+
+(Date Time: 12/03/2026 10:45:48) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/03/2026 10:45:48) 
+============================================================
+TEST [T19] NIU Fault Reset, ITERATION 1
+============================================================
+
+(Date Time: 12/03/2026 10:46:11) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/03/2026 10:46:11) Test execution completed!
+
+
+
+(Date Time: 12/03/2026 14:41:21) 
+****************************************************************
+LoadTestScript: c:\Users\user\Downloads\Test_Sequence_Full_2.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 12/03/2026 14:41:43) 
+============================================================
+TEST [T01] Marker, SA17 bit order, date and time, ITERATION 1
+============================================================
+
+(Date Time: 12/03/2026 14:42:03) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/03/2026 14:42:03) 
+============================================================
+TEST [T02] Idle snapshot: Pre_Start, no exceedance, ITERATION 1
+============================================================
+
+(Date Time: 12/03/2026 14:42:13) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/03/2026 14:42:13) 
+============================================================
+TEST [T03] Ground start counter, ITERATION 1
+============================================================
+
+(Date Time: 12/03/2026 14:42:18) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/03/2026 14:42:18) Test execution completed!
+
+
+

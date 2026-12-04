@@ -44,7 +44,7 @@ int	Eth_Init ( tIfEth_Socket* sck )
 			break;
 
 		default:
-			IfLogWrite ( "ERROR Eth_Init: invalid socket type" );
+				LogWrite(LOG_EVENT, "ERROR Eth_Init: invalid socket type" );
 			res = ETH_DRV_ERROR;
 			break;
 	}
@@ -73,7 +73,7 @@ int	Eth_Close ( tIfEth_Socket* sck )
 			break;
 
 		default:
-			IfLogWrite ( "ERROR Eth_Close: invalid socket type" );
+			LogWrite(LOG_EVENT, "ERROR Eth_Close: invalid socket type" );
 			res = ETH_DRV_ERROR;
 			break;
 	}
@@ -100,7 +100,7 @@ int Eth_ReadData ( tIfEth_Socket* sck , unsigned char* DataBuffer , int* NumRead
 			break;
 
 		default:
-			IfLogWrite ( "ERROR Eth_ReadData: invalid socket type" );
+			LogWrite(LOG_EVENT, "ERROR Eth_ReadData: invalid socket type" );
 			res = ETH_DRV_ERROR;
 			break;
 	}
@@ -127,7 +127,7 @@ int Eth_WriteData ( tIfEth_Socket* sck , unsigned char* DataBuffer , int NumByte
 			break;
 
 		default:
-			IfLogWrite ( "ERROR Eth_WriteData: invalid socket type" );
+			LogWrite(LOG_EVENT, "ERROR Eth_WriteData: invalid socket type" );
 			res = ETH_DRV_ERROR;
 			break;
 	}
@@ -211,7 +211,7 @@ int IfEthManager_Init ( void )
 			//SetTableCellVal       ( p , tbl , MakePoint(3,(i+1)) , "FAIL" );
 
 			sprintf  ( Ethernet_log_buffer , "IfEthManager_Init: Socket [%s] FAULT" , IfEthernet.SCK[i].name );
-			IfLogWrite ( Ethernet_log_buffer );
+			LogWrite(LOG_EVENT, Ethernet_log_buffer );
 
 			glob_res = ETH_STATUS_FAULT;
 		}
@@ -225,7 +225,7 @@ int IfEthManager_Init ( void )
 			//SetTableCellVal       ( p , tbl , MakePoint(3,(i+1)) , "OK"   );
 
 			sprintf  ( Ethernet_log_buffer , "IfEthManager_Init: Socket [%s] OK"    , IfEthernet.SCK[i].name );
-			IfLogWrite ( Ethernet_log_buffer );
+			LogWrite(LOG_EVENT, Ethernet_log_buffer );
 		}
 	}
 
@@ -634,7 +634,7 @@ void	IfEthManager_CheckTxSmValue(tIfEth_TxMsgField FIELD, unsigned char *curr_bu
 	IfShMem_Read((unsigned char*)&shMemType, FIELD.shmem_address, 1);
 	if (IfEthManager_txValidityCheck(shMemType, FIELD)){
 		sprintf(Ethernet_log_buffer, "****ERROR: signal at address 0x%X size does not match with its type****", FIELD.shmem_address);
-		IfLogWrite(Ethernet_log_buffer);
+		LogWrite(LOG_EVENT, Ethernet_log_buffer);
 		IfEthManager_Thread_Exit = 1;
 		return ;
 	}
@@ -916,7 +916,7 @@ int IfEthManager_AnalyzeRxBuffer ( tIfEth_Socket* sck , unsigned char* inBuf , u
 								{
 									*isChecksumOk = 0;
 									sprintf (Ethernet_log_buffer,"Wrong checksum; received: 0x%x computed: 0x%x", buffer_CHK_conv, computed_CHK);
-									IfLogWrite(Ethernet_log_buffer);
+									LogWrite(LOG_EVENT,Ethernet_log_buffer);
 								}
 								
 								index = index + 4;
@@ -940,7 +940,7 @@ int IfEthManager_AnalyzeRxBuffer ( tIfEth_Socket* sck , unsigned char* inBuf , u
 								{
 									*isChecksumOk = 0;
 									sprintf (Ethernet_log_buffer,"Wrong checksum; received: 0x%x computed: 0x%x", buffer_CHK_conv, computed_CHK);
-									IfLogWrite(Ethernet_log_buffer);
+									LogWrite(LOG_EVENT,Ethernet_log_buffer);
 								}
 								
 								index = index + 2;
@@ -962,7 +962,7 @@ int IfEthManager_AnalyzeRxBuffer ( tIfEth_Socket* sck , unsigned char* inBuf , u
 								{
 									*isChecksumOk = 0;
 									sprintf (Ethernet_log_buffer,"Wrong checksum; received: 0x%x computed: 0x%x", buffer_CHK, computed_CHK);
-									IfLogWrite(Ethernet_log_buffer);
+									LogWrite(LOG_EVENT,Ethernet_log_buffer);
 								}
 								
 								index = index + 1;
@@ -1054,7 +1054,7 @@ static int CVICALLBACK IfEthManager_Thread (void *functionData)
 
 	IfEthManager_Thread_Running = 1;
 
-	IfLogWrite ( "IF_ETHERNET manager thread started" );
+	LogWrite(LOG_EVENT, "IF_ETHERNET manager thread started" );
 
 	// ethernet init operations
 	init_res = IfEthManager_Init();
@@ -1118,7 +1118,7 @@ static int CVICALLBACK IfEthManager_Thread (void *functionData)
 						{
 							sprintf (Ethernet_log_buffer,"%03d:[%02x] "    , buf_idx, DataBuffer[buf_idx] );
 						}
-						IfLogWrite(Ethernet_log_buffer);
+						LogWrite(LOG_EVENT,Ethernet_log_buffer);
 
 						// message not found: discard first byte and restart search from next byte
 						buf_idx = buf_idx + 1;
@@ -1132,7 +1132,7 @@ static int CVICALLBACK IfEthManager_Thread (void *functionData)
 						{
 							sprintf (Ethernet_log_buffer,"SCK %s - RX Message %s with WRONG CHECKSUM (buf_idx: %d)(RX msg_idx: %d)\n",
 									 IfEthernet.SCK[sck_i].name, IfEthernet.SCK[sck_i].RX_MSG[msg_idx].description, buf_idx, msg_idx);
-							IfLogWrite(Ethernet_log_buffer);
+							LogWrite(LOG_EVENT,Ethernet_log_buffer);
 							LogHexBuffer(&(DataBuffer[buf_idx]),IfEthernet.SCK[sck_i].RX_MSG[msg_idx].msg_len);
 							
 							if ( IfEthernet.SCK[sck_i].RX_MSG[msg_idx].nackAddress != 0 )
@@ -1144,7 +1144,7 @@ static int CVICALLBACK IfEthManager_Thread (void *functionData)
 						{
 							sprintf (Ethernet_log_buffer,"SCK %s - RX Message %s (buf_idx: %d)(RX msg_idx: %d)\n",
 									 IfEthernet.SCK[sck_i].name, IfEthernet.SCK[sck_i].RX_MSG[msg_idx].description, buf_idx, msg_idx);
-							IfLogWrite(Ethernet_log_buffer);
+							LogWrite(LOG_EVENT,Ethernet_log_buffer);
 							LogHexBuffer(&(DataBuffer[buf_idx]),IfEthernet.SCK[sck_i].RX_MSG[msg_idx].msg_len);
 
 							// update shared memory with any SMVALUE (variable) field contents
@@ -1212,7 +1212,7 @@ static int CVICALLBACK IfEthManager_Thread (void *functionData)
 						sprintf(Ethernet_log_buffer,"SCK %s - TX Message %s len %d\n", IfEthernet.SCK[sck_i].name                     ,
 								IfEthernet.SCK[sck_i].TX_MSG[msg_j].description,
 								IfEthernet.SCK[sck_i].TX_MSG[msg_j].msg_len    );
-						IfLogWrite(Ethernet_log_buffer);
+						LogWrite(LOG_EVENT,Ethernet_log_buffer);
 						LogHexBuffer(IfEthernet.SCK[sck_i].TX_MSG[msg_j].curr_buffer,
 									 IfEthernet.SCK[sck_i].TX_MSG[msg_j].msg_len    );
 					}
@@ -1232,7 +1232,7 @@ static int CVICALLBACK IfEthManager_Thread (void *functionData)
 
 	IfEthManager_Thread_Running = 0;
 
-	IfLogWrite ( "IF_ETHERNET manager thread terminated" );
+	LogWrite(LOG_EVENT, "IF_ETHERNET manager thread terminated" );
 	
 	SetCtrlVal(mainHandle, PNL_MAIN_BINARYSWITCH_ETHERNET, 0);
 

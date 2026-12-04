@@ -134,11 +134,7 @@ int CVICALLBACK TestStartCallback (int panel, int control, int event, void *call
 	switch (event)
 	{
 		case EVENT_COMMIT:
-			if (ptW != NULL)
-			{
-				fclose(ptW);
-			}
-			ptW = NULL;
+			//LogStartNewTest();
 			TestExe_Start();
 		break;
 	}
@@ -263,7 +259,7 @@ void GUI_LoadTest ( tTestScript* tsc )
 				 tsc->Scope , tsc->PartNumber , tsc->SerialNumber , tsc->OperatorName );
 	             // tsc->Scope , PartNumber , SerialNumber , OperatorName );
 	SetPanelAttribute ( mainHandle , ATTR_TITLE , temp_str ); 
-	LogWrite   ( temp_str );
+	LogWrite(LOG_EVENT, temp_str );
 #endif
 	
 	// set progress bar range and reset to 0

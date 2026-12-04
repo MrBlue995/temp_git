@@ -303,7 +303,7 @@ void Xml_LogIfMilStd1553_BcChannel ( tIfMS1553BcChannel* bc_ch , int bc_ch_index
 	                 bc_ch->ch_resp_timeout_usec , 
 	                 bc_ch->ch_bus_coupling      , c1553BusCouplingStr[bc_ch->ch_bus_coupling] ,
 	                 bc_ch->ch_bit_rate          , c1553BitRateStr    [bc_ch->ch_bit_rate    ] );
-	LogWrite ( log_buffer );
+	LogWrite(LOG_EVENT, log_buffer );
 }
 
 
@@ -315,7 +315,7 @@ void Xml_LogIfMilStd1553_Transfers ( tIfMS1553BcChannel* bc_ch )
 	int i , j;
 	
 	sprintf  ( log_buffer , "-   Number of transfers: %d" , bc_ch->num_transfers );
-	LogWrite ( log_buffer );
+	LogWrite(LOG_EVENT, log_buffer );
 	
 	for ( i=0 ; i<bc_ch->num_transfers ; i++ )
 	{
@@ -339,10 +339,10 @@ void Xml_LogIfMilStd1553_Transfers ( tIfMS1553BcChannel* bc_ch )
                                    bc_ch->TRANSFER[i].rx_rt_address ,
                                    bc_ch->TRANSFER[i].rx_rt_sa_mc   ,
                                    bc_ch->TRANSFER[i].wc_mc         );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 
 		sprintf  ( log_buffer , "-     Number of Fields: %d" , bc_ch->TRANSFER[i].num_fields );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 
 
 		for ( j=0 ; j<bc_ch->TRANSFER[i].num_fields ; j++ )
@@ -361,7 +361,7 @@ void Xml_LogIfMilStd1553_Transfers ( tIfMS1553BcChannel* bc_ch )
                                        bc_ch->TRANSFER[i].FIELD[j].bit_len       ,
 									   bc_ch->TRANSFER[i].FIELD[j].shmem_address ,
 	                                   bc_ch->TRANSFER[i].FIELD[j].shmem_size    );
-			LogWrite ( log_buffer );
+			LogWrite(LOG_EVENT, log_buffer );
 		}
 	}
 }		
@@ -375,7 +375,7 @@ void Xml_LogIfMilStd1553_AcyclicFrames ( tIfMS1553BcChannel* bc_ch )
 	int i , j;
 	
 	sprintf  ( log_buffer , "-   Number of acyclic frames: %d" , bc_ch->num_acyclic_frames );
-	LogWrite ( log_buffer );
+	LogWrite(LOG_EVENT, log_buffer );
 	
 	for ( i=0 ; i<bc_ch->num_acyclic_frames ; i++ )
 	{
@@ -385,17 +385,17 @@ void Xml_LogIfMilStd1553_AcyclicFrames ( tIfMS1553BcChannel* bc_ch )
                               i                                       ,
                               bc_ch->ACYCLIC_FRAME[i].name            ,
                               bc_ch->ACYCLIC_FRAME[i].shmem_flag_addr );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 
 		sprintf  ( log_buffer , "-     Number of Transfers: %d" , bc_ch->ACYCLIC_FRAME[i].num_frame_transfers );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 
 
 		for ( j=0 ; j<bc_ch->ACYCLIC_FRAME[i].num_frame_transfers ; j++ )
 		{
 			sprintf  ( log_buffer , "-       index: %d     Transfer Name: [%s]" ,
                              j , bc_ch->ACYCLIC_FRAME[i].frame_transfer_name[j] );
-			LogWrite ( log_buffer );
+			LogWrite(LOG_EVENT, log_buffer );
 		}
 	}
 }
@@ -409,7 +409,7 @@ void Xml_LogIfMilStd1553_MinorFrames ( tIfMS1553BcChannel* bc_ch )
 	int i , j;
 	
 	sprintf  ( log_buffer , "-   Number of minor frames: %d" , bc_ch->num_minor_frames );
-	LogWrite ( log_buffer );
+	LogWrite(LOG_EVENT, log_buffer );
 	
 	for ( i=0 ; i<bc_ch->num_minor_frames ; i++ )
 	{
@@ -417,17 +417,17 @@ void Xml_LogIfMilStd1553_MinorFrames ( tIfMS1553BcChannel* bc_ch )
                                 "-     Frame Name             [%s]" ,
                                          i                          ,
                                          bc_ch->MINOR_FRAME[i].name );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 
 		sprintf  ( log_buffer , "-     Number of Transfers: %d" , bc_ch->MINOR_FRAME[i].num_frame_transfers );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 
 
 		for ( j=0 ; j<bc_ch->MINOR_FRAME[i].num_frame_transfers ; j++ )
 		{
 			sprintf  ( log_buffer , "-       index: %d     Transfer Name: [%s]" ,
                                j , bc_ch->MINOR_FRAME[i].frame_transfer_name[j] );
-			LogWrite ( log_buffer );
+			LogWrite(LOG_EVENT, log_buffer );
 		}
 	}
 }
@@ -445,17 +445,17 @@ void Xml_LogIfMilStd1553_MajorFrame ( tIfMS1553BcChannel* bc_ch )
                             "-     Minor Frame Time (microsec)  [%d]"   ,
                             bc_ch->MAJOR_FRAME.num_executions        ,
                             bc_ch->MAJOR_FRAME.minor_frame_time_usec );
-	LogWrite ( log_buffer );
+	LogWrite(LOG_EVENT, log_buffer );
 
 	sprintf  ( log_buffer , "-     Number of minor frames: %d" , bc_ch->MAJOR_FRAME.num_minor_frames );
-	LogWrite ( log_buffer );
+	LogWrite(LOG_EVENT, log_buffer );
 
 
 	for ( j=0 ; j<bc_ch->MAJOR_FRAME.num_minor_frames ; j++ )
 	{
 		sprintf  ( log_buffer , "-       index: %d     Minor Frame Name: [%s]" ,
                                  j , bc_ch->MAJOR_FRAME.frame_transfer_name[j] );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 	}
 }
 
@@ -618,7 +618,7 @@ int Xml_LoadIfMilStd1553_AcyclicFrames ( CVIXMLElement parent , tIfMS1553BcChann
 	}
 	else
 	{
-		LogWrite ( "WARNING Xml_LoadIfMilStd1553_AcyclicFrames: missing BC channel acyclic frames" );
+		LogWrite(LOG_EVENT, "WARNING Xml_LoadIfMilStd1553_AcyclicFrames: missing BC channel acyclic frames" );
 	}
 
 	return 0;
@@ -668,7 +668,7 @@ int Xml_LoadIfMilStd1553_MinorFrames ( CVIXMLElement parent , tIfMS1553BcChannel
 	}
 	else
 	{
-		LogWrite ( "WARNING Xml_LoadIfMilStd1553_MinorFrames: missing BC channel minor frames" );
+		LogWrite(LOG_EVENT, "WARNING Xml_LoadIfMilStd1553_MinorFrames: missing BC channel minor frames" );
 	}
 
 	return 0;
@@ -727,8 +727,8 @@ int Xml_LoadIfMilStd1553 ( CVIXMLElement parent , tIfMS1553* out )
 	{
 		
 		// node IF_MIL_STD_1553 is present ---> read IF configuration
-		LogWrite ( "\n------------------------------------" );
-		LogWrite ( "Reading IF_MIL_STD_1553 configuration..." );
+		LogWrite(LOG_EVENT, "\n------------------------------------" );
+		LogWrite(LOG_EVENT, "Reading IF_MIL_STD_1553 configuration..." );
 
 		
 		// BC CHANNELS
@@ -738,7 +738,7 @@ int Xml_LoadIfMilStd1553 ( CVIXMLElement parent , tIfMS1553* out )
 		CVIXMLGetNumChildElements ( bc_channels , &(out->NumBcChannels) );
 
 		sprintf  ( log_buffer , "- Number of BC channels: %d" , out->NumBcChannels );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 	
 
 		if ( out->NumBcChannels > 0 )
@@ -784,7 +784,7 @@ int Xml_LoadIfMilStd1553 ( CVIXMLElement parent , tIfMS1553* out )
 				}
 				else
 				{
-					LogWrite ( "WARNING Xml_LoadIfMilStd1553: missing BC channel transfers" );
+					LogWrite(LOG_EVENT, "WARNING Xml_LoadIfMilStd1553: missing BC channel transfers" );
 				}
 
 				
@@ -798,7 +798,7 @@ int Xml_LoadIfMilStd1553 ( CVIXMLElement parent , tIfMS1553* out )
 				}
 				else
 				{
-					LogWrite ( "WARNING Xml_LoadIfMilStd1553: missing BC channel minor frames" );
+					LogWrite(LOG_EVENT, "WARNING Xml_LoadIfMilStd1553: missing BC channel minor frames" );
 				}
 
 				
@@ -812,7 +812,7 @@ int Xml_LoadIfMilStd1553 ( CVIXMLElement parent , tIfMS1553* out )
 				}
 				else
 				{
-					LogWrite ( "WARNING Xml_LoadIfMilStd1553: missing BC channel major frames" );
+					LogWrite(LOG_EVENT, "WARNING Xml_LoadIfMilStd1553: missing BC channel major frames" );
 				}
 
 				
@@ -826,22 +826,22 @@ int Xml_LoadIfMilStd1553 ( CVIXMLElement parent , tIfMS1553* out )
 				}
 				else
 				{
-					LogWrite ( "WARNING Xml_LoadIfMilStd1553: missing BC channel acyclic frames" );
+					LogWrite(LOG_EVENT, "WARNING Xml_LoadIfMilStd1553: missing BC channel acyclic frames" );
 				}
 			}
 		}
 		else
 		{
-			LogWrite ( "WARNING Xml_LoadIfMilStd1553: missing IF_MIL_STD_1553 BC channels" );
+			LogWrite(LOG_EVENT, "WARNING Xml_LoadIfMilStd1553: missing IF_MIL_STD_1553 BC channels" );
 		}
 				
 		
-		LogWrite ( "Done!" );
+		LogWrite(LOG_EVENT, "Done!" );
 
 	}
 	else
 	{
-		LogWrite ( "WARNING Xml_LoadIfMilStd1553: missing IF_MIL_STD_1553 configuration" );
+		LogWrite(LOG_EVENT, "WARNING Xml_LoadIfMilStd1553: missing IF_MIL_STD_1553 configuration" );
 	}
 
 	

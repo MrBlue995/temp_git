@@ -92,7 +92,7 @@ unsigned int Xml_ConvertStringToUint ( char*               input_string         
 	// error: not found matching string
 	sprintf  ( log_buffer , "ERROR Xml_ConvertStringToUint: invalid value [%s][%d][%s]" ,
 	                                    input_string , num_possible_values , stringx[0] );
-	LogWrite ( log_buffer );	
+	LogWrite(LOG_EVENT, log_buffer );	
 	
 	return -1;
 }
@@ -115,7 +115,7 @@ unsigned int IF_Xml_ConvertStringToUint ( char*               input_string      
 	// error: not found matching string
 	sprintf  ( log_buffer , "ERROR Xml_ConvertStringToUint: invalid value [%s][%d][%s]" ,
 	                                    input_string , num_possible_values , stringx[0] );
-	LogWrite ( log_buffer );
+	LogWrite(LOG_EVENT, log_buffer );
 	
 	return -1;
 }
@@ -169,7 +169,7 @@ void Xml_LogShMemSignals ( tSharedMemory* out )
 	int i;
 	
 	sprintf  ( log_buffer , "Number of Shared Memory signals: %d" , out->NumSignals );
-	LogWrite ( log_buffer );
+	LogWrite(LOG_EVENT, log_buffer );
 	
 	for ( i=0 ; i<out->NumSignals ; i++ )
 	{
@@ -185,7 +185,7 @@ void Xml_LogShMemSignals ( tSharedMemory* out )
 									        out->SIGNAL[i].address   ,
 									        out->SIGNAL[i].mask      ,
 									        out->SIGNAL[i].num_bytes );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 	}
 }		
 
@@ -249,7 +249,7 @@ int Xml_LoadShMemSignals ( char* inputXmlFile , tSharedMemory* out )
 					
 					if (OUTOFRANGEFLAG != -1 && out->SIGNAL[sig_i].address >= OUTOFRANGEFLAG && out->SIGNAL[sig_i].address <= OUTOFRANGEFLAG + 4 * OUTOFRANGENADDR){
 						sprintf(message, "ERROR: addresses from 0x%x to 0x%x are used for out of range values\n", OUTOFRANGEFLAG, OUTOFRANGEFLAG + 4 * OUTOFRANGENADDR);
-						LogWrite(message);
+						LogWrite(LOG_EVENT,message);
 						return (EXECUTED_FAULT);
 					}
 					//sscanf ( temp_buf , "%x" , &(out->SIGNAL[sig_i].address) );
@@ -285,7 +285,7 @@ int Xml_LoadShMemSignals ( char* inputXmlFile , tSharedMemory* out )
 								OUTOFRANGENADDR = out->SIGNAL[sig_i].num_bytes / 4;
 								IfShMem_Write((unsigned char *)&OUTOFRANGENADDR, OUTOFRANGEFLAG - 2, 2 , SM_SEND);
 								if (!OUTOFRANGENADDR)
-									LogWrite("WARNING: out of range buffer has no allocated bytes, out of range check will be disabled during execution");
+									LogWrite(LOG_EVENT,"WARNING: out of range buffer has no allocated bytes, out of range check will be disabled during execution");
 							}
 							//sscanf ( temp_buf , "%d" , &(out->SIGNAL[sig_i].num_bytes) );
 						break;
@@ -339,13 +339,13 @@ int Xml_LoadShMemSignals ( char* inputXmlFile , tSharedMemory* out )
 		}
 		else
 		{
-			LogWrite ( "WARNING Xml_LoadShMemSignals: no signal found" );
+			LogWrite(LOG_EVENT, "WARNING Xml_LoadShMemSignals: no signal found" );
 		}
 	}
 	else
 	{
 		sprintf  ( log_buffer , "ERROR Xml_LoadShMemSignals: cannot access %s configuration file" , inputXmlFile );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 		
 		res = EXECUTED_FAULT;
 	}	
@@ -403,7 +403,7 @@ void Xml_LogTestScript ( tTestScript* out )
 							         out->PartNumber   ,
 							         out->SerialNumber ,
 							         out->NumTest      );
-	LogWrite ( log_buffer );
+	LogWrite(LOG_EVENT, log_buffer );
 	
 	for ( i=0 ; i<out->NumTest ; i++ )
 	{
@@ -419,7 +419,7 @@ void Xml_LogTestScript ( tTestScript* out )
 									 out->TEST[i].num_iterations ,
 									 out->TEST[i].is_fatal       ,
 									 out->TEST[i].NumSteps       );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 
 		for ( j=0 ; j<out->TEST[i].NumSteps ; j++ )
 		{
@@ -435,7 +435,7 @@ void Xml_LogTestScript ( tTestScript* out )
 										 out->TEST[i].STEP[j].sig_name ,
 										 out->TEST[i].STEP[j].data     ,
 										 out->TEST[i].STEP[j].delay_ms );
-			LogWrite ( log_buffer );
+			LogWrite(LOG_EVENT, log_buffer );
 		}
 	}
 }		
@@ -542,7 +542,7 @@ int Xml_LoadTestSteps ( CVIXMLElement parent , tSingleTest* test )
 	else
 	{
 		sprintf  ( log_buffer , "WARNING Xml_LoadTestSteps: no steps found for test id %s" , test->id );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 	}	
 	
 	return res;	
@@ -607,7 +607,7 @@ int Xml_LoadTestScript ( char* inputXmlFile , tTestScript* out )
 				else
 				{
 					sprintf  ( log_buffer , "ERROR Xml_LoadTestScript: CVIXML error for test %d\n" , test_i );
-					LogWrite ( log_buffer );
+					LogWrite(LOG_EVENT, log_buffer );
 		
 					res = EXECUTED_FAULT;
 				}
@@ -627,13 +627,13 @@ int Xml_LoadTestScript ( char* inputXmlFile , tTestScript* out )
 		}
 		else
 		{
-			LogWrite ( "WARNING Xml_LoadTestScript: no test found\n" );
+			LogWrite(LOG_EVENT, "WARNING Xml_LoadTestScript: no test found\n" );
 		}
 	}
 	else
 	{
 		sprintf  ( log_buffer , "ERROR Xml_LoadTestScript: cannot access %s test script file\n" , inputXmlFile );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 		
 		res = EXECUTED_FAULT;
 	}			
@@ -773,7 +773,7 @@ void Xml_LogSwiSignal ( tSwiSignals* out )
 	int i , j;
 	
 	sprintf  ( log_buffer , "SWITCH SIGNAL DATA:");
-	LogWrite ( log_buffer );
+	LogWrite(LOG_EVENT, log_buffer );
 	
 	for ( i=0 ; i<out->NumSignals ; i++ )
 	{
@@ -795,7 +795,7 @@ void Xml_LogSwiSignal ( tSwiSignals* out )
 							   out->SIGNAL[i].ch_l         ,
 							   out->SIGNAL[i].com_h        ,
 							   out->SIGNAL[i].com_l			);
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 	}
 }	
 
@@ -849,7 +849,7 @@ int Xml_Check ( CVIXMLStatus status )
     	CVIXMLGetErrorString ( status , ErrBuffer , ErrBufferLen );
     	
     	sprintf  ( log_buffer , "ERROR Xml_Check: [%s]" , ErrBuffer );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
     	
     	res = -1;
     }
@@ -872,7 +872,7 @@ int Xml_FileLoad ( char* XmlIcdFile )
 	OUTOFRANGENADDR = 0;
     
 	sprintf  ( log_buffer , "\nLoading XML file [%s]...\n" , XmlIcdFile );
-	LogWrite ( log_buffer );
+	LogWrite(LOG_EVENT, log_buffer );
 
     res += Xml_Check ( CVIXMLLoadDocument   ( XmlIcdFile , &currXmlDoc  ) );
 
@@ -881,7 +881,7 @@ int Xml_FileLoad ( char* XmlIcdFile )
     
 	if ( res < 0 )
 	{
-		LogWrite ( "ERROR Xml_FileLoad: could not load XML file contents" );
+		LogWrite(LOG_EVENT, "ERROR Xml_FileLoad: could not load XML file contents" );
 	}
 	else
 	{
@@ -1043,7 +1043,7 @@ int Xml_LoadLedConfig(const char* inputXmlFile, ControlPanelConfig* out)
 
     if (!hRoot)
     {
-        LogWrite("ERROR Xml_LoadLedConfig: cannot access XML file\n");
+        LogWrite(LOG_EVENT,"ERROR Xml_LoadLedConfig: cannot access XML file\n");
         return -1;
     }
 

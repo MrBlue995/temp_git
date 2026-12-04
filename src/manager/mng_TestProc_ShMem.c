@@ -24,7 +24,7 @@ void CmdShMem_SET ( tSingleTest* test , int step_i )
 	if (!test->STEP[step_i].ramp && !test->STEP[step_i].period){
 		sprintf  ( log_buffer , "Step %02d: set signal [%s] to [%s]" ,
 		                        (step_i+1) , test->STEP[step_i].sig_name , test->STEP[step_i].data );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 	}
 }		
 
@@ -47,7 +47,7 @@ void CmdShMem_ASK_CMD ( tSingleTest* test , int step_i )
 		sprintf  ( log_buffer , "Step %02d: asked signal [%s]\n"
 	      	 	                 "data inserted by operator: [%s]\n" ,
 	    	                    (step_i+1) , test->STEP[step_i].sig_name , CmdShMem_output_data );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 	}
 }		
 
@@ -63,7 +63,7 @@ void CmdShMem_GET ( tSingleTest* test , int step_i )
 		sprintf  ( log_buffer , "Step %02d: checking signal [%s] data\n"
 		                        "  Waiting for %u Milliseconds" ,
 		                        (step_i+1) , test->STEP[step_i].sig_name , test->STEP[step_i].waitForMs );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 	}
 
 	// pass empty expected data ---> only get, no check
@@ -74,7 +74,7 @@ void CmdShMem_GET ( tSingleTest* test , int step_i )
 		sprintf  ( log_buffer , "Step %02d: get signal [%s] data\n"
 		                        "  Acquired: [%s]" ,
 		                        (step_i+1) , test->STEP[step_i].sig_name , CmdShMem_output_data );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 	}
 }		
 
@@ -93,7 +93,7 @@ void CmdShMem_CHECK ( tSingleTest* test , int step_i )
 		                        "  Expected (from user): [%s]\n"
 		                        "  Waiting for %u Milliseconds" ,
 		                        (step_i+1) , test->STEP[step_i].sig_name , test->STEP[step_i].data , test->STEP[step_i].waitForMs );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 	}
 
 	// pass expected data ---> get and check
@@ -112,7 +112,7 @@ void CmdShMem_CHECK ( tSingleTest* test , int step_i )
 		                        "  Acquired: [%s]\n" 
 								"  Tolerance [%s]",
 		                        (step_i+1) , test->STEP[step_i].sig_name , test->STEP[step_i].data , CmdShMem_output_data , test->STEP[step_i].tolerance );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 	}
 	
 #ifdef ENABLE_REPORT	
@@ -153,7 +153,7 @@ void CmdShMem_ASK_RSP ( tSingleTest* test , int step_i )
 		                        "  Expected (from user): [%s]\n"
 		                        "  Waiting for %u Milliseconds\n" ,
 		                        (step_i+1) , test->STEP[step_i].sig_name , user_data , test->STEP[step_i].waitForMs );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 	}
 
 	// pass expected data ---> get and check
@@ -165,7 +165,7 @@ void CmdShMem_ASK_RSP ( tSingleTest* test , int step_i )
 		                        "  Expected (from user): [%s]\n"
 		                        "  Acquired            : [%s]\n" ,
 		                        (step_i+1) , test->STEP[step_i].sig_name , user_data , CmdShMem_output_data );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 	}
 }		
 
@@ -181,6 +181,6 @@ void CmdShMem_SET_ALL_DIO ( tSingleTest* test , int step_i )
 	if (!test->STEP[step_i].ramp && !test->STEP[step_i].period){
 		sprintf  ( log_buffer , "Step %02d: set all Digital I/O signals to [%s]\n" ,
 		                        (step_i+1) , test->STEP[step_i].data );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 	}
 }

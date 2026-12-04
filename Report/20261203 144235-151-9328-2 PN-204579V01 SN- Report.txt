@@ -1,0 +1,51 @@
+(Date Time: 12/03/2026 14:42:35) 
+****************************************************************
+LoadTestScript: ..\ESEMPI_XML - VSM\AIM_1553\Test_Sequence_DVI_Crosspoint.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 12/03/2026 14:42:55) 
+****************************************************************
+LoadTestScript: c:\Users\user\Downloads\Test_Sequence_Full_2.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 12/03/2026 14:43:29) 
+============================================================
+TEST [T01] Marker, SA17 bit order, date and time, ITERATION 1
+============================================================
+
+(Date Time: 12/03/2026 14:43:49) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/03/2026 14:43:49) 
+============================================================
+TEST [T02] Idle snapshot: Pre_Start, no exceedance, ITERATION 1
+============================================================
+
+(Date Time: 12/03/2026 14:43:59) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/03/2026 14:43:59) 
+============================================================
+TEST [T03] Ground start counter, ITERATION 1
+============================================================
+
+(Date Time: 12/03/2026 14:44:30) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/03/2026 14:44:30) 
+============================================================
+TEST [T05] Hot start (TID 1051), ITERATION 1
+============================================================
+
+(Date Time: 12/03/2026 14:44:49) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/03/2026 14:44:50) 
+============================================================
+TEST [T06] Ng limits (TID 1064, 1010, 1012), ITERATION 1
+============================================================
+
+(Date Time: 12/03/2026 14:45:24) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/03/2026 14:45:24) Test execution completed!
+
+
+

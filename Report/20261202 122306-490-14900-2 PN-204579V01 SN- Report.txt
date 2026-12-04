@@ -1,0 +1,45 @@
+(Date Time: 12/02/2026 12:23:06) 
+****************************************************************
+LoadTestScript: ..\ESEMPI_XML - VSM\AIM_1553\Test_Sequence_DVI_Crosspoint.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 12/02/2026 12:23:10) 
+============================================================
+TEST [GPIO-03] SET GPIOA7 LOW, ITERATION 1
+============================================================
+
+(Date Time: 12/02/2026 12:23:10) OVERALL TEST ITERATION RESULT: FAIL
+
+(Date Time: 12/02/2026 12:23:10) Test execution completed!
+
+
+
+(Date Time: 12/02/2026 12:23:21) 
+============================================================
+TEST [GPIO-03] SET GPIOA7 LOW, ITERATION 1
+============================================================
+
+(Date Time: 12/02/2026 12:23:21) OVERALL TEST ITERATION RESULT: FAIL
+
+(Date Time: 12/02/2026 12:23:21) Test execution completed!
+
+
+
+(Date Time: 12/02/2026 12:23:44) 
+============================================================
+TEST [GPIO-03] SET GPIOA7 LOW, ITERATION 1
+============================================================
+
+(Date Time: 12/02/2026 12:24:17) OVERALL TEST ITERATION RESULT: FAIL
+
+(Date Time: 12/02/2026 12:24:18) Test execution completed!
+
+
+
+(Date Time: 12/02/2026 12:24:19) 
+============================================================
+TEST [GPIO-03] SET GPIOA7 LOW, ITERATION 1
+============================================================
+
+(Date Time: 12/02/2026 12:25:02) OVERALL TEST ITERA

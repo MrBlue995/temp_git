@@ -1,0 +1,25 @@
+(Date Time: 12/02/2026 15:40:22) 
+****************************************************************
+LoadTestScript: ..\ESEMPI_XML - VSM\AIM_1553\Test_Sequence_DVI_Crosspoint.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 12/02/2026 15:41:07) 
+****************************************************************
+LoadTestScript: c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML - NIU\Test_Sequence.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 12/02/2026 15:44:25) 
+============================================================
+TEST [T01] NIU Fault Reset, ITERATION 1
+============================================================
+
+(Date Time: 12/02/2026 15:44:27) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/02/2026 15:44:27) Test execution completed!
+
+
+
+(Date Time: 12/02/2026 15:48:50) 
+==================================================

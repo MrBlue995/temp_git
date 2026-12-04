@@ -387,7 +387,7 @@ int Xml_LoadIfStanag3910_AcyclicFrames ( CVIXMLElement parent , tIfMS3910BusCont
 	}
 	else
 	{
-		IfLogWrite ( "WARNING Xml_LoadIf1553_AcyclicFrames: missing BC channel acyclic frames" );
+		LogWrite(LOG_EVENT, "WARNING Xml_LoadIf1553_AcyclicFrames: missing BC channel acyclic frames" );
 	}
 
 	return 0;
@@ -439,7 +439,7 @@ int Xml_LoadIfStanag3910_MinorFrames ( CVIXMLElement parent , tIfMS3910BusContro
 	}
 	else
 	{
-		IfLogWrite ( "WARNING Xml_LoadIf1553_MinorFrames: missing BC channel minor frames" );
+		LogWrite(LOG_EVENT, "WARNING Xml_LoadIf1553_MinorFrames: missing BC channel minor frames" );
 	}
 
 	return 0;
@@ -498,8 +498,8 @@ int Xml_LoadIfStanag3910 ( CVIXMLElement parent , tIfMS3910* out )
 	{
 		
 		// node IF_MIL_STD_1553 is present ---> read IF configuration
-		IfLogWrite ( "\n------------------------------------" );
-		IfLogWrite ( "Reading IF_MIL_STD_1553 configuration..." );
+		LogWrite(LOG_EVENT, "\n------------------------------------" );
+		LogWrite(LOG_EVENT, "Reading IF_MIL_STD_1553 configuration..." );
 
 		IF_Xml_GetChildElemValueByTag ( curr_if , LBL_1553_IP_ADDRESS , out->ipAddress );
 		
@@ -513,7 +513,7 @@ int Xml_LoadIfStanag3910 ( CVIXMLElement parent , tIfMS3910* out )
 		CVIXMLGetNumChildElements ( m1553_channels , &(out->Num1553Channels) );
 
 		sprintf  ( log_buffer , "- Number of 1553 channels: %d" , out->Num1553Channels );
-		IfLogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 	
 
 		if ( out->Num1553Channels > 0 )
@@ -557,7 +557,7 @@ int Xml_LoadIfStanag3910 ( CVIXMLElement parent , tIfMS3910* out )
 				}
 				else
 				{
-					IfLogWrite ( "WARNING Xml_LoadIf1553: missing BC channel transfers" );
+					LogWrite(LOG_EVENT, "WARNING Xml_LoadIf1553: missing BC channel transfers" );
 				}
 
 				// ACYCLIC FRAMES
@@ -571,7 +571,7 @@ int Xml_LoadIfStanag3910 ( CVIXMLElement parent , tIfMS3910* out )
 				}
 				else
 				{
-					IfLogWrite ( "WARNING Xml_LoadIf1553: missing BC channel acyclic frames" );
+					LogWrite(LOG_EVENT, "WARNING Xml_LoadIf1553: missing BC channel acyclic frames" );
 				}
 				
 				// MINOR FRAMES
@@ -582,7 +582,7 @@ int Xml_LoadIfStanag3910 ( CVIXMLElement parent , tIfMS3910* out )
 				}
 				else
 				{
-					IfLogWrite ( "WARNING Xml_LoadIf1553: missing BC channel minor frames" );
+					LogWrite(LOG_EVENT, "WARNING Xml_LoadIf1553: missing BC channel minor frames" );
 				}
 				
 				// MAJOR FRAME
@@ -593,7 +593,7 @@ int Xml_LoadIfStanag3910 ( CVIXMLElement parent , tIfMS3910* out )
 				}
 				else
 				{
-					IfLogWrite ( "WARNING Xml_LoadIf1553: missing BC channel major frames" );
+					LogWrite(LOG_EVENT, "WARNING Xml_LoadIf1553: missing BC channel major frames" );
 				}
 				
 				//// ACYCLIC FRAMES																			//_AM_    Spostato su
@@ -612,14 +612,14 @@ int Xml_LoadIfStanag3910 ( CVIXMLElement parent , tIfMS3910* out )
 		}
 		else
 		{
-			IfLogWrite ( "WARNING Xml_LoadIf1553: missing IF_MIL_STD_1553 channels" );
+			LogWrite(LOG_EVENT,"WARNING Xml_LoadIf1553: missing IF_MIL_STD_1553 channels" );
 		}				
 		
-		IfLogWrite ( "Done!/n" );
+		LogWrite(LOG_EVENT, "Done!/n" );
 	}
 	else
 	{
-		IfLogWrite ( "WARNING Xml_LoadIf1553: missing IF_MIL_STD_1553 configuration" );
+		LogWrite(LOG_EVENT, "WARNING Xml_LoadIf1553: missing IF_MIL_STD_1553 configuration" );
 	}
 	
 	return 0;

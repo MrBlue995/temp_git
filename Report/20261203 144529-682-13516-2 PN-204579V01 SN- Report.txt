@@ -1,0 +1,148 @@
+(Date Time: 12/03/2026 14:45:29) 
+****************************************************************
+LoadTestScript: ..\ESEMPI_XML - VSM\AIM_1553\Test_Sequence_DVI_Crosspoint.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 12/03/2026 14:46:07) 
+****************************************************************
+LoadTestScript: c:\Users\user\Downloads\Test_Sequence_Full_2.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 12/03/2026 14:46:22) 
+============================================================
+TEST [T19] NIU Fault Reset, ITERATION 1
+============================================================
+
+(Date Time: 12/03/2026 14:46:42) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/03/2026 14:46:42) Test execution completed!
+
+
+
+(Date Time: 12/03/2026 14:46:55) 
+============================================================
+TEST [T01] Marker, SA17 bit order, date and time, ITERATION 1
+============================================================
+
+(Date Time: 12/03/2026 14:47:15) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/03/2026 14:47:15) 
+============================================================
+TEST [T02] Idle snapshot: Pre_Start, no exceedance, ITERATION 1
+============================================================
+
+(Date Time: 12/03/2026 14:47:25) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/03/2026 14:47:25) 
+============================================================
+TEST [T03] Ground start counter, ITERATION 1
+============================================================
+
+(Date Time: 12/03/2026 14:47:56) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/03/2026 14:47:56) 
+============================================================
+TEST [T05] Hot start (TID 1051), ITERATION 1
+============================================================
+
+(Date Time: 12/03/2026 14:48:15) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/03/2026 14:48:15) 
+============================================================
+TEST [T06] Ng limits (TID 1064, 1010, 1012), ITERATION 1
+============================================================
+
+(Date Time: 12/03/2026 14:48:59) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/03/2026 14:48:59) 
+============================================================
+TEST [T07] Np limits (TID 1065, 1013, 1015), ITERATION 1
+============================================================
+
+(Date Time: 12/03/2026 14:49:25) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/03/2026 14:49:25) 
+============================================================
+TEST [T08] MGT limits (TID 1016, 1018, 1056), ITERATION 1
+============================================================
+
+(Date Time: 12/03/2026 14:49:55) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/03/2026 14:49:55) 
+============================================================
+TEST [T10] FADEC overspeed and over limit discretes (TID 1011, 1014, 1017, 1058), ITERATION 1
+============================================================
+
+(Date Time: 12/03/2026 14:50:20) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/03/2026 14:50:20) 
+============================================================
+TEST [T11] Low oil pressure switches with the sensors not available (TID 1054, 1002), ITERATION 1
+============================================================
+
+(Date Time: 12/03/2026 14:50:45) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/03/2026 14:50:45) 
+============================================================
+TEST [T12] Engine normal shutdown (Ng below 3000 rpm), ITERATION 1
+============================================================
+
+(Date Time: 12/03/2026 14:51:03) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/03/2026 14:51:03) 
+============================================================
+TEST [T13] Oil Cooler Flap in AUTO, ITERATION 1
+============================================================
+
+(Date Time: 12/03/2026 14:51:21) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/03/2026 14:51:21) 
+============================================================
+TEST [T14] Valve commands (anti-ice, oil cooling augmentation, nacelle preheat), ITERATION 1
+============================================================
+
+(Date Time: 12/03/2026 14:51:46) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/03/2026 14:51:46) 
+============================================================
+TEST [T15] Initiated BIT (IBIT), ITERATION 1
+============================================================
+
+(Date Time: 12/03/2026 14:51:59) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/03/2026 14:51:59) 
+============================================================
+TEST [T16] Propeller balance command and aircraft ice (TID 653), ITERATION 1
+============================================================
+
+(Date Time: 12/03/2026 14:52:16) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/03/2026 14:52:16) 
+============================================================
+TEST [T17] Flight, End_Of_Flight and flight number, ITERATION 1
+============================================================
+
+(Date Time: 12/03/2026 14:53:15) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/03/2026 14:53:15) 
+============================================================
+TEST [T18] Stable flight and Performance Trend record, ITERATION 1
+============================================================
+
+(Date Time: 12/03/2026 14:56:03) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/03/2026 14:56:03) 
+============================================================
+TEST [T19] NIU Fault Reset, ITERATION 1
+============================================================
+
+(Date Time: 12/03/2026 14:56:22) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/03/2026 14:56:22) 
+============================================================
+TEST [T21] Shutdown mode 14: Stop_Engine 30 s, Manual Emergency Shutdown, FADEC Fail to Autorelight, ITERATION 1
+============================================================
+
+(Date Time: 12/03/2026 15:02:00) OVERALL

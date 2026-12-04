@@ -271,7 +271,7 @@ int	check3910Return( int errval ){
 	{
 		errMsg = ApiGetErrorMessage(errval);
 		sprintf  ( m3910_log_buffer , "Error on 3910 card: %s\n", errMsg );
-    	IfLogWrite(m3910_log_buffer);
+    	LogWrite(LOG_EVENT, m3910_log_buffer);
 		
 		return (MS1553_DRV_ERROR);
 	}
@@ -649,7 +649,7 @@ int BC3910_SetupAcyclicFrames ( tIfMS3910Channel* ch )
 			{
 				// error: transfer name not found
 				sprintf  ( m3910_log_buffer , "ERROR Setup1553BusController: transfer name %s into acyclic frame not found" , ch->BC.ACYCLIC_FRAME[i].frame_transfer_name[j] );
-				IfLogWrite ( m3910_log_buffer );
+				LogWrite(LOG_EVENT, m3910_log_buffer );
 	
 				res = MS1553_DRV_ERROR;
 				break;
@@ -702,7 +702,7 @@ int BC3910_SetupMajorMinorFrames(tIfMS3910Channel* ch)
                 "ERROR Setup3910BusController: major-frame minor '%s' not found",
                 ch->BC.MAJOR_FRAME.frame_transfer_name[i]);
 
-            IfLogWrite(m3910_log_buffer);
+            LogWrite(LOG_EVENT, m3910_log_buffer);
             return MS1553_DRV_ERROR;
         }
 
@@ -752,7 +752,7 @@ int BC3910_SetupMajorMinorFrames(tIfMS3910Channel* ch)
                     transfer_name,
                     ch->BC.Minor_Frame[minorf_id].name);
 
-                IfLogWrite(m3910_log_buffer);
+                LogWrite(LOG_EVENT,m3910_log_buffer);
                 return MS1553_DRV_ERROR;
             }
 
@@ -773,7 +773,7 @@ int BC3910_SetupMajorMinorFrames(tIfMS3910Channel* ch)
                     "ERROR: transfer index for '%s' not found",
                     transfer_name);
 
-                IfLogWrite(m3910_log_buffer);
+                LogWrite(LOG_EVENT,m3910_log_buffer);
                 return MS1553_DRV_ERROR;
             }
 
@@ -810,7 +810,7 @@ int BC3910_SetupMajorMinorFrames(tIfMS3910Channel* ch)
                 frameID,
                 tr_num);
 
-            IfLogWrite(m3910_log_buffer);
+            LogWrite(LOG_EVENT,m3910_log_buffer);
             return res;
         }
 
@@ -868,7 +868,7 @@ int BC3910_SetupMajorFrame ( tIfMS3910Channel* ch )
 		{
 			// error: transfer not found
 			sprintf  ( m3910_log_buffer , "ERROR BC1553_SetupMajorFrame: minor frame %s not found" , ch->BC.MAJOR_FRAME.frame_transfer_name[i] );
-			IfLogWrite ( m3910_log_buffer );
+			LogWrite(LOG_EVENT, m3910_log_buffer );
 	
 			res = MS1553_DRV_ERROR;
 			break;
@@ -877,7 +877,7 @@ int BC3910_SetupMajorFrame ( tIfMS3910Channel* ch )
 	
 	if ( rc < 0 )
 	{
-		IfLogWrite ( "ERROR Setup1553BusController: could not create major frame" );
+		LogWrite(LOG_EVENT, "ERROR Setup1553BusController: could not create major frame" );
 
 		res = MS1553_DRV_ERROR;
 	}
@@ -1698,7 +1698,7 @@ int MS3910_SendAcyclicFrame ( tIfMS3910AcyclicFrame frame, tIfMS3910Channel ch, 
 	{
 		errMsg = ApiGetErrorMessage(res);
 		sprintf  ( m3910_log_buffer , "Error on 3910 card: %s\n", errMsg );
-    	IfLogWrite_TEMP(m3910_log_buffer);
+    	LogWrite(LOG_EVENT, m3910_log_buffer);
 	}
 	
 	res = ApiCmdBCAcycSend(ulModHandle, 0, API_BC_ACYC_SEND_IMMEDIATELY, 0, 0);

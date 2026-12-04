@@ -30,13 +30,13 @@ int	PSU_Init( void ){
     WSADATA wsaData;
     wsastartup = WSAStartup(wVersionRequested, &wsaData);
     if (wsastartup != NO_ERROR){
-        LogWrite("PSU ERROR: Cannot initialize communication with PSU\n");
+        LogWrite(LOG_EVENT,"PSU ERROR: Cannot initialize communication with PSU\n");
 		return 1;
 	}
     /* Creazione della Socket che si porrà in ascolto di richieste del Client*/
     PrimarylistenSocket = socket(AF_INET, SOCK_STREAM, 0);
     if (PrimarylistenSocket < 0){
-        LogWrite("PSU ERROR: cannot create Socket.\n");
+        LogWrite(LOG_EVENT,"PSU ERROR: cannot create Socket.\n");
         WSACleanup();
 		return 1;
 	}
@@ -47,7 +47,7 @@ int	PSU_Init( void ){
 
 	UDPbind = connect(PrimarylistenSocket, (struct sockaddr *)&Client_addr, sizeof(Client_addr));
     if (UDPbind < 0){
-        LogWrite("PSU ERROR: Cannot connect to PSU.\n");
+        LogWrite(LOG_EVENT,"PSU ERROR: Cannot connect to PSU.\n");
     	closesocket(PrimarylistenSocket);
         WSACleanup();
 		return 1;
@@ -68,7 +68,7 @@ int	PSU_Init( void ){
     /* Creazione della Socket che si porrà in ascolto di richieste del Client*/
     SecondarylistenSocket = socket(AF_INET, SOCK_STREAM, 0);
     if (SecondarylistenSocket < 0){
-        LogWrite("PSU ERROR: cannot create Socket.\n");
+        LogWrite(LOG_EVENT,"PSU ERROR: cannot create Socket.\n");
         WSACleanup();
 		return 2;
 	}
@@ -79,7 +79,7 @@ int	PSU_Init( void ){
 
 	UDPbind = connect(SecondarylistenSocket, (struct sockaddr *)&Client_addr, sizeof(Client_addr));
     if (UDPbind < 0){
-        LogWrite("PSU ERROR: Cannot connect to PSU.\n");
+        LogWrite(LOG_EVENT,"PSU ERROR: Cannot connect to PSU.\n");
     	closesocket(SecondarylistenSocket);
         WSACleanup();
 		return 2;
@@ -135,7 +135,7 @@ void CmdPsu_MPMC_OUTPUT ( tSingleTest* test , int step_i , int psu_num )
 		if(OutMessage[0] != '0'){
 		
 			sprintf(log_buffer, "PSU ERROR %s", OutMessage);
-			LogWrite(log_buffer);
+			LogWrite(LOG_EVENT,log_buffer);
 			CmdRes = -1;
 			break;
 		}
@@ -150,7 +150,7 @@ void CmdPsu_MPMC_OUTPUT ( tSingleTest* test , int step_i , int psu_num )
 
 	// log step description
 	sprintf  ( log_buffer , "Step %02d: set PSU output [%d] for PSU%d\n" , (step_i+1) , input_status , psu_num );
-	LogWrite ( log_buffer );
+	LogWrite(LOG_EVENT, log_buffer );
 }		
 		
 
@@ -190,7 +190,7 @@ void CmdPsu_MPMC_VOLTAGE ( tSingleTest* test , int step_i , int psu_num )
 		if(OutMessage[0] != '0'){
 		
 			sprintf(log_buffer, "PSU ERROR %s", OutMessage);
-			LogWrite(log_buffer);
+			LogWrite(LOG_EVENT,log_buffer);
 			CmdRes = -1;
 			break;
 		}
@@ -205,7 +205,7 @@ void CmdPsu_MPMC_VOLTAGE ( tSingleTest* test , int step_i , int psu_num )
 
 	// log step description
 	sprintf  ( log_buffer , "Step %02d: set PSU voltage [%f] for PSU%d\n" , (step_i+1) , input_voltage , psu_num );
-	LogWrite ( log_buffer );
+	LogWrite(LOG_EVENT, log_buffer );
 }
 
 /**********************************************************************************/
@@ -258,7 +258,7 @@ void CmdPsu_GET_CURRENT ( tSingleTest* test , int step_i , int psu_num )
 	                        "  Acquired: [%f]\n" ,
 	                        (step_i+1) , measurement_MPMC_SECONDARY );		
 	}
-	LogWrite ( log_buffer );
+	LogWrite(LOG_EVENT, log_buffer );
 	
 	SetLedStatus_PSU ( test->STEP[step_i].Result );
 }
@@ -394,7 +394,7 @@ void CmdPsu_CHECK_CURRENT ( tSingleTest* test , int step_i , int psu_num )
 		}		
 	}	
 	
-	LogWrite ( log_buffer );	
+	LogWrite(LOG_EVENT, log_buffer );	
 #ifdef ENABLE_REPORT	
 	char tmpTxt[10] = "";
 	if ( test->STEP[step_i].Result == EXECUTED_SUCCESS )

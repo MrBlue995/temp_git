@@ -1,0 +1,49 @@
+[2026/12/02 15:38:17.034] ****************************************************************
+[2026/12/02 15:38:17.044] LoadTestScript: ..\ESEMPI_XML - VSM\AIM_1553\Test_Sequence_DVI_Crosspoint.xml 
+[2026/12/02 15:38:17.054] ****************************************************************
+[2026/12/02 15:38:17.134]    DVI CROSSPOINT COMMAND     P/N [1234]     S/N [5678]     Operator [LP]
+[2026/12/02 15:38:17.515] Loading XML file [..\ESEMPI_XML - VSM\AIM_1553\IF_1553.xml]...
+[2026/12/02 15:38:17.544] ------------------------------------
+[2026/12/02 15:38:17.554] Reading IF_RSCOM configuration...
+[2026/12/02 15:38:17.554] - Number of COM ports: 0
+[2026/12/02 15:38:17.564] Done!
+[2026/12/02 15:38:17.564] ------------------------------------
+[2026/12/02 15:38:17.574] Reading IF_ETHERNET configuration...
+[2026/12/02 15:38:17.584] - Number of sockets: 0
+[2026/12/02 15:38:17.584] Done!
+[2026/12/02 15:38:17.594] ------------------------------------
+[2026/12/02 15:38:17.604] Reading IF_MIL_STD_1553 configuration...
+[2026/12/02 15:38:17.604] - Number of 1553 channels: 1
+[2026/12/02 15:38:21.134] Done!/n
+[2026/12/02 15:38:21.154] IF_MIL_STD_1553 BC manager thread started
+[2026/12/02 15:38:21.164] Error on 3910 card: Error in connecting to socket
+[2026/12/02 15:38:21.244] Error on 3910 card: No device extension could be found for the specified module handle
+[2026/12/02 15:38:21.244] Error on 3910 card: Failed to get module extension
+[2026/12/02 15:38:21.474] IF_MIL_STD_1553 BC manager thread terminated
+[2026/12/02 15:38:39.534] Loading XML file [c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML - NIU\IF_1553.xml]...
+[2026/12/02 15:38:39.564] ------------------------------------
+[2026/12/02 15:38:39.574] Reading IF_RSCOM configuration...
+[2026/12/02 15:38:39.574] - Number of COM ports: 0
+[2026/12/02 15:38:39.574] Done!
+[2026/12/02 15:38:39.584] ------------------------------------
+[2026/12/02 15:38:39.584] Reading IF_ETHERNET configuration...
+[2026/12/02 15:38:39.584] - Number of sockets: 0
+[2026/12/02 15:38:39.594] Done!
+[2026/12/02 15:38:39.594] ------------------------------------
+[2026/12/02 15:38:39.605] Reading IF_MIL_STD_1553 configuration...
+[2026/12/02 15:38:39.614] - Number of 1553 channels: 1
+[2026/12/02 15:38:40.494] Done!/n
+[2026/12/02 15:38:43.044] ****************************************************************
+[2026/12/02 15:38:43.044] LoadTestScript: c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML - NIU\Test_Sequence.xml 
+[2026/12/02 15:38:43.054] ****************************************************************
+[2026/12/02 15:38:43.105]    ATP TESTS     P/N [1234]     S/N [5678]     Operator [GC]
+[2026/12/02 15:40:04.429] IF_MIL_STD_1553 BC manager thread started
+[2026/12/02 15:40:04.439] Error on 3910 card: Error in server communication
+[2026/12/02 15:40:04.479] Error on 3910 card: No device extension could be found for the specified module handle
+[2026/12/02 15:40:04.479] Error on 3910 card: Failed to get module extension
+[2026/12/02 15:40:04.779] IF_MIL_STD_1553 BC manager thread terminated
+[2026/12/02 15:40:12.139] IF_MIL_STD_1553 BC manager thread started
+[2026/12/02 15:40:12.149] Error on 3910 card: Error in server communication
+[2026/12/02 15:40:12.199] Error on 3910 card: No device extension could be found for the specified module handle
+[2026/12/02 15:40:12.199] Error on 3910 card: Failed to get module extension
+[2026/12/02 15:40:12.469] IF_MIL_STD_1553 BC manager thread terminated

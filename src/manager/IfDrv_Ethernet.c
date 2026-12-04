@@ -43,7 +43,7 @@ int	Eth_SocketUDP_Open ( tIfEth_OpDrvData* op_drv                      ,
     if ( res != 0 )
     {
         sprintf  ( Ethernet_log_buffer , "ERROR Eth_SocketUDP_Open: WSAStartup() failed with error %d", res );
-        IfLogWrite ( Ethernet_log_buffer );
+        LogWrite(LOG_EVENT,  Ethernet_log_buffer );
         
         WSACleanup();
         
@@ -56,7 +56,7 @@ int	Eth_SocketUDP_Open ( tIfEth_OpDrvData* op_drv                      ,
 
 	if ( op_drv->sLocHandle == INVALID_SOCKET )
 	{
-        IfLogWrite ( "ERROR Eth_SocketUDP_Open: invalid socket" );
+        LogWrite(LOG_EVENT, "ERROR Eth_SocketUDP_Open: invalid socket" );
 
         return ETH_DRV_ERROR;
     }
@@ -84,7 +84,7 @@ int	Eth_SocketUDP_Open ( tIfEth_OpDrvData* op_drv                      ,
         WSACleanup();
 
         sprintf  ( Ethernet_log_buffer , "ERROR Eth_SocketUDP_Open: bind() failed with error %d", bindErr );
-        IfLogWrite ( Ethernet_log_buffer );
+        LogWrite(LOG_EVENT, Ethernet_log_buffer );
 
         return ETH_DRV_ERROR;	
     }
@@ -118,7 +118,7 @@ int	Eth_SocketUDP_Close ( tIfEth_OpDrvData* op_drv )
         if ( res == SOCKET_ERROR )
         {
 	        sprintf  ( Ethernet_log_buffer , "ERROR Eth_SocketUDP_Close: closesocket(local) failed with error %d", WSAGetLastError() );
-        	IfLogWrite ( Ethernet_log_buffer );
+        	LogWrite(LOG_EVENT, Ethernet_log_buffer );
 
             res = res - 1;
         }
@@ -156,7 +156,7 @@ int Eth_SocketUDP_Send ( tIfEth_OpDrvData* op_drv       ,
 	if ( res == SOCKET_ERROR )
 	{
         sprintf  ( Ethernet_log_buffer , "ERROR Eth_SocketUDP_Send: send failed with error %d\n", WSAGetLastError() );
-        IfLogWrite ( Ethernet_log_buffer );
+        LogWrite(LOG_EVENT, Ethernet_log_buffer );
 
         return ETH_DRV_ERROR;
     }
@@ -220,7 +220,7 @@ int	Eth_SocketTCP_Open ( tIfEth_OpDrvData* op_drv                     ,
     if ( res != 0 )
     {
         sprintf  ( Ethernet_log_buffer , "ERROR Eth_SocketTCP_Open: WSAStartup() failed with error %d", res );
-        IfLogWrite ( Ethernet_log_buffer );
+        LogWrite(LOG_EVENT, Ethernet_log_buffer );
         
         WSACleanup();
         
@@ -233,7 +233,7 @@ int	Eth_SocketTCP_Open ( tIfEth_OpDrvData* op_drv                     ,
 
 	if ( op_drv->sLocHandle == INVALID_SOCKET )
 	{
-        IfLogWrite ( "ERROR Eth_SocketTCP_Open: invalid socket" );
+        LogWrite(LOG_EVENT, "ERROR Eth_SocketTCP_Open: invalid socket" );
 
         return ETH_DRV_ERROR;
     }
@@ -255,7 +255,7 @@ int	Eth_SocketTCP_Open ( tIfEth_OpDrvData* op_drv                     ,
         WSACleanup();
 
         sprintf  ( Ethernet_log_buffer , "ERROR Eth_SocketTCP_Open: bind() failed with error %d", bindErr );
-        IfLogWrite ( Ethernet_log_buffer );
+        LogWrite(LOG_EVENT, Ethernet_log_buffer );
 
         return ETH_DRV_ERROR;	
     }
@@ -297,7 +297,7 @@ int	Eth_SocketTCP_Close ( tIfEth_OpDrvData* op_drv )
         if ( res == SOCKET_ERROR )
         {
 	        sprintf  ( Ethernet_log_buffer , "ERROR Eth_SocketTCP_Close: closesocket(local) failed with error %d", WSAGetLastError() );
-        	IfLogWrite ( Ethernet_log_buffer );
+        	LogWrite(LOG_EVENT, Ethernet_log_buffer );
 
             res = res - 1;
         }
@@ -310,7 +310,7 @@ int	Eth_SocketTCP_Close ( tIfEth_OpDrvData* op_drv )
         if ( res == SOCKET_ERROR )
         {
 	        sprintf  ( Ethernet_log_buffer , "ERROR Eth_SocketTCP_Close: closesocket(remote) failed with error %d", WSAGetLastError() );
-        	IfLogWrite ( Ethernet_log_buffer );
+        	LogWrite(LOG_EVENT, Ethernet_log_buffer );
 
             res = res - 1;
         }
@@ -361,7 +361,7 @@ int Eth_SocketTCP_Send ( tIfEth_OpDrvData* op_drv , unsigned char* DataBuffer , 
 	if ( res == SOCKET_ERROR )
 	{
         sprintf  ( Ethernet_log_buffer , "ERROR Eth_SocketTCP_Send: send failed with error %d\n", WSAGetLastError() );
-        IfLogWrite ( Ethernet_log_buffer );
+        LogWrite(LOG_EVENT,Ethernet_log_buffer );
 
         return ETH_DRV_ERROR;
     }

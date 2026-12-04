@@ -66,7 +66,7 @@ int Xml_LoadIfArinc429_TxLabelFields ( CVIXMLElement parent , tIfArinc429TxLabel
 			sscanf ( temp , "%d" , &(lbl->FIELD[i].bit_len) );
 			
 			if (lbl->FIELD[i].bit_len > 19){
-				LogWrite("ERROR: single field value can't be greater than 19 bits");
+				LogWrite(LOG_EVENT,"ERROR: single field value can't be greater than 19 bits");
 				lbl->FIELD[i].bit_len = 0;
 				return (1);
 			}
@@ -83,7 +83,7 @@ int Xml_LoadIfArinc429_TxLabelFields ( CVIXMLElement parent , tIfArinc429TxLabel
 			sscanf ( temp , "%d" , &(lbl->FIELD[i].shmem_size   ) );
 			
 			if (lbl->FIELD[i].shmem_offset > lbl->FIELD[i].shmem_size * 8){
-				LogWrite("ERROR: Shmem Offset can't be greater than the value itself");
+				LogWrite(LOG_EVENT,"ERROR: Shmem Offset can't be greater than the value itself");
 				lbl->FIELD[i].shmem_offset = 0;
 				return (1);
 			}
@@ -343,8 +343,8 @@ int Xml_LoadIfArinc429 ( CVIXMLElement parent , tIfArinc429* out )
 	{
 		
 		// node IF_ARINC_429 is present ---> read IF configuration
-		LogWrite ( "\n------------------------------------" );
-		LogWrite ( "Reading IF_ARINC_429 configuration..." );
+		LogWrite(LOG_EVENT, "\n------------------------------------" );
+		LogWrite(LOG_EVENT, "Reading IF_ARINC_429 configuration..." );
 
 		Xml_GetChildElemValueByTag ( curr_if , LBL_CARDNUM , temp );
 		sscanf ( temp , "%d" , &CARDNUM );
@@ -356,7 +356,7 @@ int Xml_LoadIfArinc429 ( CVIXMLElement parent , tIfArinc429* out )
 		CVIXMLGetNumChildElements ( tx_channels , &(out->NumTxChannels) );
 
 		sprintf  ( log_buffer , "- Number of TX channels: %d" , out->NumTxChannels );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 	
 
 		if ( out->NumTxChannels > 0 )
@@ -403,13 +403,13 @@ int Xml_LoadIfArinc429 ( CVIXMLElement parent , tIfArinc429* out )
 				}
 				else
 				{
-					LogWrite ( "WARNING Xml_LoadIfArinc429: missing TX channel lables" );
+					LogWrite(LOG_EVENT, "WARNING Xml_LoadIfArinc429: missing TX channel lables" );
 				}
 			}
 		}
 		else
 		{
-			LogWrite ( "WARNING Xml_LoadIfArinc429: missing IF_ARINC_429 TX channels" );
+			LogWrite(LOG_EVENT, "WARNING Xml_LoadIfArinc429: missing IF_ARINC_429 TX channels" );
 		}
 				
 		
@@ -420,7 +420,7 @@ int Xml_LoadIfArinc429 ( CVIXMLElement parent , tIfArinc429* out )
 		CVIXMLGetNumChildElements ( rx_channels , &(out->NumRxChannels) );
 
 		sprintf  ( log_buffer , "- Number of RX channels: %d" , out->NumRxChannels );
-		LogWrite ( log_buffer );
+		LogWrite(LOG_EVENT, log_buffer );
 	
 		if ( out->NumRxChannels > 0 )
 		{
@@ -465,22 +465,22 @@ int Xml_LoadIfArinc429 ( CVIXMLElement parent , tIfArinc429* out )
 				}
 				else
 				{
-					LogWrite ( "WARNING Xml_LoadIfArinc429: missing RX channel lables" );
+					LogWrite(LOG_EVENT, "WARNING Xml_LoadIfArinc429: missing RX channel lables" );
 				}
 			}
 		}
 		else
 		{
-			LogWrite ( "WARNING Xml_LoadIfArinc429: missing IF_ARINC_429 RX channels" );
+			LogWrite(LOG_EVENT, "WARNING Xml_LoadIfArinc429: missing IF_ARINC_429 RX channels" );
 		}
 		
 		
-		LogWrite ( "Done!" );
+		LogWrite(LOG_EVENT, "Done!" );
 
 	}
 	else
 	{
-		LogWrite ( "WARNING Xml_LoadIfArinc429: missing IF_ARINC_429 configuration" );
+		LogWrite(LOG_EVENT, "WARNING Xml_LoadIfArinc429: missing IF_ARINC_429 configuration" );
 	}
 
 	return 0;

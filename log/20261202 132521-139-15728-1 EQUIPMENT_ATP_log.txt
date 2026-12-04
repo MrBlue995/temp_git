@@ -1,0 +1,27 @@
+[2026/12/02 13:25:21.139] ****************************************************************
+[2026/12/02 13:25:21.149] LoadTestScript: ..\ESEMPI_XML - VSM\AIM_1553\Test_Sequence_DVI_Crosspoint.xml 
+[2026/12/02 13:25:21.149] ****************************************************************
+[2026/12/02 13:25:21.219]    DVI CROSSPOINT COMMAND     P/N [1234]     S/N [5678]     Operator [LP]
+[2026/12/02 13:25:21.569] Loading XML file [..\ESEMPI_XML - VSM\AIM_1553\IF_1553.xml]...
+[2026/12/02 13:25:21.589] ------------------------------------
+[2026/12/02 13:25:21.599] Reading IF_RSCOM configuration...
+[2026/12/02 13:25:21.609] - Number of COM ports: 0
+[2026/12/02 13:25:21.609] Done!
+[2026/12/02 13:25:21.619] ------------------------------------
+[2026/12/02 13:25:21.619] Reading IF_ETHERNET configuration...
+[2026/12/02 13:25:21.629] - Number of sockets: 0
+[2026/12/02 13:25:21.639] Done!
+[2026/12/02 13:25:21.649] ------------------------------------
+[2026/12/02 13:25:21.659] Reading IF_MIL_STD_1553 configuration...
+[2026/12/02 13:25:21.659] - Number of 1553 channels: 1
+[2026/12/02 13:25:25.179] Done!/n
+[2026/12/02 13:25:25.189] IF_MIL_STD_1553 BC manager thread started
+[2026/12/02 13:25:27.639] ============================================================
+TEST [GPIO-01] SET GPIOA7 HIGH and LOW, ITERATION 1
+============================================================
+[2026/12/02 13:25:30.799] SERIAL_TO_SPI: MCP23S17 probe failed at address 0 on CS0
+[2026/12/02 13:25:30.799] Step 01 Result: FAIL
+[2026/12/02 13:25:30.979] SERIAL_TO_SPI: MCP23S17 probe failed at address 0 on CS0
+[2026/12/02 13:25:30.989] Step 02 Result: FAIL
+[2026/12/02 13:25:31.069] OVERALL TEST ITERATION RESULT: FAIL
+[2026/12/02 13:26:17.930] IF_MIL_STD_1553 BC manager thread terminated

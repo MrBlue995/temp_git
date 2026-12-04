@@ -151,11 +151,11 @@ int RequestInfoSessionTest(char *output_data, int index)
         
         if (strlen(output_data) == 0)
         {
-            LogWrite("The information request is mandatory. Please insert information request.");
+            	LogWrite(LOG_EVENT,"The information request is mandatory. Please insert information request.");
         }
         else if (i != strlen(output_data))
         {
-            LogWrite("Please insert only alphanumeric characters.");
+            	LogWrite(LOG_EVENT,"Please insert only alphanumeric characters.");
         }
         else
         {
@@ -221,7 +221,7 @@ int ApplicationInit(char *argv[])
     // 4. Initialize CVI runtime environment
     if (InitCVIRTE(0, argv, 0) == 0)
     {
-        LogWrite("ERROR ApplicationInit: InitCVIRTE error (ret=0)");
+        	LogWrite(LOG_EVENT,"ERROR ApplicationInit: InitCVIRTE error (ret=0)");
         return EXECUTED_FAULT;
     }
 	
@@ -242,7 +242,7 @@ int ApplicationInit(char *argv[])
 
     if ((mainHandle < 0) || (menuHandle < 0))
     {
-        LogWrite("ERROR ApplicationInit: LoadPanel error (handle<0)");
+        	LogWrite(LOG_EVENT,"ERROR ApplicationInit: LoadPanel error (handle<0)");
         return EXECUTED_FAULT;
     }
 
@@ -255,7 +255,7 @@ int ApplicationInit(char *argv[])
     // 8. Load shared memory signals from XML
     if (ShMem_LoadSignals("") != EXECUTED_SUCCESS)
     {
-        LogWrite("ERROR: invalid Shared memory xml file");
+        	LogWrite(LOG_EVENT,"ERROR: invalid Shared memory xml file");
         SetCtrlAttribute(mainHandle, PNL_MAIN_TEST_START, ATTR_DIMMED, 1);
     }
 
@@ -282,7 +282,7 @@ int ApplicationInit(char *argv[])
     // 10. Load default test script
     if (TestScript_Load("") == EXECUTED_FAULT)
     {
-        LogWrite("ERROR: invalid Test xml file");
+        	LogWrite(LOG_EVENT,"ERROR: invalid Test xml file");
         SetCtrlAttribute(mainHandle, PNL_MAIN_TEST_START, ATTR_DIMMED, 1);
     }
     else

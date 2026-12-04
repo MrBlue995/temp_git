@@ -1,0 +1,29 @@
+[2026/12/02 12:32:42.889] ****************************************************************
+[2026/12/02 12:32:42.898] LoadTestScript: ..\ESEMPI_XML - VSM\AIM_1553\Test_Sequence_DVI_Crosspoint.xml 
+[2026/12/02 12:32:42.908] ****************************************************************
+[2026/12/02 12:32:42.978]    DVI CROSSPOINT COMMAND     P/N [1234]     S/N [5678]     Operator [LP]
+[2026/12/02 12:32:43.329] Loading XML file [..\ESEMPI_XML - VSM\AIM_1553\IF_1553.xml]...
+[2026/12/02 12:32:43.368] ------------------------------------
+[2026/12/02 12:32:43.378] Reading IF_RSCOM configuration...
+[2026/12/02 12:32:43.378] - Number of COM ports: 0
+[2026/12/02 12:32:43.388] Done!
+[2026/12/02 12:32:43.388] ------------------------------------
+[2026/12/02 12:32:43.388] Reading IF_ETHERNET configuration...
+[2026/12/02 12:32:43.408] - Number of sockets: 0
+[2026/12/02 12:32:43.408] Done!
+[2026/12/02 12:32:43.418] ------------------------------------
+[2026/12/02 12:32:43.428] Reading IF_MIL_STD_1553 configuration...
+[2026/12/02 12:32:43.438] - Number of 1553 channels: 1
+[2026/12/02 12:32:46.968] Done!/n
+[2026/12/02 12:32:46.978] IF_MIL_STD_1553 BC manager thread started
+[2026/12/02 12:32:48.078] ============================================================
+TEST [GPIO-01] SET GPIOA7 HIGH and LOW, ITERATION 1
+============================================================
+[2026/12/02 12:32:53.508] SERIAL_TO_SPI: FT_OpenEx failed (D2XX status 2)
+[2026/12/02 12:32:53.518] SERIAL_TO_SPI: FTDI setup failed at location 0x141
+[2026/12/02 12:32:53.528] Step 01 Result: FAIL
+[2026/12/02 12:32:53.588] SERIAL_TO_SPI: FT_OpenEx failed (D2XX status 2)
+[2026/12/02 12:32:53.588] SERIAL_TO_SPI: FTDI setup failed at location 0x141
+[2026/12/02 12:32:53.598] Step 02 Result: FAIL
+[2026/12/02 12:32:53.668] OVERALL TEST ITERATION RESULT: FAIL
+[2026/12/02 12:34:52.007] IF_MIL_STD_1553 BC manager thread terminated

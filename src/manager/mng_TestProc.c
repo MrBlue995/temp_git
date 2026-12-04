@@ -297,13 +297,13 @@ int CVICALLBACK sqWave_Thread (void *functionData){
 	dData = strtod(test->STEP[step_i].data, NULL);
 	
 	if (test->STEP[step_i].period == 0 || test->STEP[step_i].delay_ms == 0){
-		LogWrite("ERROR: invalid square wave\n");
+			LogWrite(LOG_EVENT,"ERROR: invalid square wave\n");
 		return (1);	
 	}
 	
 	sprintf  ( Message , "Step %02d: Starting %s square wave test with min value(%s), max value(%s), period(%u) for %u ms\n" ,
 		                        (step_i+1) , test->STEP[step_i].cmd , test->STEP[step_i].data, test->STEP[step_i].maxData, test->STEP[step_i].delay_ms, test->STEP[step_i].period);
-	LogWrite ( Message );
+		LogWrite(LOG_EVENT, Message );
 	
 	strcpy(originalData, test->STEP[step_i].data);
 	
@@ -432,7 +432,7 @@ int CVICALLBACK sqWave_Thread (void *functionData){
 				// log step description
 				sprintf  ( log_buffer , "Step %02d: manual action\n"
 				                        "[%s]\n" , (step_i+1) , test->STEP[step_i].data );
-				LogWrite ( log_buffer );
+					LogWrite(LOG_EVENT, log_buffer );
 			}
 			break;			
 			
@@ -458,7 +458,7 @@ int CVICALLBACK sqWave_Thread (void *functionData){
 				                        "[%s]\n"
 				                        "data inserted by operator:\n"
 				                        "[%s]\n" , (step_i+1) , test->STEP[step_i].data , output_data );
-				LogWrite ( log_buffer );
+					LogWrite(LOG_EVENT, log_buffer );
 #ifdef ENABLE_REPORT	
 				char tmpTxt[10] = "";
 				if ( test->STEP[step_i].Result == EXECUTED_SUCCESS )
@@ -485,7 +485,7 @@ int CVICALLBACK sqWave_Thread (void *functionData){
 				
 				// log step description
 				sprintf  ( log_buffer , "Step %02d: wait %s msec (start: %s)\n", (step_i+1) , test->STEP[step_i].data , timeint );
-				LogWrite ( log_buffer );
+					LogWrite(LOG_EVENT, log_buffer );
 				
 				// wait = sequence of 1 sec waits
 				while (    ( (remaining_time - 1000) >  0 )
@@ -518,7 +518,7 @@ int CVICALLBACK sqWave_Thread (void *functionData){
 			case CC_REP_NOTE:
 				// log step description
 				sprintf  ( log_buffer , "Step %02d: NOTE - %s\n", (step_i+1) , test->STEP[step_i].data  );	
-				LogWrite ( log_buffer );
+					LogWrite(LOG_EVENT, log_buffer );
 #ifdef ENABLE_REPORT	
 				//sprintf  ( rep_buffer , "NOTE - %s", test->STEP[step_i].data );
 				sprintf  ( rep_buffer , "\n\n"
@@ -549,7 +549,7 @@ int CVICALLBACK sqWave_Thread (void *functionData){
 				                        "           cmd      [%s]\n"
 				                        "           code     [%d]\n" ,
 				                        (step_i+1) , test->STEP[step_i].port , test->STEP[step_i].cmd , CmdCode );
-				LogWrite ( log_buffer );
+					LogWrite(LOG_EVENT, log_buffer );
 			break;
 		}
 		
@@ -571,7 +571,7 @@ int CVICALLBACK sqWave_Thread (void *functionData){
 		if ( test->STEP[step_i].Result != EXECUTED_SUCCESS )
 		{
 			sprintf  ( log_buffer , "Step %02d Result: %s\n" , (step_i+1) , GetResultString(test->STEP[step_i].Result) );
-			LogWrite ( log_buffer );
+				LogWrite(LOG_EVENT, log_buffer );
 		}		
 		
 		// update GUI
@@ -612,17 +612,17 @@ int CVICALLBACK ramp_Thread (void *functionData){
 	dData = strtod(test->STEP[step_i].data, NULL);
 	
 	if (dData > test->STEP[step_i].rampMaxValue && test->STEP[step_i].ramp > 0){
-		LogWrite("ERROR: invalid ramp\n");
+			LogWrite(LOG_EVENT,"ERROR: invalid ramp\n");
 		return (1);	
 	}
 	else if (dData < test->STEP[step_i].rampMaxValue && test->STEP[step_i].ramp < 0){
-		LogWrite("ERROR: invalid ramp\n");
+			LogWrite(LOG_EVENT,"ERROR: invalid ramp\n");
 		return (1);	
 	}
 	
 	sprintf  ( Message , "Step %02d: Starting %s ramp test with start value(%s), increment(%lf), max value(%lf)\n" ,
 		                        (step_i+1) , test->STEP[step_i].cmd , test->STEP[step_i].data, test->STEP[step_i].ramp, test->STEP[step_i].rampMaxValue);
-	LogWrite ( Message );
+	LogWrite(LOG_EVENT, Message );
 	
 	strcpy(originalData, test->STEP[step_i].data);
 	
@@ -749,7 +749,7 @@ int CVICALLBACK ramp_Thread (void *functionData){
 				// log step description
 				sprintf  ( log_buffer , "Step %02d: manual action\n"
 				                        "[%s]\n" , (step_i+1) , test->STEP[step_i].data );
-				LogWrite ( log_buffer );
+				LogWrite(LOG_EVENT, log_buffer );
 			}
 			break;			
 			
@@ -775,7 +775,7 @@ int CVICALLBACK ramp_Thread (void *functionData){
 				                        "[%s]\n"
 				                        "data inserted by operator:\n"
 				                        "[%s]\n" , (step_i+1) , test->STEP[step_i].data , output_data );
-				LogWrite ( log_buffer );
+				LogWrite(LOG_EVENT, log_buffer );
 #ifdef ENABLE_REPORT	
 				char tmpTxt[10] = "";
 				if ( test->STEP[step_i].Result == EXECUTED_SUCCESS )
@@ -802,7 +802,7 @@ int CVICALLBACK ramp_Thread (void *functionData){
 				
 				// log step description
 				sprintf  ( log_buffer , "Step %02d: wait %s msec (start: %s)\n", (step_i+1) , test->STEP[step_i].data , timeint );
-				LogWrite ( log_buffer );
+				LogWrite(LOG_EVENT, log_buffer );
 				
 				// wait = sequence of 1 sec waits
 				while (    ( (remaining_time - 1000) >  0 )
@@ -834,7 +834,7 @@ int CVICALLBACK ramp_Thread (void *functionData){
 			case CC_REP_NOTE:
 				// log step description
 				sprintf  ( log_buffer , "Step %02d: NOTE - %s\n", (step_i+1) , test->STEP[step_i].data  );	
-				LogWrite ( log_buffer );
+				LogWrite(LOG_EVENT, log_buffer );
 #ifdef ENABLE_REPORT	
 				//sprintf  ( rep_buffer , "NOTE - %s", test->STEP[step_i].data );
 				sprintf  ( rep_buffer , "\n\n"
@@ -865,7 +865,7 @@ int CVICALLBACK ramp_Thread (void *functionData){
 				                        "           cmd      [%s]\n"
 				                        "           code     [%d]\n" ,
 				                        (step_i+1) , test->STEP[step_i].port , test->STEP[step_i].cmd , CmdCode );
-				LogWrite ( log_buffer );
+				LogWrite(LOG_EVENT, log_buffer );
 			break;
 		}
 		
@@ -887,7 +887,7 @@ int CVICALLBACK ramp_Thread (void *functionData){
 		if ( test->STEP[step_i].Result != EXECUTED_SUCCESS )
 		{
 			sprintf  ( log_buffer , "Step %02d Result: %s\n" , (step_i+1) , GetResultString(test->STEP[step_i].Result) );
-			LogWrite ( log_buffer );
+			LogWrite(LOG_EVENT, log_buffer );
 		}		
 		
 		// update GUI
@@ -931,12 +931,12 @@ int CVICALLBACK outOfRange_Thread (void *functionData){
 				break;
 		if(i != ShMem.NumSignals && msgType == 1){
 			sprintf(message, "WARNING: Sent signal(%s) with value out of range\n", ShMem.SIGNAL[i].name);
-			LogWrite(message);
+			LogWrite(LOG_EVENT,message);
 		}
 		else if (i != ShMem.NumSignals && msgType == 2){
 			sprintf(message, "ERROR: Received signal(%s) with value out of range\n", ShMem.SIGNAL[i].name);
 			outOfRangeFlg = 1;
-			LogWrite(message);
+			LogWrite(LOG_EVENT,message);
 		}
 		address = 0;
 		IfShMem_Write((unsigned char*)&address, OUTOFRANGEFLAG + offset, 4, 1);
@@ -1116,9 +1116,9 @@ int TestScript_ExecuteSingleTest ( int test_idx )
 				}
 
 				// log step description
-				sprintf  ( log_buffer , "Step %02d: manual action\n"
+				sprintf  ( log_buffer , "Step %02d: manual action "
 				                        "[%s]\n" , (step_i+1) , test->STEP[step_i].data );
-				LogWrite ( log_buffer );
+				LogWrite(LOG_EVENT, log_buffer );
 			}
 			break;			
 			
@@ -1144,7 +1144,7 @@ int TestScript_ExecuteSingleTest ( int test_idx )
 				                        "[%s]\n"
 				                        "data inserted by operator:\n"
 				                        "[%s]\n" , (step_i+1) , test->STEP[step_i].data , output_data );
-				LogWrite ( log_buffer );
+				LogWrite(LOG_EVENT, log_buffer );
 #ifdef ENABLE_REPORT	
 				char tmpTxt[10] = "";
 				if ( test->STEP[step_i].Result == EXECUTED_SUCCESS )
@@ -1171,7 +1171,7 @@ int TestScript_ExecuteSingleTest ( int test_idx )
 				
 				// log step description
 				sprintf  ( log_buffer , "Step %02d: wait %s msec (start: %s)\n", (step_i+1) , test->STEP[step_i].data , timeint );
-				LogWrite ( log_buffer );
+				LogWrite(LOG_EVENT, log_buffer );
 				
 				// wait = sequence of 1 sec waits
 				while (    ( (remaining_time - 1000) >  0 )
@@ -1204,7 +1204,7 @@ int TestScript_ExecuteSingleTest ( int test_idx )
 			case CC_REP_NOTE:
 				// log step description
 				sprintf  ( log_buffer , "Step %02d: NOTE - %s\n", (step_i+1) , test->STEP[step_i].data  );	
-				LogWrite ( log_buffer );
+				LogWrite(LOG_EVENT, log_buffer );
 #ifdef ENABLE_REPORT	
 				//sprintf  ( rep_buffer , "NOTE - %s", test->STEP[step_i].data );
 				sprintf  ( rep_buffer , "\n\n"
@@ -1229,7 +1229,7 @@ int TestScript_ExecuteSingleTest ( int test_idx )
 			//SERIAL TO SPI
 			case CC_SERIAL_TO_SPI_SET_GPIO:
 		        if (step->ramp != 0 || step->period != 0) {
-		            LogWrite("ERROR SERIAL_TO_SPI SET_GPIO requires a one-shot step\n");
+		            LogWrite(LOG_EVENT,"ERROR SERIAL_TO_SPI SET_GPIO requires a one-shot step\n");
 		            step->Result = EXECUTED_FAULT;
 		        } else {
 		            step->Result = SerialToSpi_SetGpio(CFG_FILE_NAME, step->sig_name,
@@ -1247,7 +1247,7 @@ int TestScript_ExecuteSingleTest ( int test_idx )
 				                        "           cmd      [%s]\n"
 				                        "           code     [%d]\n" ,
 				                        (step_i+1) , test->STEP[step_i].port , test->STEP[step_i].cmd , CmdCode );
-				LogWrite ( log_buffer );
+				LogWrite(LOG_EVENT, log_buffer );
 			break;
 		}
 		dataEnd = clock();
@@ -1265,7 +1265,7 @@ int TestScript_ExecuteSingleTest ( int test_idx )
 		if ( test->STEP[step_i].Result != EXECUTED_SUCCESS )
 		{
 			sprintf  ( log_buffer , "Step %02d Result: %s\n" , (step_i+1) , GetResultString(test->STEP[step_i].Result) );
-			LogWrite ( log_buffer );
+			LogWrite(LOG_EVENT, log_buffer );
 		}
 		
 	}
@@ -1369,7 +1369,7 @@ void ExecuteSelectedTests ( void )
 				                        "TEST [%s] %s, ITERATION %d\n"
 				                        "============================================================\n" ,
 				                        TestSc.TEST[test_i].id , TestSc.TEST[test_i].name , (iter_j+1) );
-				LogWrite ( log_buffer );		
+				LogWrite(LOG_EVENT, log_buffer );		
 				
 #ifdef ENABLE_REPORT				
 				ReportWrite ( log_buffer );
@@ -1388,7 +1388,7 @@ void ExecuteSelectedTests ( void )
 						sprintf  ( log_buffer , "OVERALL TEST ITERATION RESULT: PASS\n" );
 						
 						//LogWrite ( "OVERALL TEST ITERATION RESULT: PASS\n\n\n" );
-						LogWrite ( log_buffer );
+						LogWrite(LOG_EVENT, log_buffer );
 						
 #ifdef ENABLE_REPORT							
 						//ReportWrite ( "OVERALL TEST ITERATION RESULT: PASS\n\n\n" );
@@ -1404,7 +1404,7 @@ void ExecuteSelectedTests ( void )
 						sprintf  ( log_buffer , "OVERALL TEST ITERATION RESULT: FAIL\n" );				
 						
 						//LogWrite ( "OVERALL TEST ITERATION RESULT: FAIL\n\n\n" );
-						LogWrite ( log_buffer );
+						LogWrite(LOG_EVENT, log_buffer );
 						
 #ifdef ENABLE_REPORT							
 						//ReportWrite ( "OVERALL TEST ITERATION RESULT: FAIL\n\n\n" );
@@ -1426,7 +1426,7 @@ void ExecuteSelectedTests ( void )
 								 );						
 						
 						//LogWrite ( "OVERALL TEST ITERATION RESULT: UNEXPECTED\n\n\n" );
-						LogWrite ( log_buffer );
+						LogWrite(LOG_EVENT, log_buffer );
 #ifdef ENABLE_REPORT							
 						//ReportWrite ( "OVERALL TEST ITERATION RESULT: UNEXPECTED\n\n\n" );
 						ReportWrite ( log_buffer );
@@ -1455,7 +1455,7 @@ void ExecuteSelectedTests ( void )
 				     && ( TestSc.TEST[test_i].is_fatal != 0                ) )
 				{
 					// fatal error ---> force test sequence termination
-					LogWrite ( "FATAL ERROR OCCURRED: TEST EXECUTION ABORTED\n\n\n" );
+					LogWrite(LOG_EVENT, "FATAL ERROR OCCURRED: TEST EXECUTION ABORTED\n\n\n" );
 #ifdef ENABLE_REPORT							
 					ReportWrite ( "FATAL ERROR OCCURRED: TEST EXECUTION ABORTED\n\n\n" );
 #endif						
@@ -1515,10 +1515,10 @@ int TestScript_Load ( char* inputXmlFile )
 		strcpy ( TestScriptFile , inputXmlFile );
 	}	
 	
-	LogWrite ( "\n****************************************************************" );
+	LogWrite(LOG_EVENT, "\n****************************************************************" );
 	sprintf  ( log_buffer , "LoadTestScript: %s ",TestScriptFile );
-	LogWrite ( log_buffer );	
-	LogWrite ("****************************************************************\n");
+	LogWrite(LOG_EVENT, log_buffer );	
+	LogWrite(LOG_EVENT,"****************************************************************\n");
 	
 #ifdef ENABLE_REPORT	
 	sprintf ( log_buffer, "\n****************************************************************\n"

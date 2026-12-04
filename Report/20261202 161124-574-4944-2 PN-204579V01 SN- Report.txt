@@ -1,0 +1,217 @@
+(Date Time: 12/02/2026 16:11:24) 
+****************************************************************
+LoadTestScript: ..\ESEMPI_XML - VSM\AIM_1553\Test_Sequence_DVI_Crosspoint.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 12/02/2026 16:11:38) 
+****************************************************************
+LoadTestScript: c:\Users\user\Desktop\EQUIPMENT_ATP_MANAGER\4_Final_Project\ESEMPI_XML - NIU\Test_Sequence.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 12/02/2026 16:31:56) 
+****************************************************************
+LoadTestScript: c:\Users\user\Downloads\Test_Sequence_EngineMode.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 12/02/2026 16:33:18) 
+============================================================
+TEST [T00] Check SA17 word 10 bit order (ECS Bleed Air Selected), ITERATION 1
+============================================================
+
+(Date Time: 12/02/2026 16:33:23) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/02/2026 16:33:23) Test execution completed!
+
+
+
+(Date Time: 12/02/2026 16:33:27) 
+============================================================
+TEST [T00] Check SA17 word 10 bit order (ECS Bleed Air Selected), ITERATION 1
+============================================================
+
+(Date Time: 12/02/2026 16:33:31) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/02/2026 16:33:31) 
+============================================================
+TEST [T01] Pre_Start and Ground_Start - Ground_Idle - Ground_Conditional - Pre_Start, ITERATION 1
+============================================================
+
+(Date Time: 12/02/2026 16:34:10) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/02/2026 16:34:10) Test execution completed!
+
+
+
+(Date Time: 12/02/2026 16:34:19) 
+============================================================
+TEST [T00] Check SA17 word 10 bit order (ECS Bleed Air Selected), ITERATION 1
+============================================================
+
+(Date Time: 12/02/2026 16:34:23) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/02/2026 16:34:23) 
+============================================================
+TEST [T01] Pre_Start and Ground_Start - Ground_Idle - Ground_Conditional - Pre_Start, ITERATION 1
+============================================================
+
+(Date Time: 12/02/2026 16:35:02) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/02/2026 16:35:02) 
+============================================================
+TEST [T02] LSGI_Ground_Start, ITERATION 1
+============================================================
+
+(Date Time: 12/02/2026 16:35:32) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/02/2026 16:35:32) Test execution completed!
+
+
+
+(Date Time: 12/02/2026 16:42:32) 
+****************************************************************
+LoadTestScript: c:\Users\user\Downloads\Test_Sequence_EngineMode_1.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 12/02/2026 16:43:22) 
+============================================================
+TEST [T00] Check SA17 word 10 bit order (ECS Bleed Air Selected), ITERATION 1
+============================================================
+
+(Date Time: 12/02/2026 16:43:26) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/02/2026 16:43:26) Test execution completed!
+
+
+
+(Date Time: 12/02/2026 16:43:41) 
+============================================================
+TEST [T00] Check SA17 word 10 bit order (ECS Bleed Air Selected), ITERATION 1
+============================================================
+
+(Date Time: 12/02/2026 16:43:45) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/02/2026 16:43:45) 
+============================================================
+TEST [T01] Pre_Start and Ground_Start - Ground_Idle - Ground_Conditional - Pre_Start, ITERATION 1
+============================================================
+
+(Date Time: 12/02/2026 16:44:24) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/02/2026 16:44:24) Test execution completed!
+
+
+
+(Date Time: 12/02/2026 16:44:56) 
+============================================================
+TEST [T00] Check SA17 word 10 bit order (ECS Bleed Air Selected), ITERATION 1
+============================================================
+
+(Date Time: 12/02/2026 16:45:00) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/02/2026 16:45:00) 
+============================================================
+TEST [T01] Pre_Start and Ground_Start - Ground_Idle - Ground_Conditional - Pre_Start, ITERATION 1
+============================================================
+
+(Date Time: 12/02/2026 16:45:39) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/02/2026 16:45:39) 
+============================================================
+TEST [T02] LSGI_Ground_Start, ITERATION 1
+============================================================
+
+(Date Time: 12/02/2026 16:46:09) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/02/2026 16:46:09) Test execution completed!
+
+
+
+(Date Time: 12/02/2026 16:46:13) 
+============================================================
+TEST [T00] Check SA17 word 10 bit order (ECS Bleed Air Selected), ITERATION 1
+============================================================
+
+(Date Time: 12/02/2026 16:46:17) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/02/2026 16:46:17) 
+============================================================
+TEST [T01] Pre_Start and Ground_Start - Ground_Idle - Ground_Conditional - Pre_Start, ITERATION 1
+============================================================
+
+(Date Time: 12/02/2026 16:46:56) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/02/2026 16:46:56) 
+============================================================
+TEST [T02] LSGI_Ground_Start, ITERATION 1
+============================================================
+
+(Date Time: 12/02/2026 16:47:25) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/02/2026 16:47:25) 
+============================================================
+TEST [T06] Stable_Flight, ITERATION 1
+============================================================
+
+(Date Time: 12/02/2026 16:49:50) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/02/2026 16:49:50) Test execution completed!
+
+
+
+(Date Time: 12/02/2026 16:52:19) 
+****************************************************************
+LoadTestScript: c:\Users\user\Downloads\Test_Sequence_EngineMode_2.xml 
+P/N [204579V01]     S/N []     Operator [GC]
+****************************************************************
+
+(Date Time: 12/02/2026 16:52:26) 
+============================================================
+TEST [T12] NIU Fault Reset, ITERATION 1
+============================================================
+
+(Date Time: 12/02/2026 16:52:27) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/02/2026 16:52:27) Test execution completed!
+
+
+
+(Date Time: 12/02/2026 16:53:00) 
+============================================================
+TEST [T05] Flight: Take_Off - Flight_Conditional - End_Of_Flight - Ground_Idle, ITERATION 1
+============================================================
+
+(Date Time: 12/02/2026 16:54:23) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/02/2026 16:54:23) 
+============================================================
+TEST [T12] NIU Fault Reset, ITERATION 1
+============================================================
+
+(Date Time: 12/02/2026 16:54:25) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/02/2026 16:54:25) Test execution completed!
+
+
+
+(Date Time: 12/02/2026 16:55:50) 
+============================================================
+TEST [T05] Flight: Take_Off - Flight_Conditional - End_Of_Flight - Ground_Idle, ITERATION 1
+============================================================
+
+(Date Time: 12/02/2026 16:57:13) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/02/2026 16:57:13) 
+============================================================
+TEST [T12] NIU Fault Reset, ITERATION 1
+============================================================
+
+(Date Time: 12/02/2026 16:57:15) OVERALL TEST ITERATION RESULT: PASS
+
+(Date Time: 12/02/2026 16:57:15) Test execution completed!
+
+
+

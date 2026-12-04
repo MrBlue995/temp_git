@@ -19,7 +19,7 @@ void CmdOsc_CONFIG_TIMEBASE ( tSingleTest* test , int step_i )
 {
 	// log step description
 	sprintf  ( log_buffer , "Step %02d: config OSC timebase: [%s]\n" , (step_i+1) , test->STEP[step_i].data );
-	LogWrite ( log_buffer );
+	LogWrite(LOG_EVENT, log_buffer );
 
 	test->STEP[step_i].Result = OSC_Config_Timebase ( test->STEP[step_i].data );
 }
@@ -50,7 +50,7 @@ void CmdOsc_CONFIG_CH ( tSingleTest* test , int step_i )
 	                                                   ChCfg.VerticalRangeV  ,
 	                                                   ChCfg.VerticalOffsetV ,
 	                                                   ChCfg.IsEnabled       );
-	LogWrite ( log_buffer );
+	LogWrite(LOG_EVENT, log_buffer );
 	
 	test->STEP[step_i].Result = OSC_Config_Channel ( &ChCfg );
 }
@@ -79,7 +79,7 @@ void CmdOsc_CONFIG_TRIGGER ( tSingleTest* test , int step_i )
 	                                                               TriggerCfg.Source , TriggerCfg.Source ,
 	                                                               TriggerCfg.LevelV ,
 	                                                               TriggerCfg.Slope  );
-	LogWrite ( log_buffer );
+	LogWrite(LOG_EVENT, log_buffer );
 
 	test->STEP[step_i].Result = OSC_Config_Trigger ( &TriggerCfg );
 }
@@ -95,7 +95,7 @@ void CmdOsc_INIT_ACQUISITION ( tSingleTest* test , int step_i )
 	
 	// log step description
 	sprintf  ( log_buffer , "Step %02d: init OSC acquisition\n" , (step_i+1) );
-	LogWrite ( log_buffer );
+	LogWrite(LOG_EVENT, log_buffer );
 
 	test->STEP[step_i].Result = OSC_Init_Acquisition(InputChannel);
 }	  
@@ -109,7 +109,7 @@ void CmdOsc_STOP_ACQUISITION ( tSingleTest* test , int step_i )
 	
 	// log step description
 	sprintf  ( log_buffer , "Step %02d: stop OSC acquisition\n" , (step_i+1) );
-	LogWrite ( log_buffer );
+	LogWrite(LOG_EVENT, log_buffer );
 
 	test->STEP[step_i].Result = OSC_Stop_Acquisition(InputChannel);
 }
@@ -125,7 +125,7 @@ void CmdOsc_READ_ACQUISITION ( tSingleTest* test , int step_i )
 	// log step description
 	sprintf  ( log_buffer , "Step %02d: read OSC acquisition on channel [%d]\n" ,
 						        (step_i+1) , InputChannel);
-	LogWrite ( log_buffer );
+	LogWrite(LOG_EVENT, log_buffer );
 
 	test->STEP[step_i].Result = OSC_Read_Acquisition(InputChannel-1);
 }
@@ -164,7 +164,7 @@ void CmdOsc_GET_MEASUREMENT ( tSingleTest* test , int step_i , int cmd_code )
 	// log step description
 	sprintf  ( log_buffer , "Step %02d: OSC Ch[%d] Get %s: [%f] %s\n" ,
 	                        (step_i+1) , mChannel , mName , outValue , mUnit );
-	LogWrite ( log_buffer );
+	LogWrite(LOG_EVENT, log_buffer );
 }
 
 
@@ -228,6 +228,6 @@ void CmdOsc_CHECK_MEASUREMENT ( tSingleTest* test , int step_i , int cmd_code )
 		test->STEP[step_i].Result == EXECUTED_FAULT;
 	}
 	
-	LogWrite ( log_buffer );
+	LogWrite(LOG_EVENT, log_buffer );
 }
 

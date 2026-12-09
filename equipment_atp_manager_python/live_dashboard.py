@@ -3,9 +3,14 @@
 from dataclasses import dataclass
 from pathlib import Path
 import struct
+import tkinter as tk
 from tkinter import ttk
 
 from files import read_xml
+from workbench import use_reference
+
+use_reference()
+from workbench_theme import AMBER, BG, EDGE, GREEN, MUTED, RED
 
 
 @dataclass(frozen=True)
@@ -16,10 +21,11 @@ class Control:
     color: str
     na_value: int | None
     choices: dict[int, str]
+    off_color: str = ""
 
     def render(self, raw):
         if raw is None:
-            return "—", "unavailable"
+            return ("" if self.kind == "Led" else "—"), "unavailable"
         if self.kind == "FixedPoint_16":
             if len(raw) != 4:
                 return "Invalid size", "unavailable"
@@ -29,9 +35,9 @@ class Control:
         else:
             value = int.from_bytes(raw, "little")
         if value == self.na_value:
-            return "N/A", "unavailable"
+            return ("" if self.kind == "Led" else "N/A"), "unavailable"
         if self.kind == "Led":
-            return ("● On", self.color) if value else ("○ Off", "unavailable")
+            return "", self.color if value else (self.off_color or ("green" if self.color == "red" else "red"))
         if self.kind == "Text":
             return self.choices.get(value, f"Unmapped ({value})"), ""
         return f"{value:g}" if isinstance(value, float) else str(value), ""
@@ -58,8 +64,9 @@ def load_dashboard(path):
             unavailable = element.get("naValue")
             choices = {int(mapping.attrib["value"], 2): mapping.attrib["text"] for mapping in element.findall("Map")}
             controls.append(Control(element.get("name", signal).strip(), signal, kind,
-                                    element.get("oncolor", "GREEN").lower(),
-                                    int(unavailable) if unavailable else None, choices))
+                                    element.get("oncolor", "GREEN").strip().lower(),
+                                    int(unavailable) if unavailable else None, choices,
+                                    element.get("offcolor", "").strip().lower()))
         groups.append((section, name, tuple(controls)))
     if not groups:
         raise ValueError("The LedPanel has no groups")
@@ -67,47 +74,87 @@ def load_dashboard(path):
 
 
 class Dashboard:
+    """Display XML groups as workbench cards, with an indicator for each LED."""
+
     def __init__(self, parent):
-        view = self.view = ttk.Treeview(parent, columns=("signal", "value"), show="tree headings")
-        view.heading("#0", text="Control")
-        view.heading("signal", text="Shared-memory signal")
-        view.heading("value", text="Value")
-        view.column("#0", width=290, minwidth=140)
-        view.column("signal", width=220, minwidth=130)
-        view.column("value", width=165, minwidth=95)
-        bar = ttk.Scrollbar(parent, orient="vertical", command=view.yview)
-        view.configure(yscrollcommand=bar.set)
+        self.canvas = tk.Canvas(parent, background=BG, highlightthickness=0)
+        bar = ttk.Scrollbar(parent, orient="vertical", command=self.canvas.yview)
+        self.canvas.configure(yscrollcommand=bar.set)
         bar.pack(side="right", fill="y")
-        view.pack(fill="both", expand=True)
-        view.tag_configure("red", foreground="#ad3337")
-        view.tag_configure("green", foreground="#197652")
-        view.tag_configure("yellow", foreground="#8b5715")
-        view.tag_configure("unavailable", foreground="#546b7b")
-        self.rows = {}
+        self.canvas.pack(side="left", fill="both", expand=True)
+        self.content = ttk.Frame(self.canvas, style="Workspace.TFrame", padding=(0, 0, 6, 0))
+        self.window = self.canvas.create_window((0, 0), window=self.content, anchor="nw")
+        self.canvas.bind("<Configure>", self.resize)
+        self.content.bind("<Configure>", lambda _event: self.canvas.configure(scrollregion=self.canvas.bbox("all")))
+        self.cards = []
+        self.rows = []
+        self.columns = 0
+        self.images = {}
+        for name, color in {"red": RED, "green": GREEN, "yellow": AMBER, "unavailable": EDGE}.items():
+            image = tk.PhotoImage(master=parent, width=12, height=12)
+            image.put(color, to=(0, 0, 12, 12))
+            self.images[name] = image
+        self.bind_scroll(self.canvas)
+        self.bind_scroll(self.content)
+
+    def bind_scroll(self, widget):
+        for sequence in ("<MouseWheel>", "<Button-4>", "<Button-5>"):
+            widget.bind(sequence, self.scroll)
+
+    def scroll(self, event):
+        direction = -1 if event.num == 4 or event.delta > 0 else 1
+        self.canvas.yview_scroll(direction * 3, "units")
+        return "break"
+
+    def resize(self, event):
+        self.canvas.itemconfigure(self.window, width=event.width)
+        columns = max(1, min(3, event.width // 305))
+        if self.columns != columns:
+            self.place_cards(columns)
+
+    def place_cards(self, columns):
+        self.columns = columns
+        for column in range(3):
+            self.content.columnconfigure(column, weight=int(column < columns), uniform="cards" if column < columns else "")
+        for index, card in enumerate(self.cards):
+            row, column = divmod(index, columns)
+            card.grid(row=row, column=column, sticky="new", padx=(0, 8), pady=(0, 8))
 
     def set_groups(self, groups):
-        self.view.delete(*self.view.get_children())
+        for child in self.content.winfo_children():
+            child.destroy()
         self.rows.clear()
-        sections = {}
+        self.cards.clear()
         for section, heading, controls in groups:
-            if section and section not in sections:
-                sections[section] = self.view.insert("", "end", text=section, open=True)
-            group = self.view.insert(sections.get(section, ""), "end", text=heading, open=True)
-            for control in controls:
-                item = self.view.insert(group, "end", text=control.label, values=(control.signal, "—"))
-                self.rows[item] = control
+            card = ttk.Frame(self.content, style="Card.TFrame", padding=(12, 9))
+            card.columnconfigure(0, weight=1)
+            title = ttk.Label(card, text=f"{section} / {heading}" if section else heading,
+                              style="Section.TLabel", wraplength=250)
+            title.grid(row=0, columnspan=2, sticky="w", pady=(0, 5))
+            self.cards.append(card)
+            self.bind_scroll(card)
+            self.bind_scroll(title)
+            for index, control in enumerate(controls, 1):
+                name = ttk.Label(card, text=control.label, wraplength=170)
+                name.grid(row=index, column=0, sticky="w", pady=1)
+                value = ttk.Label(card, anchor="e", wraplength=90)
+                value.grid(row=index, column=1, sticky="e", padx=(8, 0), pady=1)
+                self.bind_scroll(name)
+                self.bind_scroll(value)
+                self.rows.append((control, value))
+        self.place_cards(max(1, self.columns))
+        self.canvas.yview_moveto(0)
+        self.refresh(None)
 
     def refresh(self, memory):
-        for item, control in self.rows.items():
-            raw = None
-            if memory:
-                signal = memory.signals.get(control.signal)
-                if signal:
-                    raw = memory.current(signal, missing_ok=True)
-                    value, color = control.render(raw)
-                else:
-                    value, color = "Signal not defined", "unavailable"
-            else:
-                value, color = control.render(raw)
-            if value != self.view.set(item, "value") or tuple(self.view.item(item, "tags")) != (color,):
-                self.view.item(item, values=(control.signal, value), tags=(color,))
+        for control, widget in self.rows:
+            signal = memory.signals.get(control.signal) if memory else None
+            raw = memory.current(signal, missing_ok=True) if signal else None
+            text, color = control.render(raw)
+            if control.kind == "Led":
+                image = self.images.get(color, self.images["unavailable"])
+                if image != getattr(widget, "indicator", None):
+                    widget.configure(image=image)
+                    widget.indicator = image
+            elif widget.cget("text") != text:
+                widget.configure(text=text, foreground=MUTED if color == "unavailable" else "")

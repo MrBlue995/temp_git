@@ -13,7 +13,7 @@ DRIVERS = {"AIM": AimDriver, "Excalibur": ExcaliburDriver}
 
 class LiveMemory(SignalMemory):
     def __init__(self, path, icd):
-        super().__init__(path, None, None)
+        super().__init__(path)
         self.rx_expiry = {}
         self.rx_bytes = {}
         self.flags = set()

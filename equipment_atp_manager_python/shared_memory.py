@@ -73,13 +73,11 @@ class Signal:
 class SignalMemory:
     """Thread-safe byte-addressed store initialized from an original ShMemFile."""
 
-    def __init__(self, path, cancel, prompt):
+    def __init__(self, path):
         self.signals = {}
         self.memory = {}
         self.lock = RLock()
         self.addresses = {}
-        self.cancel = cancel
-        self.prompt = prompt
         for node in read_xml(path):
             name, kind = node.get("Name"), node.get("Type")
             if name == "outOfRangeAddress":
@@ -126,9 +124,7 @@ class SignalMemory:
         self.validate_write(signal)
         self.write_raw(signal.offset, signal.encode(data))
 
-    def execute(self, step, *, cancel=None, prompt=None):
-        cancel = self.cancel if cancel is None else cancel
-        prompt = self.prompt if prompt is None else prompt
+    def execute(self, step, *, cancel, prompt):
         if step.command == "SET_ALL_DIO":
             if step.data not in {"0", "1"}:
                 raise ValueError("SET_ALL_DIO expects 0 or 1")
@@ -173,7 +169,3 @@ class SignalMemory:
 
     def current(self, signal, *, missing_ok=False):
         return self.read(signal)
-
-
-# The offline runner keeps a separate store and never opens a device.
-SimulatedMemory = SignalMemory

@@ -3,6 +3,7 @@
 import ctypes
 from pathlib import Path
 from tempfile import TemporaryDirectory
+from threading import Event
 import unittest
 from unittest.mock import patch
 
@@ -64,15 +65,15 @@ class MemoryTests(unittest.TestCase):
         self.assertEqual(events, [("write", (0x38,)), ("send", "Send")])
         self.assertEqual(memory.read_raw(0x40, 1), b"\x00")
         step = Step({"Port": "SHMEM", "Cmd": "CHECK", "SignalName": "reply_1", "Data": "2"})
-        self.assertEqual(memory.execute(step), ("02", ""))
+        self.assertEqual(memory.execute(step, cancel=Event(), prompt=None), ("02", ""))
         self.assertEqual(memory.read_raw(0x30, 1), b"\x01")
 
     def test_no_received_data_cannot_pass_even_for_zero(self):
         memory = self.memory
         step = Step({"Port": "SHMEM", "Cmd": "CHECK", "SignalName": "reply_1", "Data": "0"})
-        self.assertEqual(memory.execute(step), ("", "No current 1553 value"))
+        self.assertEqual(memory.execute(step, cancel=Event(), prompt=None), ("", "No current 1553 value"))
         memory.receive(RX, (0,))
-        self.assertEqual(memory.execute(step), ("00", ""))
+        self.assertEqual(memory.execute(step, cancel=Event(), prompt=None), ("00", ""))
         with self.assertRaisesRegex(ValueError, "owned by"):
             memory.write(memory.signals["reply_1"], "1")
 
@@ -88,7 +89,9 @@ class MemoryTests(unittest.TestCase):
         self.assertEqual(output.render(b"\x02"), ("I3", ""))
         self.assertEqual(temperature.render(b"\x80")[0], "N/A")
         self.assertEqual(temperature.render(b"\xff")[0], "-1")
-        self.assertEqual(led.render(b"\x01"), ("● On", "red"))
+        self.assertEqual(led.render(b"\x01"), ("", "red"))
+        self.assertEqual(led.render(b"\x00"), ("", "green"))
+        self.assertEqual(led.render(None), ("", "unavailable"))
 
     def test_split_bnr_words(self):
         fields = tuple(Field(word, 0, 16, 0x50, 4, 1, 8, 0, 0, word * 2) for word in (0, 1))

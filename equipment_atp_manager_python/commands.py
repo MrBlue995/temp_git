@@ -1,5 +1,9 @@
 """Command pairs from mng_TestProc.c and the NIU workbench sample format."""
 
+class Unavailable(OSError):
+    """A command cannot run because its interface is unavailable."""
+
+
 LEGACY = {
     "EXCALIBUR": """
         POWER_OFF

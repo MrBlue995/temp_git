@@ -14,7 +14,7 @@ from instruments import Oscilloscope, PowerSupply
 from workbench import REFERENCE, REPO
 
 
-class OfflineWorkflows(unittest.TestCase):
+class ExecutionTests(unittest.TestCase):
     def setUp(self):
         self.temp = TemporaryDirectory()
         self.addCleanup(self.temp.cleanup)
@@ -23,6 +23,15 @@ class OfflineWorkflows(unittest.TestCase):
         self.diagnostic = StringIO()
         self.cancel = Event()
         self.events = []
+        self.input_path.write_text('''<TestSession>
+            <Test Id="T1" FatalError="1">
+                <Step Port="GUI" Cmd="POPUP_MEASURE" Data="Measure"/>
+                <Step Port="GUI" Cmd="WAIT_MSEC" Data="1"/>
+            </Test>
+            <Test Id="T2" NumIterations="2">
+                <Step Port="REP" Cmd="NOTE" Data="Repeat"/>
+            </Test>
+        </TestSession>''')
 
     def run_script(self, prompt=lambda *_: (True, "5.2")):
         return run(load_session(self.input_path), {0, 1}, Configuration(),
@@ -41,51 +50,29 @@ class OfflineWorkflows(unittest.TestCase):
             with self.subTest(path=path):
                 self.assertTrue(load_session(path).tests)
 
-    def test_offline_operator_demo(self):
-        self.input_path = Path(__file__).parent / "examples" / "operator_demo.xml"
+    def test_operator_prompt_and_iterations(self):
         self.assertEqual(self.run_script(), "PASS")
         self.assertIn("Acquired [5.2]", self.report.getvalue())
         self.assertIn("ITERATION 2", self.report.getvalue())
-        self.assertIn("Waited 100 ms", self.diagnostic.getvalue())
+        self.assertIn("Waited 1 ms", self.diagnostic.getvalue())
         self.assertIn(("progress", 3, 3), self.events)
 
     def test_fatal_failure_stops_following_tests(self):
-        self.input_path = Path(__file__).parent / "examples" / "operator_demo.xml"
         self.assertIn("fatal test failure", self.run_script(lambda *_: (False, "")))
         self.assertFalse(any(event[:2] == ("test", 1) for event in self.events))
 
-    def test_hardware_step_offline_cannot_pass(self):
+    def test_psu_commands_go_to_the_live_adapter(self):
         self.input_path.write_text('<TestSession><Step Port="PSU" Cmd="PRIMARY_OUTPUT" Data="1"/></TestSession>')
-        self.assertEqual(self.run_script(), "FAIL")
-        self.assertIn("NOT EXECUTED", self.report.getvalue())
-        self.assertIn("requires bench hardware", self.report.getvalue())
+        with patch("hardware.PowerSupply.execute", return_value=("", "")) as execute:
+            self.assertEqual(self.run_script(), "PASS")
+        self.assertEqual(execute.call_args.args[0].command, "PRIMARY_OUTPUT")
 
     def test_stop_does_not_count_an_incomplete_iteration(self):
-        self.input_path = Path(__file__).parent / "examples" / "operator_demo.xml"
         def stop(*_):
             self.cancel.set()
             return None, ""
         self.assertEqual(self.run_script(stop), "STOPPED")
         self.assertIn("0/3 iterations completed", self.report.getvalue())
-
-    def test_shared_memory_simulation_is_explicit(self):
-        definition = self.input_path.with_name("memory.xml")
-        definition.write_text(
-            '<ShMem><Signal Name="signal" Type="S16" Address="0x10" Default="-4"/></ShMem>'
-        )
-        self.input_path.write_text(
-            '<TestSession><Step Port="SHMEM" Cmd="SET" SignalName="signal" Data="-5"/>'
-            '<Step Port="SHMEM" Cmd="CHECK" SignalName="signal" Data="-6" Tolerance="1"/></TestSession>'
-        )
-        session = load_session(self.input_path)
-        log = RunLog(self.report, self.diagnostic)
-        result = run(session, {0}, Configuration(), self.cancel,
-                     lambda *_: (True, ""), lambda *_: None, log, simulation=definition)
-        self.assertEqual(result, "PASS")
-        self.assertIn("Acquired [-5]", self.report.getvalue())
-        with self.assertRaisesRegex(ValueError, "requires offline"):
-            run(session, {0}, Configuration(), self.cancel,
-                lambda *_: (True, ""), lambda *_: None, log, live=True, simulation=definition)
 
     def test_live_preflight_stops_before_touching_devices(self):
         self.input_path.write_text(
@@ -94,8 +81,7 @@ class OfflineWorkflows(unittest.TestCase):
         )
         with patch("execution.Bench") as bench:
             result = run(load_session(self.input_path), {0}, Configuration(), self.cancel,
-                         lambda *_: (True, ""), lambda *_: None, RunLog(self.report, self.diagnostic),
-                         live=True)
+                         lambda *_: (True, ""), lambda *_: None, RunLog(self.report, self.diagnostic))
         bench.assert_not_called()
         self.assertIn("ABORTED", result)
         self.assertIn("SHMEM/GET", self.report.getvalue())

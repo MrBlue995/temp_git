@@ -1,0 +1,189 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LedPanel>
+  <Group name="Status">
+    <Ctrl name="DVI_I1-S" signalName="DVI_I1-S" type="Led" oncolor="RED" />
+    <Ctrl name="DVI_I2-S" signalName="DVI_I2-S" type="Led" oncolor="RED" />
+    <Ctrl name="DVI_I3-S" signalName="DVI_I3-S" type="Led" oncolor="RED" />
+    <Ctrl name="DVI_I4-S" signalName="DVI_I4-S" type="Led" oncolor="RED" />
+    <Ctrl name="T-I-S" signalName="T-I-S" type="Led" oncolor="RED" />
+    <Ctrl name="T-F" signalName="T-F" type="Led" oncolor="RED" />
+    <Ctrl name="NTSC-I-S" signalName="NTSC-I-S" type="Led" oncolor="RED" />
+    <Ctrl name="GO-NOGO" signalName="GO-NOGO" type="Led" oncolor="RED" />
+    <Ctrl name="TMP_HIGH" signalName="TMP_HIGH" type="Led" oncolor="RED" />
+    <Ctrl name="TMP_LOW" signalName="TMP_LOW" type="Led" oncolor="RED" />
+  </Group>
+  <Group name="DVI Routing">
+    <Ctrl name="Output 1" signalName="DVI_O1" type="Text">
+      <Map value="00" text="Input 1" />
+      <Map value="01" text="Input 2" />
+      <Map value="10" text="Input 3" />
+      <Map value="11" text="Input 4" />
+    </Ctrl>
+    <Ctrl name="Output 2" signalName="DVI_O2" type="Text">
+      <Map value="00" text="Input 1" />
+      <Map value="01" text="Input 2" />
+      <Map value="10" text="Input 3" />
+      <Map value="11" text="Input 4" />
+    </Ctrl>
+    <Ctrl name="Output 3" signalName="DVI_O3" type="Text">
+      <Map value="00" text="Input 1" />
+      <Map value="01" text="Input 2" />
+      <Map value="10" text="Input 3" />
+      <Map value="11" text="Input 4" />
+    </Ctrl>
+    <Ctrl name="Elapsed session time" signalName="ELAPSED_TIME_SESS" type="Numeric" />
+    <Ctrl name="Elapsed total time" signalName="ELAPSED_TIME_TOT" type="Numeric" />
+  </Group>
+  <Group name="Temperatures">
+    <Ctrl name="DC-DC-TEMP-PROC" signalName="DC-DC-TEMP-PROC" type="Numeric_S08" naValue="-128" />
+    <Ctrl name="MCU-TEMP-PROC" signalName="MCU-TEMP-PROC" type="Numeric_S08" naValue="-128" />
+    <Ctrl name="EXT-TEMP-VID" signalName="EXT-TEMP-VID" type="Numeric_S08" naValue="-128" />
+    <Ctrl name="PSU-TEMP" signalName="PSU-TEMP" type="Numeric_S08" naValue="-128" />
+    <Ctrl name="DVI-TEMP-VID" signalName="DVI-TEMP-VID" type="Numeric_S08" naValue="-128" />
+    <Ctrl name="TAXI-TEMP-VID" signalName="TAXI-TEMP-VID" type="Numeric_S08" naValue="-128" />
+    <Ctrl name="A818-TEMP" signalName="A818-TEMP" type="Numeric_S08" naValue="-128" />
+    <Ctrl name="NTSC-TEMP-VID" signalName="NTSC-TEMP-VID" type="Numeric_S08" naValue="-128" />
+  </Group>
+  <Group name="Test Status · Word 0">
+    <Ctrl name="T_1" signalName="T_1_a" type="Led" oncolor="RED" />
+    <Ctrl name="T_2" signalName="T_2_a" type="Led" oncolor="RED" />
+    <Ctrl name="T_3" signalName="T_3_a" type="Led" oncolor="RED" />
+    <Ctrl name="T_4" signalName="T_4_a" type="Led" oncolor="RED" />
+    <Ctrl name="T_5" signalName="T_5_a" type="Led" oncolor="RED" />
+    <Ctrl name="T_6" signalName="T_6_a" type="Led" oncolor="RED" />
+    <Ctrl name="T_7" signalName="T_7_a" type="Led" oncolor="RED" />
+    <Ctrl name="T_8" signalName="T_8_a" type="Led" oncolor="RED" />
+    <Ctrl name="T_10" signalName="T_10_a" type="Led" oncolor="RED" />
+    <Ctrl name="T_11" signalName="T_11_a" type="Led" oncolor="RED" />
+    <Ctrl name="T_12" signalName="T_12_a" type="Led" oncolor="RED" />
+    <Ctrl name="T_13" signalName="T_13_a" type="Led" oncolor="RED" />
+    <Ctrl name="T_14" signalName="T_14_a" type="Led" oncolor="RED" />
+    <Ctrl name="T_15" signalName="T_15_a" type="Led" oncolor="RED" />
+    <Ctrl name="T_16" signalName="T_16_a" type="Led" oncolor="RED" />
+  </Group>
+  <Group name="Test Status · Word 1">
+    <Ctrl name="T_17" signalName="T_17_a" type="Led" oncolor="RED" />
+    <Ctrl name="T_18" signalName="T_18_a" type="Led" oncolor="RED" />
+    <Ctrl name="T_19" signalName="T_19_a" type="Led" oncolor="RED" />
+    <Ctrl name="T_20" signalName="T_20_a" type="Led" oncolor="RED" />
+    <Ctrl name="T_21" signalName="T_21_a" type="Led" oncolor="RED" />
+    <Ctrl name="T_22" signalName="T_22_a" type="Led" oncolor="RED" />
+    <Ctrl name="T_23" signalName="T_23_a" type="Led" oncolor="RED" />
+    <Ctrl name="T_24" signalName="T_24_a" type="Led" oncolor="RED" />
+    <Ctrl name="T_25" signalName="T_25_a" type="Led" oncolor="RED" />
+    <Ctrl name="T_26" signalName="T_26_a" type="Led" oncolor="RED" />
+    <Ctrl name="T_27" signalName="T_27_a" type="Led" oncolor="RED" />
+    <Ctrl name="T_28" signalName="T_28_a" type="Led" oncolor="RED" />
+    <Ctrl name="T_29" signalName="T_29_a" type="Led" oncolor="RED" />
+    <Ctrl name="T_30" signalName="T_30_a" type="Led" oncolor="RED" />
+    <Ctrl name="T_31" signalName="T_31_a" type="Led" oncolor="RED" />
+    <Ctrl name="T_32" signalName="T_32_a" type="Led" oncolor="RED" />
+  </Group>
+  <Group name="Test Status · Word 2">
+    <Ctrl name="T_33" signalName="T_33_a" type="Led" oncolor="RED" />
+    <Ctrl name="T_34" signalName="T_34_a" type="Led" oncolor="RED" />
+    <Ctrl name="T_35" signalName="T_35_a" type="Led" oncolor="RED" />
+    <Ctrl name="T_36" signalName="T_36_a" type="Led" oncolor="RED" />
+    <Ctrl name="T_37" signalName="T_37_a" type="Led" oncolor="RED" />
+    <Ctrl name="T_38" signalName="T_38_a" type="Led" oncolor="RED" />
+    <Ctrl name="T_39" signalName="T_39_a" type="Led" oncolor="RED" />
+    <Ctrl name="T_40" signalName="T_40_a" type="Led" oncolor="RED" />
+    <Ctrl name="T_41" signalName="T_41_a" type="Led" oncolor="RED" />
+    <Ctrl name="T_42" signalName="T_42_a" type="Led" oncolor="RED" />
+    <Ctrl name="T_43" signalName="T_43_a" type="Led" oncolor="RED" />
+    <Ctrl name="T_44" signalName="T_44_a" type="Led" oncolor="RED" />
+    <Ctrl name="T_45" signalName="T_45_a" type="Led" oncolor="RED" />
+    <Ctrl name="T_46" signalName="T_46_a" type="Led" oncolor="RED" />
+    <Ctrl name="T_47" signalName="T_47_a" type="Led" oncolor="RED" />
+    <Ctrl name="T_48" signalName="T_48_a" type="Led" oncolor="RED" />
+  </Group>
+  <Group name="Test Status · Word 3">
+    <Ctrl name="T_49" signalName="T_49_a" type="Led" oncolor="RED" />
+    <Ctrl name="T_50" signalName="T_50_a" type="Led" oncolor="RED" />
+    <Ctrl name="T_51" signalName="T_51_a" type="Led" oncolor="RED" />
+    <Ctrl name="T_52" signalName="T_52_a" type="Led" oncolor="RED" />
+    <Ctrl name="T_53" signalName="T_53_a" type="Led" oncolor="RED" />
+    <Ctrl name="T_54" signalName="T_54_a" type="Led" oncolor="RED" />
+    <Ctrl name="T_55" signalName="T_55_a" type="Led" oncolor="RED" />
+    <Ctrl name="T_56" signalName="T_56_a" type="Led" oncolor="RED" />
+    <Ctrl name="T_57" signalName="T_57_a" type="Led" oncolor="RED" />
+    <Ctrl name="T_58" signalName="T_58_a" type="Led" oncolor="RED" />
+    <Ctrl name="T_59" signalName="T_59_a" type="Led" oncolor="RED" />
+    <Ctrl name="T_60" signalName="T_60_a" type="Led" oncolor="RED" />
+    <Ctrl name="T_61" signalName="T_61_a" type="Led" oncolor="RED" />
+    <Ctrl name="T_62" signalName="T_62_a" type="Led" oncolor="RED" />
+  </Group>
+  <Group name="Test Status · Word 4">
+    <Ctrl name="T_1" signalName="T_1_b" type="Led" oncolor="RED" />
+    <Ctrl name="T_2" signalName="T_2_b" type="Led" oncolor="RED" />
+    <Ctrl name="T_4" signalName="T_4_b" type="Led" oncolor="RED" />
+    <Ctrl name="T_5" signalName="T_5_b" type="Led" oncolor="RED" />
+    <Ctrl name="T_6" signalName="T_6_b" type="Led" oncolor="RED" />
+    <Ctrl name="T_9" signalName="T_9_b" type="Led" oncolor="RED" />
+    <Ctrl name="T_10" signalName="T_10_b" type="Led" oncolor="RED" />
+    <Ctrl name="T_11" signalName="T_11_b" type="Led" oncolor="RED" />
+    <Ctrl name="T_12" signalName="T_12_b" type="Led" oncolor="RED" />
+    <Ctrl name="T_13" signalName="T_13_b" type="Led" oncolor="RED" />
+    <Ctrl name="T_14" signalName="T_14_b" type="Led" oncolor="RED" />
+    <Ctrl name="T_15" signalName="T_15_b" type="Led" oncolor="RED" />
+    <Ctrl name="T_16" signalName="T_16_b" type="Led" oncolor="RED" />
+  </Group>
+  <Group name="Test Status · Word 5">
+    <Ctrl name="T_17" signalName="T_17_b" type="Led" oncolor="RED" />
+    <Ctrl name="T_18" signalName="T_18_b" type="Led" oncolor="RED" />
+    <Ctrl name="T_19" signalName="T_19_b" type="Led" oncolor="RED" />
+    <Ctrl name="T_20" signalName="T_20_b" type="Led" oncolor="RED" />
+    <Ctrl name="T_21" signalName="T_21_b" type="Led" oncolor="RED" />
+    <Ctrl name="T_22" signalName="T_22_b" type="Led" oncolor="RED" />
+    <Ctrl name="T_23" signalName="T_23_b" type="Led" oncolor="RED" />
+    <Ctrl name="T_24" signalName="T_24_b" type="Led" oncolor="RED" />
+    <Ctrl name="T_25" signalName="T_25_b" type="Led" oncolor="RED" />
+    <Ctrl name="T_26" signalName="T_26_b" type="Led" oncolor="RED" />
+    <Ctrl name="T_27" signalName="T_27_b" type="Led" oncolor="RED" />
+    <Ctrl name="T_28" signalName="T_28_b" type="Led" oncolor="RED" />
+    <Ctrl name="T_29" signalName="T_29_b" type="Led" oncolor="RED" />
+    <Ctrl name="T_30" signalName="T_30_b" type="Led" oncolor="RED" />
+    <Ctrl name="T_31" signalName="T_31_b" type="Led" oncolor="RED" />
+    <Ctrl name="T_32" signalName="T_32_b" type="Led" oncolor="RED" />
+  </Group>
+  <Group name="Test Status · Word 6">
+    <Ctrl name="T_33" signalName="T_33_b" type="Led" oncolor="RED" />
+    <Ctrl name="T_34" signalName="T_34_b" type="Led" oncolor="RED" />
+    <Ctrl name="T_35" signalName="T_35_b" type="Led" oncolor="RED" />
+    <Ctrl name="T_36" signalName="T_36_b" type="Led" oncolor="RED" />
+    <Ctrl name="T_37" signalName="T_37_b" type="Led" oncolor="RED" />
+    <Ctrl name="T_38" signalName="T_38_b" type="Led" oncolor="RED" />
+    <Ctrl name="T_39" signalName="T_39_b" type="Led" oncolor="RED" />
+    <Ctrl name="T_40" signalName="T_40_b" type="Led" oncolor="RED" />
+    <Ctrl name="T_41" signalName="T_41_b" type="Led" oncolor="RED" />
+    <Ctrl name="T_42" signalName="T_42_b" type="Led" oncolor="RED" />
+    <Ctrl name="T_43" signalName="T_43_b" type="Led" oncolor="RED" />
+    <Ctrl name="T_44" signalName="T_44_b" type="Led" oncolor="RED" />
+    <Ctrl name="T_45" signalName="T_45_b" type="Led" oncolor="RED" />
+    <Ctrl name="T_46" signalName="T_46_b" type="Led" oncolor="RED" />
+    <Ctrl name="T_47" signalName="T_47_b" type="Led" oncolor="RED" />
+    <Ctrl name="T_48" signalName="T_48_b" type="Led" oncolor="RED" />
+  </Group>
+  <Group name="Test Status · Word 7">
+    <Ctrl name="T_49" signalName="T_49_b" type="Led" oncolor="RED" />
+    <Ctrl name="T_50" signalName="T_50_b" type="Led" oncolor="RED" />
+    <Ctrl name="T_51" signalName="T_51_b" type="Led" oncolor="RED" />
+    <Ctrl name="T_52" signalName="T_52_b" type="Led" oncolor="RED" />
+    <Ctrl name="T_53" signalName="T_53_b" type="Led" oncolor="RED" />
+    <Ctrl name="T_54" signalName="T_54_b" type="Led" oncolor="RED" />
+    <Ctrl name="T_55" signalName="T_55_b" type="Led" oncolor="RED" />
+    <Ctrl name="T_56" signalName="T_56_b" type="Led" oncolor="RED" />
+    <Ctrl name="T_57" signalName="T_57_b" type="Led" oncolor="RED" />
+    <Ctrl name="T_58" signalName="T_58_b" type="Led" oncolor="RED" />
+    <Ctrl name="T_59" signalName="T_59_b" type="Led" oncolor="RED" />
+    <Ctrl name="T_60" signalName="T_60_b" type="Led" oncolor="RED" />
+    <Ctrl name="T_61" signalName="T_61_b" type="Led" oncolor="RED" />
+    <Ctrl name="T_62" signalName="T_62_b" type="Led" oncolor="RED" />
+  </Group>
+  <Group name="Test Status · Word 8">
+    <Ctrl name="T_3" signalName="T_3_c" type="Led" oncolor="RED" />
+    <Ctrl name="T_7" signalName="T_7_c" type="Led" oncolor="RED" />
+    <Ctrl name="T_8" signalName="T_8_c" type="Led" oncolor="RED" />
+    <Ctrl name="T_C" signalName="T_C" type="Led" oncolor="RED" />
+  </Group>
+</LedPanel>

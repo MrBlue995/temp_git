@@ -4,9 +4,9 @@ from dataclasses import dataclass
 from datetime import datetime
 import time
 
+from commands import Unavailable
 from files import nonnegative
-from hardware import Bench, Unavailable, support
-from shared_memory import SimulatedMemory
+from hardware import Bench, support
 
 
 @dataclass(frozen=True)
@@ -16,12 +16,9 @@ class Result:
     actual: str = ""
 
 
-def execute_step(step, bench, prompt, cancel, memory=None):
+def execute_step(step, bench, prompt, cancel):
     try:
         started = time.monotonic()
-        reason = support(step, simulated=memory is not None)
-        if reason:
-            return Result("NOT EXECUTED", reason)
         if cancel.is_set():
             raise InterruptedError
         if step.port == "REP":
@@ -37,8 +34,7 @@ def execute_step(step, bench, prompt, cancel, memory=None):
                     raise InterruptedError
                 result = Result("PASS" if passed else "FAIL", actual=value)
         else:
-            actual, error = (memory.execute(step, cancel=cancel, prompt=prompt) if step.port == "SHMEM" and memory is not None
-                             else bench.execute(step))
+            actual, error = bench.execute(step)
             result = Result("FAIL" if error else "PASS", error, actual)
         remaining = max(0, step.post_delay / 1000 - (time.monotonic() - started))
         if cancel.wait(remaining):
@@ -53,30 +49,24 @@ def execute_step(step, bench, prompt, cancel, memory=None):
         return Result("FAIL", str(error))
 
 
-def run(session, indices, config, cancel, prompt, emit, log, *, live=False, simulation=None, live_memory=None):
+def run(session, indices, config, cancel, prompt, emit, log, *, interface_ports=None):
     selected = [(index, test) for index, test in enumerate(session.tests)
                 if index in indices and test.iterations]
     if not selected:
         raise ValueError("Select at least one test with one iteration")
-    if simulation and live:
-        raise ValueError("Shared-memory simulation requires offline mode")
-    if live_memory is not None and not live:
-        raise ValueError("Live shared memory requires live hardware mode")
-    memory = SimulatedMemory(simulation, cancel, prompt) if simulation else live_memory
-    if live:
-        for _, test in selected:
-            for step in test.steps:
-                reason = support(step, simulated=live_memory is not None)
-                if reason:
-                    message = f"ABORTED · {test.id} {step.port}/{step.command}: {reason}"
-                    log.finish(message, 0, sum(item.iterations for _, item in selected))
-                    return message
     total = sum(test.iterations for _, test in selected)
+    interface_ports = interface_ports or {}
+    for _, test in selected:
+        for step in test.steps:
+            reason = support(step, interface_ports)
+            if reason:
+                message = f"ABORTED · {test.id} {step.port}/{step.command}: {reason}"
+                log.finish(message, 0, total)
+                return message
     completed = 0
     failed = False
     fatal = False
-    with Bench(config, cancel, use_hardware=live) as bench:
-        bench.prepare(test for _, test in selected)
+    with Bench(config, cancel, (test for _, test in selected), interface_ports) as bench:
         for index, test in selected:
             aggregate = "PASS"
             for iteration in range(1, test.iterations + 1):
@@ -90,7 +80,7 @@ def run(session, indices, config, cancel, prompt, emit, log, *, live=False, simu
                         iteration_status = "STOPPED"
                         break
                     emit("status", f"{test.id}  ·  iteration {iteration}/{test.iterations}  ·  step {number}/{len(test.steps)}")
-                    result = execute_step(step, bench, prompt, cancel, memory)
+                    result = execute_step(step, bench, prompt, cancel)
                     log.step(number, step, result)
                     emit("step", test.id, iteration, number, step, result)
                     if result.status == "STOPPED":
@@ -137,13 +127,10 @@ class RunLog:
             self.report.write(text + "\n")
             self.report.flush()
 
-    def start(self, session, metadata, live, simulation=None):
+    def start(self, session, metadata):
         self.write(f"LoadTestScript: {session.path}")
         self.write(f"Scope [{session.attributes.get('Scope', '')}]    Title [{session.attributes.get('Title', '')}]")
         self.write(f"P/N [{metadata['PN']}]     S/N [{metadata['SN']}]     Operator [{metadata['Operator']}]")
-        self.write("Mode: Live hardware" if live else "Mode: Offline (hardware disabled)")
-        if simulation:
-            self.write(f"SHMEM values are simulated using {simulation}")
 
     def iteration(self, test, iteration):
         self.write(f"\nTEST [{test.id}] {test.name}, ITERATION {iteration}")

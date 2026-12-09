@@ -12,22 +12,20 @@ from tkinter import filedialog, messagebox, ttk
 from uuid import uuid4
 
 from execution import RunLog, run
-from files import Configuration, load_session, read_xml
+from files import load_session
 from hardware import support
-from live_dashboard import Dashboard, load_dashboard
-from mil1553 import load_icd
-from mil1553_service import BusService, LiveMemory
-from workbench import REPO, use_reference
+from mil1553_panel import Mil1553Panel
+from project_dialog import ProjectDialog
+from project_files import FILE_LABELS, PROJECT, ProjectFiles, startup_config
+from workbench import use_reference
 
 use_reference()
 from workbench_theme import BG, GREEN, MUTED, RED, STRIPE, configure_theme
 
 
 APP = "Equipment ATP Manager"
-DEMO = Path(__file__).resolve().parent / "examples" / "operator_demo.xml"
-DEFAULT_OUTPUT = Path(__file__).resolve().parent / "output"
-RESOURCES = ("TestFile", "ShMemFile", "IcdFile", "LEDFile")
-FILE_TYPES = (("XML files", "*.xml"), ("All files", "*.*"))
+DEFAULT_OUTPUT = PROJECT / "output"
+INTERFACE_PANELS = (Mil1553Panel,)
 
 
 def table(parent, columns, widths, *, selectable="browse"):
@@ -58,16 +56,11 @@ def caption(parent, text):
 
 
 class App:
-    def __init__(self, root, config_path=None, session_path=None, output=DEFAULT_OUTPUT, simulate_shmem=False, resources=None):
+    def __init__(self, root, config_path=None, session_path=None, output=DEFAULT_OUTPUT, resources=None):
         self.root = root
         self.output = Path(output).resolve()
-        self.simulate_shmem = simulate_shmem
-        self.bus = None
-        self.driver = tk.StringVar(value="AIM")
-        self.bus_state = tk.StringVar(value="Disconnected")
-        self.gui_state = tk.StringVar(value="Select an LEDFile in Configuration.")
-        self.config = Configuration()
-        self.overrides = {}
+        self.project = None
+        self.test_issues = {}
         self.session = None
         self.checked = set()
         self.events = Queue()
@@ -76,13 +69,10 @@ class App:
         self.closing = False
         self.prompt_window = None
         self.status = tk.StringVar(value="Load an ATP test definition")
-        self.mode = tk.StringVar(value="●  SHMEM simulation" if simulate_shmem else "●  Offline")
-        self.config_name = tk.StringVar(value="No configuration loaded")
         self.session_name = tk.StringVar(value="No test definition loaded")
         self.details = tk.StringVar(value="Select a step to review its attributes.")
         self.progress_label = tk.StringVar(value="0 / 0 iterations")
         self.paths = tk.StringVar(value=str(self.output))
-        self.live = tk.BooleanVar()
         self.metadata = {key: tk.StringVar() for key in ("PN", "SN", "Operator")}
         self.lock_during_run = []
         root.title(APP)
@@ -92,14 +82,15 @@ class App:
         root.protocol("WM_DELETE_WINDOW", self.close)
         configure_theme(root)
         self.build()
-        if config_path:
-            self.load_config(config_path, load_tests=not session_path)
+        config_path = config_path or startup_config()
+        overrides = dict(resources or {})
         if session_path:
-            self.load_test(session_path)
-        if resources:
-            self.overrides.update(resources)
-            self.refresh_config()
-            self.refresh_dashboard()
+            overrides["TestFile"] = session_path
+        if config_path or overrides:
+            try:
+                self.load_project(ProjectFiles.load(config_path, overrides), strict=False)
+            except (OSError, ValueError, KeyError, configparser.Error, OverflowError) as error:
+                self.status.set(str(error))
         self.poll()
 
     def button(self, parent, label, action, *, side="left", style="TButton", lock=True):
@@ -117,43 +108,27 @@ class App:
                                        style="Header.TButton", lock=False)
         self.stop_button.state(["disabled"])
         self.button(header, "Run Selected", self.start, side="right", style="Primary.TButton")
-        ttk.Label(header, textvariable=self.mode, style="Header.TLabel").pack(side="right", padx=12)
 
         body = ttk.Frame(self.root, style="Workspace.TFrame", padding=(14, 11))
         body.pack(fill="both", expand=True)
         setup = ttk.Frame(body, style="Card.TFrame", padding=(12, 8))
         setup.pack(fill="x", pady=(0, 9))
-        buttons = ttk.Frame(setup)
-        buttons.pack(fill="x")
-        self.button(buttons, "Load Configuration", self.choose_config)
-        self.button(buttons, "Load Test XML", self.choose_test)
-        self.button(buttons, "Open Offline Demo", lambda: self.load_test(DEMO))
-        live = ttk.Checkbutton(buttons, text="Enable live hardware", variable=self.live,
-                               command=self.update_mode)
-        live.pack(side="right")
-        if self.simulate_shmem:
-            live.state(["disabled"])
-        else:
-            self.lock_during_run.append(live)
-        filenames = ttk.Frame(setup)
-        filenames.pack(fill="x", pady=(7, 4))
-        ttk.Label(filenames, textvariable=self.config_name, style="Muted.TLabel").pack(side="left")
-        ttk.Label(filenames, textvariable=self.session_name, style="Muted.TLabel").pack(side="right")
+        self.button(setup, "Load Project Files", self.choose_project)
+        ttk.Label(setup, textvariable=self.session_name, style="Muted.TLabel").pack(side="left", padx=(4, 12))
         identity = ttk.Frame(setup)
-        identity.pack(fill="x", pady=(4, 0))
-        for key, label in (("PN", "Part number"), ("SN", "Serial number"), ("Operator", "Operator")):
+        identity.pack(side="right")
+        for key, label in (("PN", "P/N"), ("SN", "S/N"), ("Operator", "Operator")):
             group = ttk.Frame(identity)
-            group.pack(side="left", padx=(0, 11))
-            caption(group, label).pack(side="left", padx=(0, 6))
-            entry = ttk.Entry(group, textvariable=self.metadata[key], width=19)
+            group.pack(side="left", padx=(0, 9))
+            caption(group, label).pack(side="left", padx=(0, 5))
+            entry = ttk.Entry(group, textvariable=self.metadata[key], width=12)
             entry.pack(side="left")
             self.lock_during_run.append(entry)
 
         self.tabs = ttk.Notebook(body)
         self.tabs.pack(fill="both", expand=True)
         self.build_tests()
-        self.build_interfaces()
-        self.build_1553()
+        self.interfaces = tuple(panel_type(self.panel(panel_type.title)) for panel_type in INTERFACE_PANELS)
         self.build_results()
         footer = ttk.Frame(body, style="Card.TFrame", padding=(10, 7))
         footer.pack(fill="x", pady=(8, 0))
@@ -190,80 +165,6 @@ class App:
         self.steps = table(right, ("Step", "Port", "Command", "Signal", "Data"), (45, 80, 120, 115, 135))
         self.steps.bind("<<TreeviewSelect>>", self.show_attributes)
 
-    def build_interfaces(self):
-        pane = self.panel("Configuration")
-        bar = ttk.Frame(pane)
-        bar.pack(fill="x", pady=(0, 8))
-        caption(bar, "FILES AND INTERFACES").pack(side="left")
-        self.button(bar, "Browse for File", self.choose_resource, side="right")
-        self.button(bar, "Review XML", self.review_resource, side="right", lock=False)
-        self.config_table = table(pane, ("Item", "Value", "Status"), (220, 500, 140))
-        self.refresh_config()
-
-    def build_1553(self):
-        pane = self.panel("MIL-STD-1553")
-        bar = ttk.Frame(pane)
-        bar.pack(fill="x", pady=(0, 8))
-        caption(bar, "BUS CONTROLLER").pack(side="left", padx=(0, 8))
-        self.driver_box = ttk.Combobox(bar, textvariable=self.driver, state="readonly",
-                                        values=("AIM", "Excalibur"), width=13)
-        self.driver_box.pack(side="left", padx=(0, 8))
-        self.bus_start = self.button(bar, "Connect", self.connect_bus, style="Primary.TButton")
-        self.bus_stop = self.button(bar, "Disconnect", self.disconnect_bus, lock=False)
-        ttk.Label(bar, textvariable=self.bus_state, style="Muted.TLabel").pack(side="left", padx=(6, 0))
-        bottom = ttk.Frame(pane)
-        bottom.pack(side="bottom", fill="x", pady=(8, 0))
-        ttk.Label(bottom, textvariable=self.gui_state, style="Muted.TLabel").pack(side="left")
-        self.button(bottom, "Reload GUI XML", self.refresh_dashboard, side="right", lock=False)
-        display = ttk.Frame(pane)
-        display.pack(fill="both", expand=True)
-        self.dashboard = Dashboard(display)
-
-    def refresh_dashboard(self):
-        path = self.resource("LEDFile")
-        try:
-            groups = load_dashboard(path) if path and path.is_file() else ()
-        except (ValueError, KeyError) as error:
-            self.gui_state.set(str(error))
-            return
-        self.dashboard.set_groups(groups)
-        self.gui_state.set(path.name if groups else "Select an LEDFile in Configuration.")
-
-    def connect_bus(self):
-        if self.bus and self.bus.thread.is_alive():
-            return
-        if not self.live.get():
-            self.bus_state.set("Enable live hardware before connecting")
-            return
-        paths = {key: self.resource(key) for key in ("IcdFile", "ShMemFile")}
-        missing = [key for key, path in paths.items() if not path or not path.is_file()]
-        if missing:
-            self.bus_state.set("Choose " + " and ".join(missing) + " in Configuration")
-            return
-        try:
-            icd = load_icd(paths["IcdFile"])
-            memory = LiveMemory(paths["ShMemFile"], icd)
-            self.bus = BusService(icd, memory, self.config, self.driver.get())
-            self.bus.start()
-        except (ValueError, OSError, OverflowError) as error:
-            self.bus_state.set(str(error))
-            return
-        self.bus_state.set("Connecting")
-
-    def disconnect_bus(self):
-        if self.bus and self.bus.thread.is_alive():
-            self.bus.stop()
-            self.bus_state.set("Disconnecting")
-
-    def refresh_bus(self):
-        active = self.bus is not None and self.bus.thread.is_alive()
-        self.bus_start.state(["disabled"] if active or self.busy or self.simulate_shmem else ["!disabled"])
-        self.bus_stop.state(["!disabled"] if active else ["disabled"])
-        self.driver_box.state(["disabled"] if active or self.busy or self.simulate_shmem else ["!disabled"])
-        if self.bus:
-            self.bus_state.set("Disconnecting" if active and self.bus.cancel.is_set() else self.bus.state)
-        self.dashboard.refresh(self.bus.memory if active else None)
-
     def build_results(self):
         self.results_panel = self.panel("Results")
         bar = ttk.Frame(self.results_panel)
@@ -275,148 +176,61 @@ class App:
         self.result_table = table(self.results_panel, ("Test", "Run", "Step", "Command", "Result", "Details"),
                                   (62, 45, 45, 170, 114, 480))
 
-    def update_mode(self):
-        text = ("SHMEM simulation" if self.simulate_shmem else
-                "Live hardware enabled" if self.live.get() else "Offline")
-        if not self.live.get():
-            self.disconnect_bus()
-        self.mode.set("●  " + text)
-
-    def choose_config(self):
-        path = filedialog.askopenfilename(parent=self.root, initialdir=REPO,
-                                          filetypes=(("ATP configuration", "*.cfg"), ("All files", "*.*")))
-        if path:
-            self.load_config(path)
-
-    def load_config(self, path, *, load_tests=True):
-        try:
-            config = Configuration(path)
-        except (OSError, ValueError, configparser.Error) as error:
-            messagebox.showerror("Configuration", str(error), parent=self.root)
+    def choose_project(self):
+        if any(interface.active for interface in self.interfaces):
+            self.status.set("Disconnect active interfaces before changing project files")
             return
-        if self.bus and self.bus.thread.is_alive():
-            self.status.set("Disconnect 1553 before loading another configuration")
-            return
-        self.bus = None
-        self.bus_state.set("Disconnected")
-        self.config = config
-        self.overrides.clear()
-        configured = config.get("MIL_STD_1553", "Driver", "AIM").casefold()
-        self.driver.set("Excalibur" if configured == "excalibur" else "AIM")
-        self.refresh_dashboard()
-        self.live.set(False)
-        self.update_mode()
-        self.config_name.set(config.path.name)
-        self.update_identity()
-        self.refresh_config()
-        test = config.resource("TestFile")
-        if load_tests and test and test.is_file():
-            self.load_test(test)
-        elif load_tests:
-            self.status.set("Configured TestFile is missing. Load its XML to continue." if test
-                            else "Configuration loaded. Choose a test definition.")
+        ProjectDialog(self.root, self.project, self.load_project)
 
-    def update_identity(self):
-        values = self.session.attributes if self.session else {}
-        for key, option in (("PN", "PartNumber"), ("SN", "SerialNumber"), ("Operator", "OperatorName")):
-            self.metadata[key].set(values.get(key) or self.config.get("OPTIONS", option))
+    def load_project(self, project, *, strict=True):
+        if self.busy or any(interface.active for interface in self.interfaces):
+            raise ValueError("Stop the test run and disconnect active interfaces first")
+        test_path = project.paths["TestFile"]
+        session, warning = None, ""
+        if test_path and test_path.is_file():
+            try:
+                session = load_session(test_path)
+            except ValueError as error:
+                if strict:
+                    raise
+                warning = str(error)
+        prepared = [interface.prepare_project(project, strict=strict) for interface in self.interfaces]
+        self.project = project
+        for interface, settings in zip(self.interfaces, prepared):
+            interface.apply_project(project, settings)
+        self.set_session(session)
+        missing = [label for key, label in FILE_LABELS.items()
+                   if not project.paths[key] or not project.paths[key].is_file()]
+        if warning:
+            self.status.set(warning)
+        elif missing:
+            self.status.set("Choose project files for " + ", ".join(missing))
+        elif self.test_issues:
+            self.status.set(f"{len(self.test_issues)} test(s) reference undefined shared-memory signals")
+        else:
+            self.status.set("Project files loaded")
 
-    def choose_test(self):
-        path = filedialog.askopenfilename(parent=self.root, initialdir=REPO, filetypes=FILE_TYPES)
-        if path:
-            self.load_test(path)
-
-    def load_test(self, path):
-        try:
-            session = load_session(path)
-        except ValueError as error:
-            messagebox.showerror("Test definition", str(error), parent=self.root)
-            return
+    def set_session(self, session):
         self.session = session
-        self.overrides["TestFile"] = session.path
-        self.update_identity()
-        self.session_name.set(f"{session.path.name}  ·  {len(session.tests)} tests")
+        self.test_issues.clear()
+        attributes = session.attributes if session else {}
+        for key, option in (("PN", "PartNumber"), ("SN", "SerialNumber"), ("Operator", "OperatorName")):
+            self.metadata[key].set(attributes.get(key) or self.project.config.get("OPTIONS", option))
         self.checked.clear()
         clear(self.tests)
         clear(self.steps)
         clear(self.result_table)
         self.details.set("Select a step to review its attributes.")
-        for i, test in enumerate(session.tests):
-            self.tests.insert("", "end", iid=str(i), values=("☐", test.id, test.name, test.iterations, "—"),
-                              tags=("stripe",) if i % 2 else ())
-        self.tests.selection_set("0")
-        self.refresh_config()
+        self.session_name.set(session.path.name if session else "No test sequence")
+        if session:
+            for i, test in enumerate(session.tests):
+                issues = [issue for interface in self.interfaces if (issue := interface.validate_test(test))]
+                if issues:
+                    self.test_issues[i] = " · ".join(issues)
+                self.tests.insert("", "end", iid=str(i), values=("☐", test.id, test.name, test.iterations,
+                                  "Check setup" if issues else "—"), tags=("stripe",) if i % 2 else ())
+            self.tests.selection_set("0")
         self.tabs.select(0)
-        self.status.set("Test definition loaded")
-
-    def resource(self, key):
-        return self.overrides.get(key) or self.config.resource(key)
-
-    def refresh_config(self):
-        clear(self.config_table)
-        for key in RESOURCES:
-            path = self.resource(key)
-            status = "Available" if path and path.is_file() else "Missing" if path else "Unspecified"
-            self.config_table.insert("", "end", iid=key, values=(key, str(path) if path else "—", status))
-        for section in self.config.values.sections():
-            if section.casefold() == "files":
-                continue
-            for key, value in self.config.values.items(section):
-                self.config_table.insert("", "end", values=(f"{section} / {key}", value, "Configured"))
-
-    def choose_resource(self):
-        selection = self.config_table.selection()
-        if not selection or selection[0] not in RESOURCES:
-            self.status.set("Select a file row in Configuration")
-            return
-        key = selection[0]
-        if key in {"ShMemFile", "IcdFile"} and self.bus and self.bus.thread.is_alive():
-            self.status.set("Disconnect 1553 before changing its XML definitions")
-            return
-        name = filedialog.askopenfilename(parent=self.root, initialdir=REPO, filetypes=FILE_TYPES)
-        if not name:
-            return
-        if key == "TestFile":
-            self.load_test(name)
-        else:
-            self.overrides[key] = Path(name)
-            self.refresh_config()
-            if key == "LEDFile":
-                self.refresh_dashboard()
-
-    def review_resource(self):
-        selection = self.config_table.selection()
-        if not selection or selection[0] not in RESOURCES:
-            self.status.set("Select a file row in Configuration")
-            return
-        path = self.resource(selection[0])
-        if not path or not path.is_file():
-            self.status.set("The selected XML is unavailable")
-            return
-        try:
-            document = read_xml(path)
-        except ValueError as error:
-            messagebox.showerror("Review XML", str(error), parent=self.root)
-            return
-        window = tk.Toplevel(self.root)
-        window.title(path.name)
-        window.geometry("760x480")
-        view = ttk.Treeview(window, columns=("attributes", "text"))
-        view.heading("#0", text="Element")
-        view.heading("attributes", text="Attributes")
-        view.heading("text", text="Text")
-        vertical = ttk.Scrollbar(window, orient="vertical", command=view.yview)
-        horizontal = ttk.Scrollbar(window, orient="horizontal", command=view.xview)
-        view.configure(yscrollcommand=vertical.set, xscrollcommand=horizontal.set)
-        vertical.pack(side="right", fill="y")
-        horizontal.pack(side="bottom", fill="x")
-        view.pack(fill="both", expand=True)
-        def add_nodes(parent, node):
-            item = view.insert(parent, "end", text=node.tag, open=not parent,
-                               values=(self.attribute_text(node.attrib), (node.text or "").strip()))
-            for child in node:
-                add_nodes(item, child)
-        add_nodes("", document)
 
     @staticmethod
     def attribute_text(attributes):
@@ -453,7 +267,10 @@ class App:
         self.details.set("Select a step to review its attributes.")
         selection = self.tests.selection()
         if self.session and selection:
-            test = self.session.tests[int(selection[0])]
+            selected = int(selection[0])
+            test = self.session.tests[selected]
+            if selected in self.test_issues:
+                self.details.set(self.test_issues[selected])
             for index, step in enumerate(test.steps):
                 self.steps.insert("", "end", iid=str(index),
                                   values=(index + 1, step.port, step.command, step.signal, step.data))
@@ -464,11 +281,12 @@ class App:
         if self.session and test and step:
             value = self.session.tests[int(test[0])].steps[int(step[0])]
             try:
-                reason = support(value, simulated=self.simulate_shmem or bool(self.bus and self.bus.memory.is_online))
+                reason = support(value, self.interface_ports())
             except ValueError as error:
                 reason = str(error)
             description = self.attribute_text(value.attributes)
-            self.details.set(f"{description}\n{reason}" if reason else description)
+            issue = self.test_issues.get(int(test[0]))
+            self.details.set("\n".join(item for item in (description, issue or reason) if item))
 
     def choose_output(self):
         path = filedialog.askdirectory(parent=self.root, initialdir=self.output.parent)
@@ -482,20 +300,21 @@ class App:
         if not self.session or not any(self.session.tests[i].iterations for i in self.checked):
             self.status.set("Select at least one test with one iteration")
             return
-        session, indices, config = self.session, set(self.checked), self.config
-        metadata = {key: value.get() for key, value in self.metadata.items()}
-        live = self.live.get()
-        simulation = self.resource("ShMemFile") if self.simulate_shmem else None
-        if self.simulate_shmem and (simulation is None or not simulation.is_file()):
-            self.status.set("Choose a shared-memory XML in Configuration to run in simulation mode")
+        session, indices, config = self.session, set(self.checked), self.project.config
+        invalid = next((index for index in sorted(indices) if index in self.test_issues), None)
+        if invalid is not None:
+            self.status.set(f"{session.tests[invalid].id} references undefined shared-memory signals")
+            self.tests.selection_set(str(invalid))
+            self.tests.see(str(invalid))
             return
-        live_memory = self.bus.memory if live and self.bus and self.bus.memory.is_online else None
-        controller = self.bus.adapter if live_memory else None
+        metadata = {key: value.get() for key, value in self.metadata.items()}
+        interface_ports = self.interface_ports()
+        interface_info = tuple(info for interface in self.interfaces if (info := interface.report_info()))
         self.busy = True
         self.cancel.clear()
         clear(self.result_table)
         for row in self.tests.get_children():
-            self.tests.set(row, "Result", "—")
+            self.tests.set(row, "Result", "Check setup" if int(row) in self.test_issues else "—")
             self.tests.item(row, tags=("stripe",) if int(row) % 2 else ())
         for widget in self.lock_during_run:
             widget.state(["disabled"])
@@ -503,10 +322,14 @@ class App:
         self.progress.configure(value=0)
         self.progress_label.set(f"0 / {sum(session.tests[i].iterations for i in indices)} iterations")
         self.status.set("Starting selected tests")
-        Thread(target=self.worker, args=(session, indices, config, metadata, live, self.output, simulation, live_memory, controller),
+        Thread(target=self.worker, args=(session, indices, config, metadata, self.output, interface_ports, interface_info),
                name="ATP runner").start()
 
-    def worker(self, session, indices, config, metadata, live, output, simulation, live_memory, controller):
+    def interface_ports(self):
+        return {name: handler for interface in self.interfaces
+                for name, handler in interface.test_ports(self.cancel, self.prompt).items()}
+
+    def worker(self, session, indices, config, metadata, output, interface_ports, interface_info):
         emit = lambda *event: self.events.put(event)
         try:
             stamp = datetime.now().strftime("%Y%m%d %H%M%S-%f") + "-" + uuid4().hex[:8]
@@ -518,13 +341,13 @@ class App:
             diag.parent.mkdir(parents=True, exist_ok=True)
             with report.open("x", encoding="utf-8") as out, diag.open("x", encoding="utf-8") as debug:
                 log = RunLog(out, debug)
-                log.start(session, metadata, live, simulation)
-                if controller:
-                    log.write(f"MIL-STD-1553 controller: {controller}")
+                log.start(session, metadata)
+                for info in interface_info:
+                    log.write(info)
                 emit("paths", str(report), str(diag))
                 try:
                     outcome = run(session, indices, config, self.cancel, self.prompt, emit, log,
-                                  live=live, simulation=simulation, live_memory=live_memory)
+                                  interface_ports=interface_ports)
                 except Exception as error:
                     log.write(f"RUN ERROR: {error}")
                     raise
@@ -580,8 +403,9 @@ class App:
         self.closing = True
         if self.busy:
             self.stop()
-        self.disconnect_bus()
-        if not self.busy and not (self.bus and self.bus.thread.is_alive()):
+        for interface in self.interfaces:
+            interface.stop()
+        if not self.busy and not any(interface.active for interface in self.interfaces):
             self.root.after_cancel(self.poll_id)
             self.root.destroy()
 
@@ -620,8 +444,9 @@ class App:
                 self.stop_button.state(["disabled"])
                 self.status.set(data[0])
                 self.tabs.select(self.results_panel)
-        self.refresh_bus()
-        if self.closing and not self.busy and not (self.bus and self.bus.thread.is_alive()):
+        for interface in self.interfaces:
+            interface.poll(self.busy)
+        if self.closing and not self.busy and not any(interface.active for interface in self.interfaces):
             self.root.destroy()
             return
         self.poll_id = self.root.after(100, self.poll)
@@ -632,7 +457,6 @@ def main():
     parser.add_argument("--config", type=Path)
     parser.add_argument("--test", type=Path)
     parser.add_argument("--output", type=Path, default=DEFAULT_OUTPUT)
-    parser.add_argument("--simulate-shmem", action="store_true")
     parser.add_argument("--icd", type=Path, help="Override the MIL-STD-1553 ICD XML")
     parser.add_argument("--shmem", type=Path, help="Override the shared-memory definitions XML")
     parser.add_argument("--led", type=Path, help="Override the LedPanel dashboard XML")
@@ -640,7 +464,7 @@ def main():
     root = tk.Tk()
     resources = {name: path.resolve() for name, path in
                  (("IcdFile", args.icd), ("ShMemFile", args.shmem), ("LEDFile", args.led)) if path}
-    App(root, args.config, args.test, args.output, args.simulate_shmem, resources)
+    App(root, args.config, args.test, args.output, resources)
     root.mainloop()
 
 

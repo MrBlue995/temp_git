@@ -4,61 +4,39 @@ This Windows desktop application uses the legacy CVI project at the repository r
 
 ## Start on Windows
 
-Install **Python 3.10 or later** with Tcl/Tk enabled. Run these commands in PowerShell from the repository root.
+Install **32-bit Python 3.10+** with Tcl/Tk enabled and the vendor's AIM or Excalibur driver/runtime. The app loads the supplied `api_mil.24.dll` or `Exc1553PxMs.dll` from the repository root. Keep the full checkout because the app also imports the shared Tkinter theme and the FTDI modules under `tools/`.
 
 ```powershell
 cd equipment_atp_manager_python
-py -3 -m tkinter
-py -3 app.py
+py -3-32 app.py
 ```
 
-The Tkinter command opens a small test window. Close it before launching the app. Python's standard library supplies all dependencies for offline use. Keep the full repository checkout available because the app imports the theme and FTDI code from the sibling NIU workbench.
+The app reads the project-local `EQUIPMENT_ATP_MANAGER.cfg` and loads the files in its `[FILES]` section at startup. The supplied config points to the four XML files under `xml/`. Relative paths are based on the config folder. If a legacy path no longer exists, the app looks for the same filename under the local `xml/` folders.
 
-To load a configuration and the hardware-free demo at startup, run the following command.
+## Load and run a project
 
-```powershell
-py -3 app.py --config ..\EQUIPMENT_ATP_MANAGER.cfg --test examples\operator_demo.xml
-```
+1. Use **Load Project Files** to choose a different CFG and review or replace the test, ICD, shared-memory, and dashboard XML paths in one dialog. Choosing a CFG fills in its XML paths. Click **Load** to apply the selection for the current session. Edit `[FILES]` in the CFG to reuse those paths on startup.
+2. In **MIL-STD-1553**, choose **AIM** or **Excalibur**, then select **Connect**. The app opens the live bus when you connect. **Receiving** means a reply has populated the signal store.
+3. Select tests in **Test Plan** and choose **Run Selected**. Commands use live bench interfaces. Tests marked **Check setup** reference signals absent from the chosen shared-memory XML. Select the test to see those signals.
+4. Review the run in **Results**. The app also writes a report and a timestamped log. Use **Output Folder** or `--output` to change the destination, which defaults to `output/` next to the app.
 
-Use `--output <folder>` or the **Output Folder** control to choose a writable destination. The default is `equipment_atp_manager_python/output`.
+The pushed `Test_Sequence.xml` contains three tests. `T01` (Send SA2 5 Words) references seven signals absent from the pushed definition. Use the matching ICD and shared-memory files for that test, or leave it unselected when running the other two.
 
-## Operator workflow
+Optional CLI file overrides are `--config`, `--test`, `--icd`, `--shmem`, and `--led`.
 
-1. **Load Configuration** to read an existing `.cfg`. The app opens its configured `TestFile` when available. Use **Load Test XML** or choose the file in the **Configuration** tab if the path needs replacing.
-2. Review the tests and individual steps in **Test Plan**. Click the checkbox column or press Space on the selected row to include it. Verify the part number, serial number, and operator before running.
-3. Choose **Run Selected**. The app follows file order, repeats each test according to `NumIterations`, and ends the run after a failed iteration of a fatal test. Respond to manual steps with **Pass** or **Fail**. **Stop** interrupts waiting and takes effect at the next device I/O boundary.
-4. Review the captured values and outcomes in **Results**. Each run writes a text report under `Report/` and a timestamped diagnostic file under `log/`. Reports preserve the ATP metadata, iteration headings, notes, check results, and overall outcomes. Treat the Python reports as a new format if a downstream tool requires exact legacy formatting.
+## MIL-STD-1553 dashboard
 
-The app starts offline and never auto-starts interfaces. In live mode, selected unsupported commands block the run before the first device connection. Turning on **Enable live hardware** permits commands in selected tests to access the configured bench during a run. GPIO output states, PSU outputs, and relay states follow the test commands. The app does not add an automatic power-off or switch-reset sequence. Use the bench's usual shutdown procedure after a stopped or failed test.
-
-## Existing files
-
-- The root ATP configurations reference XML files outside this repository. **Configuration** shows the resolved paths and lets you browse to replacements without rewriting the `.cfg`. The external files supplied for the VSM bench are used as references and kept outside the repository.
-- Test XML supports both the legacy session with nested tests and the workbench's direct `Step` form. Session metadata and all step attributes remain visible. Legacy files can contain commands listed in [commands.py](commands.py). Unsupported commands are visible and cannot yield a passing run.
-- The MIL-STD-1553 controller reads the original `IcdFile` and `ShMemFile`. The live dashboard uses the original `LEDFile`.
-
-## Live MIL-STD-1553 and the VSM dashboard
-
-Install **32-bit Python 3.10+ for Windows** and the vendor's AIM or Excalibur driver/runtime. The port loads the supplied `api_mil.24.dll` or `Exc1553PxMs.dll` from the repository root. Start the app with your local copies of the reference XML files, for example:
-
-```powershell
-py -3-32 app.py --config ..\EQUIPMENT_ATP_MANAGER.cfg --test "C:\ATP\Test_Sequence_DVI_Crosspoint.xml" --icd "C:\ATP\IF_1553.xml" --shmem "C:\ATP\ShMem_Def_1553.xml" --led "C:\ATP\VSM_GUI.xml"
-```
-
-1. In **Configuration**, confirm that all four XML files are available.
-2. Select **Enable live hardware**. In the **MIL-STD-1553** tab choose **AIM** or **Excalibur**, then select **Connect**. The controller starts the cyclic BC schedule from the ICD. **Receiving** means a 1553 reply has populated the signal store.
-3. In **Test Plan**, select the VSM crosspoint cases and run them. The five GPIO cases in the same file require the separate FTDI setup. The `SHMEM` steps read and write the same store as the dashboard. The app builds outgoing transfer words from staged values when the acyclic flag is raised and checks decoded terminal replies.
-4. Use **Disconnect** to stop and release the controller. **Reload GUI XML** applies dashboard edits while the interface is connected.
-
-The dashboard accepts legacy `LedPanel`, `Group`, `Ctrl`, and `Map` elements. Group order follows the XML and `tabpanel` can group sections. Workbench rows replace pixel coordinates. `signalName` binds a control to `ShMemFile`. Supported control types are `Led`, `Numeric`, `Numeric_S08`, `FixedPoint_16`, and `Text`. Binary `Map` values set text labels, `oncolor` sets the active LED color, and `naValue` defines an unavailable numeric reading. Unreceived or expired RX values appear as a dash.
+The dashboard displays the XML's control labels and groups. Text mappings and numeric values remain visible. LED controls appear as squares. `oncolor` and optional `offcolor` come from `LedPanel` XML. A red active indicator defaults to green when clear, and other active colors default to red when clear. The default active color is green. Gray means there is no current value. Edit the dashboard XML and choose **Reload Dashboard** to apply changes.
 
 Optional settings under `[MIL_STD_1553]` are `Driver=AIM` or `Driver=Excalibur`, `AimServer=<host>` (overrides the ICD IP), and `ExcaliburDevice=0` / `ExcaliburModule=<module>` (module defaults to the ICD value). The Excalibur binding uses one BC module at a time. AIM uses the ICD stream IDs. Both use the native board for periodic and acyclic scheduling. The Python store is process-local and populated by the vendor DLLs.
 
 This covers the low-speed BC data-transfer profile in the supplied ICD. RT emulation, BC-to-RT mode codes, RT-to-RT, STANAG 3910 high-speed operation, and raw bus-monitor capture are outside this release.
 
-## Shared-memory simulation
+## Adding an interface
 
-Launch with `py -3 app.py --simulate-shmem` to exercise shared-memory steps offline. Select an existing `ShMemFile` from the configuration or browse for it under **Configuration**. The app creates a fresh local byte store for each run and applies XML defaults. It supports `SET`, `GET`, `CHECK`, `ASK_C`, `ASK_R`, and `SET_ALL_DIO` in simulation. The header and report identify the simulation, and live hardware is disabled in this mode.
+- Add a panel and service for a long-running interface. Register its panel in `INTERFACE_PANELS` in `app.py`. `Mil1553Panel` shows how to load its project files, poll and stop its service, validate a test, and expose available test ports. The service and vendor driver can evolve independently of the Tkinter UI.
+- Register additional XML inputs in `FILE_LABELS` when needed. The startup resolver and project picker use that same mapping.
+- Add ATP command names to `commands.py`. A connected panel exposes handlers through `test_ports()`, while run-scoped devices are routed by `Bench` in `hardware.py`. The test runner handles sequencing, cancellation, and reports.
 
 ## Command and interface coverage
 
@@ -79,10 +57,10 @@ A missing device, unavailable native driver, or failed communication is surfaced
 
 ## Verification
 
-Run the offline checks from this folder.
+Run the regression tests from this folder.
 
 ```powershell
-py -3 -m unittest -v test_offline test_mil1553
+py -3 -m unittest -v
 ```
 
-The tests cover all supplied configuration and NIU workbench XML files, manual prompts via a test callback, iteration and fatal behavior, cancellation, unavailable hardware, report/log content, shared-memory simulation, and simulated PSU and scope replies. The 1553 tests exercise the field codec, shared-memory flag handling, dashboard formats, and both native adapter call sequences with test doubles. The supplied VSM files were separately verified through all 13 crosspoint cases with simulated terminal replies at the original test timings. Native operation on both physical boards remains to be verified.
+The tests cover config resolution, test execution, the 1553 codec, shared-memory flags, XML indicator formatting, and the native adapter call sequences with test doubles. These tests run without bench hardware.

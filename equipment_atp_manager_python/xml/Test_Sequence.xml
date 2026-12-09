@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<TestSession Scope="ATP TESTS" PN="1234" SN="5678" Operator="LP">
+
+	<Test Id="T01" Name="Send SA2 5 Words" NumIterations="1" FatalError="0">
+	<!-- BC to RT on subaddress 2: write 5 x 16-bit words then trigger transfer -->
+	<Step Port="SHMEM" Cmd="SET"    SignalName="STATUS_SA2_TX_WORD_0" 				Data="11 11"					PostDelayMs="100"></Step>
+	<Step Port="SHMEM" Cmd="SET"    SignalName="STATUS_SA2_TX_WORD_1" 				Data="17 17"					PostDelayMs="100"></Step>
+	<Step Port="SHMEM" Cmd="SET"    SignalName="STATUS_SA2_TX_WORD_2" 				Data="33 33"					PostDelayMs="100"></Step>
+	<Step Port="SHMEM" Cmd="SET"    SignalName="STATUS_SA2_TX_WORD_3" 				Data="00 00"					PostDelayMs="100"></Step>
+	<Step Port="SHMEM" Cmd="SET"    SignalName="STATUS_SA2_TX_WORD_4" 				Data="22 22"					PostDelayMs="100"></Step>
+	<Step Port="SHMEM" Cmd="SET" 	SignalName="STATUS_SA2_TX_TRN_FLAG" 				Data="1"						PostDelayMs="100"></Step>
+	<Step Port="SHMEM" Cmd="SET"    SignalName="ACYCF_STATUS_SA2_TX_FLAG" 				Data="1"						PostDelayMs="1000"></Step>
+	</Test>
+
+	<Test Id="T02" Name="Send Wrap 1234" NumIterations="1" FatalError="0">
+	<Step Port="SHMEM" Cmd="SET"    SignalName="WRAP_BUF" 						Data="12 34"					PostDelayMs="100"></Step>
+	<Step Port="SHMEM" Cmd="SET" 	SignalName="WRAP_TRN_FLAG" 					Data="1"						PostDelayMs="100"></Step>
+	<Step Port="SHMEM" Cmd="SET"    SignalName="ACYCF_WRAP_FLAG" 					Data="1"						PostDelayMs="1000"></Step>
+	<Step Port="SHMEM" Cmd="SET"    SignalName="ACYCF_WRAP_DATA_FLAG" 				Data="1"						PostDelayMs="1000"></Step>
+	</Test>
+
+	<Test Id="T03" Name="Test Status" NumIterations="1" FatalError="0">
+	<Step Port="SHMEM" Cmd="SET" 	SignalName="TEST_STATUS_TRN_FLAG" 				Data="1"						PostDelayMs="100"></Step>
+	<Step Port="SHMEM" Cmd="SET"    SignalName="ACYCF_TEST_STATUS_FLAG" 				Data="1"						PostDelayMs="100"></Step>
+	</Test>
+
+
+
+
+
+
+
+
+</TestSession>

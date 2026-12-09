@@ -1,0 +1,227 @@
+<?xml version="1.0"?>
+<Shared_Memory_Signals>
+	<!-- STATUS SUBADDRESS 2 -->
+	<Signal Name="STATUS_TRN_FLAG"		Type="FLG" Address="0100"></Signal>
+
+	<!-- WORD 0 -->
+	<Signal Name="DVI_I1-S"					Type="BIT" Address="0101" NumBytes="1" ></Signal>
+	<Signal Name="DVI_I2-S"					Type="BIT" Address="0102" NumBytes="1" ></Signal>
+	<Signal Name="DVI_I3-S"					Type="BIT" Address="0103" NumBytes="1" ></Signal>
+	<Signal Name="DVI_I4-S"					Type="BIT" Address="0104" NumBytes="1" ></Signal>
+	<Signal Name="T-I-S"					Type="BIT" Address="0105" NumBytes="1" ></Signal>
+	<Signal Name="T-F"					Type="BIT" Address="0106" NumBytes="1" ></Signal>
+	<Signal Name="NTSC-I-S"					Type="BIT" Address="0107" NumBytes="1" ></Signal>
+	<Signal Name="GO-NOGO"					Type="BIT" Address="0108" NumBytes="1" ></Signal>
+	<Signal Name="TMP_HIGH"					Type="BIT" Address="0109" NumBytes="1" ></Signal>
+	<Signal Name="TMP_LOW"					Type="BIT" Address="010A" NumBytes="1" ></Signal>
+
+	<!-- WORD 1 -->
+	<Signal Name="DVI_O1"					Type="BUF" Address="0113" NumBytes="1" ></Signal>
+	<Signal Name="DVI_O2"					Type="BUF" Address="0114" NumBytes="1" ></Signal>
+	<Signal Name="DVI_O3"					Type="BUF" Address="0115" NumBytes="1" ></Signal>
+
+	<!-- WORD 2 and 3 -->
+	<Signal Name="ELAPSED_TIME_TOT"				Type="BUF" Address="010B" NumBytes="4"></Signal>
+
+	<!-- WORD 4 and 5 -->
+	<Signal Name="ELAPSED_TIME_SESS"			Type="BUF" Address="010F" NumBytes="4"></Signal>
+	
+	<!-- TEST STATUS SUBADDRESS 3 -->
+	<Signal Name="TEST_STATUS_TRN_FLAG"			Type="FLG" Address="0200"></Signal>
+
+	<!-- WORD 0 -->
+	<Signal Name="T_1_a"  Type="BIT" Address="0201" NumBytes="1"></Signal>
+	<Signal Name="T_2_a"  Type="BIT" Address="0202" NumBytes="1"></Signal>
+	<Signal Name="T_3_a"  Type="BIT" Address="0203" NumBytes="1"></Signal>
+	<Signal Name="T_4_a"  Type="BIT" Address="0204" NumBytes="1"></Signal>
+	<Signal Name="T_5_a"  Type="BIT" Address="0205" NumBytes="1"></Signal>
+	<Signal Name="T_6_a"  Type="BIT" Address="0206" NumBytes="1"></Signal>
+	<Signal Name="T_7_a"  Type="BIT" Address="0207" NumBytes="1"></Signal>
+	<Signal Name="T_8_a"  Type="BIT" Address="0208" NumBytes="1"></Signal>
+
+	<Signal Name="T_10_a" Type="BIT" Address="020A" NumBytes="1"></Signal>
+	<Signal Name="T_11_a" Type="BIT" Address="020B" NumBytes="1"></Signal>
+	<Signal Name="T_12_a" Type="BIT" Address="020C" NumBytes="1"></Signal>
+	<Signal Name="T_13_a" Type="BIT" Address="020D" NumBytes="1"></Signal>
+	<Signal Name="T_14_a" Type="BIT" Address="020E" NumBytes="1"></Signal>
+	<Signal Name="T_15_a" Type="BIT" Address="020F" NumBytes="1"></Signal>
+	<Signal Name="T_16_a" Type="BIT" Address="0210" NumBytes="1"></Signal>
+
+	<!-- WORD 1 -->
+	<Signal Name="T_17_a" Type="BIT" Address="0211" NumBytes="1"></Signal>
+	<Signal Name="T_18_a" Type="BIT" Address="0212" NumBytes="1"></Signal>
+	<Signal Name="T_19_a" Type="BIT" Address="0213" NumBytes="1"></Signal>
+	<Signal Name="T_20_a" Type="BIT" Address="0214" NumBytes="1"></Signal>
+	<Signal Name="T_21_a" Type="BIT" Address="0215" NumBytes="1"></Signal>
+	<Signal Name="T_22_a" Type="BIT" Address="0216" NumBytes="1"></Signal>
+	<Signal Name="T_23_a" Type="BIT" Address="0217" NumBytes="1"></Signal>
+	<Signal Name="T_24_a" Type="BIT" Address="0218" NumBytes="1"></Signal>
+	<Signal Name="T_25_a" Type="BIT" Address="0219" NumBytes="1"></Signal>
+	<Signal Name="T_26_a" Type="BIT" Address="021A" NumBytes="1"></Signal>
+	<Signal Name="T_27_a" Type="BIT" Address="021B" NumBytes="1"></Signal>
+	<Signal Name="T_28_a" Type="BIT" Address="021C" NumBytes="1"></Signal>
+	<Signal Name="T_29_a" Type="BIT" Address="021D" NumBytes="1"></Signal>
+	<Signal Name="T_30_a" Type="BIT" Address="021E" NumBytes="1"></Signal>
+	<Signal Name="T_31_a" Type="BIT" Address="021F" NumBytes="1"></Signal>
+	<Signal Name="T_32_a" Type="BIT" Address="0220" NumBytes="1"></Signal>
+
+	<!-- WORD 2 -->
+	<Signal Name="T_33_a" Type="BIT" Address="0221" NumBytes="1"></Signal>
+	<Signal Name="T_34_a" Type="BIT" Address="0222" NumBytes="1"></Signal>
+	<Signal Name="T_35_a" Type="BIT" Address="0223" NumBytes="1"></Signal>
+	<Signal Name="T_36_a" Type="BIT" Address="0224" NumBytes="1"></Signal>
+	<Signal Name="T_37_a" Type="BIT" Address="0225" NumBytes="1"></Signal>
+	<Signal Name="T_38_a" Type="BIT" Address="0226" NumBytes="1"></Signal>
+	<Signal Name="T_39_a" Type="BIT" Address="0227" NumBytes="1"></Signal>
+	<Signal Name="T_40_a" Type="BIT" Address="0228" NumBytes="1"></Signal>
+	<Signal Name="T_41_a" Type="BIT" Address="0229" NumBytes="1"></Signal>
+	<Signal Name="T_42_a" Type="BIT" Address="022A" NumBytes="1"></Signal>
+	<Signal Name="T_43_a" Type="BIT" Address="022B" NumBytes="1"></Signal>
+	<Signal Name="T_44_a" Type="BIT" Address="022C" NumBytes="1"></Signal>
+	<Signal Name="T_45_a" Type="BIT" Address="022D" NumBytes="1"></Signal>
+	<Signal Name="T_46_a" Type="BIT" Address="022E" NumBytes="1"></Signal>
+	<Signal Name="T_47_a" Type="BIT" Address="022F" NumBytes="1"></Signal>
+	<Signal Name="T_48_a" Type="BIT" Address="0230" NumBytes="1"></Signal>
+
+	<!-- WORD 3 -->
+	<Signal Name="T_49_a" Type="BIT" Address="0231" NumBytes="1"></Signal>
+	<Signal Name="T_50_a" Type="BIT" Address="0232" NumBytes="1"></Signal>
+	<Signal Name="T_51_a" Type="BIT" Address="0233" NumBytes="1"></Signal>
+	<Signal Name="T_52_a" Type="BIT" Address="0234" NumBytes="1"></Signal>
+	<Signal Name="T_53_a" Type="BIT" Address="0235" NumBytes="1"></Signal>
+	<Signal Name="T_54_a" Type="BIT" Address="0236" NumBytes="1"></Signal>
+	<Signal Name="T_55_a" Type="BIT" Address="0237" NumBytes="1"></Signal>
+	<Signal Name="T_56_a" Type="BIT" Address="0238" NumBytes="1"></Signal>
+	<Signal Name="T_57_a" Type="BIT" Address="0239" NumBytes="1"></Signal>
+	<Signal Name="T_58_a" Type="BIT" Address="023A" NumBytes="1"></Signal>
+	<Signal Name="T_59_a" Type="BIT" Address="023B" NumBytes="1"></Signal>
+	<Signal Name="T_60_a" Type="BIT" Address="023C" NumBytes="1"></Signal>
+	<Signal Name="T_61_a" Type="BIT" Address="023D" NumBytes="1"></Signal>
+	<Signal Name="T_62_a" Type="BIT" Address="023E" NumBytes="1"></Signal>
+
+	<!-- WORD 4 -->
+	<Signal Name="T_1_b" Type="BIT" Address="0241" NumBytes="1"></Signal>
+	<Signal Name="T_2_b" Type="BIT" Address="0242" NumBytes="1"></Signal>
+	<Signal Name="T_4_b" Type="BIT" Address="0244" NumBytes="1"></Signal>
+	<Signal Name="T_5_b" Type="BIT" Address="0245" NumBytes="1"></Signal>
+	<Signal Name="T_6_b" Type="BIT" Address="0246" NumBytes="1"></Signal>
+	<Signal Name="T_9_b" Type="BIT" Address="0249" NumBytes="1"></Signal>
+	<Signal Name="T_10_b" Type="BIT" Address="024A" NumBytes="1"></Signal>
+	<Signal Name="T_11_b" Type="BIT" Address="024B" NumBytes="1"></Signal>
+	<Signal Name="T_12_b" Type="BIT" Address="024C" NumBytes="1"></Signal>
+	<Signal Name="T_13_b" Type="BIT" Address="024D" NumBytes="1"></Signal>
+	<Signal Name="T_14_b" Type="BIT" Address="024E" NumBytes="1"></Signal>
+	<Signal Name="T_15_b" Type="BIT" Address="024F" NumBytes="1"></Signal>
+	<Signal Name="T_16_b" Type="BIT" Address="0250" NumBytes="1"></Signal>
+
+	<!-- WORD 5 -->
+	<Signal Name="T_17_b" Type="BIT" Address="0251" NumBytes="1"></Signal>
+	<Signal Name="T_18_b" Type="BIT" Address="0252" NumBytes="1"></Signal>
+	<Signal Name="T_19_b" Type="BIT" Address="0253" NumBytes="1"></Signal>
+	<Signal Name="T_20_b" Type="BIT" Address="0254" NumBytes="1"></Signal>
+	<Signal Name="T_21_b" Type="BIT" Address="0255" NumBytes="1"></Signal>
+	<Signal Name="T_22_b" Type="BIT" Address="0256" NumBytes="1"></Signal>
+	<Signal Name="T_23_b" Type="BIT" Address="0257" NumBytes="1"></Signal>
+	<Signal Name="T_24_b" Type="BIT" Address="0258" NumBytes="1"></Signal>
+	<Signal Name="T_25_b" Type="BIT" Address="0259" NumBytes="1"></Signal>
+	<Signal Name="T_26_b" Type="BIT" Address="025A" NumBytes="1"></Signal>
+	<Signal Name="T_27_b" Type="BIT" Address="025B" NumBytes="1"></Signal>
+	<Signal Name="T_28_b" Type="BIT" Address="025C" NumBytes="1"></Signal>
+	<Signal Name="T_29_b" Type="BIT" Address="025D" NumBytes="1"></Signal>
+	<Signal Name="T_30_b" Type="BIT" Address="025E" NumBytes="1"></Signal>
+	<Signal Name="T_31_b" Type="BIT" Address="025F" NumBytes="1"></Signal>
+	<Signal Name="T_32_b" Type="BIT" Address="0260" NumBytes="1"></Signal>
+
+	<!-- WORD 6 -->
+	<Signal Name="T_33_b" Type="BIT" Address="0261" NumBytes="1"></Signal>
+	<Signal Name="T_34_b" Type="BIT" Address="0262" NumBytes="1"></Signal>
+	<Signal Name="T_35_b" Type="BIT" Address="0263" NumBytes="1"></Signal>
+	<Signal Name="T_36_b" Type="BIT" Address="0264" NumBytes="1"></Signal>
+	<Signal Name="T_37_b" Type="BIT" Address="0265" NumBytes="1"></Signal>
+	<Signal Name="T_38_b" Type="BIT" Address="0266" NumBytes="1"></Signal>
+	<Signal Name="T_39_b" Type="BIT" Address="0267" NumBytes="1"></Signal>
+	<Signal Name="T_40_b" Type="BIT" Address="0268" NumBytes="1"></Signal>
+	<Signal Name="T_41_b" Type="BIT" Address="0269" NumBytes="1"></Signal>
+	<Signal Name="T_42_b" Type="BIT" Address="026A" NumBytes="1"></Signal>
+	<Signal Name="T_43_b" Type="BIT" Address="026B" NumBytes="1"></Signal>
+	<Signal Name="T_44_b" Type="BIT" Address="026C" NumBytes="1"></Signal>
+	<Signal Name="T_45_b" Type="BIT" Address="026D" NumBytes="1"></Signal>
+	<Signal Name="T_46_b" Type="BIT" Address="026E" NumBytes="1"></Signal>
+	<Signal Name="T_47_b" Type="BIT" Address="026F" NumBytes="1"></Signal>
+	<Signal Name="T_48_b" Type="BIT" Address="0270" NumBytes="1"></Signal>
+
+	<!-- WORD 7 -->
+	<Signal Name="T_49_b" Type="BIT" Address="0271" NumBytes="1"></Signal>
+	<Signal Name="T_50_b" Type="BIT" Address="0272" NumBytes="1"></Signal>
+	<Signal Name="T_51_b" Type="BIT" Address="0273" NumBytes="1"></Signal>
+	<Signal Name="T_52_b" Type="BIT" Address="0274" NumBytes="1"></Signal>
+	<Signal Name="T_53_b" Type="BIT" Address="0275" NumBytes="1"></Signal>
+	<Signal Name="T_54_b" Type="BIT" Address="0276" NumBytes="1"></Signal>
+	<Signal Name="T_55_b" Type="BIT" Address="0277" NumBytes="1"></Signal>
+	<Signal Name="T_56_b" Type="BIT" Address="0278" NumBytes="1"></Signal>
+	<Signal Name="T_57_b" Type="BIT" Address="0279" NumBytes="1"></Signal>
+	<Signal Name="T_58_b" Type="BIT" Address="027A" NumBytes="1"></Signal>
+	<Signal Name="T_59_b" Type="BIT" Address="027B" NumBytes="1"></Signal>
+	<Signal Name="T_60_b" Type="BIT" Address="027C" NumBytes="1"></Signal>
+	<Signal Name="T_61_b" Type="BIT" Address="027D" NumBytes="1"></Signal>
+	<Signal Name="T_62_b" Type="BIT" Address="027E" NumBytes="1"></Signal>
+
+	<!-- WORD 8 -->
+	<Signal Name="T_3_c" Type="BIT" Address="0281" NumBytes="1"></Signal>
+	<Signal Name="T_7_c" Type="BIT" Address="0282" NumBytes="1"></Signal>
+	<Signal Name="T_8_c" Type="BIT" Address="0283" NumBytes="1"></Signal>
+	<Signal Name="T_C" Type="BIT" Address="0284" NumBytes="1"></Signal>
+
+	<!-- WORD 9 -->
+	<Signal Name="DC-DC-TEMP-PROC" 		Type="BUF" Address="0285" NumBytes="1"></Signal>
+	<Signal Name="MCU-TEMP-PROC" 		Type="BUF" Address="0286" NumBytes="1"></Signal>
+
+	<!-- WORD 10 -->
+	<Signal Name="EXT-TEMP-VID" 		Type="BUF" Address="0287" NumBytes="1"></Signal>
+	<Signal Name="PSU-TEMP" 		Type="BUF" Address="0288" NumBytes="1"></Signal>
+
+	<!-- WORD 11 -->
+	<Signal Name="DVI-TEMP-VID" 		Type="BUF" Address="0289" NumBytes="1"></Signal>
+	<Signal Name="TAXI-TEMP-VID" 		Type="BUF" Address="028A" NumBytes="1"></Signal>
+
+	<!-- WORD 12 -->
+	<Signal Name="A818-TEMP" 		Type="BUF" Address="028B" NumBytes="1"></Signal>
+	<Signal Name="NTSC-TEMP-VID" 		Type="BUF" Address="028C" NumBytes="1"></Signal>
+
+
+	<!-- CONTROL SUBADDRESS 2 -->
+	<Signal Name="CONTROL_TRN_FLAG"				Type="FLG" Address="0300"></Signal>
+
+	<!-- WORD 0 -->
+	<Signal Name="CMD_DVI_O1" Type="BUF" Address="0301" NumBytes="1"></Signal>
+	<Signal Name="CMD_DVI_O2" Type="BUF" Address="0302" NumBytes="1"></Signal>
+	<Signal Name="CMD_DVI_O3" Type="BUF" Address="0303" NumBytes="1"></Signal>
+
+	<!-- IBIT TEST SUBADDRESS 3 -->
+	<Signal Name="IBIT_TEST_TRN_FLAG"				Type="FLG" Address="0400"></Signal>
+
+	<!-- WORD 1 -->
+	<Signal Name="Test Code Mask" Type="BUF" Address="0401" NumBytes="2"></Signal>
+
+
+	<!-- WRAP SUBADDRESS 30 -->
+	<Signal Name="WRAP_TRN_FLAG"				Type="FLG" Address="0600"></Signal>
+
+	<!-- WORD 1 to WORD 32-->
+	<Signal Name="WRAP_BUF"					Type="BUF" Address="0601" NumBytes="64"></Signal>
+
+
+	<!-- WRAP DATA SUBADDRESS 30 -->
+	<Signal Name="WRAP_DATA_TRN_FLAG"			Type="FLG" Address="0700"></Signal>
+
+	<!-- WORD 1 to WORD 32-->
+	<Signal Name="WRAP_DATA_BUF"				Type="BUF" Address="0701" NumBytes="64"></Signal>
+
+	<!-- FLAGS TO SEND AN ACYCLIC FRAME -->
+	<Signal Name="ACYCF_TEST_STATUS_FLAG"			Type="FLG" Address="9900"></Signal>
+	<Signal Name="ACYCF_CONTROL_FLAG"			Type="FLG" Address="9901"></Signal>
+	<Signal Name="ACYCF_IBIT_TEST_FLAG"			Type="FLG" Address="9902"></Signal>
+	<Signal Name="ACYCF_WRAP_FLAG"				Type="FLG" Address="9903"></Signal>
+	<Signal Name="ACYCF_WRAP_DATA_FLAG"			Type="FLG" Address="9904"></Signal>
+	
+</Shared_Memory_Signals>

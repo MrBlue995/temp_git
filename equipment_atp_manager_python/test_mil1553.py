@@ -1,6 +1,8 @@
 """MIL-STD-1553 codec, live-memory, and native adapter contracts without a bench."""
 
+from contextlib import redirect_stdout
 import ctypes
+from io import StringIO
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from threading import Event
@@ -103,6 +105,36 @@ class MemoryTests(unittest.TestCase):
 
 
 class NativeContractTests(unittest.TestCase):
+    def test_aim_trace_reports_rejection_without_publishing_buffer(self):
+        driver = AimDriver.__new__(AimDriver)
+        driver.ids = {(CHANNEL.stream, RX.name): (1,)}
+        driver.status = {}
+        driver.trace_rx = True
+        calls = []
+        states = iter(((0, 0, 0), (1, 0, 0x1808), (2, 1, 0x1800),
+                       (3, 1, 0x1800), (3, 1, 0x1800)))
+
+        def call(_channel, operation, _signature, *args):
+            calls.append(operation)
+            if operation == "ApiCmdBCXferRead":
+                status = args[-1]._obj
+                status.msg_cnt, status.err_cnt, status.st1 = next(states)
+            elif operation == "ApiCmdBufRead":
+                args[4][0] = 0x1234
+
+        driver.call = call
+        output = StringIO()
+        with redirect_stdout(output):
+            self.assertEqual([driver.read(CHANNEL, RX) for _ in range(5)],
+                             [None, None, None, (0x1234,), None])
+        messages = output.getvalue().splitlines()
+        self.assertEqual(len(messages), 4)
+        self.assertIn("no completed transfer", messages[0])
+        self.assertIn("RT Busy", messages[1])
+        self.assertIn("AIM error counter changed", messages[2])
+        self.assertTrue(messages[3].endswith("accepted"))
+        self.assertEqual(calls.count("ApiCmdBufRead"), 1)
+
     def test_native_struct_layouts(self):
         self.assertEqual(ctypes.sizeof(AimTransfer), 32)
         self.assertEqual(AimTransfer.err.offset, 20)

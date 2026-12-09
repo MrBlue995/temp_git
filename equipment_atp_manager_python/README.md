@@ -32,6 +32,17 @@ Optional settings under `[MIL_STD_1553]` are `Driver=AIM` or `Driver=Excalibur`,
 
 This covers the low-speed BC data-transfer profile in the supplied ICD. RT emulation, BC-to-RT mode codes, RT-to-RT, STANAG 3910 high-speed operation, and raw bus-monitor capture are outside this release.
 
+## Diagnose AIM receive data
+
+If some indicators stay gray, start the app from Command Prompt with the receive trace enabled.
+
+```cmd
+set ATP_AIM_RX_TRACE=1
+py -3-32 app.py
+```
+
+Connect AIM and read the `AIM RX` lines in the same terminal. The trace reports per-transfer counters, AIM status words, and whether the app accepted a reply. For the VSM ICD, compare `Status_VSM` (SA2) with `Test Status` (SA3). The trace uses the existing transfer status reads and leaves the configured bus schedule and reply checks in effect.
+
 ## Adding an interface
 
 - Add a panel and service for a long-running interface. Register its panel in `INTERFACE_PANELS` in `app.py`. `Mil1553Panel` shows how to load its project files, poll and stop its service, validate a test, and expose available test ports. The service and vendor driver can evolve independently of the Tkinter UI.

@@ -176,6 +176,7 @@ class AimDriver:
         self.ids = {}
         self.acyclic = {}
         self.status = {}
+        self.trace_rx = os.environ.get("ATP_AIM_RX_TRACE") == "1"
         address = config.get("MIL_STD_1553", "AimServer", icd.address).encode("ascii")
         if not address or len(address) > 27:
             raise ValueError("AIM requires a server name or IP of 1–27 bytes")
@@ -262,17 +263,40 @@ class AimDriver:
             status = AimStatus()
             self.call(channel, "ApiCmdBCXferRead", (U16, U16, P), xid, 0, C.byref(status))
             current = status.msg_cnt, status.err_cnt, status.ttag
-            old = self.status.get((channel.stream, xid), (0, 0, 0))
-            self.status[channel.stream, xid] = current
-            if not status.msg_cnt or current == old or status.err_cnt != old[1]:
+            key = channel.stream, xid
+            old = self.status.get(key)
+            self.status[key] = current
+            if current == old:
                 continue
-            if status.st1 >> 11 != transfer.rt or status.st1 & 0x408:
-                continue
-            data = (U16 * 32)()
-            self.call(channel, "ApiCmdBufRead", (U8, U16, U16, U8, P, P, P),
-                      1, xid, 1, transfer.words, data, C.byref(U16()), C.byref(U32()))
-            words = tuple(data[:transfer.words])
+            if status.err_cnt != (old[1] if old else 0):
+                reason = "AIM error counter changed"
+            elif not status.msg_cnt:
+                reason = "no completed transfer"
+            elif status.st1 >> 11 != transfer.rt:
+                reason = "RT address mismatch"
+            elif status.st1 & 0x0400:
+                reason = "RT Message Error"
+            elif status.st1 & 0x0008:
+                reason = "RT Busy"
+            else:
+                data = (U16 * 32)()
+                try:
+                    self.call(channel, "ApiCmdBufRead", (U8, U16, U16, U8, P, P, P),
+                              1, xid, 1, transfer.words, data, C.byref(U16()), C.byref(U32()))
+                except OSError as error:
+                    self.trace_transfer(channel, transfer, xid, status, f"buffer read failed: {error}")
+                    raise
+                words = tuple(data[:transfer.words])
+                reason = "accepted"
+            self.trace_transfer(channel, transfer, xid, status, reason)
         return words
+
+    def trace_transfer(self, channel, transfer, xid, status, reason):
+        if self.trace_rx:
+            print(f"AIM RX CH{channel.stream} XID{xid} {transfer.name} · RT {transfer.rt} "
+                  f"SA {transfer.subaddress} WC {transfer.words} · count={status.msg_cnt} "
+                  f"errors={status.err_cnt} CW=0x{status.cw1:04X} SW=0x{status.st1:04X} "
+                  f"BRW=0x{status.brw:04X} LVW=0x{status.lvw:08X} · {reason}", flush=True)
 
     def write(self, channel, transfer, words):
         data = (U16 * 32)(*words)

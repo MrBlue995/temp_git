@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestSession Scope="MCP23S17 shared SPI bench" PN="DEMO" SN="DEMO" Operator="Bench">
+    <Test Id="GPIO01" Name="Pulse expander GPA7 on the bench" NumIterations="1" FatalError="0">
+        <Step Port="GPIO_EXPANDER" Cmd="SET_GPIO" SignalName="ADD0CS2GPIOA7" Data="1" PostDelayMs="500"/>
+        <Step Port="GPIO_EXPANDER" Cmd="SET_GPIO" SignalName="ADD0CS2GPIOA7" Data="0" PostDelayMs="100"/>
+    </Test>
+    <Test Id="GPIO02" Name="Verify NIU Spark A while GPA7 is low" NumIterations="1" FatalError="0">
+        <Step Port="GPIO_EXPANDER" Cmd="SET_GPIO" SignalName="ADD0CS2GPIOA7" Data="0" PostDelayMs="500"/>
+        <!-- Change Data to the expected engineering value in Hz for your bench. -->
+        <Step Port="FT2232" Cmd="CHECK" SignalName="inputAnalog.Spark_Rate_A" Data="0" PostDelayMs="0"/>
+    </Test>
+</TestSession>

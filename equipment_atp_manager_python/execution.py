@@ -37,7 +37,7 @@ def execute_step(step, bench, prompt, cancel, memory=None):
                     raise InterruptedError
                 result = Result("PASS" if passed else "FAIL", actual=value)
         else:
-            actual, error = (memory.execute(step) if step.port == "SHMEM" and memory is not None
+            actual, error = (memory.execute(step, cancel=cancel, prompt=prompt) if step.port == "SHMEM" and memory is not None
                              else bench.execute(step))
             result = Result("FAIL" if error else "PASS", error, actual)
         remaining = max(0, step.post_delay / 1000 - (time.monotonic() - started))
@@ -53,18 +53,20 @@ def execute_step(step, bench, prompt, cancel, memory=None):
         return Result("FAIL", str(error))
 
 
-def run(session, indices, config, cancel, prompt, emit, log, *, live=False, simulation=None):
+def run(session, indices, config, cancel, prompt, emit, log, *, live=False, simulation=None, live_memory=None):
     selected = [(index, test) for index, test in enumerate(session.tests)
                 if index in indices and test.iterations]
     if not selected:
         raise ValueError("Select at least one test with one iteration")
     if simulation and live:
         raise ValueError("Shared-memory simulation requires offline mode")
-    memory = SimulatedMemory(simulation, cancel, prompt) if simulation else None
+    if live_memory is not None and not live:
+        raise ValueError("Live shared memory requires live hardware mode")
+    memory = SimulatedMemory(simulation, cancel, prompt) if simulation else live_memory
     if live:
         for _, test in selected:
             for step in test.steps:
-                reason = support(step)
+                reason = support(step, simulated=live_memory is not None)
                 if reason:
                     message = f"ABORTED · {test.id} {step.port}/{step.command}: {reason}"
                     log.finish(message, 0, sum(item.iterations for _, item in selected))

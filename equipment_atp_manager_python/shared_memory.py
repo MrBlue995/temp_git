@@ -3,6 +3,7 @@
 from dataclasses import dataclass
 import struct
 import time
+from threading import RLock
 
 from files import integer, nonnegative, read_xml
 from instruments import finite
@@ -24,7 +25,8 @@ class Signal:
 
     def encode(self, value):
         if self.kind == "BUF":
-            data = bytes.fromhex(value)
+            value = value.strip()
+            data = bytes.fromhex(value.zfill(2) if self.size == 1 and len(value) == 1 else value)
         elif self.kind == "STR":
             data = value.encode("ascii")
         elif self.kind in FLOATS:
@@ -58,6 +60,8 @@ class Signal:
             return abs(actual - reference) <= max(0, finite(tolerance))
         if self.kind == "BUF":
             values = expected.upper().split()
+            if self.size == 1 and len(values) == 1:
+                values[0] = values[0].zfill(2)
             tolerances = [0] * len(raw) if tolerance in {"", "0"} else list(bytes.fromhex(tolerance))
             if len(values) != len(raw) or len(tolerances) != len(raw):
                 raise ValueError(f"{self.name}: CHECK expects {len(raw)} buffer bytes and matching tolerance")
@@ -66,12 +70,14 @@ class Signal:
         return abs(actual - integer(expected)) <= nonnegative(tolerance)
 
 
-class SimulatedMemory:
-    """Sparse byte-addressed memory initialized from an original ShMemFile."""
+class SignalMemory:
+    """Thread-safe byte-addressed store initialized from an original ShMemFile."""
 
     def __init__(self, path, cancel, prompt):
         self.signals = {}
         self.memory = {}
+        self.lock = RLock()
+        self.addresses = {}
         self.cancel = cancel
         self.prompt = prompt
         for node in read_xml(path):
@@ -88,29 +94,49 @@ class SimulatedMemory:
             offset = int(node.get("Address", ""), 16)
             if offset < 0:
                 raise ValueError(f"{name}: shared-memory address must be nonnegative")
-            if kind not in {"BIT", "FLG", "STR", "BUF"}:
-                offset += 1
-            signal = Signal(name, kind, offset, size)
+            payload_offset = offset + int(kind not in {"BIT", "FLG", "STR", "BUF"})
+            signal = Signal(name, kind, payload_offset, size)
+            self.addresses.setdefault((offset, size), payload_offset)
             self.signals[name] = signal
             default = node.get("Default")
             if default:
-                self.write(signal, default)
+                self.write_raw(signal.offset, signal.encode(default))
         if not self.signals:
             raise ValueError("Shared-memory definition contains no signals")
 
+    def payload_address(self, address, size):
+        return self.addresses.get((address, size), address)
+
+    def read_raw(self, address, size):
+        with self.lock:
+            return bytes(self.memory.get(address + offset, 0) for offset in range(size))
+
+    def write_raw(self, address, data):
+        with self.lock:
+            for offset, byte in enumerate(data):
+                self.memory[address + offset] = byte
+
     def read(self, signal):
-        return bytes(self.memory.get(signal.offset + offset, 0) for offset in range(signal.size))
+        return self.read_raw(signal.offset, signal.size)
+
+    def validate_write(self, signal):
+        return None
 
     def write(self, signal, data):
-        for offset, byte in enumerate(signal.encode(data)):
-            self.memory[signal.offset + offset] = byte
+        self.validate_write(signal)
+        self.write_raw(signal.offset, signal.encode(data))
 
-    def execute(self, step):
+    def execute(self, step, *, cancel=None, prompt=None):
+        cancel = self.cancel if cancel is None else cancel
+        prompt = self.prompt if prompt is None else prompt
         if step.command == "SET_ALL_DIO":
             if step.data not in {"0", "1"}:
                 raise ValueError("SET_ALL_DIO expects 0 or 1")
-            for signal in self.signals.values():
-                if signal.kind == "BIT":
+            signals = [signal for signal in self.signals.values() if signal.kind == "BIT"]
+            with self.lock:
+                for signal in signals:
+                    self.validate_write(signal)
+                for signal in signals:
                     self.write(signal, step.data)
             return "", ""
 
@@ -119,7 +145,7 @@ class SimulatedMemory:
             raise ValueError(f"Unknown shared-memory signal {step.signal!r}")
         data = step.data
         if step.command in {"ASK_C", "ASK_R"}:
-            accepted, data = self.prompt(f"Enter a value for {step.signal}", True)
+            accepted, data = prompt(f"Enter a value for {step.signal}", True)
             if accepted is None:
                 raise InterruptedError
             if not accepted:
@@ -128,18 +154,26 @@ class SimulatedMemory:
             self.write(signal, data)
             return str(signal.decode(self.read(signal))), ""
         if step.command == "GET":
-            return str(signal.decode(self.read(signal))), ""
+            return str(signal.decode(self.current(signal))), ""
 
         timeout = nonnegative(step.attributes.get("WaitForMs", "0")) / 1000
         deadline = time.monotonic() + timeout
         tolerance = step.attributes.get("Tolerance") or "0"
         while True:
-            raw = self.read(signal)
-            actual = str(signal.decode(raw))
-            if signal.compare(raw, data, tolerance):
+            raw = self.current(signal, missing_ok=True)
+            actual = str(signal.decode(raw)) if raw is not None else ""
+            if raw is not None and signal.compare(raw, data, tolerance):
                 return actual, ""
             remaining = deadline - time.monotonic()
             if remaining <= 0:
-                return actual, f"Expected [{data}] with tolerance [{tolerance}]"
-            if self.cancel.wait(min(remaining, 0.02)):
+                reason = "No current 1553 value" if raw is None else f"Expected [{data}] with tolerance [{tolerance}]"
+                return actual, reason
+            if cancel.wait(min(remaining, 0.02)):
                 raise InterruptedError
+
+    def current(self, signal, *, missing_ok=False):
+        return self.read(signal)
+
+
+# The offline runner keeps a separate store and never opens a device.
+SimulatedMemory = SignalMemory

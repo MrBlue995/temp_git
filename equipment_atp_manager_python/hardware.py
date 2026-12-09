@@ -19,7 +19,7 @@ class Unavailable(OSError):
 
 
 UNAVAILABLE = {
-    "SHMEM": "Live shared-memory and ICD bus adapters have not been ported",
+    "SHMEM": "Connect the MIL-STD-1553 interface to use live shared memory",
     "SWI": "Legacy switch command is declared without a handler in the C dispatcher",
     "DMM": "Legacy DMM command is declared without a handler in the C dispatcher",
     "SIG": "Legacy signal generator/analyzer command is declared without a handler in the C dispatcher",

@@ -57,8 +57,11 @@ def visa_manager():
 
 
 def usb_instruments():
-    with visa_manager() as manager:
+    manager = visa_manager()
+    try:
         return manager.list_resources(USB_PATTERN)
+    finally:
+        manager.close()
 
 
 class UsbConnection:

@@ -157,14 +157,27 @@ class SiglentTests(unittest.TestCase):
             session.identify()
 
     def test_usb_discovery_filters_to_usb_instruments(self):
-        manager = Mock()
-        manager.__enter__ = Mock(return_value=manager)
-        manager.__exit__ = Mock()
+        manager = Mock(spec_set=["list_resources", "close"])
         manager.list_resources.return_value = (USB,)
         with patch("siglent.visa_manager", return_value=manager):
             self.assertEqual(usb_instruments(), (USB,))
         manager.list_resources.assert_called_once_with("USB?*::INSTR")
-        manager.__exit__.assert_called_once()
+        manager.close.assert_called_once_with()
+
+    def test_usb_discovery_without_connected_instruments(self):
+        manager = Mock(spec_set=["list_resources", "close"])
+        manager.list_resources.return_value = ()
+        with patch("siglent.visa_manager", return_value=manager):
+            self.assertEqual(usb_instruments(), ())
+        manager.close.assert_called_once_with()
+
+    def test_usb_discovery_closes_manager_on_scan_failure(self):
+        manager = Mock(spec_set=["list_resources", "close"])
+        manager.list_resources.side_effect = OSError("VISA scan failed")
+        with patch("siglent.visa_manager", return_value=manager):
+            with self.assertRaisesRegex(OSError, "VISA scan failed"):
+                usb_instruments()
+        manager.close.assert_called_once_with()
 
     def test_input_validation(self):
         self.assertEqual(ethernet_endpoint(" 192.0.2.1 ", "5025"), ("192.0.2.1", 5025))
